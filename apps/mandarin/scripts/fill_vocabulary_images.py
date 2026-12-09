@@ -45,14 +45,14 @@ def lesson_number(lesson_id: str) -> int:
 
 
 def course_code(lesson_id: str) -> str:
-    match = re.match(r"^(\d{3}AG\d[HK])", lesson_id)
+    match = re.match(r"^(\d{3}[AB]G\d[HK])", lesson_id)
     if not match:
         raise ValueError(f"無法從課次 ID 解析冊別代碼：{lesson_id}")
     return match.group(1)
 
 
 def source_roots(source_root: Path, code: str) -> list[Path]:
-    match = re.search(r"AG(\d)([HK])$", code)
+    match = re.search(r"AG(\d)([HK])$", code)  # 下學期（BG）沒有舊教材圖，只用生成圖
     if not match:
         return []
     grade_no, publisher_code = match.groups()
@@ -114,18 +114,23 @@ def main() -> int:
     parser.add_argument("--source-root", type=Path, required=True, help="含私有 worksheet-batches 的工作區。")
     parser.add_argument("--repo-root", type=Path, required=True, help="apps/mandarin 目錄。")
     parser.add_argument("--codes", default="115AG3H,115AG4K,115AG6H", help="要檢查的冊別代碼，以逗號分隔。")
-    parser.add_argument("--generated-manifest", type=Path, help="生成圖片對照 JSON。")
+    parser.add_argument("--generated-manifest", type=Path, action="append", help="生成圖片對照 JSON（可重複，例：每冊一份）。")
     parser.add_argument("--refresh", action="store_true", help="重新依來源優先序回寫既有圖片。")
+    parser.add_argument("--max-kib", type=int, default=None, help="單張上限（KiB），預設沿用全站 300 KiB；下學期語詞圖用 150。")
     args = parser.parse_args()
 
     repo_root = args.repo_root.resolve()
     codes = parse_codes(args.codes)
     generated: dict[tuple[str, str], Path] = {}
-    if args.generated_manifest:
-        payload = load_json(args.generated_manifest)
-        for item in payload:
+    skipped: set[tuple[str, str]] = set()   # manifest 標 "skip": true＝教師／美術判斷不畫（功能詞等），不算缺圖
+    manifests = args.generated_manifest or []
+    for manifest in manifests:
+        for item in load_json(manifest):
             key = (str(item["lesson_id"]), str(item["word"]))
-            generated[key] = Path(str(item["source"])).expanduser().resolve()
+            if item.get("skip"):
+                skipped.add(key)
+            elif item.get("source"):
+                generated[key] = Path(str(item["source"])).expanduser().resolve()
 
     inventory = image_inventory(args.source_root.resolve(), codes)
     changed = 0
@@ -157,11 +162,14 @@ def main() -> int:
                 source = generated.get((lesson_id, word))
                 source_kind = "generated"
             if source is None or not source.exists():
-                unresolved.append(f"{lesson_id}:{word}")
+                if (lesson_id, word) not in skipped:
+                    unresolved.append(f"{lesson_id}:{word}")
                 continue
             target = asset_root / f"l{lesson_no:02d}-{index:02d}.webp"
-            compress_webp(source, target)
+            compress_webp(source, target, args.max_kib * 1024 if args.max_kib else None)
             item["image"] = public_asset_path(repo_root, target)
+            if source_kind == "generated":
+                item["image_origin"] = "generated:codex-oauth-vocabulary-meaning"
             changed += 1
             if source_kind == "generated":
                 generated_count += 1

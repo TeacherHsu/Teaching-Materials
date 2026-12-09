@@ -1,5 +1,11 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下語詞圖上線（feat/115b-vocab-images → main）
+<!-- AUTO-RESUME: none -->
+- 語詞卡插圖：一下 142／169、二下 174／194（虛詞等 47 個依判斷不畫）。Codex OAuth 產圖（新工具 `tools/gen_vocab_images.py`），國語教師＋兒童心理角度逐張審，重畫 8 張（拉、一樣、錯字、哭、決定、慢慢、橙色、砍倒），「字」改不畫。
+- `fill_vocabulary_images.py` 支援 115B、`--max-kib`、manifest 的 skip 與多份 manifest；圖 960×960、平均 33 KiB。
+- 私有原圖 PNG 與 manifest 在 `~/mandarin-work/<冊別>/vocab-images/`，可直接用於 Wordwall／學習單；審核紀錄 `vocab-image-review-2026-12-09.md`。
+
 ## 2026-12-09（深夜二）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下六個模組核准上線（`feat/115b-modules` 已合併 main）
 <!-- AUTO-RESUME: none -->
 - 範圍：一下、二下第 1～12 課的聽聽看、課文結構、我會應用、照樣造短語、說說看、延伸連結，全部 `draft`；正式站看不到（dist 已驗證零草稿）。
