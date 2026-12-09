@@ -1,5 +1,8 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-09｜家中 Mac｜Claude Code｜狀態：🚧 施工中
+- 分支 `feat/volumes-115b`：新增 115BG1H（翰林一下）、115BG2H（翰林二下）冊別設定。會動 `apps/mandarin/tools/dabutie/`、`apps/mandarin/scripts/`、`apps/mandarin/src/`（年級頁、閱讀、冊別篩選）。這些檔案請先不要碰。
+
 ## 2026-11-15｜家中 Mac｜Claude｜「我會應用」五冊 55 課生活任務（2026-11-15 CF 全部核准，已合併 main 並上線）
 <!-- AUTO-RESUME: none -->
 - 分支 `feat/application-tasks-all-grades`（未提交）。CF 指定：一年級改成「看圖選一句話」；各年級做完，順序三→一→四→六→二。全部完成。
