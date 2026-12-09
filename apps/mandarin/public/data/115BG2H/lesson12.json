@@ -692,7 +692,7 @@
       "id": "paragraph_summary:115BG2H12:f6133960",
       "para_no": 1,
       "summary": "月亮上有一位姑娘，還有一隻天天搗藥的玉兔。",
-      "structure_role": "",
+      "structure_role": "背景",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -700,7 +700,7 @@
       "id": "paragraph_summary:115BG2H12:cda4bea8",
       "para_no": 2,
       "summary": "想減重的吳剛來到月亮上找仙藥，姑娘要他先把桂樹砍倒。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -708,7 +708,7 @@
       "id": "paragraph_summary:115BG2H12:ea70f83b",
       "para_no": 3,
       "summary": "吳剛砍了又砍，桂樹一直沒倒，他的肚子卻漸漸變小了。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -716,7 +716,7 @@
       "id": "paragraph_summary:115BG2H12:47a8ca80",
       "para_no": 4,
       "summary": "他這才發現，多活動身體就是減重的好辦法。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1096,7 +1096,64 @@
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H12:01",
+      "passage": "月亮上有一位姑娘，還有一隻天天搗藥的玉兔。",
+      "stem": "月亮上有一位姑娘，還有一隻天天搗藥的玉兔。",
+      "question": "玉兔天天在做什麼？",
+      "options": [
+        "搗藥",
+        "砍樹",
+        "做體操"
+      ],
+      "answer": "搗藥",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H12:02",
+      "passage": "吳剛想減重，來到月亮上找仙藥，姑娘要他先把桂樹砍倒。",
+      "stem": "吳剛想減重，來到月亮上找仙藥，姑娘要他先把桂樹砍倒。",
+      "question": "姑娘要吳剛先做什麼？",
+      "options": [
+        "把桂樹砍倒",
+        "去幫玉兔搗藥",
+        "跟著她做體操"
+      ],
+      "answer": "把桂樹砍倒",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H12:03",
+      "passage": "吳剛砍了又砍，桂樹一直沒倒，他的肚子卻漸漸變小了。",
+      "stem": "吳剛砍了又砍，桂樹一直沒倒，他的肚子卻漸漸變小了。",
+      "question": "吳剛一直砍樹，肚子怎麼樣？",
+      "options": [
+        "漸漸變小了",
+        "越來越大",
+        "沒有改變"
+      ],
+      "answer": "漸漸變小了",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H12:04",
+      "passage": "吳剛這才發現，多活動身體，就是減重的好辦法。",
+      "stem": "吳剛這才發現，多活動身體，就是減重的好辦法。",
+      "question": "吳剛發現什麼是減重的好辦法？",
+      "options": [
+        "多活動身體",
+        "多吃仙藥",
+        "多睡覺"
+      ],
+      "answer": "多活動身體",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1359,7 +1416,22 @@
       ]
     }
   },
-  "extensions": [],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h12",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%8E%89%E5%85%94%E6%90%97%E8%97%A5%E5%A7%91%E5%A8%98%E9%A4%8A%E4%BB%99%E9%87%8D%E9%AC%A7%E6%A1%82%E7%A0%8D%E5%9A%87%E6%A3%8D%E6%93%8D%E5%A4%9C%E9%81%8B",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第12課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1384,8 +1456,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1415,9 +1487,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1432,6 +1503,88 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H12:1005bd24",
+      "stem": "玉兔搗仙藥的「搗」是什麼意思？請猜猜看。",
+      "answer_hint": "自由回答，例如：「搗」是把藥放在容器裡，用棒子用力敲碎。",
+      "strategy_tag": "",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H12:1005bd24",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H12:431b2dfc",
+      "stem": "吳剛躺在地上又哭又鬧，讓人有什麼感覺？他可以用什麼方法拿到仙藥？",
+      "answer_hint": "自由回答，例如：他像在鬧脾氣的小孩，讓人覺得好笑；他可以客氣的向姑娘請教，也許姑娘會願意幫忙。",
+      "strategy_tag": "推論訊息",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H12:431b2dfc",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H12",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "聯絡簿",
+    "situation": "你打開聯絡簿，看到老師寫的今日提醒。",
+    "title": "今日提醒",
+    "passage": "每天下課，我們可以做體操。\n多運動，身體更有力氣，也不容易生病。\n吃完午餐，先休息一會兒再跑跳。\n動一動，大家都會很健康。",
+    "signature": "王老師",
+    "lesson_words": [
+      "體操",
+      "運動"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H12:q1",
+        "question": "每天下課可以做什麼？",
+        "options": [
+          "做體操",
+          "寫功課",
+          "睡午覺"
+        ],
+        "answer": "做體操",
+        "explanation": "聯絡簿上寫：「每天下課，我們可以做體操。」",
+        "evidence": [
+          "做體操"
+        ]
+      },
+      {
+        "id": "application:115BG2H12:q2",
+        "question": "吃完午餐後，要怎麼做？",
+        "options": [
+          "先休息一會兒",
+          "馬上去跑步",
+          "立刻去睡覺"
+        ],
+        "answer": "先休息一會兒",
+        "explanation": "聯絡簿上寫：「吃完午餐，先休息一會兒再跑跳。」",
+        "evidence": [
+          "先休息一會兒"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H12:response",
+      "question": "同學邀你下課做體操，但你剛吃完午餐，肚子有點撐。你可以說哪一句？",
+      "options": [
+        "謝謝你找我，我休息一下再一起做。",
+        "不要，我才不想跟你一起玩！",
+        "你很煩，不要一直來問我！"
+      ],
+      "answer": "謝謝你找我，我休息一下再一起做。",
+      "explanation": "拒絕別人時，先說謝謝，再說明原因和之後的安排，對方才不會難過。",
+      "evidence": [
+        "休息一"
+      ]
     }
   }
 }

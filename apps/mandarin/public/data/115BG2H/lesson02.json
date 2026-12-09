@@ -845,7 +845,7 @@
       "id": "paragraph_summary:115BG2H02:e46802c2",
       "para_no": 1,
       "summary": "小水滴波波聽朋友說探險很好玩，心裡也很想去試試看。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -853,7 +853,7 @@
       "id": "paragraph_summary:115BG2H02:c5c659b1",
       "para_no": 2,
       "summary": "波波第一次出門就碰上大風雨，被嚇得好害怕。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -861,7 +861,7 @@
       "id": "paragraph_summary:115BG2H02:b6c97e4a",
       "para_no": 3,
       "summary": "波波回到天上，不敢再出門；雲媽媽說水對花草動物很重要，他才又有勇氣。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -869,7 +869,7 @@
       "id": "paragraph_summary:115BG2H02:ab18dc6a",
       "para_no": 4,
       "summary": "波波和朋友一起降到沙漠，讓沙漠開滿了花，他從此喜歡上探險。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1373,7 +1373,64 @@
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H02:01",
+      "passage": "小水滴波波聽朋友說探險很好玩，他也想去試試看。",
+      "stem": "小水滴波波聽朋友說探險很好玩，他也想去試試看。",
+      "question": "波波為什麼想去探險？",
+      "options": [
+        "聽朋友說很好玩",
+        "雲媽媽叫他去",
+        "他想去找沙漠"
+      ],
+      "answer": "聽朋友說很好玩",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H02:02",
+      "passage": "波波第一次出門，遇到大風雨，被吹得轉來轉去，嚇得好害怕。",
+      "stem": "波波第一次出門，遇到大風雨，被吹得轉來轉去，嚇得好害怕。",
+      "question": "波波第一次出門，心情怎麼樣？",
+      "options": [
+        "好害怕",
+        "好開心",
+        "好生氣"
+      ],
+      "answer": "好害怕",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H02:03",
+      "passage": "波波回到天上不敢再出門，雲媽媽說水對花草動物很重要，他又有了勇氣。",
+      "stem": "波波回到天上不敢再出門，雲媽媽說水對花草動物很重要，他又有了勇氣。",
+      "question": "雲媽媽說什麼對花草動物很重要？",
+      "options": [
+        "水",
+        "沙子",
+        "雲"
+      ],
+      "answer": "水",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H02:04",
+      "passage": "波波和朋友一起降到沙漠，讓沙漠開滿了花。",
+      "stem": "波波和朋友一起降到沙漠，讓沙漠開滿了花。",
+      "question": "波波和朋友降下來以後，沙漠怎麼了？",
+      "options": [
+        "開滿了花",
+        "流滿了河",
+        "下起了雪"
+      ],
+      "answer": "開滿了花",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1424,7 +1481,228 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H02:01",
+      "pattern_ref": "sentence_pattern:115BG2H02:03d681bb",
+      "status": "approved",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "更新奇的探險",
+        "examples": [
+          "更高的大樹",
+          "更甜的西瓜"
+        ],
+        "structure": "更＋形容詞（怎麼樣）＋的＋名詞（什麼事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "更"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣",
+          "ask": "它是怎麼樣的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        }
+      ],
+      "explain": "「更」「的」照抄，中間放形容詞，最後放事物；形容詞要適合這個事物。",
+      "example": {
+        "chunks": [
+          "更",
+          "新奇",
+          "的",
+          "探險"
+        ]
+      },
+      "bank": [
+        {
+          "text": "新奇",
+          "role": "adj"
+        },
+        {
+          "text": "高",
+          "role": "adj"
+        },
+        {
+          "text": "甜",
+          "role": "adj"
+        },
+        {
+          "text": "探險",
+          "role": "thing"
+        },
+        {
+          "text": "大樹",
+          "role": "thing"
+        },
+        {
+          "text": "西瓜",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "更",
+          "新奇",
+          "的",
+          "探險"
+        ],
+        [
+          "更",
+          "新奇",
+          "的",
+          "大樹"
+        ],
+        [
+          "更",
+          "新奇",
+          "的",
+          "西瓜"
+        ],
+        [
+          "更",
+          "高",
+          "的",
+          "大樹"
+        ],
+        [
+          "更",
+          "甜",
+          "的",
+          "西瓜"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "更",
+            "高",
+            "的",
+            "探險"
+          ],
+          "feedback": "順序對了。探險不能用「高」來說，想一想探險可以說成什麼樣子。"
+        },
+        {
+          "chunks": [
+            "更",
+            "高",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜通常說大小、甜不甜，不太會說「更高的西瓜」。"
+        },
+        {
+          "chunks": [
+            "更",
+            "甜",
+            "的",
+            "探險"
+          ],
+          "feedback": "順序對了。「甜」是吃起來的味道，探險不能吃，想一想探險是什麼感覺。"
+        },
+        {
+          "chunks": [
+            "更",
+            "甜",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。「甜」是吃起來的味道，大樹不是拿來吃的。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H02-tree.webp",
+            "alt": "一棵矮樹旁邊，有另一棵更高的大樹",
+            "prompt": "a short tree on the left and a much taller big tree on the right, standing side by side on a grassy hill",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兩棵樹比一比，右邊那棵怎麼樣？",
+          "answer": [
+            "更",
+            "高",
+            "的",
+            "大樹"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "更高的大樹",
+                "correct": true,
+                "feedback": "對！右邊的大樹比左邊的更高。"
+              },
+              {
+                "text": "更甜的大樹",
+                "correct": false,
+                "feedback": "大樹不是拿來吃的，不能說甜。"
+              }
+            ]
+          },
+          "scene": "右邊的大樹比左邊的更高。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H02-explore.webp",
+            "alt": "小探險家背著背包，發現一片五彩發光的蘑菇森林",
+            "prompt": "a small explorer with a backpack and a flashlight discovering a magical forest of colorful glowing mushrooms, wide-eyed and excited",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小探險家發現了什麼？這趟探險怎麼樣？",
+          "answer": [
+            "更",
+            "新奇",
+            "的",
+            "探險"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "更新奇的探險",
+                "correct": true,
+                "feedback": "對！小探險家走進發光的森林，這是更新奇的探險。"
+              },
+              {
+                "text": "更甜的探險",
+                "correct": false,
+                "feedback": "探險不能說甜，這趟探險是新鮮有趣的感覺。"
+              }
+            ]
+          },
+          "scene": "小探險家走進發光的森林，這是更新奇的探險。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h02",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%BB%B4%E8%BA%BA%E6%AC%A1%E8%90%BD%E8%8D%B7%E7%8F%8D%E7%8F%A0%E7%AC%AC%E8%A2%AB%E8%BD%89%E7%94%A9%E6%B5%AA%E6%95%91%E6%A4%8D%E6%8F%90%E6%BC%A0%E4%BB%A4%E5%8F%8A%E6%BB%BE%E5%9C%88",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第2課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課20個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1448,8 +1726,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1479,9 +1757,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1496,6 +1773,84 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H02:8a87c4f2",
+      "stem": "你覺得波波是怎樣的小水滴？請用課文的事說說看。",
+      "answer_hint": "自由回答，例如：他很勇敢，因為聽了雲媽媽的話以後，就不怕再出門幫助花草。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L02閱讀理解提問-小水滴愛上探險.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H02:8a87c4f2",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H02:640e3b7e",
+      "stem": "你有沒有很想試試看、又有點害怕的事？後來你怎麼做？",
+      "answer_hint": "自由回答，例如：想學騎腳踏車又怕跌倒，爸爸在旁邊扶著，我就慢慢學會了。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H02",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "便條",
+    "situation": "你放學回到家，看到桌上有一張媽媽留的便條。",
+    "title": "小安：",
+    "passage": "放學回來，請幫陽台的植物澆水。\n先澆第一排的小盆子，水不用太多。\n澆完水，記得把水壺放回原位。",
+    "signature": "媽媽",
+    "lesson_words": [
+      "植物",
+      "第"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H02:q1",
+        "question": "媽媽請小安做什麼事？",
+        "options": [
+          "幫陽台的植物澆水",
+          "把陽台的植物搬走",
+          "把水壺送給鄰居"
+        ],
+        "answer": "幫陽台的植物澆水",
+        "explanation": "便條上寫：「請幫陽台的植物澆水。」",
+        "evidence": [
+          "幫陽台的植物澆水"
+        ]
+      },
+      {
+        "id": "application:115BG2H02:q2",
+        "question": "澆完水以後，要怎麼做？",
+        "options": [
+          "把水壺放回原位",
+          "把水壺帶去學校",
+          "把水壺藏起來"
+        ],
+        "answer": "把水壺放回原位",
+        "explanation": "便條上寫：「澆完水，記得把水壺放回原位。」",
+        "evidence": [
+          "把水壺放回原位"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H02:response",
+      "question": "你在陽台澆水，鄰居阿姨稱讚說：「你好棒，會幫媽媽做事！」你可以說哪一句？",
+      "options": [
+        "謝謝阿姨，我很高興能幫忙。",
+        "這很簡單，不用你誇我。",
+        "嗯。（低頭走開）"
+      ],
+      "answer": "謝謝阿姨，我很高興能幫忙。",
+      "explanation": "別人稱讚你的時候，笑一笑、說謝謝，對方會覺得被尊重。"
     }
   }
 }

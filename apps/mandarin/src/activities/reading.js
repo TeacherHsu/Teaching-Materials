@@ -213,7 +213,12 @@ export function buildReadingQuizItems(lesson) {
 export function buildReadingActivity(lesson, onBack) {
   const mapBand = textMapBand(lessonGrade(lesson.lesson_id));
   const paragraphs = gradeParagraphs(filterByStatus(lesson.paragraph_summary || []).filter((p) => p.summary), mapBand);
-  const questions = filterByStatus(lesson.reading_questions || []).filter((q) => q.stem);
+  // 一下、二下（2026-12-09）：沒有單一正解的開放題另寫成討論題（discussion_questions 的
+  // from_reading_question 指回原題）。討論題核准上線後，原題只在「說說看」出現一次。
+  const movedToDiscussion = new Set(filterByStatus(lesson.discussion_questions || [])
+    .map((q) => q.from_reading_question).filter(Boolean));
+  const questions = filterByStatus(lesson.reading_questions || [])
+    .filter((q) => q.stem && !movedToDiscussion.has(q.id));
   // 密文段號 → 課本段號（由段落大意的 text_spots 對應），給沒解鎖時的第 3 層提示用
   const paraMap = new Map();
   for (const p of filterByStatus(lesson.paragraph_summary || [])) {

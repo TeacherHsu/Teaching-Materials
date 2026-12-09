@@ -29,6 +29,25 @@ Word 轉檔卡住（相容模式文件會跳「存成 Open XML」確認框，App
 多音字裁定寫在 `~/mandarin-work/<冊別>/char-reference-overrides.json`：字串＝CF 裁定；`{"zhuyin", "basis"}`＝有出處的比對、待 CF 確認。
 匯入後還要補齊成語圖、成語情境句、主旨、大項設定，並經 CF 核准，才會通過公開課次的完整性測試（`test-idiom-image-completeness` 等）。
 
+### 下學期冊別的六個網站自編模組（2026-12-09）
+
+下學期沒有加密課文（`readings.enc.json` 不含 115B），也沒有語詞圖，所以做法和上學期不同。各模組的正本與重建方式：
+
+| 模組 | 正本 | 寫進課次的方式 | 審核 |
+|---|---|---|---|
+| 聽聽看 | `~/mandarin-work/<冊別>/rewrites/lessonNN.json` 的 `listening` | `apply_rewrites.py`（upsert，已核准的不覆蓋） | 待審頁 |
+| 課文結構 | `~/mandarin-work/<冊別>/raw/lessonNN/structure_map.json` 的 `items`（`para_no`→`structure_role`） | 匯入器 `build_paragraph_summary` | 審核清單（段落大意已核准，待審頁不列） |
+| 我會應用 | `tools/application-tasks/<冊別>.json` | `apply-application-tasks.mjs --write` | 清單 `status` |
+| 照樣造短語 | 課次 JSON `phrase_builders` | 直接寫；匯入器重跑會保留 | `status` |
+| 說說看 | 課次 JSON `discussion_questions` | 直接寫；匯入器重跑會保留 | `status` |
+| 延伸連結 | 課次 JSON `extensions` | 直接寫；匯入器重跑會保留 | 待審頁 |
+
+- 聽聽看：`passage` 是依已核准段落大意自編的 1～2 句（明碼、非課文），`stem` 同 `passage`；草擬後要比對官方課文，不可有連續 8 字相同。題目還是草稿時，`modules.listening.status` 留 `missing`（網站依資料判斷，預覽模式仍看得到；`audit-listening-content.mjs` 會擋「標可用卻沒有核准題」）。
+- 課文結構：角色名稱照 08 課文結構表原字（原因／經過／結果、總說／分說、起因、開始、背景、先說／再說／後說），只有「哪一則大意對哪個角色」是人工對應。一下第 2 課結構表沒有角色標籤，留空。一、二年級學生畫面不顯示角色名稱。
+- 我會應用：一年級看圖選一句話，每題在清單寫 `image_prompt`，圖放 `assets/<冊別>/lessonNN/application/pN.webp`，由 `tools/gen_phrase_images.py` 產（和短語圖同一套風格與規格）。
+- 說說看：官方答案標「自由回答」的開放題複製成討論題（`from_reading_question` 指回原題）；討論題核准後，`reading.js` 不再讓原題出現在讀題步驟。開放題不足 2 題的課，補自編的生活連結題。`filter-build-data.mjs` 會濾掉未核准的討論題，`test-discussion-questions.mjs` 檢查格式與「不可依賴課本頁碼或插圖」。
+- 延伸連結：比照上學期，一課一個雄老師筆順練習連結（帶入本課生字），新進來一律 `draft`。
+
 ## 產出架構
 
 ```text

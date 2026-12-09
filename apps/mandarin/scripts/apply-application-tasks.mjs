@@ -91,10 +91,18 @@ for (const name of readdirSync(taskRoot).filter((f) => f.endsWith('.json')).sort
       const items = [];
       for (const [i, item] of task.items.entries()) {
         const word = words.get(item.word);
-        if (!word?.image) { fail(`${label}「${item.word}」沒有語詞圖`); continue; }
+        if (!word) { fail(`${label}「${item.word}」不是本課語詞`); continue; }
+        // 一下起語詞沒有語詞圖（2026-12-09）：清單寫 image_prompt，依正確句另產一張圖
+        // （tools/gen_phrase_images.py 產圖，放 assets/<冊別>/lessonNN/application/）
+        const image = item.image_prompt
+          ? `/assets/${set.volume}/lesson${String(task.lesson).padStart(2, '0')}/application/p${i + 1}.webp`
+          : word.image;
+        if (!image) { fail(`${label}「${item.word}」沒有語詞圖，也沒有 image_prompt`); continue; }
         const [answer, ...wrong] = item.q;
         if (!answer.includes(item.word)) fail(`${label}「${item.word}」的正確句子沒有用到這個語詞`);
-        items.push({ id: `${id}:p${i + 1}`, word: item.word, image: word.image, options: [answer, ...wrong], answer });
+        const entry = { id: `${id}:p${i + 1}`, word: item.word, image, options: [answer, ...wrong], answer };
+        if (item.image_prompt) entry.image_prompt = item.image_prompt;
+        items.push(entry);
       }
       application = { ...base, kind: '看圖選一句話', variant: 'picture', items };
     } else {

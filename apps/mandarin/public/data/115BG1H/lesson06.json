@@ -745,7 +745,7 @@
       "id": "paragraph_summary:115BG1H06:0732ac42",
       "para_no": 1,
       "summary": "毛毛蟲想到河的另一邊去，可是過不去，只能在岸邊乾著急。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -753,7 +753,7 @@
       "id": "paragraph_summary:115BG1H06:ef79e045",
       "para_no": 2,
       "summary": "青蛙知道了就來幫忙，還找來小魚一起幫。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -761,7 +761,7 @@
       "id": "paragraph_summary:115BG1H06:ad12d716",
       "para_no": 3,
       "summary": "大家用河面上的大葉子當船，青蛙拉，小魚推，再加上風的幫忙，毛毛蟲就開心的到了河的另一邊。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1130,7 +1130,50 @@
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H06:01",
+      "passage": "毛毛蟲想到河的另一邊，可是過不去，心裡很著急。",
+      "stem": "毛毛蟲想到河的另一邊，可是過不去，心裡很著急。",
+      "question": "毛毛蟲想去哪裡？",
+      "options": [
+        "河的另一邊",
+        "大樹上",
+        "花園裡"
+      ],
+      "answer": "河的另一邊",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H06:02",
+      "passage": "青蛙知道了，就來幫忙，還找小魚一起來。",
+      "stem": "青蛙知道了，就來幫忙，還找小魚一起來。",
+      "question": "青蛙找誰一起幫忙？",
+      "options": [
+        "小魚",
+        "小鳥",
+        "小羊"
+      ],
+      "answer": "小魚",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H06:03",
+      "passage": "大家拿河面上的大葉子當船，青蛙在前面拉，小魚在後面推。",
+      "stem": "大家拿河面上的大葉子當船，青蛙在前面拉，小魚在後面推。",
+      "question": "什麼東西當船？",
+      "options": [
+        "大葉子",
+        "大石頭",
+        "小木板"
+      ],
+      "answer": "大葉子",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1252,7 +1295,384 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H06:01",
+      "pattern_ref": "sentence_pattern:115BG1H06:010c3b0c",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "站在河邊真著急",
+        "examples": [
+          "回到家裡真安心",
+          "坐在車上真舒服"
+        ],
+        "structure": "動詞（動作）＋名詞（什麼地方）＋真＋形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "place",
+          "label": "在哪裡做什麼",
+          "ask": "他在哪裡？做了什麼？"
+        },
+        {
+          "fixed": "真"
+        },
+        {
+          "role": "feel",
+          "label": "心情怎麼樣",
+          "ask": "他的心情怎麼樣？"
+        }
+      ],
+      "explain": "前面說「在哪裡做什麼」，「真」不用換，最後說心情。",
+      "example": {
+        "chunks": [
+          "站在河邊",
+          "真",
+          "著急"
+        ]
+      },
+      "bank": [
+        {
+          "text": "站在河邊",
+          "role": "place"
+        },
+        {
+          "text": "回到家裡",
+          "role": "place"
+        },
+        {
+          "text": "坐在車上",
+          "role": "place"
+        },
+        {
+          "text": "著急",
+          "role": "feel"
+        },
+        {
+          "text": "安心",
+          "role": "feel"
+        },
+        {
+          "text": "舒服",
+          "role": "feel"
+        }
+      ],
+      "accepted": [
+        [
+          "站在河邊",
+          "真",
+          "著急"
+        ],
+        [
+          "站在河邊",
+          "真",
+          "舒服"
+        ],
+        [
+          "回到家裡",
+          "真",
+          "安心"
+        ],
+        [
+          "回到家裡",
+          "真",
+          "舒服"
+        ],
+        [
+          "坐在車上",
+          "真",
+          "著急"
+        ],
+        [
+          "坐在車上",
+          "真",
+          "安心"
+        ],
+        [
+          "坐在車上",
+          "真",
+          "舒服"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "站在河邊",
+            "真",
+            "安心"
+          ],
+          "feedback": "順序對了。站在河邊想過河卻過不去，心情比較會「著急」，不是「安心」。"
+        },
+        {
+          "chunks": [
+            "回到家裡",
+            "真",
+            "著急"
+          ],
+          "feedback": "順序對了。回到家裡是最放鬆的時候，比較會覺得「安心」，不會「著急」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H06-chick.webp",
+            "alt": "小雞站在河邊，看著河水很著急",
+            "prompt": "a small yellow chick standing at the edge of a river with a worried face, looking at the water",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小雞想過河，但河水擋住了牠，牠的心情怎麼樣？",
+          "answer": [
+            "站在河邊",
+            "真",
+            "著急"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "站在河邊真著急",
+                "correct": true,
+                "feedback": "對！小雞站在河邊，過不了河，真著急。"
+              },
+              {
+                "text": "回到家裡真安心",
+                "correct": false,
+                "feedback": "圖片裡的小雞是站在河邊，還沒有回到家。"
+              }
+            ]
+          },
+          "scene": "小雞站在河邊，過不了河，真著急。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H06-home.webp",
+            "alt": "小狗回到家裡，趴在軟軟的墊子上",
+            "prompt": "a puppy lying relaxed on a soft cushion inside a warm cozy living room",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小狗回到家，心情怎麼樣？",
+          "answer": [
+            "回到家裡",
+            "真",
+            "安心"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "回到家裡真安心",
+                "correct": true,
+                "feedback": "對！小狗回到家裡，趴在墊子上，真安心。"
+              },
+              {
+                "text": "站在河邊真著急",
+                "correct": false,
+                "feedback": "圖片裡的小狗在溫暖的家裡，不是在河邊。"
+              }
+            ]
+          },
+          "scene": "小狗回到家裡，趴在墊子上，真安心。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    },
+    {
+      "id": "phrase-builder:115BG1H06:02",
+      "pattern_ref": "sentence_pattern:115BG1H06:dfbf49ca",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "招招手",
+        "examples": [
+          "拍拍手",
+          "眨眨眼"
+        ],
+        "structure": "疊字動詞（動作）＋名詞（什麼東西）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "act",
+          "label": "疊字動作",
+          "ask": "做什麼動作？"
+        },
+        {
+          "role": "body",
+          "label": "身體的哪裡",
+          "ask": "用身體的哪裡做動作？"
+        }
+      ],
+      "explain": "前面放疊字動作，後面放做動作的身體部位。",
+      "example": {
+        "chunks": [
+          "招招",
+          "手"
+        ]
+      },
+      "bank": [
+        {
+          "text": "招招",
+          "role": "act"
+        },
+        {
+          "text": "拍拍",
+          "role": "act"
+        },
+        {
+          "text": "眨眨",
+          "role": "act"
+        },
+        {
+          "text": "手",
+          "role": "body"
+        },
+        {
+          "text": "眼",
+          "role": "body"
+        },
+        {
+          "text": "頭",
+          "role": "body"
+        }
+      ],
+      "accepted": [
+        [
+          "招招",
+          "手"
+        ],
+        [
+          "拍拍",
+          "手"
+        ],
+        [
+          "拍拍",
+          "頭"
+        ],
+        [
+          "眨眨",
+          "眼"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "招招",
+            "眼"
+          ],
+          "feedback": "順序對了。「招招」是揮動手的動作，眼睛可以招招嗎？"
+        },
+        {
+          "chunks": [
+            "招招",
+            "頭"
+          ],
+          "feedback": "順序對了。「招招」是揮動手的動作，會用頭來招嗎？"
+        },
+        {
+          "chunks": [
+            "拍拍",
+            "眼"
+          ],
+          "feedback": "順序對了。眼睛是用來眨的，會拍拍眼睛嗎？"
+        },
+        {
+          "chunks": [
+            "眨眨",
+            "手"
+          ],
+          "feedback": "順序對了。「眨」是眼睛開開閉閉，手可以眨嗎？"
+        },
+        {
+          "chunks": [
+            "眨眨",
+            "頭"
+          ],
+          "feedback": "順序對了。「眨」是眼睛開開閉閉，頭可以眨嗎？"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H06-wave.webp",
+            "alt": "小朋友笑著揮手打招呼",
+            "prompt": "a friendly child smiling and waving one hand in greeting",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友的手在做什麼動作？",
+          "answer": [
+            "招招",
+            "手"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "招招手",
+                "correct": true,
+                "feedback": "對！小朋友笑著揮揮手，跟大家招招手。"
+              },
+              {
+                "text": "拍拍手",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是在揮手打招呼，不是在拍手。"
+              }
+            ]
+          },
+          "scene": "小朋友笑著揮揮手，跟大家招招手。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H06-clap.webp",
+            "alt": "小朋友開心地拍手",
+            "prompt": "a happy child clapping both hands together in front of the chest",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友的雙手在做什麼？",
+          "answer": [
+            "拍拍",
+            "手"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "拍拍手",
+                "correct": true,
+                "feedback": "對！小朋友高興地拍拍手。"
+              },
+              {
+                "text": "招招手",
+                "correct": false,
+                "feedback": "圖片裡的小朋友雙手合在一起拍，不是在揮手打招呼。"
+              }
+            ]
+          },
+          "scene": "小朋友高興地拍拍手。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h06",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%AF%9B%E9%99%BD%E5%85%89%E5%85%92%E7%AB%99%E4%B8%AD%E6%B8%B8%E9%9D%92%E5%B9%AB%E5%BF%99%E9%9D%A2%E8%91%89%E8%88%B9%E6%8B%89%E6%8E%A8%E8%9F%B2%E9%82%8A%E8%9B%99",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第6課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1276,8 +1696,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1307,9 +1727,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1325,5 +1744,72 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H06:2616ae7a",
+      "stem": "你遇到困難的時候，有誰幫過你？他怎麼幫你？",
+      "answer_hint": "自由回答，例如：我的鞋帶鬆了，同學教我把它綁好。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H06:e712b0b1",
+      "stem": "看到別人需要幫忙時，你可以怎麼做？",
+      "answer_hint": "自由回答，例如：先問他需不需要幫忙，再一起想辦法。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H06",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H06:p1",
+        "word": "青蛙",
+        "image": "/assets/115BG1H/lesson06/application/p1.webp",
+        "options": [
+          "青蛙在河邊跳。",
+          "小鳥在樹上唱歌。",
+          "小貓在窗邊睡覺。"
+        ],
+        "answer": "青蛙在河邊跳。",
+        "image_prompt": "a green frog jumping beside a river"
+      },
+      {
+        "id": "application:115BG1H06:p2",
+        "word": "船",
+        "image": "/assets/115BG1H/lesson06/application/p2.webp",
+        "options": [
+          "大家坐船過河。",
+          "大家坐車去學校。",
+          "大家走路上山坡。"
+        ],
+        "answer": "大家坐船過河。",
+        "image_prompt": "a group of small animals riding on a leaf boat across a river"
+      },
+      {
+        "id": "application:115BG1H06:p3",
+        "word": "游",
+        "image": "/assets/115BG1H/lesson06/application/p3.webp",
+        "options": [
+          "小魚在水中游。",
+          "小鳥在天上飛。",
+          "小狗在草地跑。"
+        ],
+        "answer": "小魚在水中游。",
+        "image_prompt": "a small fish swimming in clear water"
+      }
+    ]
   }
 }

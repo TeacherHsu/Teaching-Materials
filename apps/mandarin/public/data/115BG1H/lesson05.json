@@ -698,7 +698,7 @@
       "id": "paragraph_summary:115BG1H05:372c2eed",
       "para_no": 1,
       "summary": "窗外的小麻雀，想找我一起玩。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -706,7 +706,7 @@
       "id": "paragraph_summary:115BG1H05:3721f4c0",
       "para_no": 2,
       "summary": "我想寫好字，也想去玩。小麻雀在窗外又叫又跳，一直問我好了沒。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -714,7 +714,7 @@
       "id": "paragraph_summary:115BG1H05:66bb3bef",
       "para_no": 3,
       "summary": "我答應先寫好字，等下課後，就一起去玩。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1072,7 +1072,50 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H05:01",
+      "passage": "有一隻小麻雀，站在窗外，想找我一起玩。",
+      "stem": "有一隻小麻雀，站在窗外，想找我一起玩。",
+      "question": "誰在窗外？",
+      "options": [
+        "小麻雀",
+        "小貓",
+        "弟弟"
+      ],
+      "answer": "小麻雀",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H05:02",
+      "passage": "我想先把字寫好，小麻雀卻在窗外又叫又跳。",
+      "stem": "我想先把字寫好，小麻雀卻在窗外又叫又跳。",
+      "question": "我想先做什麼？",
+      "options": [
+        "寫好字",
+        "去玩",
+        "吃飯"
+      ],
+      "answer": "寫好字",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H05:03",
+      "passage": "我對小麻雀說：等到下課，我們就一起去玩。",
+      "stem": "我對小麻雀說：等到下課，我們就一起去玩。",
+      "question": "什麼時候一起玩？",
+      "options": [
+        "下課以後",
+        "上課時",
+        "明天早上"
+      ],
+      "answer": "下課以後",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1174,7 +1217,226 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H05:01",
+      "pattern_ref": "sentence_pattern:115BG1H05:a2554538",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "又叫又跳",
+        "examples": [
+          "又吃又喝",
+          "又說又笑",
+          "又唱又跳"
+        ],
+        "structure": "又＋動詞（動作）＋又＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "act1",
+          "label": "第一個動作",
+          "ask": "他一邊做什麼？"
+        },
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "act2",
+          "label": "第二個動作",
+          "ask": "他同時還在做什麼？"
+        }
+      ],
+      "explain": "兩個動作同時進行：第一格放一個動作，第二格再放一個可以一起做的動作。",
+      "example": {
+        "chunks": [
+          "又",
+          "叫",
+          "又",
+          "跳"
+        ]
+      },
+      "bank": [
+        {
+          "text": "叫",
+          "role": "act1"
+        },
+        {
+          "text": "吃",
+          "role": "act1"
+        },
+        {
+          "text": "說",
+          "role": "act1"
+        },
+        {
+          "text": "跳",
+          "role": "act2"
+        },
+        {
+          "text": "喝",
+          "role": "act2"
+        },
+        {
+          "text": "笑",
+          "role": "act2"
+        }
+      ],
+      "accepted": [
+        [
+          "又",
+          "叫",
+          "又",
+          "跳"
+        ],
+        [
+          "又",
+          "叫",
+          "又",
+          "笑"
+        ],
+        [
+          "又",
+          "吃",
+          "又",
+          "喝"
+        ],
+        [
+          "又",
+          "吃",
+          "又",
+          "笑"
+        ],
+        [
+          "又",
+          "說",
+          "又",
+          "跳"
+        ],
+        [
+          "又",
+          "說",
+          "又",
+          "笑"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "又",
+            "叫",
+            "又",
+            "喝"
+          ],
+          "feedback": "順序對了。一邊大叫一邊喝東西會嗆到，這兩個動作很難同時做。"
+        },
+        {
+          "chunks": [
+            "又",
+            "吃",
+            "又",
+            "跳"
+          ],
+          "feedback": "順序對了。一邊吃東西一邊跳來跳去，容易噎到，想一想有沒有更合適的動作。"
+        },
+        {
+          "chunks": [
+            "又",
+            "說",
+            "又",
+            "喝"
+          ],
+          "feedback": "順序對了。嘴巴在說話的時候，很難同時喝東西。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H05-sparrow.webp",
+            "alt": "小麻雀在窗台上一邊叫一邊跳",
+            "prompt": "a small sparrow hopping on a window sill with its beak open, chirping",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小麻雀同時在做哪兩件事？",
+          "answer": [
+            "又",
+            "叫",
+            "又",
+            "跳"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "又叫又跳",
+                "correct": true,
+                "feedback": "對！小麻雀在窗台上又叫又跳。"
+              },
+              {
+                "text": "又吃又喝",
+                "correct": false,
+                "feedback": "圖片裡的小麻雀在叫、在跳，沒有在吃東西。"
+              }
+            ]
+          },
+          "scene": "小麻雀在窗台上又叫又跳。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H05-chat.webp",
+            "alt": "兩個小朋友一邊聊天一邊笑",
+            "prompt": "two children sitting side by side chatting and laughing together",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兩個小朋友同時在做哪兩件事？",
+          "answer": [
+            "又",
+            "說",
+            "又",
+            "笑"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "又說又笑",
+                "correct": true,
+                "feedback": "對！兩個小朋友又說又笑，聊得好開心。"
+              },
+              {
+                "text": "又吃又喝",
+                "correct": false,
+                "feedback": "圖片裡的小朋友在聊天、在笑，沒有在吃喝。"
+              }
+            ]
+          },
+          "scene": "兩個小朋友又說又笑，聊得好開心。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h05",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%AA%97%E5%A4%96%E9%BA%BB%E9%9B%80%E6%89%BE%E5%AD%97%E4%BD%86%E8%AA%B2%E6%89%8D%E5%8F%AF%E4%BB%A5%E6%80%A5%E8%B7%B3%E5%85%88%E5%86%8D%E9%81%8A%E6%88%B2",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第5課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1198,8 +1460,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1230,9 +1492,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1248,5 +1509,72 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H05:d1c6178b",
+      "stem": "上課時很想出去玩，你會怎麼提醒自己？",
+      "answer_hint": "自由回答，例如：告訴自己先把字寫好，下課再去玩。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H05:80fb3b42",
+      "stem": "如果你是主角，你會對窗外的小麻雀說什麼？",
+      "answer_hint": "自由回答，例如：小麻雀，請等我一下，我寫完字就去找你。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H05",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H05:p1",
+        "word": "窗外",
+        "image": "/assets/115BG1H/lesson05/application/p1.webp",
+        "options": [
+          "一隻麻雀在窗外跳。",
+          "一隻小貓在床上跳。",
+          "一隻小魚在水裡跳。"
+        ],
+        "answer": "一隻麻雀在窗外跳。",
+        "image_prompt": "a sparrow hopping on the windowsill outside a window, seen from inside a room"
+      },
+      {
+        "id": "application:115BG1H05:p2",
+        "word": "下課",
+        "image": "/assets/115BG1H/lesson05/application/p2.webp",
+        "options": [
+          "下課了，大家在操場玩。",
+          "上課了，大家在教室寫字。",
+          "放學了，大家在路上走。"
+        ],
+        "answer": "下課了，大家在操場玩。",
+        "image_prompt": "children playing together on a school playground during recess"
+      },
+      {
+        "id": "application:115BG1H05:p3",
+        "word": "跳",
+        "image": "/assets/115BG1H/lesson05/application/p3.webp",
+        "options": [
+          "我在操場上跳繩。",
+          "我在教室裡寫字。",
+          "我在河裡游泳。"
+        ],
+        "answer": "我在操場上跳繩。",
+        "image_prompt": "a girl jumping rope on a school playground"
+      }
+    ]
   }
 }

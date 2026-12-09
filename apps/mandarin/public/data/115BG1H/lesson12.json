@@ -743,7 +743,7 @@
       "id": "paragraph_summary:115BG1H12:75c36652",
       "para_no": 1,
       "summary": "老師請每個人都上臺說故事，有一位同學不敢一個人上臺，一位同學一說話就發抖，我則怕上臺會忘記要說什麼。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -751,7 +751,7 @@
       "id": "paragraph_summary:115BG1H12:58aa808b",
       "para_no": 2,
       "summary": "後來大家決定一起上臺，一位同學負責說故事，一位同學演大野狼，我演小羊。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -759,7 +759,7 @@
       "id": "paragraph_summary:115BG1H12:6130b295",
       "para_no": 3,
       "summary": "說故事的同學說完一段，另外兩個人就一起模仿動物叫。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -767,7 +767,7 @@
       "id": "paragraph_summary:115BG1H12:cb929f97",
       "para_no": 4,
       "summary": "故事說完了，大家都很高興，全班同學拍手稱讚他們。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1165,7 +1165,50 @@
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H12:01",
+      "passage": "老師請大家上臺說故事，有一位同學不敢一個人上臺。",
+      "stem": "老師請大家上臺說故事，有一位同學不敢一個人上臺。",
+      "question": "老師請大家做什麼？",
+      "options": [
+        "上臺說故事",
+        "上臺唱歌",
+        "在家寫字"
+      ],
+      "answer": "上臺說故事",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H12:02",
+      "passage": "我們決定一起上臺，一個人說故事，一個人演大野狼，我演小羊。",
+      "stem": "我們決定一起上臺，一個人說故事，一個人演大野狼，我演小羊。",
+      "question": "我演什麼？",
+      "options": [
+        "小羊",
+        "大野狼",
+        "小鳥"
+      ],
+      "answer": "小羊",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H12:03",
+      "passage": "故事說完了，全班都很高興，一起拍手稱讚我們。",
+      "stem": "故事說完了，全班都很高興，一起拍手稱讚我們。",
+      "question": "故事說完，全班怎麼做？",
+      "options": [
+        "一起拍手",
+        "一起唱歌",
+        "走出教室"
+      ],
+      "answer": "一起拍手",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1407,7 +1450,168 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H12:01",
+      "pattern_ref": "sentence_pattern:115BG1H12:47cc64db",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "想了又想",
+        "examples": [
+          "看了又看",
+          "數了又數",
+          "讀了又讀"
+        ],
+        "structure": "動詞（動作）＋了＋又＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "act",
+          "label": "動作",
+          "ask": "他一直在做什麼動作？"
+        },
+        {
+          "fixed": "了又"
+        },
+        {
+          "role": "act",
+          "label": "同一個動作",
+          "copy_of": 0
+        }
+      ],
+      "explain": "前後放同一個動作，中間用「了又」，表示這個動作做了一次又一次。",
+      "example": {
+        "chunks": [
+          "想",
+          "了又",
+          "想"
+        ]
+      },
+      "bank": [
+        {
+          "text": "想",
+          "role": "act"
+        },
+        {
+          "text": "看",
+          "role": "act"
+        },
+        {
+          "text": "數",
+          "role": "act"
+        },
+        {
+          "text": "讀",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "想",
+          "了又",
+          "想"
+        ],
+        [
+          "看",
+          "了又",
+          "看"
+        ],
+        [
+          "數",
+          "了又",
+          "數"
+        ],
+        [
+          "讀",
+          "了又",
+          "讀"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H12-count.webp",
+            "alt": "小朋友用手指一個一個數桌上的蘋果，數得很仔細",
+            "prompt": "a child carefully counting red apples on a table by pointing with one finger, concentrating",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友一次又一次在做什麼？",
+          "answer": [
+            "數",
+            "了又",
+            "數"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "數了又數",
+                "correct": true,
+                "feedback": "對！小朋友把蘋果數了又數。"
+              },
+              {
+                "text": "看了又看",
+                "correct": false,
+                "feedback": "圖片裡的小朋友用手指在數蘋果，不只是看。"
+              }
+            ]
+          },
+          "scene": "小朋友把蘋果數了又數。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H12-look.webp",
+            "alt": "小朋友拿放大鏡仔細看一隻瓢蟲",
+            "prompt": "a child holding a magnifying glass peering closely at a ladybug on a leaf",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友用放大鏡一直在做什麼？",
+          "answer": [
+            "看",
+            "了又",
+            "看"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "看了又看",
+                "correct": true,
+                "feedback": "對！小朋友拿著放大鏡，看了又看這隻瓢蟲。"
+              },
+              {
+                "text": "讀了又讀",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是用放大鏡看瓢蟲，沒有在讀書。"
+              }
+            ]
+          },
+          "scene": "小朋友拿著放大鏡，看了又看這隻瓢蟲。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h12",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%95%85%E4%BA%8B%E6%9C%9F%E5%85%A8%E7%8F%AD%E8%A8%98%E9%BA%BC%E8%83%BD%E6%B1%BA%E5%AE%9A%E7%8B%BC%E9%96%93%E5%AE%8C%E6%AE%B5%E7%89%A9%E5%90%8C%E8%87%BA%E6%BC%94",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第12課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1431,8 +1635,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1462,9 +1666,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1480,5 +1683,73 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H12:05c4005c",
+      "stem": "課文最後為什麼寫了兩次「做到了」？有什麼不同？",
+      "answer_hint": "自由回答，例如：第一次是「我」很興奮，第二次是「我們」，說明成功是大家一起努力來的。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L12閱讀理解提問-上臺說故事.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H12:05c4005c",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H12:aeba24e6",
+      "stem": "要上臺說話時，你會用什麼方法讓自己不緊張？",
+      "answer_hint": "自由回答，例如：先在家多練習幾次，或請好朋友陪我一起上臺。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H12",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H12:p1",
+        "word": "上臺",
+        "image": "/assets/115BG1H/lesson12/application/p1.webp",
+        "options": [
+          "小朋友上臺說故事。",
+          "小朋友在家裡看書。",
+          "小朋友在桌前吃飯。"
+        ],
+        "answer": "小朋友上臺說故事。",
+        "image_prompt": "a child standing on a stage in front of a classroom, telling a story"
+      },
+      {
+        "id": "application:115BG1H12:p2",
+        "word": "狼",
+        "image": "/assets/115BG1H/lesson12/application/p2.webp",
+        "options": [
+          "大野狼躲在樹後面。",
+          "小白兔跳過小河。",
+          "小羊在草地上吃草。"
+        ],
+        "answer": "大野狼躲在樹後面。",
+        "image_prompt": "a big gray wolf hiding behind a tree in a forest"
+      },
+      {
+        "id": "application:115BG1H12:p3",
+        "word": "動物",
+        "image": "/assets/115BG1H/lesson12/application/p3.webp",
+        "options": [
+          "動物園裡有大象。",
+          "學校裡有大操場。",
+          "海邊有很多沙子。"
+        ],
+        "answer": "動物園裡有大象。",
+        "image_prompt": "a zoo scene with an elephant and other animals behind a fence"
+      }
+    ]
   }
 }

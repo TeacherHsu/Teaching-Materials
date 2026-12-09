@@ -889,7 +889,7 @@
       "id": "paragraph_summary:115BG2H05:1e2bcab2",
       "para_no": 1,
       "summary": "明光負責做資源回收，卻常對同學大叫，大家都不敢靠近他，他也笑不出來。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -897,7 +897,7 @@
       "id": "paragraph_summary:115BG2H05:794588bd",
       "para_no": 2,
       "summary": "明光留心觀察愛心媽媽整理回收物的樣子。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -905,7 +905,7 @@
       "id": "paragraph_summary:115BG2H05:06ac3250",
       "para_no": 3,
       "summary": "明光學著用好聲好氣的話請同學幫忙，自己也跟著動手。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -913,7 +913,7 @@
       "id": "paragraph_summary:115BG2H05:b79cc77b",
       "para_no": 4,
       "summary": "明光說話變得客氣後，自己輕鬆多了，教室裡又有了笑聲。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1198,7 +1198,64 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H05:01",
+      "passage": "明光負責做資源回收，卻常對同學大叫，大家都不敢靠近他。",
+      "stem": "明光負責做資源回收，卻常對同學大叫，大家都不敢靠近他。",
+      "question": "同學為什麼不敢靠近明光？",
+      "options": [
+        "他常對同學大叫",
+        "他不會做事",
+        "他總是愛哭"
+      ],
+      "answer": "他常對同學大叫",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H05:02",
+      "passage": "明光留心看愛心媽媽整理回收物，發現她做事時總是面帶微笑。",
+      "stem": "明光留心看愛心媽媽整理回收物，發現她做事時總是面帶微笑。",
+      "question": "愛心媽媽做事時是什麼樣子？",
+      "options": [
+        "面帶微笑",
+        "大聲叫人",
+        "皺著眉頭"
+      ],
+      "answer": "面帶微笑",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H05:03",
+      "passage": "明光學著用好聲好氣的話請同學幫忙，自己也跟著動手。",
+      "stem": "明光學著用好聲好氣的話請同學幫忙，自己也跟著動手。",
+      "question": "明光後來怎麼請同學幫忙？",
+      "options": [
+        "用好聲好氣的話",
+        "對同學大吼大叫",
+        "一句話都不說"
+      ],
+      "answer": "用好聲好氣的話",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H05:04",
+      "passage": "明光說話變得客氣以後，自己輕鬆多了，教室裡又有了笑聲。",
+      "stem": "明光說話變得客氣以後，自己輕鬆多了，教室裡又有了笑聲。",
+      "question": "明光說話客氣以後，教室裡怎麼了？",
+      "options": [
+        "又有了笑聲",
+        "變得更吵",
+        "變得很安靜"
+      ],
+      "answer": "又有了笑聲",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1318,7 +1375,211 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H05:01",
+      "pattern_ref": "sentence_pattern:115BG2H05:b249dd54",
+      "status": "approved",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "笑容越來越少",
+        "examples": [
+          "夜晚越來越長",
+          "頭髮越來越長"
+        ],
+        "structure": "名詞（什麼事物）＋越來越＋形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "noun",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        },
+        {
+          "fixed": "越來越"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣",
+          "ask": "它變得怎麼樣？"
+        }
+      ],
+      "explain": "「越來越」照抄，前面放事物，後面放它一點一點變成什麼樣。",
+      "example": {
+        "chunks": [
+          "笑容",
+          "越來越",
+          "少"
+        ]
+      },
+      "bank": [
+        {
+          "text": "笑容",
+          "role": "noun"
+        },
+        {
+          "text": "夜晚",
+          "role": "noun"
+        },
+        {
+          "text": "頭髮",
+          "role": "noun"
+        },
+        {
+          "text": "少",
+          "role": "adj"
+        },
+        {
+          "text": "長",
+          "role": "adj"
+        },
+        {
+          "text": "多",
+          "role": "adj"
+        }
+      ],
+      "accepted": [
+        [
+          "笑容",
+          "越來越",
+          "少"
+        ],
+        [
+          "笑容",
+          "越來越",
+          "多"
+        ],
+        [
+          "夜晚",
+          "越來越",
+          "長"
+        ],
+        [
+          "頭髮",
+          "越來越",
+          "少"
+        ],
+        [
+          "頭髮",
+          "越來越",
+          "長"
+        ],
+        [
+          "頭髮",
+          "越來越",
+          "多"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "笑容",
+            "越來越",
+            "長"
+          ],
+          "feedback": "順序對了。笑容不是用長短來說的，想一想笑容可以變多還是變少。"
+        },
+        {
+          "chunks": [
+            "夜晚",
+            "越來越",
+            "少"
+          ],
+          "feedback": "順序對了。夜晚的時間會變長或變短，不是說夜晚的「次數」變少。"
+        },
+        {
+          "chunks": [
+            "夜晚",
+            "越來越",
+            "多"
+          ],
+          "feedback": "順序對了。夜晚的時間會變長或變短，不是說夜晚變「多」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H05-hair.webp",
+            "alt": "同一個小女孩的三張畫面，頭髮由短變長",
+            "prompt": "three small panels of the same little girl side by side, her hair getting longer and longer from left to right",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：從左到右，小女孩的頭髮有什麼變化？",
+          "answer": [
+            "頭髮",
+            "越來越",
+            "長"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "頭髮越來越長",
+                "correct": true,
+                "feedback": "對！小女孩的頭髮越來越長。"
+              },
+              {
+                "text": "頭髮越來越短",
+                "correct": false,
+                "feedback": "圖片裡的頭髮愈來愈長，不是愈來愈短。"
+              }
+            ]
+          },
+          "scene": "小女孩的頭髮越來越長。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H05-smile.webp",
+            "alt": "從左到右，笑著的小朋友從一個、兩個變成四個",
+            "prompt": "three panels side by side from left to right: the first panel shows one smiling child, the second shows two smiling children, the third shows four smiling children standing together, the number of smiling faces clearly increasing",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：從左到右，笑臉有什麼變化？",
+          "answer": [
+            "笑容",
+            "越來越",
+            "多"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "笑容越來越多",
+                "correct": true,
+                "feedback": "對！笑臉越來越多、越來越開心。"
+              },
+              {
+                "text": "笑容越來越少",
+                "correct": false,
+                "feedback": "圖片裡的笑愈來愈大，不是愈來愈少。"
+              }
+            ]
+          },
+          "scene": "笑臉越來越多、越來越開心。",
+          "adapted": true
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h05",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%AE%B9%E4%B8%9F%E8%B2%A0%E8%B2%AC%E6%94%B6%E6%BC%B8%E8%87%89%E9%9B%96%E6%8F%9B%E5%B7%A5%E7%B8%BD%E8%A6%AA%E5%88%87%E6%85%A2%E5%88%A9%E5%90%88%E5%BC%8F%E9%9C%B2%E4%BA%82%E8%B3%87%E6%BA%90%E8%AC%9D%E5%BE%AE",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第5課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課23個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1342,8 +1603,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1373,9 +1634,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1390,6 +1650,85 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H05:8cbd8185",
+      "stem": "請同學幫忙的時候，怎麼說，別人會比較願意幫你？",
+      "answer_hint": "自由回答，例如：「請你幫我把紙放進回收箱，謝謝你！」",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H05:a1a16c0e",
+      "stem": "你在班上負責什麼工作？做這個工作時，你會怎麼和同學說話？",
+      "answer_hint": "自由回答，例如：我負責發作業本，會說「這是你的本子，請收好喔」。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H05",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "海報",
+    "situation": "你走過資源回收站，看到牆上貼著一張海報。",
+    "title": "資源回收，大家一起來",
+    "passage": "資源回收，人人有責！\n乾淨的紙放在藍色箱子，瓶罐放在黃色箱子。\n看到工作的同學，請微笑說「謝謝」。\n大家合作，教室就會乾乾淨淨。",
+    "signature": "衛生組",
+    "lesson_words": [
+      "資源回收",
+      "微笑",
+      "謝謝",
+      "合作"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H05:q1",
+        "question": "瓶罐要放在哪裡？",
+        "options": [
+          "黃色箱子",
+          "藍色箱子",
+          "垃圾桶"
+        ],
+        "answer": "黃色箱子",
+        "explanation": "海報上寫：「瓶罐放在黃色箱子。」",
+        "evidence": [
+          "黃色箱子"
+        ]
+      },
+      {
+        "id": "application:115BG2H05:q2",
+        "question": "看到工作的同學，要怎麼做？",
+        "options": [
+          "微笑說謝謝",
+          "不要打擾他",
+          "大聲叫他快一點"
+        ],
+        "answer": "微笑說謝謝",
+        "explanation": "海報上寫：「看到工作的同學，請微笑說『謝謝』。」",
+        "evidence": [
+          "微笑說"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H05:response",
+      "question": "同學正在搬很重的回收箱，你剛好經過。你可以說哪一句？",
+      "options": [
+        "我來幫你搬，一起比較快。",
+        "搬箱子好麻煩，我不要。",
+        "你搬得太慢了，快一點！"
+      ],
+      "answer": "我來幫你搬，一起比較快。",
+      "explanation": "看到別人需要幫忙，用好聲好氣的話主動幫忙，大家會很開心。"
     }
   }
 }

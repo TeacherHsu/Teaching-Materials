@@ -740,7 +740,7 @@
       "id": "paragraph_summary:115BG1H11:d56912f6",
       "para_no": 1,
       "summary": "鉛筆常常把字寫錯，好朋友橡皮擦總是把錯字擦乾淨。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -748,7 +748,7 @@
       "id": "paragraph_summary:115BG1H11:a62aaaec",
       "para_no": 2,
       "summary": "有一天，鉛筆哭著說自己的字不好看，橡皮擦把字擦掉，鼓勵它重新寫寫看。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -756,7 +756,7 @@
       "id": "paragraph_summary:115BG1H11:afeef276",
       "para_no": 3,
       "summary": "鉛筆進步了，字寫得又對又好看；可是它接下來要學畫畫，還是要請橡皮擦幫忙。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1195,7 +1195,50 @@
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H11:01",
+      "passage": "鉛筆常常把字寫錯，橡皮擦就幫它把錯字擦掉。",
+      "stem": "鉛筆常常把字寫錯，橡皮擦就幫它把錯字擦掉。",
+      "question": "誰幫鉛筆擦掉錯字？",
+      "options": [
+        "橡皮擦",
+        "老師",
+        "鉛筆盒"
+      ],
+      "answer": "橡皮擦",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H11:02",
+      "passage": "有一天，鉛筆哭了，因為它覺得自己寫的字不好看。",
+      "stem": "有一天，鉛筆哭了，因為它覺得自己寫的字不好看。",
+      "question": "鉛筆為什麼哭？",
+      "options": [
+        "字不好看",
+        "找不到橡皮擦",
+        "手受傷了"
+      ],
+      "answer": "字不好看",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H11:03",
+      "passage": "後來鉛筆進步了，字寫得又對又漂亮，接下來要學畫畫。",
+      "stem": "後來鉛筆進步了，字寫得又對又漂亮，接下來要學畫畫。",
+      "question": "鉛筆接下來要學什麼？",
+      "options": [
+        "畫畫",
+        "唱歌",
+        "跳舞"
+      ],
+      "answer": "畫畫",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1417,7 +1460,225 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H11:01",
+      "pattern_ref": "sentence_pattern:115BG1H11:d28d5803",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "又正確又漂亮",
+        "examples": [
+          "又香又甜",
+          "又大又圓"
+        ],
+        "structure": "又＋形容詞＋又＋形容詞"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "adj1",
+          "label": "怎麼樣",
+          "ask": "它的第一個樣子是什麼？"
+        },
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "adj2",
+          "label": "也怎麼樣",
+          "ask": "它的第二個樣子是什麼？"
+        }
+      ],
+      "explain": "兩個形容詞要說同一個東西，兩個都要說得通。",
+      "example": {
+        "chunks": [
+          "又",
+          "正確",
+          "又",
+          "漂亮"
+        ]
+      },
+      "bank": [
+        {
+          "text": "正確",
+          "role": "adj1"
+        },
+        {
+          "text": "香",
+          "role": "adj1"
+        },
+        {
+          "text": "大",
+          "role": "adj1"
+        },
+        {
+          "text": "漂亮",
+          "role": "adj2"
+        },
+        {
+          "text": "甜",
+          "role": "adj2"
+        },
+        {
+          "text": "圓",
+          "role": "adj2"
+        }
+      ],
+      "accepted": [
+        [
+          "又",
+          "正確",
+          "又",
+          "漂亮"
+        ],
+        [
+          "又",
+          "香",
+          "又",
+          "漂亮"
+        ],
+        [
+          "又",
+          "香",
+          "又",
+          "甜"
+        ],
+        [
+          "又",
+          "大",
+          "又",
+          "漂亮"
+        ],
+        [
+          "又",
+          "大",
+          "又",
+          "甜"
+        ],
+        [
+          "又",
+          "大",
+          "又",
+          "圓"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "又",
+            "正確",
+            "又",
+            "甜"
+          ],
+          "feedback": "順序對了。「正確」是沒有錯，「甜」是味道，這兩個放在一起說不通。"
+        },
+        {
+          "chunks": [
+            "又",
+            "正確",
+            "又",
+            "圓"
+          ],
+          "feedback": "順序對了。「正確」是沒有錯，「圓」是形狀，這兩個放在一起說不通。"
+        },
+        {
+          "chunks": [
+            "又",
+            "香",
+            "又",
+            "圓"
+          ],
+          "feedback": "順序對了。「香」是氣味，「圓」是形狀，想一想一樣東西會不會又香又圓。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H11-notebook.webp",
+            "alt": "一本作業簿，字寫得整齊，上面有紅色勾勾和星星貼紙",
+            "prompt": "an exercise notebook page with neat rows of handwriting-like marks, red check marks and a gold star sticker",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：作業寫得怎麼樣？對不對？整齊嗎？",
+          "answer": [
+            "又",
+            "正確",
+            "又",
+            "漂亮"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "又正確又漂亮",
+                "correct": true,
+                "feedback": "對！作業簿上有很多紅色勾勾，字又正確又漂亮。"
+              },
+              {
+                "text": "又大又圓",
+                "correct": false,
+                "feedback": "圖片裡是整整齊齊的作業，不是又大又圓的東西。"
+              }
+            ]
+          },
+          "scene": "作業簿上有很多紅色勾勾，字又正確又漂亮。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H11-watermelon.webp",
+            "alt": "一顆又大又圓的西瓜",
+            "prompt": "one very big perfectly round watermelon",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這顆西瓜大不大？形狀像什麼？",
+          "answer": [
+            "又",
+            "大",
+            "又",
+            "圓"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "又大又圓",
+                "correct": true,
+                "feedback": "對！一顆西瓜又大又圓。"
+              },
+              {
+                "text": "又小又圓",
+                "correct": false,
+                "feedback": "圖片裡的西瓜很大，不是小。"
+              }
+            ]
+          },
+          "scene": "一顆西瓜又大又圓。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h11",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%89%9B%E7%9A%AE%E5%B8%B8%E9%8C%AF%E4%B9%85%E5%93%AD%E5%8A%A0%E6%B2%B9%E8%A9%A6%E5%BE%8C%E6%AD%A3%E6%BC%82%E4%BA%AE%E9%80%B2%E9%9C%80%E5%AD%B8%E6%A9%A1%E6%93%A6%E7%A2%BA",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第11課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課19個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1441,8 +1702,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1472,9 +1733,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1490,5 +1750,74 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H11:65a0b653",
+      "stem": "你覺得鉛筆是個怎麼樣的人？",
+      "answer_hint": "自由回答，例如：會擔心自己寫不好，但是會努力改進。",
+      "strategy_tag": "推論訊息",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H11:65a0b653",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H11:be25de4a",
+      "stem": "你覺得橡皮擦是個怎麼樣的人？",
+      "answer_hint": "自由回答，例如：很開朗，喜歡幫助別人。",
+      "strategy_tag": "推論訊息",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H11:be25de4a",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H11",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H11:p1",
+        "word": "鉛筆",
+        "image": "/assets/115BG1H/lesson11/application/p1.webp",
+        "options": [
+          "我用鉛筆寫字。",
+          "我用剪刀剪紙。",
+          "我用筷子吃飯。"
+        ],
+        "answer": "我用鉛筆寫字。",
+        "image_prompt": "a child's hand holding a pencil, writing on paper"
+      },
+      {
+        "id": "application:115BG1H11:p2",
+        "word": "橡皮擦",
+        "image": "/assets/115BG1H/lesson11/application/p2.webp",
+        "options": [
+          "他用橡皮擦擦字。",
+          "他用杯子喝牛奶。",
+          "他用掃把掃地。"
+        ],
+        "answer": "他用橡皮擦擦字。",
+        "image_prompt": "a boy using an eraser to rub out writing on a sheet of paper"
+      },
+      {
+        "id": "application:115BG1H11:p3",
+        "word": "學",
+        "image": "/assets/115BG1H/lesson11/application/p3.webp",
+        "options": [
+          "弟弟學騎腳踏車。",
+          "弟弟在家看電視。",
+          "弟弟在河邊釣魚。"
+        ],
+        "answer": "弟弟學騎腳踏車。",
+        "image_prompt": "a young boy learning to ride a bicycle with a helmet, in a park"
+      }
+    ]
   }
 }

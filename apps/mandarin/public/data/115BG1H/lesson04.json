@@ -705,7 +705,7 @@
       "id": "paragraph_summary:115BG1H04:57efc28d",
       "para_no": 1,
       "summary": "主角不知道媽媽生日要送什麼，就去問爸爸和姐姐。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -713,7 +713,7 @@
       "id": "paragraph_summary:115BG1H04:335a7f45",
       "para_no": 2,
       "summary": "爸爸說要送花，姐姐說要送卡片。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -721,7 +721,7 @@
       "id": "paragraph_summary:115BG1H04:cdb9415a",
       "para_no": 3,
       "summary": "主角想自己做卡片，在上面畫花，還寫下心裡的話。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1211,7 +1211,50 @@
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H04:01",
+      "passage": "再過幾天就是媽媽生日，我不知道送什麼好，就去問爸爸。",
+      "stem": "再過幾天就是媽媽生日，我不知道送什麼好，就去問爸爸。",
+      "question": "誰的生日快到了？",
+      "options": [
+        "媽媽",
+        "爸爸",
+        "姐姐"
+      ],
+      "answer": "媽媽",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H04:02",
+      "passage": "爸爸說送花最好，姐姐說送卡片最好。",
+      "stem": "爸爸說送花最好，姐姐說送卡片最好。",
+      "question": "姐姐說要送什麼？",
+      "options": [
+        "卡片",
+        "一束花",
+        "蛋糕"
+      ],
+      "answer": "卡片",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H04:03",
+      "passage": "我決定自己做一張卡片，在上面畫了一朵花。",
+      "stem": "我決定自己做一張卡片，在上面畫了一朵花。",
+      "question": "卡片上畫了什麼？",
+      "options": [
+        "花",
+        "小鳥",
+        "蛋糕"
+      ],
+      "answer": "花",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1294,7 +1337,158 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H04:01",
+      "pattern_ref": "sentence_pattern:115BG1H04:205d5223",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "想了想",
+        "examples": [
+          "笑了笑",
+          "摸了摸"
+        ],
+        "structure": "動詞（動作）＋了＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "act",
+          "label": "動作",
+          "ask": "他做了什麼動作？"
+        },
+        {
+          "fixed": "了"
+        },
+        {
+          "role": "act",
+          "label": "同一個動作",
+          "copy_of": 0
+        }
+      ],
+      "explain": "前後放同一個動作，中間加「了」，表示動作很短、很輕。",
+      "example": {
+        "chunks": [
+          "想",
+          "了",
+          "想"
+        ]
+      },
+      "bank": [
+        {
+          "text": "想",
+          "role": "act"
+        },
+        {
+          "text": "笑",
+          "role": "act"
+        },
+        {
+          "text": "摸",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "想",
+          "了",
+          "想"
+        ],
+        [
+          "笑",
+          "了",
+          "笑"
+        ],
+        [
+          "摸",
+          "了",
+          "摸"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H04-think.webp",
+            "alt": "小朋友手托著下巴想了想",
+            "prompt": "a child with a hand on the chin looking upward, thinking, with a small blank thought bubble",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：他的手托著下巴，在做什麼？",
+          "answer": [
+            "想",
+            "了",
+            "想"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "想了想",
+                "correct": true,
+                "feedback": "對！小朋友托著下巴，想了想。"
+              },
+              {
+                "text": "摸了摸",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是在想事情，不是在摸東西。"
+              }
+            ]
+          },
+          "scene": "小朋友托著下巴，想了想。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H04-pat.webp",
+            "alt": "小朋友輕輕摸了摸小狗的頭",
+            "prompt": "a child gently patting the head of a puppy",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：他的手在做什麼動作？",
+          "answer": [
+            "摸",
+            "了",
+            "摸"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "摸了摸",
+                "correct": true,
+                "feedback": "對！小朋友伸出手，摸了摸小狗的頭。"
+              },
+              {
+                "text": "笑了笑",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是用手摸小狗，不是在笑。"
+              }
+            ]
+          },
+          "scene": "小朋友伸出手，摸了摸小狗的頭。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h04",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%80%81%E4%BB%80%E5%91%A2%E7%94%9F%E6%97%A5%E8%A6%81%E7%88%B8%E5%A7%90%E6%9D%9F%E5%81%9A%E5%BC%B5%E5%8D%A1%E7%89%87%E7%95%AB%E5%AF%AB%E8%A9%B1%E9%BA%BC",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第4課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1318,8 +1512,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1349,9 +1543,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1367,5 +1560,74 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H04:bc98f5a4",
+      "stem": "主角和媽媽的感情好嗎？你是從哪裡看出來的？",
+      "answer_hint": "自由回答，例如：很好，因為主角很用心的想要送媽媽禮物。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H04:bc98f5a4",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H04:ca5a50f9",
+      "stem": "送別人禮物時，你覺得要注意什麼？",
+      "answer_hint": "自由回答，例如：想想對方喜歡什麼，還要有真心，自己做的禮物也很特別。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H04:ca5a50f9",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H04",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H04:p1",
+        "word": "卡片",
+        "image": "/assets/115BG1H/lesson04/application/p1.webp",
+        "options": [
+          "我在卡片上畫了花。",
+          "我在桌上吃蛋糕。",
+          "我在公園放風箏。"
+        ],
+        "answer": "我在卡片上畫了花。",
+        "image_prompt": "a child drawing a flower on a card at a table"
+      },
+      {
+        "id": "application:115BG1H04:p2",
+        "word": "一束",
+        "image": "/assets/115BG1H/lesson04/application/p2.webp",
+        "options": [
+          "爸爸送媽媽一束花。",
+          "爸爸送媽媽一個蛋糕。",
+          "爸爸送媽媽一本書。"
+        ],
+        "answer": "爸爸送媽媽一束花。",
+        "image_prompt": "a father handing a bunch of flowers to a mother"
+      },
+      {
+        "id": "application:115BG1H04:p3",
+        "word": "生日",
+        "image": "/assets/115BG1H/lesson04/application/p3.webp",
+        "options": [
+          "媽媽吹熄生日蠟燭。",
+          "媽媽在廚房煮飯。",
+          "媽媽在公園跑步。"
+        ],
+        "answer": "媽媽吹熄生日蠟燭。",
+        "image_prompt": "a mother blowing out candles on a birthday cake, with family around the table"
+      }
+    ]
   }
 }

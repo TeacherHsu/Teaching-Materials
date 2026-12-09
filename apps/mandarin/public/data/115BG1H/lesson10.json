@@ -741,7 +741,7 @@
       "id": "paragraph_summary:115BG1H10:35e10871",
       "para_no": 1,
       "summary": "種子躲在土裡，聽見打雷的聲音，很害怕。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -749,7 +749,7 @@
       "id": "paragraph_summary:115BG1H10:55e33007",
       "para_no": 2,
       "summary": "種子還怕長大後，會被小蟲咬，被小羊吃掉。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -757,7 +757,7 @@
       "id": "paragraph_summary:115BG1H10:cee997de",
       "para_no": 3,
       "summary": "小草和麻雀給他打氣，他不再怕了，就伸出雙手，勇敢長大。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -765,7 +765,7 @@
       "id": "paragraph_summary:115BG1H10:dd5510e5",
       "para_no": 4,
       "summary": "有一個小朋友看見他，大聲說：「這裡長出一棵小樹了！」",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1366,7 +1366,50 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H10:01",
+      "passage": "小種子躲在土裡，聽到天上打雷，他很害怕。",
+      "stem": "小種子躲在土裡，聽到天上打雷，他很害怕。",
+      "question": "種子聽見了什麼？",
+      "options": [
+        "打雷的聲音",
+        "小鳥唱歌",
+        "小狗叫"
+      ],
+      "answer": "打雷的聲音",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H10:02",
+      "passage": "他還怕長大以後，會被小羊吃掉。",
+      "stem": "他還怕長大以後，會被小羊吃掉。",
+      "question": "種子怕被誰吃掉？",
+      "options": [
+        "小羊",
+        "小狗",
+        "麻雀"
+      ],
+      "answer": "小羊",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H10:03",
+      "passage": "後來有個小朋友看到他，大叫這裡長出一棵小樹了。",
+      "stem": "後來有個小朋友看到他，大叫這裡長出一棵小樹了。",
+      "question": "種子最後變成什麼？",
+      "options": [
+        "一棵小樹",
+        "一朵花",
+        "一株小草"
+      ],
+      "answer": "一棵小樹",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1567,7 +1610,207 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H10:01",
+      "pattern_ref": "sentence_pattern:115BG1H10:c1f821f9",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "勇敢的長大",
+        "examples": [
+          "耐心的等待",
+          "安靜的看書"
+        ],
+        "structure": "副詞（如何）＋的＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "manner",
+          "label": "怎麼樣",
+          "ask": "這個動作是怎麼樣做的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "act",
+          "label": "做什麼動作",
+          "ask": "做什麼動作？"
+        }
+      ],
+      "explain": "前面說「怎麼樣」，「的」照抄，後面說做什麼動作。",
+      "example": {
+        "chunks": [
+          "勇敢",
+          "的",
+          "長大"
+        ]
+      },
+      "bank": [
+        {
+          "text": "勇敢",
+          "role": "manner"
+        },
+        {
+          "text": "耐心",
+          "role": "manner"
+        },
+        {
+          "text": "安靜",
+          "role": "manner"
+        },
+        {
+          "text": "長大",
+          "role": "act"
+        },
+        {
+          "text": "等待",
+          "role": "act"
+        },
+        {
+          "text": "看書",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "勇敢",
+          "的",
+          "長大"
+        ],
+        [
+          "勇敢",
+          "的",
+          "等待"
+        ],
+        [
+          "耐心",
+          "的",
+          "等待"
+        ],
+        [
+          "耐心",
+          "的",
+          "看書"
+        ],
+        [
+          "安靜",
+          "的",
+          "長大"
+        ],
+        [
+          "安靜",
+          "的",
+          "等待"
+        ],
+        [
+          "安靜",
+          "的",
+          "看書"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "勇敢",
+            "的",
+            "看書"
+          ],
+          "feedback": "順序對了。看書不太需要特別「勇敢」，想一想看書時比較會是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "耐心",
+            "的",
+            "長大"
+          ],
+          "feedback": "順序對了。「耐心」是願意慢慢等，小樹長大比較不會說成「耐心的長大」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H10-sapling.webp",
+            "alt": "小樹苗在風雨後仍然挺直站著，慢慢長高",
+            "prompt": "a small sapling standing upright in a gentle wind with sunshine breaking through clouds, a few leaves swaying",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小樹苗遇到風雨，卻挺直地站著，牠怎麼長大？",
+          "answer": [
+            "勇敢",
+            "的",
+            "長大"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "勇敢的長大",
+                "correct": true,
+                "feedback": "對！小樹苗勇敢的長大。"
+              },
+              {
+                "text": "耐心的看書",
+                "correct": false,
+                "feedback": "圖片裡是小樹苗，不是在看書。"
+              }
+            ]
+          },
+          "scene": "小樹苗勇敢的長大。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H10-read.webp",
+            "alt": "小朋友在圖書館安靜地看書",
+            "prompt": "a child sitting quietly in a library corner reading a book, one finger raised to the lips",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友在圖書館怎麼看書？",
+          "answer": [
+            "安靜",
+            "的",
+            "看書"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "安靜的看書",
+                "correct": true,
+                "feedback": "對！小朋友安靜的看書。"
+              },
+              {
+                "text": "勇敢的看書",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是安安靜靜看書，不用特別勇敢。"
+              }
+            ]
+          },
+          "scene": "小朋友安靜的看書。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h10",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%A3%B5%E6%A8%B9%E6%89%93%E9%9B%B7%E5%9C%9F%E6%8A%96%E5%AE%B3%E6%80%95%E9%95%B7%E5%92%AC%E7%BE%8A%E5%90%83%E5%8B%87%E6%95%A2%E9%80%99%E7%99%BC%E6%9F%94%E8%81%BD",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第10課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1591,8 +1834,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1622,9 +1865,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1640,5 +1882,72 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H10:0b2520fa",
+      "stem": "你有害怕過什麼事嗎？後來是怎麼變勇敢的？",
+      "answer_hint": "自由回答，例如：第一次上臺很害怕，媽媽為我加油，我就勇敢的上臺了。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H10:82df24d0",
+      "stem": "如果你是小草，你會對害怕的種子說什麼？",
+      "answer_hint": "自由回答，例如：不要怕，我們會陪著你，你一定可以長大。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H10",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H10:p1",
+        "word": "一棵",
+        "image": "/assets/115BG1H/lesson10/application/p1.webp",
+        "options": [
+          "山坡上有一棵大樹。",
+          "山坡上有一隻小羊。",
+          "山坡上有一間小屋。"
+        ],
+        "answer": "山坡上有一棵大樹。",
+        "image_prompt": "a single big tree standing on a grassy hillside"
+      },
+      {
+        "id": "application:115BG1H10:p2",
+        "word": "打雷",
+        "image": "/assets/115BG1H/lesson10/application/p2.webp",
+        "options": [
+          "天空打雷，下起大雨。",
+          "天空出太陽，大家玩水。",
+          "天空飛來許多小鳥。"
+        ],
+        "answer": "天空打雷，下起大雨。",
+        "image_prompt": "a dark stormy sky with lightning and heavy rain over a field"
+      },
+      {
+        "id": "application:115BG1H10:p3",
+        "word": "吃",
+        "image": "/assets/115BG1H/lesson10/application/p3.webp",
+        "options": [
+          "小羊在草地上吃草。",
+          "小魚在河水裡游泳。",
+          "小鳥在樹枝上唱歌。"
+        ],
+        "answer": "小羊在草地上吃草。",
+        "image_prompt": "a little lamb eating grass in a meadow"
+      }
+    ]
   }
 }

@@ -775,7 +775,7 @@
       "id": "paragraph_summary:115BG2H04:2197775a",
       "para_no": 1,
       "summary": "天上落下一場雨，農夫覺得雨水剛剛好，正好夠稻子用。",
-      "structure_role": "",
+      "structure_role": "分說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -783,7 +783,7 @@
       "id": "paragraph_summary:115BG2H04:9b31c78b",
       "para_no": 2,
       "summary": "小草覺得雨水太多，因為蚯蚓的家被淹了。",
-      "structure_role": "",
+      "structure_role": "分說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -791,7 +791,7 @@
       "id": "paragraph_summary:115BG2H04:30a2066e",
       "para_no": 3,
       "summary": "小河覺得雨水不夠，小蝌蚪游不到池塘。",
-      "structure_role": "",
+      "structure_role": "分說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -799,7 +799,7 @@
       "id": "paragraph_summary:115BG2H04:98ff9a84",
       "para_no": 4,
       "summary": "老天爺聽了各種說法，想不出這場雨到底是多還是少。",
-      "structure_role": "",
+      "structure_role": "總說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1011,7 +1011,64 @@
     }
   ],
   "lookalikes": [],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H04:01",
+      "passage": "天上落下一場雨，農夫覺得雨水剛剛好，正好夠稻子用。",
+      "stem": "天上落下一場雨，農夫覺得雨水剛剛好，正好夠稻子用。",
+      "question": "誰覺得雨水剛剛好？",
+      "options": [
+        "農夫",
+        "小草",
+        "小河"
+      ],
+      "answer": "農夫",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H04:02",
+      "passage": "小草覺得雨水太多了，因為蚯蚓的家被水淹了。",
+      "stem": "小草覺得雨水太多了，因為蚯蚓的家被水淹了。",
+      "question": "小草為什麼覺得雨水太多？",
+      "options": [
+        "蚯蚓的家被淹了",
+        "稻子喝不到水",
+        "小河變得太乾"
+      ],
+      "answer": "蚯蚓的家被淹了",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H04:03",
+      "passage": "小河覺得雨水不夠，因為小蝌蚪游不到池塘。",
+      "stem": "小河覺得雨水不夠，因為小蝌蚪游不到池塘。",
+      "question": "小河覺得雨水怎麼樣？",
+      "options": [
+        "不夠",
+        "太多",
+        "剛剛好"
+      ],
+      "answer": "不夠",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H04:04",
+      "passage": "老天爺聽了大家的說法，想不出這場雨到底算多還是算少。",
+      "stem": "老天爺聽了大家的說法，想不出這場雨到底算多還是算少。",
+      "question": "老天爺聽完以後怎麼樣？",
+      "options": [
+        "想不出雨是多還是少",
+        "決定再下一場大雨",
+        "覺得農夫說得最對"
+      ],
+      "answer": "想不出雨是多還是少",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1106,7 +1163,641 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H04:01",
+      "pattern_ref": "sentence_pattern:115BG2H04:3d0de48c",
+      "status": "approved",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "不多也不少",
+        "examples": [
+          "不大也不小",
+          "不早也不晚"
+        ],
+        "structure": "不＋形容詞（怎麼樣）＋也不＋相反的形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "不"
+        },
+        {
+          "role": "adj1",
+          "label": "形容詞",
+          "ask": "第一個形容詞是什麼？"
+        },
+        {
+          "fixed": "也不"
+        },
+        {
+          "role": "adj2",
+          "label": "相反的形容詞",
+          "ask": "和第一個相反的是什麼？"
+        }
+      ],
+      "explain": "「不」「也不」照抄，前後要放一對意思相反的形容詞，表示剛剛好。",
+      "example": {
+        "chunks": [
+          "不",
+          "多",
+          "也不",
+          "少"
+        ]
+      },
+      "bank": [
+        {
+          "text": "多",
+          "role": "adj1"
+        },
+        {
+          "text": "大",
+          "role": "adj1"
+        },
+        {
+          "text": "早",
+          "role": "adj1"
+        },
+        {
+          "text": "少",
+          "role": "adj2"
+        },
+        {
+          "text": "小",
+          "role": "adj2"
+        },
+        {
+          "text": "晚",
+          "role": "adj2"
+        }
+      ],
+      "accepted": [
+        [
+          "不",
+          "多",
+          "也不",
+          "少"
+        ],
+        [
+          "不",
+          "大",
+          "也不",
+          "小"
+        ],
+        [
+          "不",
+          "早",
+          "也不",
+          "晚"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "不",
+            "多",
+            "也不",
+            "小"
+          ],
+          "feedback": "順序對了。「多」的相反是「少」，「小」不是它的相反，想一想怎麼配成一對。"
+        },
+        {
+          "chunks": [
+            "不",
+            "多",
+            "也不",
+            "晚"
+          ],
+          "feedback": "順序對了。「多」的相反是「少」，「晚」不是它的相反，想一想怎麼配成一對。"
+        },
+        {
+          "chunks": [
+            "不",
+            "大",
+            "也不",
+            "少"
+          ],
+          "feedback": "順序對了。「大」的相反是「小」，「少」不是它的相反，想一想怎麼配成一對。"
+        },
+        {
+          "chunks": [
+            "不",
+            "大",
+            "也不",
+            "晚"
+          ],
+          "feedback": "順序對了。「大」的相反是「小」，「晚」不是它的相反，想一想怎麼配成一對。"
+        },
+        {
+          "chunks": [
+            "不",
+            "早",
+            "也不",
+            "少"
+          ],
+          "feedback": "順序對了。「早」的相反是「晚」，「少」不是它的相反，想一想怎麼配成一對。"
+        },
+        {
+          "chunks": [
+            "不",
+            "早",
+            "也不",
+            "小"
+          ],
+          "feedback": "順序對了。「早」的相反是「晚」，「小」不是它的相反，想一想怎麼配成一對。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H04-cups.webp",
+            "alt": "四張椅子前各放一個杯子，數量剛好一樣",
+            "prompt": "a table with four chairs and exactly four cups, one cup in front of each chair, neatly matched",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：椅子和杯子的數量一樣，是多還是少？",
+          "answer": [
+            "不",
+            "多",
+            "也不",
+            "少"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "不多也不少",
+                "correct": true,
+                "feedback": "對！每張椅子前都有一個杯子，不多也不少。"
+              },
+              {
+                "text": "不多也不小",
+                "correct": false,
+                "feedback": "「多」的相反是「少」，不是「小」。"
+              }
+            ]
+          },
+          "scene": "每張椅子前都有一個杯子，不多也不少。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H04-hat.webp",
+            "alt": "小熊戴上剛好合頭的帽子，旁邊有太大和太小的帽子",
+            "prompt": "a teddy bear wearing a hat that fits perfectly, with one oversized hat and one tiny hat lying beside it",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這頂帽子戴在頭上，大小怎麼樣？",
+          "answer": [
+            "不",
+            "大",
+            "也不",
+            "小"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "不大也不小",
+                "correct": true,
+                "feedback": "對！小熊戴的帽子不大也不小，剛剛好。"
+              },
+              {
+                "text": "不大也不晚",
+                "correct": false,
+                "feedback": "「大」的相反是「小」，不是「晚」。"
+              }
+            ]
+          },
+          "scene": "小熊戴的帽子不大也不小，剛剛好。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    },
+    {
+      "id": "phrase-builder:115BG2H04:02",
+      "pattern_ref": "sentence_pattern:115BG2H04:4e7aa691",
+      "status": "approved",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "想爬出淹水的家",
+        "examples": [
+          "想喝冰涼的果汁",
+          "想畫美麗的彩虹"
+        ],
+        "structure": "想＋動詞（動作）＋形容詞（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "想"
+        },
+        {
+          "role": "act",
+          "label": "做什麼動作",
+          "ask": "想做什麼動作？"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣",
+          "ask": "那個東西是怎麼樣的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼事物",
+          "ask": "想要的是什麼？"
+        }
+      ],
+      "explain": "「想」「的」照抄；動作、形容詞、事物三格要互相配合才通順。",
+      "example": {
+        "chunks": [
+          "想",
+          "爬出",
+          "淹水",
+          "的",
+          "家"
+        ]
+      },
+      "bank": [
+        {
+          "text": "爬出",
+          "role": "act"
+        },
+        {
+          "text": "喝",
+          "role": "act"
+        },
+        {
+          "text": "畫",
+          "role": "act"
+        },
+        {
+          "text": "淹水",
+          "role": "adj"
+        },
+        {
+          "text": "冰涼",
+          "role": "adj"
+        },
+        {
+          "text": "美麗",
+          "role": "adj"
+        },
+        {
+          "text": "家",
+          "role": "thing"
+        },
+        {
+          "text": "果汁",
+          "role": "thing"
+        },
+        {
+          "text": "彩虹",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "想",
+          "爬出",
+          "淹水",
+          "的",
+          "家"
+        ],
+        [
+          "想",
+          "喝",
+          "冰涼",
+          "的",
+          "果汁"
+        ],
+        [
+          "想",
+          "畫",
+          "淹水",
+          "的",
+          "家"
+        ],
+        [
+          "想",
+          "畫",
+          "冰涼",
+          "的",
+          "果汁"
+        ],
+        [
+          "想",
+          "畫",
+          "美麗",
+          "的",
+          "家"
+        ],
+        [
+          "想",
+          "畫",
+          "美麗",
+          "的",
+          "果汁"
+        ],
+        [
+          "想",
+          "畫",
+          "美麗",
+          "的",
+          "彩虹"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "淹水",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "淹水",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "冰涼",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家通常不會說成冰涼的家，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "冰涼",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "冰涼",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "美麗",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "美麗",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不是可以爬出來的地方，想一想「爬出」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "淹水",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "淹水",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁不會淹水，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "淹水",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "冰涼",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "冰涼",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "美麗",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "美麗",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不能拿來喝，想一想「喝」後面可以接什麼。"
+        },
+        {
+          "chunks": [
+            "想",
+            "畫",
+            "淹水",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁不會淹水，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "畫",
+            "淹水",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不會淹水，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "畫",
+            "冰涼",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家通常不會說成冰涼的家，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "畫",
+            "冰涼",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。彩虹不是冰涼的東西，想一想這個形容詞可以說什麼東西。"
+        },
+        {
+          "chunks": [
+            "想",
+            "爬出",
+            "美麗",
+            "的",
+            "家"
+          ],
+          "feedback": "順序對了。家很美麗，為什麼要「爬出」來呢？想一想什麼樣的家才會想爬出來。"
+        },
+        {
+          "chunks": [
+            "想",
+            "喝",
+            "美麗",
+            "的",
+            "果汁"
+          ],
+          "feedback": "順序對了。果汁通常說好不好喝、冰不冰，不太說「美麗」，想一想喝的東西怎麼形容。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H04-rainbow.webp",
+            "alt": "小朋友在雨後的天空下，拿著畫筆畫一道彩虹",
+            "prompt": "a child with a paintbrush and easel painting a bright rainbow over green hills after the rain",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友想要做什麼？他看到什麼？",
+          "answer": [
+            "想",
+            "畫",
+            "美麗",
+            "的",
+            "彩虹"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "想畫美麗的彩虹",
+                "correct": true,
+                "feedback": "對！小朋友想畫美麗的彩虹。"
+              },
+              {
+                "text": "想喝美麗的彩虹",
+                "correct": false,
+                "feedback": "彩虹是看的，不能拿來喝。"
+              }
+            ]
+          },
+          "scene": "小朋友想畫美麗的彩虹。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H04-flood.webp",
+            "alt": "小老鼠站在桌子上，看著地板積水的屋子，想往窗外去",
+            "prompt": "a small mouse standing on a table in a house with shallow water covering the floor, looking toward the window",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小老鼠的家發生了什麼事？牠想做什麼？",
+          "answer": [
+            "想",
+            "爬出",
+            "淹水",
+            "的",
+            "家"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "想爬出淹水的家",
+                "correct": true,
+                "feedback": "對！小老鼠想爬出淹水的家。"
+              },
+              {
+                "text": "想喝淹水的家",
+                "correct": false,
+                "feedback": "家不能拿來喝，圖片裡的小老鼠想離開積水的家。"
+              }
+            ]
+          },
+          "scene": "小老鼠想爬出淹水的家。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h04",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%A0%B4%E8%BE%B2%E5%A4%AB%E6%B8%B4%E7%A8%BB%E5%96%9D%E9%A3%BD%E6%B4%97%E8%9A%AF%E8%9A%93%E6%89%AD%E5%B0%BE%E6%B3%A5%E8%9D%8C%E8%9A%AA%E5%8A%AA%E7%88%BA%E5%89%9B%E6%B7%B9",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第4課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課19個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1130,8 +1821,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1162,9 +1853,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1179,6 +1869,86 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H04:82a43801",
+      "stem": "同一場雨，大家的感覺卻不一樣，你覺得這是好事還是壞事？",
+      "answer_hint": "自由回答，例如：不能說是好或壞，因為每個人需要的水量不同，一場雨沒辦法讓大家都滿意。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L04閱讀理解提問-一場雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H04:82a43801",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H04:de00b849",
+      "stem": "同一件事，你和家人的想法曾經不一樣嗎？後來怎麼解決？",
+      "answer_hint": "自由回答，例如：我想去公園，弟弟想在家，我們說好上午去公園、下午在家玩。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H04",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "班級公告",
+    "situation": "早上，你走進教室，看到黑板上寫著一則公告。",
+    "title": "體育課公告",
+    "passage": "昨天下了一場大雨，操場淹水了，還有很多泥巴。\n今天的體育課改在教室上。\n老師剛好準備了好玩的遊戲，請準時進教室。",
+    "signature": "王老師",
+    "lesson_words": [
+      "場",
+      "淹水",
+      "泥巴",
+      "剛好"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H04:q1",
+        "question": "今天的體育課在哪裡上？",
+        "options": [
+          "在教室裡",
+          "在操場上",
+          "在圖書館"
+        ],
+        "answer": "在教室裡",
+        "explanation": "公告上寫：「今天的體育課改在教室上。」",
+        "evidence": [
+          "改在教室上"
+        ]
+      },
+      {
+        "id": "application:115BG2H04:q2",
+        "question": "體育課為什麼不去操場？",
+        "options": [
+          "因為操場淹水了",
+          "因為老師忘了帶球",
+          "因為今天放假"
+        ],
+        "answer": "因為操場淹水了",
+        "explanation": "公告上寫：「操場淹水了，還有很多泥巴。」",
+        "evidence": [
+          "操場淹水了"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H04:response",
+      "question": "下課時，你看到同學想跑去操場看水坑。你可以說哪一句？",
+      "options": [
+        "操場有泥巴，不能去喔。",
+        "快去，別被老師看到。",
+        "我也想去，一起走。"
+      ],
+      "answer": "操場有泥巴，不能去喔。",
+      "explanation": "遇到不安全的事，要溫和提醒同學，也可以邀他回教室玩。"
     }
   }
 }

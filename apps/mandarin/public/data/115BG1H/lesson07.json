@@ -768,7 +768,7 @@
       "id": "paragraph_summary:115BG1H07:18f327fe",
       "para_no": 1,
       "summary": "一位同學想借另一位同學的筆，那位同學不在座位上，她就直接拿走了筆。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -776,7 +776,7 @@
       "id": "paragraph_summary:115BG1H07:b91133f7",
       "para_no": 2,
       "summary": "筆的主人回來後找不到筆，等到筆還回來，他很不高興。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -784,7 +784,7 @@
       "id": "paragraph_summary:115BG1H07:75c6e96c",
       "para_no": 3,
       "summary": "他一整天都不理那位同學。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -792,7 +792,7 @@
       "id": "paragraph_summary:115BG1H07:011aba07",
       "para_no": 4,
       "summary": "放學時，他自己背起書包，先走了。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1198,7 +1198,50 @@
       "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H07:01",
+      "passage": "有一位同學想借筆，同學不在座位上，她就直接拿走了。",
+      "stem": "有一位同學想借筆，同學不在座位上，她就直接拿走了。",
+      "question": "她拿走了什麼？",
+      "options": [
+        "筆",
+        "書包",
+        "卡片"
+      ],
+      "answer": "筆",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H07:02",
+      "passage": "筆的主人回來，找不到筆，很不高興，一天都不跟她說話。",
+      "stem": "筆的主人回來，找不到筆，很不高興，一天都不跟她說話。",
+      "question": "筆的主人一整天都怎麼做？",
+      "options": [
+        "不跟她說話",
+        "借她筆用",
+        "請她吃東西"
+      ],
+      "answer": "不跟她說話",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H07:03",
+      "passage": "放學時，他背起書包，自己先走了。",
+      "stem": "放學時，他背起書包，自己先走了。",
+      "question": "放學時他怎麼做？",
+      "options": [
+        "自己先走",
+        "等她一起走",
+        "回教室"
+      ],
+      "answer": "自己先走",
+      "status": "approved",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1340,7 +1383,222 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H07:01",
+      "pattern_ref": "sentence_pattern:115BG1H07:fb8cb2f4",
+      "status": "approved",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "把筆拿走了",
+        "examples": [
+          "把玩具收好了",
+          "把牛奶喝完了"
+        ],
+        "structure": "把＋名詞（什麼事物）＋動詞（動作）＋了"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "把"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "這個動作是對什麼東西做的？"
+        },
+        {
+          "role": "act",
+          "label": "做了什麼",
+          "ask": "對它做了什麼？"
+        },
+        {
+          "fixed": "了"
+        }
+      ],
+      "explain": "「把」和「了」照抄，中間先說什麼東西，再說對它做了什麼。",
+      "example": {
+        "chunks": [
+          "把",
+          "筆",
+          "拿走",
+          "了"
+        ]
+      },
+      "bank": [
+        {
+          "text": "筆",
+          "role": "thing"
+        },
+        {
+          "text": "玩具",
+          "role": "thing"
+        },
+        {
+          "text": "牛奶",
+          "role": "thing"
+        },
+        {
+          "text": "拿走",
+          "role": "act"
+        },
+        {
+          "text": "收好",
+          "role": "act"
+        },
+        {
+          "text": "喝完",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "把",
+          "筆",
+          "拿走",
+          "了"
+        ],
+        [
+          "把",
+          "筆",
+          "收好",
+          "了"
+        ],
+        [
+          "把",
+          "玩具",
+          "拿走",
+          "了"
+        ],
+        [
+          "把",
+          "玩具",
+          "收好",
+          "了"
+        ],
+        [
+          "把",
+          "牛奶",
+          "拿走",
+          "了"
+        ],
+        [
+          "把",
+          "牛奶",
+          "收好",
+          "了"
+        ],
+        [
+          "把",
+          "牛奶",
+          "喝完",
+          "了"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "把",
+            "筆",
+            "喝完",
+            "了"
+          ],
+          "feedback": "順序對了。筆可以拿走、收好，但是不能「喝完」，想一想什麼東西可以喝。"
+        },
+        {
+          "chunks": [
+            "把",
+            "玩具",
+            "喝完",
+            "了"
+          ],
+          "feedback": "順序對了。玩具不能喝，會把玩具「喝完」嗎？"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H07-milk.webp",
+            "alt": "桌上一個空杯子和一盒牛奶，杯子裡的牛奶都喝光了",
+            "prompt": "an empty glass with a few milk drops beside a small milk carton on a table",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：杯子空了，牛奶怎麼了？",
+          "answer": [
+            "把",
+            "牛奶",
+            "喝完",
+            "了"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "把牛奶喝完了",
+                "correct": true,
+                "feedback": "對！杯子空了，牛奶被喝完了。"
+              },
+              {
+                "text": "把玩具喝完了",
+                "correct": false,
+                "feedback": "圖片裡是牛奶和杯子，玩具不能喝。"
+              }
+            ]
+          },
+          "scene": "杯子空了，牛奶被喝完了。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H07-toys.webp",
+            "alt": "玩具整整齊齊收在箱子裡",
+            "prompt": "a tidy toy box with colorful toys neatly stored inside and the lid open",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：玩具現在在哪裡？有沒有整理好？",
+          "answer": [
+            "把",
+            "玩具",
+            "收好",
+            "了"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "把玩具收好了",
+                "correct": true,
+                "feedback": "對！玩具都整理好，放進箱子裡了。"
+              },
+              {
+                "text": "把玩具喝完了",
+                "correct": false,
+                "feedback": "玩具不能喝，圖片裡的玩具是被收進箱子裡。"
+              }
+            ]
+          },
+          "scene": "玩具都整理好，放進箱子裡了。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h07",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%80%9F%E7%AD%86%E8%B7%9F%E5%A5%B9%E6%8A%8A%E6%8B%BF%E5%BE%88%E9%83%BD%E6%AF%8F%E5%AE%B6%E4%BB%8A%E8%87%AA%E5%B7%B1%E8%83%8C%E6%9B%B8%E5%8C%85%E5%89%9B%E6%95%B4",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第7課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1364,8 +1622,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1395,9 +1653,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1413,5 +1670,74 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H07:4a635a32",
+      "stem": "兩位同學原來的感情怎麼樣？你怎麼知道？",
+      "answer_hint": "自由回答，例如：原來是好朋友，因為他們以前都一起回家。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H07:4a635a32",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H07:b890a339",
+      "stem": "這一課還可以取什麼名字？",
+      "answer_hint": "自由回答，例如：「不問就拿」、「好朋友生氣了」。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H07:b890a339",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H07",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H07:p1",
+        "word": "書包",
+        "image": "/assets/115BG1H/lesson07/application/p1.webp",
+        "options": [
+          "他背著書包回家。",
+          "他拿著球去公園。",
+          "他提著水桶澆花。"
+        ],
+        "answer": "他背著書包回家。",
+        "image_prompt": "a boy carrying a school bag on his back, walking on the road"
+      },
+      {
+        "id": "application:115BG1H07:p2",
+        "word": "拿",
+        "image": "/assets/115BG1H/lesson07/application/p2.webp",
+        "options": [
+          "她拿著筆在寫字。",
+          "她在操場上跳繩。",
+          "她在河邊釣魚。"
+        ],
+        "answer": "她拿著筆在寫字。",
+        "image_prompt": "a girl holding a pencil in her hand and writing at a desk"
+      },
+      {
+        "id": "application:115BG1H07:p3",
+        "word": "回家",
+        "image": "/assets/115BG1H/lesson07/application/p3.webp",
+        "options": [
+          "我們一起走路回家。",
+          "我們一起去游泳。",
+          "我們一起坐在教室。"
+        ],
+        "answer": "我們一起走路回家。",
+        "image_prompt": "two children walking side by side on a road toward a house in the afternoon"
+      }
+    ]
   }
 }

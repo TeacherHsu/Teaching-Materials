@@ -143,6 +143,19 @@ def module_entry(label: str, activity: str, count: int, threshold: int = 3, note
             "note": note or f"教材審核中（僅 {count} 筆，未達門檻 {threshold}）"}
 
 
+# 網站端另寫、大補帖沒有來源的內容：重跑匯入時原樣保留（含教師的 approved／rejected 決定）。
+SITE_AUTHORED_KEYS = ("phrase_builders", "discussion_questions", "application")
+
+
+def carry_site_authored(lesson: dict, existing: dict | None) -> dict:
+    """照樣造短語、說說看討論題、我會應用不是大補帖抽取來的，匯入器產不出來；
+    不帶過去的話，重跑匯入會把它們（連同教師核准）整份洗掉（2026-12-09）。"""
+    for key in SITE_AUTHORED_KEYS:
+        if existing and key in existing:
+            lesson[key] = existing[key]
+    return lesson
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="大補帖根目錄")
@@ -294,6 +307,7 @@ def main():
             "phrase_builder": {"label": "照樣造短語"},
         },
     }
+    carry_site_authored(lesson, existing)
 
     write_json(out_path, desensitize_l0(lesson))
 
