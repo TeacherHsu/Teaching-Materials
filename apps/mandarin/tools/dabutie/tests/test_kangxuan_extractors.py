@@ -150,6 +150,19 @@ def test_parse_phrases_extra_section_heading_not_glued_to_previous_field():
     assert [i["head"] for i in s["造句練習"]] == ["某詞"]
 
 
+def test_parse_phrases_short_sentence_section_first_is_kept_as_phrase_section():
+    """L07、L09：「一、短句練習」是該課第一段時，其下項目不得被丟掉（歸短語練習，與 L04、L11 一致）。"""
+    lines = [
+        "一、短句練習", "⒈甲短句，乙短句。", "說明\t說明甲。", "結構\t（名詞）（動詞）。", "例\t例子一。", "例\t例子二。",
+        "⒉丙短句", "說明\t說明丙。",
+        "二、造句練習", "⒈某詞—", "說明\t某詞的意思。",
+    ]
+    s = K.parse_phrases(lines)
+    assert [i["head"] for i in s["短語練習"]] == ["甲短句，乙短句。", "丙短句"]
+    assert s["短語練習"][0]["examples"] == ["例子一。", "例子二。"]
+    assert [i["head"] for i in s["造句練習"]] == ["某詞"]
+
+
 # ---- 08 句型總表 ----
 
 def test_parse_sentence_patterns_definition_on_next_line_and_lesson_tags():

@@ -79,6 +79,15 @@ python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
 
 **重建方式**：`tools/dabutie/rebuild_115bg4k.sh`（可用 `LESSONS="4 5"` 只重建部分課次）。匯入器重跑會保留改寫與審核狀態、語詞與生字注音／造詞（`zhuyin_source`、`examples_source`）、主旨誘答、句型解析、說說看、短語、延伸、應用；`modules.listening` 已是 missing 且題目未核准時維持 missing。腳本依序是：匯入 → 套用改寫 → 主旨誘答 → 我會應用 → 語詞解釋短版 → 舊字新詞索引，連跑兩次結果逐位元組相同（2026-12-10 驗證）。圖片（語詞圖、成語圖、短語圖）不在腳本內，另走圖片流程。
 
+**圖片寫回步驟**（內容審完、課次資料穩定後做；都在 `apps/mandarin`，PNG 與 prompt 留在 `~/mandarin-work/115BG4K/`，不進 repo）：
+
+1. 語詞圖：`python3 scripts/fill_vocabulary_images.py --source-root ~/mandarin-work --repo-root . --codes 115BG4K --max-kib 150 --generated-manifest ~/mandarin-work/115BG4K/vocab-images/manifest.json`（148 張，輸出到 `public/assets/115BG4K/lessonNN/vocabulary/`，平均約 40 KiB）。
+2. 成語圖：`python3 tools/dabutie/gen_idiom_images.py --lesson 115BG4K01 … --lesson 115BG4K12`（先 `--dry-run`；`idiom-images/` 的 PNG 已存在就只轉 960×960 WebP 並寫 `idioms[].image`，不會重畫；72 張）。
+3. 短語圖：`python3 tools/gen_phrase_images.py --only 115BG4K --jobs 4`（缺檔才畫，照 `phrase_builders[].rounds[].image.prompt`；輸出到 `public/assets/phrases/115BG4KNN-*.webp`）。產完做縮圖總覽逐張看，審核紀錄寫 `~/mandarin-work/115BG4K/phrase-image-review-*.md`。
+4. 驗：`npm run check-assets`（單張 ≤300 KiB、語詞圖 ≤150 KiB、單課 ≤4 MiB）、`node scripts/test-idiom-image-completeness.mjs`、`node scripts/test-phrase-builder.mjs`（不加 `SKIP_PHRASE_IMAGES`，圖要齊）。
+
+短語練習若有「一、短句練習」當該課第一段（L07、L09），匯入器歸入「短語練習」類（`kangxuan.py` `parse_phrases`），之後才有可做照樣造短語的 `sentence_patterns`。
+
 照樣造短語測試：圖片產出前用 `SKIP_PHRASE_IMAGES=1 node scripts/test-phrase-builder.mjs`（康軒的短語 head 是結構佔位，測試改驗示範符合結構）。聽聽看稽核 `node scripts/audit-listening-content.mjs` 會逐冊列出，模組仍 missing 的課次連草稿題一起稽核。
 
 ## 產出架構

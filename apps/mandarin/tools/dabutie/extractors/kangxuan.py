@@ -488,6 +488,10 @@ def parse_phrases(lines: list[str]) -> dict:
         if sm and sm.group(1).strip().endswith("練習"):
             # 本冊另有「二、短句練習」這類不在三大段名單內的標題（L04、L11）：它是標題，不是上一項的折行，
             # 不能黏進上一個欄位；其下項目沿用目前所在的段（維持既有 id）。
+            # 若它是該課第一段（L07、L09 開頭就是「一、短句練習」），還沒有所在的段：短句與短語同類，歸到短語練習，
+            # 否則其下項目會因 sec 為 None 被整段丟掉。
+            if sec is None and sm.group(1).strip() == "短句練習":
+                sec = "短語練習"
             item, last_key = None, ""
             continue
         no = _circled(line)
