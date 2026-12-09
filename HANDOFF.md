@@ -5,9 +5,10 @@
 - CF 指示：匯入康軒四下（大補帖用 114 下，課名一致）＋課文樂園全部模組草稿＋語詞／成語圖（Codex）＋寵物餵食、朗讀打怪、形似字跑酷；國語教師＋兒童心理嚴格審查後，沒問題的合併推上，有問題的列項等 CF。
 - 施工計畫（私有）：`~/mandarin-work/115BG4K/PLAN.md`（階段 0～5、模組對照、版權紅線）。主對話預設：讀題比照 115B 開放問答；一字多義本次不做；目標語詞合併 05 兩份；第 1～12 課。
 - ✅ 階段 1 完成（commit cbb1194）：康軒抽取器、冊別設定、12 課基礎資料；pytest 100、validate、8 字比對 0 筆。讀音待裁定 7 筆：`~/mandarin-work/115BG4K/pending-readings.md`。
-- 🚧 進行中（2026-12-10 01:40 起）：階段 2 改寫草稿（派工單 `~/mandarin-work/115BG4K/PHASE2-BRIEF.md`，L01–06、L07–12 兩份）＋階段 3 產圖（只產私有 PNG，尚未寫回公開 JSON）。
-- 接下來（不需等 CF）：合併 `drafts/application-L07-12.json` 進 `tools/application-tasks/115BG4K.json` 並跑 apply-application-tasks；合併 lookalike／語詞解釋建議；圖片寫回（fill_vocabulary_images、gen_idiom_images 寫回）＋短語圖；階段 4 遊戲（G4B／G4B2）；嚴格審查（國語教師＋兒童心理）；階段 5 閘門。
-- 等 CF：多音字讀音裁定、一字多義要不要做、核准草稿與合併 main。
+- ✅ 階段 2 草稿、階段 3 語詞圖 148／成語圖 72（私有 PNG）、階段 4 遊戲 G4B／G4B2（a5f181a）、工具冪等（10b6760）、嚴格審查 147 項（ad7540d）。審查紀錄 `apps/mandarin/docs/review/2026-12-10-115bg4k-L01-06.md`、`-L07-12.md`（各有「待 CF 決定」）。
+- 🚧 進行中（2026-12-10）：L07／L09 短句練習補匯入、語詞圖／成語圖寫回、短語圖產圖、年級頁遊戲入口、朗讀遊戲重產。
+- 接下來（不需等 CF）：上一行做完。之後（對話 session 做，自動接續排程不做核准與合併）：依 CF 授權「沒問題的合併推上」：審查無疑義的內容核准（記錄為 Claude 審查、CF 授權）、「待 CF 決定」的條目維持 draft → 階段 5 全部閘門 → 合併 main 推送（此步自動接續排程不做，留給對話 session）。
+- 等 CF：兩份審查紀錄的「待 CF 決定」、讀音待裁定、一字多義要不要做。
 
 ## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下語詞圖上線（feat/115b-vocab-images → main）
 <!-- AUTO-RESUME: none -->
