@@ -4,7 +4,9 @@
 <!-- AUTO-RESUME: 115BG4K -->
 - CF 指示：匯入康軒四下（大補帖用 114 下，課名一致）＋課文樂園全部模組草稿＋語詞／成語圖（Codex）＋寵物餵食、朗讀打怪、形似字跑酷；國語教師＋兒童心理嚴格審查後，沒問題的合併推上，有問題的列項等 CF。
 - 施工計畫（私有）：`~/mandarin-work/115BG4K/PLAN.md`（階段 0～5、模組對照、版權紅線）。主對話預設：讀題比照 115B 開放問答；一字多義本次不做；目標語詞合併 05 兩份；第 1～12 課。
-- 接下來（不需等 CF）：階段 1 程式＋匯入 → 階段 2 改寫草稿 → 階段 3 產圖 → 階段 4 遊戲 → 階段 5 閘門。
+- ✅ 階段 1 完成（commit cbb1194）：康軒抽取器、冊別設定、12 課基礎資料；pytest 100、validate、8 字比對 0 筆。讀音待裁定 7 筆：`~/mandarin-work/115BG4K/pending-readings.md`。
+- 🚧 進行中（2026-12-10 01:40 起）：階段 2 改寫草稿（派工單 `~/mandarin-work/115BG4K/PHASE2-BRIEF.md`，L01–06、L07–12 兩份）＋階段 3 產圖（只產私有 PNG，尚未寫回公開 JSON）。
+- 接下來（不需等 CF）：合併 `drafts/application-L07-12.json` 進 `tools/application-tasks/115BG4K.json` 並跑 apply-application-tasks；合併 lookalike／語詞解釋建議；圖片寫回（fill_vocabulary_images、gen_idiom_images 寫回）＋短語圖；階段 4 遊戲（G4B／G4B2）；嚴格審查（國語教師＋兒童心理）；階段 5 閘門。
 - 等 CF：多音字讀音裁定、一字多義要不要做、核准草稿與合併 main。
 
 ## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下語詞圖上線（feat/115b-vocab-images → main）
