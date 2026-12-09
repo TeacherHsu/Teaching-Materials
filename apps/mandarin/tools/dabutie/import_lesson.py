@@ -138,7 +138,9 @@ def _sentence_pattern_originals(raw: dict) -> list[list[str]]:
 def module_entry(label: str, activity: str, count: int, threshold: int = 3, note: str = "") -> dict:
     if count >= threshold:
         return {"label": label, "status": "available", "activity": activity}
-    return {"label": label, "status": "missing", "note": note or f"教材審核中（僅 {count} 筆，未達門檻 {threshold}）"}
+    # missing 也保留 activity：前端與 test-sentence-practice-shared 依 activity 找共用入口
+    return {"label": label, "status": "missing", "activity": activity,
+            "note": note or f"教材審核中（僅 {count} 筆，未達門檻 {threshold}）"}
 
 
 def main():
@@ -281,11 +283,15 @@ def main():
             }),
             "idiom_builder": module_entry("生字變成語", "idiom-builder", len(idioms)),
             "polysemy": module_entry("一字多義", "polysemy-quiz", len(polysemy)),
+            "polyphones": module_entry("一字多音", "polyphones", len(polyphones), threshold=1),
+            "lookalikes": module_entry("形似字", "lookalikes", len(lookalikes), threshold=1),
             "structure_map": module_entry("課文地圖", "structure-map", len(paragraph_summary)),
             "listening": module_entry("聽聽看", "listening-quiz", len(listening["items"]),
                                        note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
             "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric)),
             "review": module_entry("舊字新詞", "review-words", 0, note="教材待補：需累積跨課 review_words.by_lesson 後才可用"),
+            # 照樣造短語：內容（phrase_builders）由網站端另行撰寫，模組狀態由前端依資料判斷
+            "phrase_builder": {"label": "照樣造短語"},
         },
     }
 

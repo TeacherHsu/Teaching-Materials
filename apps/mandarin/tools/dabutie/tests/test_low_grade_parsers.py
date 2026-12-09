@@ -9,10 +9,10 @@ from extractors.vocab_explanations import _parse_low_grade_word_tables
 
 def test_side_by_side_character_table_picks_lower_term_block():
     table = [
-        ["114一上(第一冊)", "114一下(第二冊)"],
+        ["一上(第一冊)", "一下(第二冊)"],
         ["課次", "習寫字", "認讀字", "課次", "習寫字", "認讀字"],
         ["一", "甲乙", "", "一", "丙丁", "戊"],
-        ["114二上(第三冊)", "114二下(第四冊)"],
+        ["二上(第三冊)", "二下(第四冊)"],
         ["課次", "習寫字", "認讀字", "課次", "習寫字", "認讀字"],
         ["一", "己庚", "", "一", "辛 壬", "癸"],
     ]

@@ -1,0 +1,1174 @@
+{
+  "lesson_id": "115BG1H01",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 1,
+  "title": "春天來了",
+  "author": "",
+  "blurb": "找找看：春天在哪裡？",
+  "characters": [
+    {
+      "char": "春",
+      "zhuyin": "ㄔㄨㄣ",
+      "stroke_count": 9,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=春",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "裡",
+      "zhuyin": "ㄌㄧˇ",
+      "stroke_count": 13,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=裡",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "綠",
+      "zhuyin": "ㄌㄩˋ",
+      "stroke_count": 14,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=綠",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "美",
+      "zhuyin": "ㄇㄟˇ",
+      "stroke_count": 9,
+      "radical": "羊",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=美",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "呀",
+      "zhuyin": "˙ㄧㄚ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=呀",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "媽",
+      "zhuyin": "ㄇㄚ",
+      "stroke_count": 13,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=媽",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "弟",
+      "zhuyin": "ㄉㄧˋ",
+      "stroke_count": 7,
+      "radical": "弓",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=弟",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "坐",
+      "zhuyin": "ㄗㄨㄛˋ",
+      "stroke_count": 7,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=坐",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "還",
+      "zhuyin": "ㄏㄞˊ",
+      "stroke_count": 17,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=還",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "路",
+      "zhuyin": "ㄌㄨˋ",
+      "stroke_count": 13,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=路",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "著",
+      "zhuyin": "˙ㄓㄜ",
+      "stroke_count": 12,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=著",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "氣",
+      "zhuyin": "ㄑㄧˋ",
+      "stroke_count": 10,
+      "radical": "气",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=氣",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "暖",
+      "zhuyin": "ㄋㄨㄢˇ",
+      "stroke_count": 13,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=暖",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "就",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "stroke_count": 12,
+      "radical": "尢",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=就",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "園",
+      "zhuyin": "ㄩㄢˊ",
+      "stroke_count": 13,
+      "radical": "囗",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=園",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H01:27e1b32b",
+      "word": "春天",
+      "zhuyin": "ㄔㄨㄣ ㄊㄧㄢ",
+      "meaning": "春季，是一年四季裡的第一個季節",
+      "example_sentence": "春天到了，樹上長出了新葉子。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%A5%E5%A4%A9"
+    },
+    {
+      "id": "word:115BG1H01:aa50fd51",
+      "word": "花園",
+      "zhuyin": "ㄏㄨㄚ ㄩㄢˊ",
+      "meaning": "種有花木的地方",
+      "example_sentence": "奶奶家的花園裡開滿了紅花。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%8A%B1%E5%9C%92"
+    },
+    {
+      "id": "word:115BG1H01:2ffd0ca4",
+      "word": "裡",
+      "zhuyin": "ㄌㄧˇ",
+      "meaning": "內部。與「外」相對",
+      "example_sentence": "小狗躲在紙箱裡睡覺。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%A3%A1"
+    },
+    {
+      "id": "word:115BG1H01:573ef4b9",
+      "word": "綠",
+      "zhuyin": "ㄌㄩˋ",
+      "meaning": "變成綠色",
+      "example_sentence": "下過雨後，山上的樹看起來更綠了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%B6%A0"
+    },
+    {
+      "id": "word:115BG1H01:0d728094",
+      "word": "美",
+      "zhuyin": "ㄇㄟˇ",
+      "meaning": "漂亮、好看的",
+      "example_sentence": "晚上的月亮又大又美。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%BE%8E"
+    },
+    {
+      "id": "word:115BG1H01:c3ab53d3",
+      "word": "呀",
+      "zhuyin": "˙ㄧㄚ",
+      "meaning": "助詞，表示驚嘆的語氣",
+      "example_sentence": "你的畫好漂亮呀！",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%91%80"
+    },
+    {
+      "id": "word:115BG1H01:a1224d1b",
+      "word": "媽媽",
+      "zhuyin": "ㄇㄚ ˙ㄇㄚ",
+      "meaning": "對母親的稱呼",
+      "example_sentence": "媽媽煮的湯好香。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%AA%BD%E5%AA%BD"
+    },
+    {
+      "id": "word:115BG1H01:2c8c9722",
+      "word": "弟弟",
+      "zhuyin": "ㄉㄧˋ ˙ㄉㄧ",
+      "meaning": "稱謂。稱同胞手足中，後出生的男性親屬",
+      "example_sentence": "弟弟喜歡和我一起玩積木。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%BC%9F%E5%BC%9F"
+    },
+    {
+      "id": "word:115BG1H01:59ae6ca4",
+      "word": "坐車",
+      "zhuyin": "ㄗㄨㄛˋ ㄔㄜ",
+      "meaning": "乘車、搭車",
+      "example_sentence": "我們坐車去外婆家。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%9D%90%E8%BB%8A"
+    },
+    {
+      "id": "word:115BG1H01:3835cbd3",
+      "word": "還是",
+      "zhuyin": "ㄏㄞˊ ㄕˋ",
+      "meaning": "或者、或是",
+      "example_sentence": "你想畫小貓，還是畫小狗？",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%82%84%E6%98%AF"
+    },
+    {
+      "id": "word:115BG1H01:be655164",
+      "word": "走路",
+      "zhuyin": "ㄗㄡˇ ㄌㄨˋ",
+      "meaning": "徒步行走",
+      "example_sentence": "公園很近，我們走路去就好。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%B5%B0%E8%B7%AF"
+    },
+    {
+      "id": "word:115BG1H01:d20d46ea",
+      "word": "著",
+      "zhuyin": "˙ㄓㄜ",
+      "meaning": "在動詞或形容詞後，表示動作、狀態持續存在",
+      "example_sentence": "妹妹抱著小熊睡覺。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%91%97"
+    },
+    {
+      "id": "word:115BG1H01:b6158171",
+      "word": "天氣",
+      "zhuyin": "ㄊㄧㄢ ㄑㄧˋ",
+      "meaning": "氣候",
+      "example_sentence": "今天天氣很好，我們去公園玩。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A4%A9%E6%B0%A3"
+    },
+    {
+      "id": "word:115BG1H01:ed4880da",
+      "word": "暖和",
+      "zhuyin": "ㄋㄨㄢˇ ˙ㄏㄨㄛ",
+      "meaning": "溫暖",
+      "example_sentence": "穿上外套，身體就暖和了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%9A%96%E5%92%8C"
+    },
+    {
+      "id": "word:115BG1H01:9e0adcd8",
+      "word": "就是",
+      "zhuyin": "ㄐㄧㄡˋ ㄕˋ",
+      "meaning": "表示確定語氣的詞",
+      "example_sentence": "坐在窗邊的那位就是我的好朋友。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%B0%B1%E6%98%AF"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H01:03d0afea",
+      "idiom": "滿面春風",
+      "definition": "形容滿臉笑容，心情喜悅，或得意的情狀。",
+      "related_char": "春",
+      "image": "idioms/滿面春風.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H01:9960230b",
+      "idiom": "青山綠水",
+      "definition": "形容風景的秀麗。",
+      "related_char": "綠",
+      "image": "idioms/青山綠水.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H01:0d3c89e8",
+      "idiom": "十全十美",
+      "definition": "比喻圓滿美好，毫無缺陷的境界。",
+      "related_char": "美",
+      "image": "idioms/十全十美.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H01:5e4dc33e",
+      "idiom": "坐井觀天",
+      "definition": "比喻人眼界狹小，見識不廣。",
+      "related_char": "坐",
+      "image": "idioms/坐井觀天.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H01:ef55dadf",
+      "idiom": "按部就班",
+      "definition": "比喻做事依照一定的層次、步驟進行。",
+      "related_char": "就",
+      "image": "idioms/按部就班.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H01:滿面春風:635b6909",
+      "idiom_id": "idiom:115BG1H01:03d0afea",
+      "rewritten": "姐姐考了一百分，回家時滿面春風。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H01:青山綠水:53edc852",
+      "idiom_id": "idiom:115BG1H01:9960230b",
+      "rewritten": "坐火車時，窗外是一片青山綠水，看了好舒服。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H01:十全十美:c009b699",
+      "idiom_id": "idiom:115BG1H01:0d3c89e8",
+      "rewritten": "我的作業不一定十全十美，但我很認真寫完了。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H01:坐井觀天:24b74469",
+      "idiom_id": "idiom:115BG1H01:5e4dc33e",
+      "rewritten": "多看書能知道很多事，才不會坐井觀天。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H01:按部就班:c7bc32d6",
+      "idiom_id": "idiom:115BG1H01:ef55dadf",
+      "rewritten": "做蛋糕要按部就班，一步一步來才會成功。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L01生字延伸成語-春天來了.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H01:b3c548ea",
+      "category": "造句練習",
+      "head": "他是坐車來的， 還是走路來的？",
+      "structure": "他是坐車來的， 還是走路來的？",
+      "description": "在問句中加上「還是」，用來表示「或者、或是」的意思。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "你要吃蘋果，還是吃香蕉？",
+        "爸爸今天要坐車，還是騎車？",
+        "我們去公園，還是去圖書館？"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L01短語句型造句-春天來了.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H01:5546c0e3",
+      "category": "短句練習",
+      "head": "草綠了。",
+      "structure": "名詞（什麼事物）＋動詞（怎麼樣）＋了。",
+      "description": "句子裡有「了」，表示這些事都已經發生。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "花開了。",
+        "天亮了。",
+        "小鳥飛走了。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L01短語句型造句-春天來了.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H01:f22ead0d",
+      "para_no": 1,
+      "summary": "媽媽看見花園裡草變綠、花也開了，說春天來了。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H01:090c88e0",
+      "para_no": 2,
+      "summary": "弟弟聽了很好奇，問媽媽春天是誰、從哪裡來。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H01:703fbbc0",
+      "para_no": 3,
+      "summary": "原來花開、草綠、天氣變暖和，就表示春天到了。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H01:9058481b",
+    "gist": "弟弟以為春天是一個人，媽媽讓他知道：看到花開、草綠，又覺得天氣變暖和，就是春天到了。",
+    "theme": "用眼睛看、用身體感覺，就能發現季節的變化。",
+    "status": "draft",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H01:vague",
+        "type": "vague",
+        "text": "課文寫了一家人在花園裡的事，讀起來很溫暖。",
+        "status": "draft"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H01:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹花園裡有哪些花，還有怎麼照顧它們。",
+        "status": "draft"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H01:8c0f7b64",
+      "stem": "從圖和課文看，這一課裡有哪些人？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "媽媽和弟弟。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:6235b4c5",
+      "stem": "故事發生在什麼地方？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "在花園裡。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:90760797",
+      "stem": "媽媽看見花園裡的草和花，知道了什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "知道春天已經來了。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:c32de97c",
+      "stem": "弟弟問完問題，媽媽為什麼笑了？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為弟弟把媽媽的話聽錯了，以為春天是一個人。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:b1560aed",
+      "stem": "弟弟為什麼會問「春天是誰」？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "弟弟年紀小，還不明白春天是一個季節。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:742eccac",
+      "stem": "媽媽說「春天來了」，是什麼意思？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "意思是季節換成春天了，不是有人來了。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:4eebb26e",
+      "stem": "課文裡用了哪些方法發現春天？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "用眼睛看到花開、草綠，用身體感覺天氣變暖，用鼻子聞到花香。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H01:3f6851cb",
+      "stem": "讀完這一課，作者想告訴我們什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "多留心身邊的環境，就能發現大自然美好的變化。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H01:c5dcd850",
+      "char": "呀",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "助詞。表示驚訝或肯定的語氣",
+              "examples": [
+                "他呀！應該又睡過頭了"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H01:17e801da",
+      "char": "壓",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "嘆詞。表示感嘆、驚訝或肯定的語氣",
+              "examples": []
+            },
+            {
+              "definition": "狀聲詞。形容開門聲",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H01:bd3c1f48",
+      "char": "還",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "仍舊、依然",
+              "examples": [
+                "還是"
+              ]
+            },
+            {
+              "definition": "更",
+              "examples": [
+                "梨子比蘋果還貴"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "交回所借用的財物",
+              "examples": [
+                "還書"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H01:c5ad1d3d",
+      "char": "著",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "表示動作、狀態的存在",
+              "examples": [
+                "貼著",
+                "隨著"
+              ]
+            },
+            {
+              "definition": "表示動作持續進行",
+              "examples": [
+                "說著話"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "穿上",
+              "examples": [
+                "著衣",
+                "穿著"
+              ]
+            },
+            {
+              "definition": "到達、接觸",
+              "examples": [
+                "著陸"
+              ]
+            },
+            {
+              "definition": "依附，使依附",
+              "examples": [
+                "著色"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "助詞。附動詞後，表示動作已達結果的語氣",
+              "examples": [
+                "睡著"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "受",
+              "examples": [
+                "著涼"
+              ]
+            },
+            {
+              "definition": "發生",
+              "examples": [
+                "著急",
+                "著慌"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "撰述、寫作",
+              "examples": [
+                "編著"
+              ]
+            },
+            {
+              "definition": "文章、作品的通稱",
+              "examples": [
+                "名著",
+                "巨著"
+              ]
+            },
+            {
+              "definition": "顯明",
+              "examples": [
+                "著名",
+                "顯著"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H01:d48741dd",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "援",
+          "zhuyin": null,
+          "example": "支援、救援"
+        },
+        {
+          "char": "暖",
+          "zhuyin": "ㄋㄨㄢˇ",
+          "example": "暖身、溫暖"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:49431eb0",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "跑",
+          "zhuyin": null,
+          "example": "跑道、慢跑"
+        },
+        {
+          "char": "路",
+          "zhuyin": "ㄌㄨˋ",
+          "example": "路線、馬路"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:dd1d48c3",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "環",
+          "zhuyin": null,
+          "example": "環境、環繞"
+        },
+        {
+          "char": "還",
+          "zhuyin": "ㄏㄞˊ",
+          "example": "還有、還是"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:c040200a",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "座",
+          "zhuyin": null,
+          "example": "講座、星座"
+        },
+        {
+          "char": "坐",
+          "zhuyin": "ㄗㄨㄛˋ",
+          "example": "坐下、坐車"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:482c5aa3",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "第",
+          "zhuyin": null,
+          "example": "第一、等第"
+        },
+        {
+          "char": "弟",
+          "zhuyin": "ㄉㄧˋ",
+          "example": "弟弟、徒弟"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:1fc663dc",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "嗎",
+          "zhuyin": null,
+          "example": "你好嗎"
+        },
+        {
+          "char": "螞",
+          "zhuyin": null,
+          "example": "螞蟻"
+        },
+        {
+          "char": "碼",
+          "zhuyin": null,
+          "example": "號碼、碼頭"
+        },
+        {
+          "char": "媽",
+          "zhuyin": "ㄇㄚ",
+          "example": "媽媽、舅媽"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:3b8285e4",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "緣",
+          "zhuyin": null,
+          "example": "人緣、緣故"
+        },
+        {
+          "char": "綠",
+          "zhuyin": "ㄌㄩˋ",
+          "example": "綠地、翠綠"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:bc68c6ad",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "理",
+          "zhuyin": null,
+          "example": "道理、理想"
+        },
+        {
+          "char": "裡",
+          "zhuyin": "ㄌㄧˇ",
+          "example": "裡面、裡頭"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:ddf3b9e4",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "圓",
+          "zhuyin": null,
+          "example": "圓形、圓圈"
+        },
+        {
+          "char": "園",
+          "zhuyin": "ㄩㄢˊ",
+          "example": "公園、園區"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H01:b2242537",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "泰",
+          "zhuyin": null,
+          "example": "泰國、國泰民安"
+        },
+        {
+          "char": "奉",
+          "zhuyin": null,
+          "example": "奉獻、供奉"
+        },
+        {
+          "char": "春",
+          "zhuyin": "ㄔㄨㄣ",
+          "example": "春風、春天"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "missing",
+      "activity": "sentence-practice",
+      "note": "教材審核中（僅 2 筆，未達門檻 3）"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "missing",
+      "activity": "review-words",
+      "note": "第 1 課沒有前課資料。"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

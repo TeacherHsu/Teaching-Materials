@@ -40,5 +40,5 @@ for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.
   }
 }
 
-assert.equal(lessons, 55, 'every published lesson carries a main idea');
+assert.equal(lessons, 57, 'every published lesson carries a main idea');
 console.log(`PASS: ${lessons} lessons — ${approved} approved distractors, ${drafts} awaiting review.`);

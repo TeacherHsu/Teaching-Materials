@@ -56,7 +56,7 @@ _LAYOUT_LOW_COMMON = {
     "characters": ("02各冊生字",),
     "vocab_explanations": ("04形音輕鬆學(含語詞解釋)", "WORD"),
     "word_meanings": None,
-    "idioms": ("05生字延伸成語", "PDF"),
+    "idioms": ("05生字延伸成語", "WORD"),  # PDF 雙欄會把兩條成語交錯，讀 WORD 版
     "phrases_sentences": ("06各課短語句型練習",),  # 只有 .doc，沒有 PDF 子資料夾
     "sentence_patterns": None,
     "rhetoric": None,

@@ -2,7 +2,7 @@
   "grades": [
     {
       "grade": 1,
-      "label": "翰林一上",
+      "label": "翰林一上、翰林一下",
       "volumes": [
         {
           "code": "115AG1H",
@@ -107,12 +107,32 @@
               ]
             }
           ]
+        },
+        {
+          "code": "115BG1H",
+          "publisher": "翰林",
+          "term": "下",
+          "label": "115 學年下學期",
+          "units": [
+            {
+              "no": 1,
+              "title": "一下國語課程",
+              "lessons": [
+                {
+                  "lesson_id": "115BG1H01",
+                  "lesson_no": 1,
+                  "title": "春天來了",
+                  "data": "data/115BG1H/lesson01.json"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
       "grade": 2,
-      "label": "翰林二上",
+      "label": "翰林二上、翰林二下",
       "volumes": [
         {
           "code": "115AG2H",
@@ -289,6 +309,26 @@
                   "title": "課文偵探密室",
                   "description": "找線索、排事件、解機關，用證據破案（1 人或小組；單課／跨課）",
                   "url": "../Chinese/Review-Games/detective.html?g=G2A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "115BG2H",
+          "publisher": "翰林",
+          "term": "下",
+          "label": "115 學年下學期",
+          "units": [
+            {
+              "no": 1,
+              "title": "二下國語課程",
+              "lessons": [
+                {
+                  "lesson_id": "115BG2H01",
+                  "lesson_no": 1,
+                  "title": "種子旅行真奇妙",
+                  "data": "data/115BG2H/lesson01.json"
                 }
               ]
             }
