@@ -2,7 +2,8 @@
 # 重跑安全驗證：備份目前 lesson JSON → 從零重建（import_lesson.py＋apply_rewrites.py）
 # → 與備份做「排序無關」語意 diff，除已知可接受差異外必須一致。
 # 用法：
-#   tools/dabutie/rebuild_check.sh <SRC 大補帖根目錄> [LESSON_NO] [WORK_DIR]
+#   tools/dabutie/rebuild_check.sh <SRC 大補帖根目錄> [LESSON_NO] [WORK_DIR] [VOLUME]
+#   VOLUME 預設 115AG3H（冊別設定見 volumes.py）。
 # 例：
 #   tools/dabutie/rebuild_check.sh ~/mandarin-work/115AG3H/raw/大補帖 1 ~/mandarin-work/115AG3H
 set -euo pipefail
@@ -10,9 +11,10 @@ set -euo pipefail
 APP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 SRC="${1:?用法: rebuild_check.sh <大補帖根目錄> [課次] [work目錄]}"
 LESSON_NO="${2:-1}"
-WORK="${3:-$HOME/mandarin-work/115AG3H}"
+VOLUME="${4:-115AG3H}"
+WORK="${3:-$HOME/mandarin-work/$VOLUME}"
 LESSON_TAG=$(printf "lesson%02d" "$LESSON_NO")
-OUT="$APP_ROOT/public/data/115AG3H/${LESSON_TAG}.json"
+OUT="$APP_ROOT/public/data/$VOLUME/${LESSON_TAG}.json"
 REWRITES="$WORK/rewrites/${LESSON_TAG}.json"
 EXTENSIONS="$WORK/extensions/${LESSON_TAG}.candidates.json"
 BACKUP=$(mktemp -t "${LESSON_TAG}.backup.XXXXXX.json")
@@ -31,7 +33,7 @@ fi
 
 cd "$APP_ROOT/tools/dabutie"
 rm -f "$OUT"
-python3 import_lesson.py --src "$SRC" --lesson "$LESSON_NO" --work "$WORK" --out "$OUT"
+python3 import_lesson.py --volume "$VOLUME" --src "$SRC" --lesson "$LESSON_NO" --work "$WORK" --out "$OUT"
 if [ -f "$REWRITES" ]; then
   python3 apply_rewrites.py "$REWRITES" "$OUT"
 else
@@ -59,7 +61,7 @@ fi
 # 再跑一次 import_lesson.py 讓它讀到剛寫回的 $OUT 當 existing，用真正套用後的筆數
 # 重算 modules（merge.py 的 PRESERVED_STATUSES 保留機制確保這次重算不會把內容
 # 打回 todo_rewrite）。
-python3 import_lesson.py --src "$SRC" --lesson "$LESSON_NO" --work "$WORK" --out "$OUT"
+python3 import_lesson.py --volume "$VOLUME" --src "$SRC" --lesson "$LESSON_NO" --work "$WORK" --out "$OUT"
 
 python3 - "$BACKUP" "$OUT" <<'PY'
 import json

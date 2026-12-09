@@ -27,7 +27,7 @@ function addReading(char, zhuyin) {
   readings.get(char).add(zhuyin);
 }
 
-for (const volume of readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   for (const filename of readdirSync(join(dataRoot, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(readFileSync(join(dataRoot, volume.name, filename), 'utf8'));
     for (const c of lesson.characters || []) {

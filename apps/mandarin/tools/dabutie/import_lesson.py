@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""翰林 115 三上大補帖匯入器 CLI 入口。
+"""翰林大補帖匯入器 CLI 入口（冊別設定見 volumes.py）。
 用法：
-  python3 tools/dabutie/import_lesson.py \\
+  python3 tools/dabutie/import_lesson.py [--volume 115BG1H] \\
       --src <大補帖根目錄> --lesson 1 --work <work目錄> --out <lesson json輸出路徑>
+--volume 預設 115AG3H（三上）。
 規格：docs/specs/2026-09-25-mandarin-dabutie-importer.md
 """
 from __future__ import annotations
@@ -18,6 +19,7 @@ sys.path.insert(0, str(HERE))
 from common import SourceNotFoundError, desensitize_l0, read_json, write_json  # noqa: E402
 import merge  # noqa: E402
 import source_profiles  # noqa: E402
+from volumes import DEFAULT_VOLUME, PEDIA_DIR, get_volume, source_root  # noqa: E402
 from extractors import (  # noqa: E402
     characters as ex_characters,
     idioms as ex_idioms,
@@ -32,35 +34,36 @@ from extractors import (  # noqa: E402
     word_meanings as ex_word_meanings,
 )
 
-PUBLISHER = "翰林"
-
-PEDIA_PATH = Path.home() / "sped-os/30-materials/interactive/lesson-park/reference/115AG3H-pedia.json"
-VOLUME_CODE = "115AG3H"
-
-
-def load_pedia() -> dict:
-    if not PEDIA_PATH.exists():
+def load_pedia(volume: dict | None = None) -> dict:
+    volume = volume or get_volume(DEFAULT_VOLUME)
+    path = PEDIA_DIR / volume["pedia"] if volume.get("pedia") else None
+    if path is None or not path.exists():
         return {"lessons": {}, "characters": {}}
-    return json.loads(PEDIA_PATH.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def lesson_id_for(volume_code: str, lesson_no: int) -> str:
     return f"{volume_code}{lesson_no:02d}"
 
 
-def validate_src(src: Path) -> None:
-    """匯入前先確認來源根目錄真的存在、且長得像大補帖（有「1.備課資料」）。
+def validate_src(src: Path, volume: dict | None = None) -> None:
+    """匯入前先確認來源根目錄真的存在、且長得像大補帖（三上要有「1.備課資料」；
+    一下二下等沒有外層資料夾的冊別，至少要有生字資料夾）。
     找不到就大聲失敗（非 0 exit），不得讓後續抽取器各自吞掉例外、靜默回傳空資料。
     路徑比對一律 NFC 正規化，容忍 unzip/ditto/Finder 解壓造成的檔名編碼差異。
     """
     if not src.exists():
         print(f"[匯入失敗] --src 指定的資料夾不存在：{src}", file=sys.stderr)
         sys.exit(2)
+    layout = (volume or get_volume(DEFAULT_VOLUME))["layout"]
+    expected = "／".join(layout["root"]) or "／".join(layout["characters"])
     try:
         from common import resolve_path
-        resolve_path(src, "1.備課資料")
+        root = source_root(src, layout)
+        if not layout["root"]:
+            resolve_path(root, *layout["characters"])
     except SourceNotFoundError as e:
-        print("[匯入失敗] 來源根目錄底下找不到「1.備課資料」，來源解壓可能不完整或損毀：", file=sys.stderr)
+        print(f"[匯入失敗] 來源根目錄底下找不到「{expected}」，來源解壓可能不完整或損毀：", file=sys.stderr)
         print(str(e), file=sys.stderr)
         print(
             "提示：本機 unzip（Info-ZIP）對這份大補帖 zip 的中文檔名會產生亂碼／"
@@ -71,18 +74,22 @@ def validate_src(src: Path) -> None:
         sys.exit(2)
 
 
-def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str) -> dict:
-    validate_src(src)
+def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volume: dict | None = None) -> dict:
+    volume = volume or get_volume(DEFAULT_VOLUME)
+    validate_src(src, volume)
+    lay = volume["layout"]
     steps = [
-        ("characters", lambda: ex_characters.extract(src, lesson_no)),
-        ("word_meanings", lambda: ex_word_meanings.extract(src, lesson_no)),
-        ("phrases_sentences", lambda: ex_phrases.extract(src, lesson_no)),
-        ("sentence_patterns", lambda: ex_sentence_patterns.extract(src, lesson_no)),
-        ("rhetoric", lambda: ex_rhetoric.extract(src, lesson_no)),
-        ("summary", lambda: ex_summary.extract(src, lesson_no)),
-        ("structure_map", lambda: ex_structure_map.extract(src, lesson_no, pedia_title)),
-        ("reading_questions", lambda: ex_reading_questions.extract(src, lesson_no)),
-        ("listening", lambda: ex_listening.extract(src, lesson_no)),
+        ("characters", lambda: ex_characters.extract(
+            src, lesson_no, grade=volume["grade"], term=volume["term"],
+            layout=lay, filename=volume["characters_file"])),
+        ("word_meanings", lambda: ex_word_meanings.extract(src, lesson_no, layout=lay)),
+        ("phrases_sentences", lambda: ex_phrases.extract(src, lesson_no, layout=lay)),
+        ("sentence_patterns", lambda: ex_sentence_patterns.extract(src, lesson_no, layout=lay)),
+        ("rhetoric", lambda: ex_rhetoric.extract(src, lesson_no, layout=lay)),
+        ("summary", lambda: ex_summary.extract(src, lesson_no, layout=lay)),
+        ("structure_map", lambda: ex_structure_map.extract(src, lesson_no, pedia_title, layout=lay)),
+        ("reading_questions", lambda: ex_reading_questions.extract(src, lesson_no, layout=lay)),
+        ("listening", lambda: ex_listening.extract(src, lesson_no, layout=lay)),
     ]
     raw: dict = {}
     errors: list[str] = []
@@ -100,7 +107,7 @@ def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str) -> d
 
     related_chars = raw["characters"].get("basic_chars", []) + raw["characters"].get("extended_chars", [])
     try:
-        raw["idioms"] = ex_idioms.extract(src, lesson_no, related_chars)
+        raw["idioms"] = ex_idioms.extract(src, lesson_no, related_chars, layout=lay)
     except SourceNotFoundError as e:
         print(f"[匯入失敗] idioms: {e}", file=sys.stderr)
         sys.exit(2)
@@ -140,6 +147,7 @@ def main():
     ap.add_argument("--lesson", required=True, type=int)
     ap.add_argument("--work", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--volume", default=DEFAULT_VOLUME, help=f"冊別代碼（預設 {DEFAULT_VOLUME}），見 volumes.py")
     args = ap.parse_args()
 
     src = Path(args.src).expanduser()
@@ -147,8 +155,9 @@ def main():
     out_path = Path(args.out)
     lesson_no = args.lesson
 
-    pedia = load_pedia()
-    lesson_id = lesson_id_for(VOLUME_CODE, lesson_no)
+    volume = get_volume(args.volume)
+    pedia = load_pedia(volume)
+    lesson_id = lesson_id_for(volume["code"], lesson_no)
     pedia_entry = pedia.get("lessons", {}).get(lesson_id, {})
     pedia_title = pedia_entry.get("title", "").replace("第", "", 0) if pedia_entry else ""
     # pedia title 形如「第一課：時間是什麼」，13課文結構表跳過的是課名本身（不含「第X課」）
@@ -163,7 +172,7 @@ def main():
         except Exception:
             existing = None
 
-    raw = run_extractors(src, lesson_no, work, lesson_title)
+    raw = run_extractors(src, lesson_no, work, lesson_title, volume)
 
     # ---- characters ----
     characters, char_todos = merge.build_characters(raw["characters"], pedia, lesson_id)
@@ -176,7 +185,7 @@ def main():
         pedia_diff.append(f"02各冊生字（{dbt_chars}）與 pedia（{pedia_chars}）不一致")
 
     # ---- words（出版社 profile 決定主來源；翰林＝05語詞解釋，06只留造詞給生字卡）----
-    profile = source_profiles.get_profile(PUBLISHER)
+    profile = source_profiles.get_profile(volume["publisher"])
     existing_words_by_id = merge.index_existing(existing, "words")
     if profile.get("words_primary_source") == "vocab_explanations" and raw["vocab_explanations"].get("status") == "ready":
         words, word_todos = merge.build_words_from_vocab_explanations(raw["vocab_explanations"], lesson_id, existing_words_by_id)
@@ -233,7 +242,7 @@ def main():
 
     lesson = {
         "lesson_id": lesson_id,
-        "volume": {"code": VOLUME_CODE, "publisher": "翰林", "grade": 3, "term": "上"},
+        "volume": {"code": volume["code"], "publisher": volume["publisher"], "grade": volume["grade"], "term": volume["term"]},
         "unit": (existing or {}).get("unit", {"no": 1, "title": "TODO: 單元名稱待補"}),
         "lesson_no": lesson_no,
         "title": lesson_title or (existing or {}).get("title", "TODO"),
@@ -267,7 +276,6 @@ def main():
             "vocabulary": module_entry("學會語詞", "vocabulary-cards", len(words)),
             "reading": module_entry("讀懂課文", "reading", len(paragraph_summary) + len(reading_questions)),
             "sentence_practice": module_entry("練習句子", "sentence-practice", len(sentence_patterns)),
-            "challenge": module_entry("動手挑戰", "challenge-quiz", len(quiz)),
             "application": (existing or {}).get("modules", {}).get("application", {
                 "label": "我會應用", "status": "missing", "note": "教材待補：應用任務設計中",
             }),

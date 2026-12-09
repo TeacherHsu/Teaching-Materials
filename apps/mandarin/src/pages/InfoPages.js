@@ -83,11 +83,19 @@ export function GuidePage() {
   ]);
 }
 
-export function CreditsPage() {
+/** 依 course-index 實際有的學期組字：只有上學期＝「上學期」，上下都有＝「上、下學期」。 */
+export function creditsTermText(courseIndex) {
+  const terms = new Set();
+  for (const g of courseIndex?.grades || []) for (const v of g.volumes || []) if (v.term) terms.add(v.term);
+  const present = ['上', '下'].filter((t) => terms.has(t));
+  return present.length ? `${present.join('、')}學期` : '上學期';
+}
+
+export function CreditsPage(courseIndex) {
   return page('版權與資料來源', '本站為特殊教育輔助教材，非出版社官方產品；不收費、不作商業用途，僅供教學使用。', [
     section('教材內容', [
       list([
-        '課次、生字、語詞與課文依據翰林出版、康軒文教 115 學年度上學期國語課本與教師資源，著作權屬原出版社。',
+        `課次、生字、語詞與課文依據翰林出版、康軒文教 115 學年度${creditsTermText(courseIndex)}國語課本與教師資源，著作權屬原出版社。`,
         '例句、閱讀理解選擇題、段落大意等，由本站依官方教材重新改寫，供學生練習使用。',
         '課文全文不公開提供：網站上只有加密後的資料，須由老師輸入教室密碼才能於課堂中使用。',
       ]),

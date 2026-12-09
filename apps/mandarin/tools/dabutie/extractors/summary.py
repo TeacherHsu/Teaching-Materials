@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import read_docx_paragraphs, resolve_path
+from common import read_docx_paragraphs
+from volumes import not_in_volume, source_folder
 
 LESSON_HEAD_RE = re.compile(r"^第(.+?)課[　 ]*(.*)$")
 PARA_RE = re.compile(r"^第(.+?)段[：:]\s*(.*)$")
@@ -50,8 +51,10 @@ def parse_paragraphs(paragraphs: list[str], target_lesson_no: int) -> dict:
     return {"theme": theme, "gist": gist, "paragraphs": para_summaries}
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "12主旨、課文大意、段落大意")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "summary")
+    if folder is None:
+        return not_in_volume("summary", theme="", gist="", paragraphs=[])
     cands = list(folder.glob("*.docx"))
     if not cands:
         return {"status": "missing", "source": str(folder), "theme": "", "gist": "", "paragraphs": []}

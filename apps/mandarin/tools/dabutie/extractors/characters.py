@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from common import lesson_cn, read_docx_tables, resolve_path
+from common import lesson_cn, read_docx_tables
+from volumes import not_in_volume, source_folder
 
 GRADE_CN = {1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六"}
 
@@ -30,9 +31,16 @@ def pick_table(tables: list, grade: int, term: str) -> list | None:
     return None
 
 
-def extract(src_dir: Path, lesson_no: int, grade: int = 3, term: str = "上") -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "02各冊生字")
-    path = folder / "115上翰林版生字.docx"
+def extract(src_dir: Path, lesson_no: int, grade: int = 3, term: str = "上",
+            layout: dict | None = None, filename: str = "115上翰林版生字.docx") -> dict:
+    folder = source_folder(src_dir, layout, "characters")
+    if folder is None:
+        return not_in_volume("characters", basic_chars=[], extended_chars=[])
+    path = folder / filename
+    if path.suffix.lower() == ".doc":
+        # 抽表格只讀 .docx；.doc 要先轉檔（convert_doc.py --section characters），
+        # 轉好的檔放在同資料夾外的 work/converted，由呼叫端改傳 .docx 路徑。
+        return {"status": "missing", "source": f"{path}（.doc 需先轉 .docx）", "basic_chars": [], "extended_chars": []}
     if not path.exists():
         # 容錯：檔名可能因版本不同微調，退而求其次掃一層找唯一 docx
         # （folder 本身已由 resolve_path 保證存在，找不到 docx 才是真的沒資料）

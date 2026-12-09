@@ -9,7 +9,7 @@ const { judgePhrase } = await import('../src/activities/phraseBuilder.js');
 
 const root = new URL('../public/data/', import.meta.url).pathname;
 let n = 0;
-for (const vol of fs.readdirSync(root).filter((d) => d.startsWith('115AG'))) {
+for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) {
   for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(root, vol, f), 'utf8'));
     for (const spec of lesson.phrase_builders || []) {
@@ -64,7 +64,7 @@ function webpSize(buf) {
   return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
 }
 if (process.env.SKIP_PHRASE_IMAGES !== '1') {
-  for (const vol of fs.readdirSync(root).filter((d) => d.startsWith('115AG'))) {
+  for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) {
     for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
       const lesson = JSON.parse(fs.readFileSync(path.join(root, vol, f), 'utf8'));
       const imgs = [...(lesson.phrase_builders || []).flatMap((spec) => spec.rounds.map((r) => ({ spec, r }))),

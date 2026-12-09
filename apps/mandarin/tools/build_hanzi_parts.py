@@ -156,12 +156,12 @@ def main():
         G[x['character']] = x
     os.makedirs(OUT, exist_ok=True)
     pool = set()
-    for path in glob.glob('public/data/115AG*/lesson*.json'):
+    for path in glob.glob('public/data/115[AB]G*/lesson*.json'):
         lesson = json.load(open(path))
         for g in lesson.get('lookalikes', []):
             pool.update(c['char'] for c in g.get('chars', []) if c.get('char'))
         pool.update(c.get('char') for c in lesson.get('characters', []) if c.get('char'))
-    for vol_dir in sorted(glob.glob('public/data/115AG*')):
+    for vol_dir in sorted(glob.glob('public/data/115[AB]G*')):
         vol = os.path.basename(vol_dir)
         need, diffs, radicals, stroke_counts = set(), {}, {}, {}
         masks, similar = {}, {}

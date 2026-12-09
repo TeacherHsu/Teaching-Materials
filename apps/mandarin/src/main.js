@@ -286,7 +286,9 @@ route(/^\/guide$/, async () => {
 
 route(/^\/credits$/, async () => {
   const { CreditsPage } = await import('./pages/InfoPages.js');
-  mount(CreditsPage());
+  let courseIndex = null;
+  try { courseIndex = await loadCourseIndex(); } catch { /* 讀不到就用預設文字 */ }
+  mount(CreditsPage(courseIndex));
 });
 
 route(/^\/teacher$/, async () => {

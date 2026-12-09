@@ -8,7 +8,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_pdf_text, split_two_columns, resolve_path
+from common import find_lesson_file, read_pdf_text, split_two_columns
+from volumes import not_in_volume, source_folder
 
 ITEM_RE = re.compile(r"^(\d+)[.．]\s*(.+)$")
 
@@ -53,8 +54,10 @@ def parse_lines(lines: list[str], related_chars: list[str] | None = None) -> lis
     return items
 
 
-def extract(src_dir: Path, lesson_no: int, related_chars: list[str] | None = None) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "07生字延伸成語", "PDF")
+def extract(src_dir: Path, lesson_no: int, related_chars: list[str] | None = None, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "idioms")
+    if folder is None:
+        return not_in_volume("idioms", items=[])
     path = find_lesson_file(folder, lesson_no, exts=(".pdf",))
     if path is None:
         return {"status": "missing", "source": str(folder), "items": []}

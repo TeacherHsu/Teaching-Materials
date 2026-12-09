@@ -6,11 +6,14 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from common import find_lesson_file, read_docx_paragraphs, resolve_path
+from common import find_lesson_file, read_docx_paragraphs
+from volumes import not_in_volume, source_folder
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "16聆聽練習")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "listening")
+    if folder is None:
+        return not_in_volume("listening", items=[])
     if not folder.exists():
         return {"status": "missing", "source": str(folder), "items": []}
     path = find_lesson_file(folder, lesson_no, exts=(".docx", ".doc"))

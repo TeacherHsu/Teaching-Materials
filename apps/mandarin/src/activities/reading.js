@@ -41,7 +41,7 @@ const PLAIN_LABELS = {
   總結: '最後整理', 原因: '為什麼', 開端: '故事開始', 發展: '事情發展', 高潮: '最緊張的地方', 結尾: '最後',
 };
 export function lessonGrade(lessonId = '') {
-  const m = /^115AG(\d)/.exec(String(lessonId));
+  const m = /^\d{3}[AB]G(\d)/.exec(String(lessonId));
   return m ? Number(m[1]) : 6;
 }
 export function textMapBand(grade) {

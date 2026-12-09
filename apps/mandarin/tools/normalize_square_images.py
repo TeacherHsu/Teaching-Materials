@@ -49,7 +49,7 @@ def main(dry):
         changed['/' + rel] = layout
     # 成語資料有 image_layout 欄位的，同步標記
     if not dry:
-        for p in glob.glob(os.path.join(ROOT, 'public/data/115AG*/lesson*.json')):
+        for p in glob.glob(os.path.join(ROOT, 'public/data/115[AB]G*/lesson*.json')):
             d = json.load(open(p)); dirty = False
             for idm in d.get('idioms', []):
                 img = idm.get('image')

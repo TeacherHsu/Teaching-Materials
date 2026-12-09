@@ -5,7 +5,7 @@ import fs from 'node:fs'; import path from 'node:path';
 const { buildPhraseBuilderActivity } = await import('../src/activities/phraseBuilder.js');
 const root = new URL('../public/data', import.meta.url).pathname;
 let ok = 0, bad = [];
-for (const vol of fs.readdirSync(root).filter((d) => d.startsWith('115AG'))) for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
+for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
   const lesson = JSON.parse(fs.readFileSync(path.join(root, vol, f)));
   if (!(lesson.phrase_builders || []).length) continue;
   let done = false;

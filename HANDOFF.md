@@ -1,7 +1,16 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-09｜家中 Mac｜Claude Code｜狀態：🚧 施工中
-- 分支 `feat/volumes-115b`：新增 115BG1H（翰林一下）、115BG2H（翰林二下）冊別設定。會動 `apps/mandarin/tools/dabutie/`、`apps/mandarin/scripts/`、`apps/mandarin/src/`（年級頁、閱讀、冊別篩選）。這些檔案請先不要碰。
+## 2026-12-09｜家中 Mac｜Claude Code｜狀態：✅ 完成（分支 `feat/volumes-115b`，待 CF 確認後合併）
+<!-- AUTO-RESUME: none -->
+- 目的：新增 115BG1H（翰林一下）、115BG2H（翰林二下）冊別設定。CF 確認 115 下與 114 下教材完全一致，大補帖放在 `~/mandarin-work/115BG1H|115BG2H/raw/大補帖/`。**本次只做設定，還沒有產出任何 115B 課次**，`public/data`、課文加密（`readings.enc.json`、`encrypt_readings.py`）都沒動。
+- 匯入器（`tools/dabutie/`）：新增 `volumes.py`，登記每冊的年級、學期、生字檔名與大補帖各項來源的資料夾。一下二下的編號跟三上不同（形音輕鬆學在 04、成語在 05、短語句型在 06…），而且沒有外層「1.備課資料」。字義分析、句型總表、修辭總表這三項本冊沒有，標 `None`，抽取器回 `status: not_in_volume`，不當成缺檔。`import_lesson.py`、`convert_doc.py`、`rebuild_check.sh` 加 `--volume`（預設 115AG3H，舊指令不受影響）。
+- 修了 main 上原本就壞掉的匯入器：ee42aab 移除 quiz 時漏刪 `"challenge": module_entry(... len(quiz))`，任何冊別重跑都會 NameError。
+- 三上回歸：原版（只修 quiz）與新版匯入器對第 1、7、12 課同輸入重跑，lesson JSON 與 raw 抽取結果逐位元相同。
+- 一下、二下第 1 課試跑（輸出在暫存區）：成語、段落大意抽得到；生字（02 只有 .doc）、短語句型（06 只有 .doc，抽取器讀 PDF）、形音輕鬆學語詞（要先 `convert_doc.py --volume` 轉檔）、閱讀提問、結構表、聆聽（依統整活動分檔）還沒抽到。**這些是下一步的匯入器適配**，不是設定問題。
+- 網站與腳本：25 處 `/^115A…/` 篩選改成接受 A、B；`reading.js` 年級判斷支援 B；年級頁同年級有兩冊時分「一上／一下」兩段（單冊畫面不變）；版權頁依實際學期組字；`generate_lessons.py` 學期字樣不再寫死，`update_course_index` 同年級上下冊並存，並保留人工維護的 `reviews`（原本重寫會清掉）。新增測試 `test-grade-page-volumes.mjs`、`test-lesson-grade.mjs`、`tools/dabutie/tests/test_volumes.py`。
+- 已驗：`npm run validate`、build＋check-dist、全部 `scripts/test-*.mjs`、`check-text-leak`、check-workflow-completeness、dabutie pytest 66 項全過。年級頁雙冊分段只有 fake-dom 測試，等有 115B 課次後要開瀏覽器看（含 375px）。
+- 待 CF 決定：同年級有上下兩冊時，首頁卡片／年級頁大標要叫什麼（目前維持「翰林一上」，建議改「翰林一年級」）。`partdle.js` 的試算表欄位沒有 115B，入口暫時隱藏。
+- `~/mandarin-work/OWNER.txt` 還留著 2026-10-01 家中 Mac 的紀錄（課文加密那次），看起來是忘了刪，本次沒動。
 
 ## 2026-11-15｜家中 Mac｜Claude｜「我會應用」五冊 55 課生活任務（2026-11-15 CF 全部核准，已合併 main 並上線）
 <!-- AUTO-RESUME: none -->

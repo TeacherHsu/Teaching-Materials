@@ -7,6 +7,7 @@
       --src ~/mandarin-work/115AG3H/raw/大補帖 \\
       --work ~/mandarin-work/115AG3H \\
       --all
+  一下、二下等其他冊別加 --volume 115BG1H（預設 115AG3H）。
   python3 tools/dabutie/convert_doc.py --src ... --work ... --lesson 5
 
 沒有 Microsoft Word 時明確報錯（非 0 exit），不靜默略過。
@@ -23,9 +24,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-from common import SourceNotFoundError, resolve_path  # noqa: E402
-
-SECTION_NAME = "05形音輕鬆學(含語詞解釋)"
+from common import SourceNotFoundError  # noqa: E402
+from volumes import DEFAULT_VOLUME, get_volume, source_folder  # noqa: E402
 
 
 def _word_is_available() -> bool:
@@ -36,8 +36,9 @@ def _word_is_available() -> bool:
     return check.returncode == 0
 
 
-def find_doc_files(src: Path) -> list[Path]:
-    folder = resolve_path(src, "1.備課資料", SECTION_NAME, "WORD")
+def find_doc_files(src: Path, layout: dict | None = None) -> list[Path]:
+    """形音輕鬆學 WORD 資料夾裡的 .doc；資料夾位置依冊別 layout（三上 05、一下二下 04）。"""
+    folder = source_folder(src, layout, "vocab_explanations")
     docs = sorted(
         p for p in folder.iterdir()
         if p.is_file() and p.suffix.lower() == ".doc" and not p.name.startswith("~$") and not p.name.startswith("~WRL")
@@ -100,6 +101,7 @@ def main():
     ap.add_argument("--lesson", type=int, help="只轉單一課")
     ap.add_argument("--all", action="store_true", help="轉全部找得到的課")
     ap.add_argument("--force", action="store_true", help="已存在也重轉")
+    ap.add_argument("--volume", default=DEFAULT_VOLUME, help=f"冊別代碼（預設 {DEFAULT_VOLUME}），見 volumes.py")
     args = ap.parse_args()
 
     src = Path(args.src).expanduser()
@@ -120,7 +122,7 @@ def main():
         sys.exit(2)
 
     try:
-        docs = find_doc_files(src)
+        docs = find_doc_files(src, get_volume(args.volume)["layout"])
     except SourceNotFoundError as e:
         print(f"[轉檔失敗] {e}", file=sys.stderr)
         sys.exit(2)

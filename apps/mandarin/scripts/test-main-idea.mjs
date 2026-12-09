@@ -9,7 +9,7 @@ let lessons = 0;
 let drafts = 0;
 let approved = 0;
 
-for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   for (const filename of readdirSync(join(root, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(readFileSync(join(root, volume.name, filename), 'utf8'));
     const mainIdea = lesson.main_idea;

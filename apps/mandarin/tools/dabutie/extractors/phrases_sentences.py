@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_pdf_text, resolve_path
+from common import find_lesson_file, read_pdf_text
+from volumes import not_in_volume, source_folder
 
 SECTION_RE = re.compile(r"^[一二三]、")
 HEAD_RE = re.compile(r"^[◎⒈⒉⒊⒋⒌]\s*(.+)$")
@@ -58,8 +59,10 @@ def parse_lines(lines: list[str]) -> dict:
     return sections
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "08各課短語句型練習", "PDF")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "phrases_sentences")
+    if folder is None:
+        return not_in_volume("phrases_sentences", sections={})
     path = find_lesson_file(folder, lesson_no, exts=(".pdf",))
     if path is None:
         return {"status": "missing", "source": str(folder), "sections": {}}

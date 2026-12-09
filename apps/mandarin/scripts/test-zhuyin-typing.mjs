@@ -59,7 +59,7 @@ assert.ok(homophones.length >= 3, `同音字應優先作為干擾項，實際 ${
 // ---- 出題閘門：沒有注音就不出題（fail-closed）----
 const dataRoot = fileURLToPath(new URL('../public/data/', import.meta.url));
 const ready = {};
-for (const volume of readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   let lessons = 0;
   for (const filename of readdirSync(join(dataRoot, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(readFileSync(join(dataRoot, volume.name, filename), 'utf8'));

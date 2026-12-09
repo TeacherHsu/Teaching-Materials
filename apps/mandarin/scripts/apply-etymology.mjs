@@ -50,7 +50,7 @@ function applyToLesson(path) {
 }
 
 const volumes = volume ? [volume] : readdirSync(dataRoot, { withFileTypes: true })
-  .filter((e) => e.isDirectory() && /^115AG\d/.test(e.name)).map((e) => e.name);
+  .filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name)).map((e) => e.name);
 let total = 0;
 const perVolume = {};
 for (const v of volumes) {

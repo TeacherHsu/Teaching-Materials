@@ -16,7 +16,7 @@ STYLE = ('Simple educational illustration for an elementary school Chinese vocab
          'calm and respectful, not cartoonish or childish.')
 
 def jobs(only):
-    for p in sorted(glob.glob(os.path.join(ROOT, 'public/data/115AG*/lesson*.json'))):
+    for p in sorted(glob.glob(os.path.join(ROOT, 'public/data/115[AB]G*/lesson*.json'))):
         d = json.load(open(p))
         if only and not d['lesson_id'].startswith(only):
             continue

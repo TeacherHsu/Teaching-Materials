@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_doc_via_textutil, resolve_path
+from common import find_lesson_file, read_doc_via_textutil
+from volumes import not_in_volume, source_folder
 
 Q_RE = re.compile(r"^(\d+)[.．]\s*(.+?)([推論提取比較詮釋][^\d]{2,4})\s*$")
 ANS_RE = re.compile(r"^︵(.+)︶\s*$")
@@ -36,8 +37,10 @@ def parse_text(text: str) -> list[dict]:
     return items
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "15閱讀理解提問")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "reading_questions")
+    if folder is None:
+        return not_in_volume("reading_questions", items=[])
     path = find_lesson_file(folder, lesson_no, exts=(".doc", ".docx"))
     if path is None:
         return {"status": "missing", "source": str(folder), "items": []}
