@@ -1,0 +1,1479 @@
+{
+  "lesson_id": "115BG4K08",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "科技無極限"
+  },
+  "lesson_no": 8,
+  "title": "動物老師的智慧",
+  "author": "",
+  "blurb": "從青蛙和壁虎的特殊構造，認識人類如何觀察動物，並從中得到發明的靈感。",
+  "characters": [
+    {
+      "char": "眾",
+      "zhuyin": "ㄓㄨㄥˋ",
+      "stroke_count": 11,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=眾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "領",
+      "zhuyin": "ㄌㄧㄥˇ",
+      "stroke_count": 14,
+      "radical": "頁",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=領",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "獨",
+      "zhuyin": "ㄉㄨˊ",
+      "stroke_count": 16,
+      "radical": "犬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=獨",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "厚",
+      "zhuyin": "ㄏㄡˋ",
+      "stroke_count": 9,
+      "radical": "厂",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=厚",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "蹼",
+      "zhuyin": "ㄆㄨˊ",
+      "stroke_count": 19,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蹼",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "趾",
+      "zhuyin": "ㄓˇ",
+      "stroke_count": 11,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=趾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "膜",
+      "zhuyin": "ㄇㄛˊ",
+      "stroke_count": 15,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=膜",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "構",
+      "zhuyin": "ㄍㄡˋ",
+      "stroke_count": 14,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=構",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "潛",
+      "zhuyin": "ㄑㄧㄢˊ",
+      "stroke_count": 15,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=潛",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "易",
+      "zhuyin": "ㄧˋ",
+      "stroke_count": 8,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=易",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "壁",
+      "zhuyin": "ㄅㄧˋ",
+      "stroke_count": 16,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=壁",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "舉",
+      "zhuyin": "ㄐㄩˇ",
+      "stroke_count": 17,
+      "radical": "臼",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=舉",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "究",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "stroke_count": 7,
+      "radical": "穴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=究",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "肢",
+      "zhuyin": "ㄓ",
+      "stroke_count": 8,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=肢",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "絕",
+      "zhuyin": "ㄐㄩㄝˊ",
+      "stroke_count": 12,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=絕",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K08:488b3367",
+      "word": "與眾不同",
+      "zhuyin": "ㄩˇ ㄓㄨㄥˋ ㄅㄨˋ ㄊㄨㄥˊ",
+      "meaning": "獨樹一幟，和一般人不同",
+      "example_sentence": "小美在書包上掛了自己做的小花，看起來與眾不同。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-01.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:0ec6181d",
+      "word": "看家本領",
+      "zhuyin": "ㄎㄢ ㄐㄧㄚ ㄅㄣˇ ㄌㄧㄥˇ",
+      "meaning": "自己特別專長，但不輕易顯露的技藝",
+      "example_sentence": "家人聚餐時，姑姑拿出看家本領，煮了一道紅燒魚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-02.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:e7b66da7",
+      "word": "得天獨厚",
+      "zhuyin": "ㄉㄜˊ ㄊㄧㄢ ㄉㄨˊ ㄏㄡˋ",
+      "meaning": "形容人的天賦、社會條件，或是地方的自然環境特別優越",
+      "example_sentence": "這個小島得天獨厚，四周的海水又藍又清，很適合游泳。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-03.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:80f40efe",
+      "word": "腳趾",
+      "zhuyin": "ㄐㄧㄠˇ ㄓˇ",
+      "meaning": "腳上的趾頭",
+      "example_sentence": "天氣很冷的時候，我穿著襪子，還是覺得腳趾涼涼的。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-04.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:85a7dbb8",
+      "word": "構造",
+      "zhuyin": "ㄍㄡˋ ㄗㄠˋ",
+      "meaning": "物體的組織",
+      "example_sentence": "老師帶我們看蝸牛殼，一起觀察它的構造。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-05.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:6ef16565",
+      "word": "輕易",
+      "zhuyin": "ㄑㄧㄥ ㄧˋ",
+      "meaning": "簡單容易",
+      "example_sentence": "這個遊戲很簡單，弟弟輕易就過了第一關。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-06.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:bbea9c61",
+      "word": "壁虎",
+      "zhuyin": "ㄅㄧˋ ㄏㄨˇ",
+      "meaning": "身體扁平的小動物，能在牆壁和天花板上爬行。",
+      "example_sentence": "夜晚，一隻壁虎趴在牆上，等著捉小飛蟲。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-07.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "動物名。脊部色灰暗，身體扁平，能在天花板或直立的牆壁上爬行",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K08:be992ec2",
+      "word": "輕而易舉",
+      "zhuyin": "ㄑㄧㄥ ㄦˊ ㄧˋ ㄐㄩˇ",
+      "meaning": "形容簡單容易，不費力",
+      "example_sentence": "對高大的爸爸來說，把櫃子上的箱子拿下來輕而易舉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-08.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:9604daa6",
+      "word": "研究",
+      "zhuyin": "ㄧㄢˊ ㄐㄧㄡˋ",
+      "meaning": "仔細探索事物的道理。",
+      "example_sentence": "我們一起研究蝸牛愛吃什麼，每天記錄牠的變化。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-09.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "深入探索事物的性質、規律、道理等",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K08:136ee7d8",
+      "word": "肢體",
+      "zhuyin": "ㄓ ㄊㄧˇ",
+      "meaning": "身體四肢",
+      "example_sentence": "跳舞時，要用肢體把音樂的感覺表現出來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-10.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:ae61e547",
+      "word": "身懷絕技",
+      "zhuyin": "ㄕㄣ ㄏㄨㄞˊ ㄐㄩㄝˊ ㄐㄧˋ",
+      "meaning": "具有獨特的技藝",
+      "example_sentence": "電視裡的魔術師身懷絕技，能把一條手帕變成一隻白鴿。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-11.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:d380dffe",
+      "word": "飛簷走壁",
+      "zhuyin": "ㄈㄟ ㄧㄢˊ ㄗㄡˇ ㄅㄧˋ",
+      "meaning": "能在屋簷牆壁行走如飛。形容身手矯健、武技高超",
+      "example_sentence": "武俠故事裡的俠客能飛簷走壁，一下子就跳上了屋頂。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-12.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:50b374e9",
+      "word": "健步如飛",
+      "zhuyin": "ㄐㄧㄢˋ ㄅㄨˋ ㄖㄨˊ ㄈㄟ",
+      "meaning": "形容人走路快速",
+      "example_sentence": "奶奶每天早上到公園運動，走起路來健步如飛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-13.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:a3a65429",
+      "word": "利器",
+      "zhuyin": "ㄌㄧˋ ㄑㄧˋ",
+      "meaning": "有效的工具",
+      "example_sentence": "放大鏡是觀察小昆蟲的好利器。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-14.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K08:b9be434c",
+      "word": "靈光一閃",
+      "zhuyin": "ㄌㄧㄥˊ ㄍㄨㄤ ㄧˋ ㄕㄢˇ",
+      "meaning": "靈機一動，突發的想法",
+      "example_sentence": "我想不出作文要寫什麼，洗澡時靈光一閃，決定寫我家的狗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson08/vocabulary/l08-15.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本有「靈光」ㄌㄧㄥˊ ㄍㄨㄤ，「閃」只有一讀；「一」寫本調，由 normalize-yi-sandhi 依規則變調"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K08:a09fbbee",
+      "idiom": "眾望所歸",
+      "definition": "深得大家擁護、愛戴。",
+      "related_char": "眾",
+      "image": "idioms/眾望所歸.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K08:995c9bf8",
+      "idiom": "趾高氣揚",
+      "definition": "形容人驕傲自滿、得意忘形。",
+      "related_char": "趾",
+      "image": "idioms/趾高氣揚.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K08:3447fe88",
+      "idiom": "易如反掌",
+      "definition": "比喻事情非常容易做到。",
+      "related_char": "易",
+      "image": "idioms/易如反掌.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K08:7217f08b",
+      "idiom": "家徒四壁",
+      "definition": "形容家境極為貧困。",
+      "related_char": "壁",
+      "image": "idioms/家徒四壁.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K08:a8cdd1da",
+      "idiom": "舉棋不定",
+      "definition": "比喻做事猶豫不決，拿不定主意。",
+      "related_char": "舉",
+      "image": "idioms/舉棋不定.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "本指拿著棋子，不能決定下一步怎麼走。比喻做事猶豫不決，拿不定主意。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K08:55f95c18",
+      "idiom": "拍案叫絕",
+      "definition": "拍桌驚嘆。形容非常的讚賞。",
+      "related_char": "絕",
+      "image": "idioms/拍案叫絕.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K08:眾望所歸:fe09072e",
+      "idiom_id": "idiom:115BG4K08:a09fbbee",
+      "rewritten": "大家都覺得小明最適合當班長，他當選是眾望所歸。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K08:趾高氣揚:8030c37e",
+      "idiom_id": "idiom:115BG4K08:995c9bf8",
+      "rewritten": "故事裡的兔子跑贏一次就趾高氣揚，到處向大家炫耀。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K08:易如反掌:4b8904c4",
+      "idiom_id": "idiom:115BG4K08:3447fe88",
+      "rewritten": "這道算術題我已經練習過很多次，現在做起來易如反掌。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K08:家徒四壁:118a9235",
+      "idiom_id": "idiom:115BG4K08:7217f08b",
+      "rewritten": "故事裡的老爺爺家徒四壁，屋子裡只有一張桌子，但他還是常常把飯分給鄰居。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K08:舉棋不定:f53eb474",
+      "idiom_id": "idiom:115BG4K08:a8cdd1da",
+      "rewritten": "冰箱裡有巧克力和草莓兩種冰淇淋，我舉棋不定，站在那裡想了好久。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K08:拍案叫絕:f744de95",
+      "idiom_id": "idiom:115BG4K08:55f95c18",
+      "rewritten": "這部卡通的結局太精采了，全家人看完都拍案叫絕。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K08:6640ab1a",
+      "category": "造句練習",
+      "head": "與眾不同",
+      "structure": "與眾不同",
+      "description": "獨樹一幟，和一般人不同。",
+      "guide": "請學生說一說，是否曾聽聞哪些人、事、物與常人不同。",
+      "analysis": "",
+      "examples": [
+        "同桌用彩色筆畫出與眾不同的書籤，大家都想借來看。",
+        "這隻小狗的耳朵一黑一白，與眾不同。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:bed5a6fc",
+      "category": "造句練習",
+      "head": "得天獨厚",
+      "structure": "得天獨厚",
+      "description": "形容人的天賦、社會條件，或是地方的自然環境特別優越。",
+      "guide": "請學生思考在其他科目所學的知識，是否有合於說明的例子。",
+      "analysis": "",
+      "examples": [
+        "這片草地得天獨厚，有高大的樹，也有清清的小溪。",
+        "妹妹有得天獨厚的長腿，跑起步來特別快。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:b1c571cd",
+      "category": "造句練習",
+      "head": "飛簷走壁",
+      "structure": "飛簷走壁",
+      "description": "能在屋簷牆壁行走如飛。形容身手矯健、武技高超。",
+      "guide": "請學生思考什麼人或什麼動物擁有飛簷走壁的能力。",
+      "analysis": "",
+      "examples": [
+        "貓咪飛簷走壁，一下子就跳上了高高的圍牆。",
+        "電影裡的特技演員飛簷走壁，動作又快又穩。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:8aa4c755",
+      "category": "造句練習",
+      "head": "輕而易舉",
+      "structure": "輕而易舉",
+      "description": "形容簡單容易，不費力。",
+      "guide": "請學生思考哪些事情對某些人而言可以輕鬆完成。",
+      "analysis": "",
+      "examples": [
+        "比賽時，姐姐輕而易舉的把球投進了籃框。",
+        "這個紙箱很輕，我輕而易舉就搬起來了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:a5d65b68",
+      "category": "造句練習",
+      "head": "健步如飛",
+      "structure": "健步如飛",
+      "description": "形容人走路快速。",
+      "guide": "教師讓學生想想什麼樣的跑步狀況會像在飛一樣。",
+      "analysis": "",
+      "examples": [
+        "爺爺打完太極拳，走路健步如飛。",
+        "爸爸提著行李，健步如飛的走向火車站。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:cd282fd8",
+      "category": "造句練習",
+      "head": "身懷絕技",
+      "structure": "身懷絕技",
+      "description": "具有獨特的技藝。",
+      "guide": "思考當人擁有這種獨特的技藝會出現什麼可能性，例如：運用絕技解決難題或拯救他人……。",
+      "analysis": "",
+      "examples": [
+        "這位街頭藝人身懷絕技，可以一邊騎單輪車，一邊丟球。",
+        "故事裡的小狗身懷絕技，會自己打開門。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:417180dd",
+      "category": "造句練習",
+      "head": "靈光一閃",
+      "structure": "靈光一閃",
+      "description": "靈機一動，突發的想法。",
+      "guide": "教師提問：「你曾經有靈光一閃的經驗嗎？可以與同學分享。」",
+      "analysis": "",
+      "examples": [
+        "我正在煩惱要送什麼生日禮物，忽然靈光一閃，想到可以親手做卡片。",
+        "數學題卡了很久，我靈光一閃，改用畫圖的方法就解開了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:8e77c259",
+      "category": "句型練習",
+      "head": "因為……所以……",
+      "structure": "因為……所以……",
+      "description": "因果複句，由兩個有因果關係的分句組成，分句之間是說明原因和結果的關係。",
+      "guide": "「因為」是某件事的原因，「所以」是由此原因引發的結果。教師可以引導學生觀察生活中的小細節，例如：天氣變化、行為後果、心情變化等事件來造句。",
+      "analysis": "「因為」後面說原因，「所以」後面說結果；先寫發生了什麼事，再寫因此有什麼結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "因為今天下大雨，所以運動會改到明天舉行。",
+        "因為我每天按時刷牙，所以牙齒很健康。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:152b8c71",
+      "category": "句型練習",
+      "head": "不但……還……",
+      "structure": "不但……還……",
+      "description": "遞進複句，由兩個或兩個以上的分句組成，前一個分句表示一個意思，後一個分句在範圍、數量、程度、時間等方面所表示的意思，則比前句更進一層。",
+      "guide": "教師可以提出一個情境或事物，先請學生說出該事物的兩特點，再把想強調的部分放在後句。",
+      "analysis": "「還」後面的意思比前面更進一步，像是多加了一個特色或好處。",
+      "analysis_status": "approved",
+      "examples": [
+        "小狗不但會握手，還會跳過小水桶。",
+        "這本書不但圖畫漂亮，還有許多有趣的小知識。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:4ac50e15",
+      "category": "句型練習",
+      "head": "只要……就……",
+      "structure": "只要……就……",
+      "description": "條件複句，由兩個有條件關係的分句組成。前一個句子提出條件，後一個句子說明滿足這個條件所產生的結果。",
+      "guide": "教師引導學生從生活中找到適合的情境，發揮聯想，只要前一個分句滿足的情況下，必然產生後一個分句的結果。",
+      "analysis": "「只要」說出條件，「就」說出條件做到之後會有的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "只要每天多讀十分鐘的書，就會讀得越來越順。",
+        "只要天氣一放晴，我們就去河邊放風箏。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:2e8cf192",
+      "category": "教冊句型總表",
+      "head": "因果複句",
+      "structure": "因果複句",
+      "description": "由兩個有因果關係的分句組成，分句之間是說明原因和結果的關係。常用的關聯詞有「因為…… 所以……」、「既然……就（那麼）……」、「因此」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "因為昨天沒睡好，所以今天上課一直想打哈欠。",
+        "既然你已經答應幫忙，就要把事情做完。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:0dfb9fea",
+      "category": "教冊句型總表",
+      "head": "條件複句",
+      "structure": "條件複句",
+      "description": "由兩個有條件關係的分句組成，前一個分句提出條件，後一個句子說明滿足這個條件後產生的結果。常用的關聯詞有「只要…… 就……」  、「只有（ 除非）……才……」、「無論（任憑）（不管）……都（也）……」、「不論……總……」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "只要多練習，就能把字寫得更工整。",
+        "不管天氣多冷，爺爺都堅持早起散步。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K08:63ea836f",
+      "category": "教冊句型總表",
+      "head": "遞進複句",
+      "structure": "遞進複句",
+      "description": "由兩個或兩個以上的分句組成，前一個分句表示一個意思，後一個分句在範圍、數量、程度、時間等方面所表示的意思，則比前句更進一層。常用的關聯詞有「更」、「並且」、「不但……而且……」、「不僅……還……」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小貓不但會抓老鼠，而且很愛乾淨。",
+        "這家麵店的湯不僅鮮美，還很便宜。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K08:43b27d5d",
+      "figure": "轉化",
+      "note": "描述事物時，轉變其原來性質，化成另一種與本質截然不同的事物，而加以形容描述，叫做「轉化」。有擬物為人、擬人為物或擬虛為實等。",
+      "example": "小河﹁唱著歌﹂，一路﹁笑著跑向大海﹂。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "把一種東西寫得像另一種東西，例如把小河寫得像人一樣會唱歌、會笑。"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K08:3981d0c8",
+      "para_no": 1,
+      "summary": "動物發明學校很特別，老師全是動物，學生全是人類，大家來向動物學本領。",
+      "structure_role": "總說",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "structure_block": "總說"
+    },
+    {
+      "id": "paragraph_summary:115BG4K08:620ae781",
+      "para_no": 2,
+      "summary": "青蛙老師靠後腳的蛙蹼，游得又快又輕鬆，人們學了這個構造，做出蛙鞋。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 2,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG4K08:eb634fed",
+      "para_no": 3,
+      "summary": "壁虎老師的腳趾上有許多細毛，能黏在牆上走，人們研究後做出了壁虎膠帶。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 3,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG4K08:c8997171",
+      "para_no": 4,
+      "summary": "只要用心觀察動物，就能得到新點子，讓我們的生活變得更好。",
+      "structure_role": "總結",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 4,
+      "structure_block": "總結"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K08:8a4c6a8e",
+    "gist": "動物發明學校的老師都是動物，人類來這裡學本領。人們學青蛙的蛙蹼做出蛙鞋，研究壁虎的腳趾做出壁虎膠帶。只要用心觀察動物，就能得到新點子，讓我們的生活更方便。",
+    "theme": "多觀察大自然裡的動物，就能找到解決問題的新點子。",
+    "status": "approved",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG4K08:vague",
+        "type": "vague",
+        "text": "這篇課文寫了一些動物的事，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      },
+      {
+        "id": "main_idea_distractor:115BG4K08:offtopic",
+        "type": "offtopic",
+        "text": "這篇課文介紹青蛙和壁虎愛吃什麼食物、住在哪裡。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K08:87ccd836",
+      "stem": "動物發明學校是由誰開辦的？為什麼要開辦？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "是人類開辦的。因為人類知道動物各有厲害的本事，想要向牠們學習。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:deeb69c4",
+      "stem": "青蛙老師最厲害的本領是什麼？牠為什麼能做到？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "青蛙老師很會游泳，在水裡動得又輕鬆又快。因為牠腳趾之間有一層薄薄的蛙蹼，可以把水往後推。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:3370dd37",
+      "stem": "壁虎老師最厲害的本領是什麼？牠為什麼能做到？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "壁虎老師能在牆上、天花板上輕鬆爬行。因為牠每根腳趾上都有上萬根細毛，能緊緊貼住物體的表面。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:7562aa67",
+      "stem": "如果青蛙老師和壁虎老師來開課，你覺得他們各會教什麼課？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "青蛙老師可以教游泳、潛水這類和水有關的課；壁虎老師可以教爬牆、攀岩這類和爬高有關的課。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:f113015a",
+      "stem": "課文為什麼要把「壁虎膠帶」裡的「膠帶」加上引號？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為這種膠帶不是一般有黏膠的膠帶，而是學壁虎腳趾做成、不用膠的新發明，加上引號是提醒大家它很特別。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:f0777ae8",
+      "stem": "題目是「動物老師的智慧」，這裡的「智慧」指的是什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "指動物為了生活而擁有的特別本領。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:476e0688",
+      "stem": "作者想透過這篇文章告訴我們什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "要用心觀察大自然裡的動物，從牠們身上找到解決問題的好點子。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K08:138895d8",
+      "stem": "從看見動物的本領得到靈感，到真的做出新發明，中間可能要經過哪些步驟？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "先觀察、研究動物的本領，再想辦法設計、試著做做看，一再修改，最後做成可以使用的東西。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K08:47c0580a",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "獨",
+          "zhuyin": "ㄉㄨˊ",
+          "example": "得天獨厚、獨特"
+        },
+        {
+          "char": "濁",
+          "zhuyin": "ㄓㄨㄛˊ",
+          "example": "混濁、汙濁"
+        },
+        {
+          "char": "燭",
+          "zhuyin": "ㄓㄨˊ",
+          "example": "蠟燭、風燭殘年"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:0fa2dfc0",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "蹼",
+          "zhuyin": "ㄆㄨˊ",
+          "example": "蛙蹼、鴨蹼"
+        },
+        {
+          "char": "樸",
+          "zhuyin": "ㄆㄨˊ",
+          "example": "樸素、質樸"
+        },
+        {
+          "char": "撲",
+          "zhuyin": "ㄆㄨ",
+          "example": "撲滅、飛蛾撲火"
+        },
+        {
+          "char": "僕",
+          "zhuyin": "ㄆㄨˊ",
+          "example": "僕人、奴僕"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:43e7ae2c",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "趾",
+          "zhuyin": "ㄓˇ",
+          "example": "腳趾、趾高氣揚"
+        },
+        {
+          "char": "址",
+          "zhuyin": "ㄓˇ",
+          "example": "地址、住址"
+        },
+        {
+          "char": "扯",
+          "zhuyin": "ㄔㄜˇ",
+          "example": "拉扯、胡扯"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:3f5e710b",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "膜",
+          "zhuyin": "ㄇㄛˊ",
+          "example": "耳膜、膜拜"
+        },
+        {
+          "char": "模",
+          "zhuyin": "ㄇㄛˊ",
+          "example": "楷模、模仿"
+        },
+        {
+          "char": "摸",
+          "zhuyin": "ㄇㄛ",
+          "example": "摸索、摸黑"
+        },
+        {
+          "char": "漠",
+          "zhuyin": "ㄇㄛˋ",
+          "example": "沙漠、荒漠"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:1c1ab079",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "構",
+          "zhuyin": "ㄍㄡˋ",
+          "example": "構造、結構"
+        },
+        {
+          "char": "講",
+          "zhuyin": "ㄐㄧㄤˇ",
+          "example": "講解、演講"
+        },
+        {
+          "char": "溝",
+          "zhuyin": "ㄍㄡ",
+          "example": "水溝、溝通"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:bd54a003",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "肢",
+          "zhuyin": "ㄓ",
+          "example": "肢體、四肢"
+        },
+        {
+          "char": "枝",
+          "zhuyin": "ㄓ",
+          "example": "樹枝、節外生枝"
+        },
+        {
+          "char": "技",
+          "zhuyin": "ㄐㄧˋ",
+          "example": "技術、技不如人"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:8453d61a",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "壁",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "飛簷走壁、牆壁"
+        },
+        {
+          "char": "璧",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "璧玉、完璧歸趙"
+        },
+        {
+          "char": "臂",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "手臂、臂章"
+        },
+        {
+          "char": "劈",
+          "zhuyin": "ㄆㄧ",
+          "example": "劈柴、雷劈"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K08:34c4f620",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "絕",
+          "zhuyin": "ㄐㄩㄝˊ",
+          "example": "身懷絕技、絕招"
+        },
+        {
+          "char": "決",
+          "zhuyin": "ㄐㄩㄝˊ",
+          "example": "決定、表決"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG4K08:01",
+      "passage": "動物發明學校很特別，老師都是動物，學生都是人類。",
+      "stem": "動物發明學校很特別，老師都是動物，學生都是人類。",
+      "question": "動物發明學校裡，誰是學生？",
+      "options": [
+        "人類",
+        "動物",
+        "機器人"
+      ],
+      "answer": "人類",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K08:02",
+      "passage": "青蛙的腳趾間有薄薄的蛙蹼，能把水往後推，所以游得又快又輕鬆。",
+      "stem": "青蛙的腳趾間有薄薄的蛙蹼，能把水往後推，所以游得又快又輕鬆。",
+      "question": "青蛙游得快，是因為什麼？",
+      "options": [
+        "腳趾間有蛙蹼",
+        "身上有長長的毛",
+        "會用尾巴划水"
+      ],
+      "answer": "腳趾間有蛙蹼",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K08:03",
+      "passage": "壁虎的腳趾上有很多細毛，所以能在牆上和天花板上爬來爬去。",
+      "stem": "壁虎的腳趾上有很多細毛，所以能在牆上和天花板上爬來爬去。",
+      "question": "壁虎為什麼能在牆上爬？",
+      "options": [
+        "腳趾上有很多細毛",
+        "身體又大又重",
+        "會用嘴巴咬住牆"
+      ],
+      "answer": "腳趾上有很多細毛",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:959a8c9b",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%9C%BE%E9%A0%98%E7%8D%A8%E5%8E%9A%E8%B9%BC%E8%B6%BE%E8%86%9C%E6%A7%8B%E6%BD%9B%E6%98%93%E5%A3%81%E8%88%89%E7%A9%B6%E8%82%A2%E7%B5%95",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・康軒・4年級・第8課",
+      "login_required": false,
+      "checked_at": "2026-12-10",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K08:x01",
+      "stem": "你最喜歡哪一種動物？牠有什麼特別的本領？如果能向牠學習，你想學什麼？",
+      "answer_hint": "自由回答，例如：我喜歡貓，牠走路沒有聲音，我想學著安安靜靜走路，才不會吵到別人。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "discussion_question:115BG4K08:x02",
+      "stem": "你覺得生活中還有什麼東西，可能是從動物身上得到靈感發明的？",
+      "answer_hint": "自由回答，例如：看到鳥在天空飛，人們就想到做飛機。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K08",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-10",
+    "kind": "社團招生海報",
+    "situation": "學校川堂的布告欄上貼著一張海報。",
+    "title": "自然社招生",
+    "passage": "自然社招生！\n我們要一起研究校園裡的小動物，例如壁虎、蝸牛和小鳥。\n每週三下午，社員可以用放大鏡觀察牠們的構造，再把發現畫在筆記本上。\n想參加的同學，請到科學教室報名。",
+    "signature": "自然社",
+    "lesson_words": [
+      "研究",
+      "壁虎",
+      "構造"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K08:q1",
+        "question": "自然社每週三下午要做什麼？",
+        "options": [
+          "用放大鏡觀察小動物，再把發現畫下來",
+          "到操場練習賽跑",
+          "在教室裡抄課文"
+        ],
+        "answer": "用放大鏡觀察小動物，再把發現畫下來",
+        "explanation": "海報上寫：「社員可以用放大鏡觀察牠們的構造，再把發現畫在筆記本上。」",
+        "evidence": [
+          "用放大鏡觀察"
+        ]
+      },
+      {
+        "id": "application:115BG4K08:q2",
+        "question": "想參加的同學要到哪裡報名？",
+        "options": [
+          "科學教室",
+          "操場",
+          "圖書館"
+        ],
+        "answer": "科學教室",
+        "explanation": "海報上寫：「請到科學教室報名。」",
+        "evidence": [
+          "科學教室"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K08:response",
+      "question": "你想參加自然社，老師問你為什麼想加入，哪一句回答最合適？",
+      "options": [
+        "我很喜歡壁虎，想知道牠為什麼能爬牆。",
+        "我隨便看看。",
+        "因為別人都參加。"
+      ],
+      "answer": "我很喜歡壁虎，想知道牠為什麼能爬牆。",
+      "explanation": "說出自己真正的興趣，老師才知道你為什麼想參加，也會更願意幫你。"
+    },
+    "write": {
+      "prompt": "你想加入自然社。請用「只要……就……」寫一句，說說你的決心。",
+      "model": "只要老師教我怎麼觀察，我就會認真記錄。",
+      "pattern_id": "sentence_pattern:115BG4K08:4ac50e15"
+    }
+  }
+}

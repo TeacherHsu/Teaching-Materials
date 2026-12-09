@@ -1,0 +1,1504 @@
+{
+  "lesson_id": "115BG4K10",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "故事變裝秀"
+  },
+  "lesson_no": 10,
+  "title": "小青蛙想看海",
+  "author": "",
+  "blurb": "從小青蛙與海龜的對話，體會見識有限時要保持好奇，並勇於走出去看看。",
+  "characters": [
+    {
+      "char": "豪",
+      "zhuyin": "ㄏㄠˊ",
+      "stroke_count": 14,
+      "radical": "豕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=豪",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "忽",
+      "zhuyin": "ㄏㄨ",
+      "stroke_count": 8,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=忽",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "瞧",
+      "zhuyin": "ㄑㄧㄠˊ",
+      "stroke_count": 17,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瞧",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "灘",
+      "zhuyin": "ㄊㄢ",
+      "stroke_count": 22,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=灘",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "苔",
+      "zhuyin": "ㄊㄞˊ",
+      "stroke_count": 9,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=苔",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "滾",
+      "zhuyin": "ㄍㄨㄣˇ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "禁",
+      "zhuyin": "ㄐㄧㄣ",
+      "stroke_count": 13,
+      "radical": "示",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=禁",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "際",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 14,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=際",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "廣",
+      "zhuyin": "ㄍㄨㄤˇ",
+      "stroke_count": 15,
+      "radical": "广",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=廣",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "丈",
+      "zhuyin": "ㄓㄤˋ",
+      "stroke_count": 3,
+      "radical": "一",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=丈",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "災",
+      "zhuyin": "ㄗㄞ",
+      "stroke_count": 7,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=災",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "旱",
+      "zhuyin": "ㄏㄢˋ",
+      "stroke_count": 7,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=旱",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "耗",
+      "zhuyin": "ㄏㄠˋ",
+      "stroke_count": 10,
+      "radical": "耒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=耗",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "遺",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 16,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遺",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "憾",
+      "zhuyin": "ㄏㄢˋ",
+      "stroke_count": 16,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=憾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K10:1696416e",
+      "word": "自豪",
+      "zhuyin": "ㄗˋ ㄏㄠˊ",
+      "meaning": "為自己擁有的或做到的事感到得意。",
+      "example_sentence": "弟弟把自己種的番茄端給大家看，臉上露出自豪的笑容。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-01.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "極其自負、自得",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K10:3d2cf17f",
+      "word": "忽然",
+      "zhuyin": "ㄏㄨ ㄖㄢˊ",
+      "meaning": "表示情況的發生，迅速得出乎意料",
+      "example_sentence": "我正在寫功課，忽然停電了，屋子一下子變暗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-02.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:201b6810",
+      "word": "打滾",
+      "zhuyin": "ㄉㄚˇ ㄍㄨㄣˇ",
+      "meaning": "躺在地上來回翻滾",
+      "example_sentence": "小狗在草地上打滾，毛上沾滿了小草。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-03.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:3e36a8be",
+      "word": "禁不住",
+      "zhuyin": "ㄐㄧㄣ ㄅㄨˋ ㄓㄨˋ",
+      "meaning": "抑制不住、忍耐不住",
+      "example_sentence": "看到小貓翻身的可愛模樣，我禁不住笑了出來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-04.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:7753555d",
+      "word": "一望無際",
+      "zhuyin": "ㄧˊ ㄨㄤˋ ㄨˊ ㄐㄧˋ",
+      "meaning": "一眼望去看不著邊際。形容寬廣、遼闊",
+      "example_sentence": "爬上山頂往下看，稻田一望無際，風一吹就像綠色的波浪。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-05.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:163fafca",
+      "word": "寬廣",
+      "zhuyin": "ㄎㄨㄢ ㄍㄨㄤˇ",
+      "meaning": "面積或範圍廣大",
+      "example_sentence": "操場很寬廣，全校同學一起做操也不擠。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-06.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:7fa46b65",
+      "word": "萬丈",
+      "zhuyin": "ㄨㄢˋ ㄓㄤˋ",
+      "meaning": "形容極高或極深",
+      "example_sentence": "大海有萬丈深，最深的地方連陽光都照不到。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-07.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；萬、丈各只有一讀"
+    },
+    {
+      "id": "word:115BG4K10:92b5b194",
+      "word": "水災",
+      "zhuyin": "ㄕㄨㄟˇ ㄗㄞ",
+      "meaning": "雨下太多或河水漫出來造成的災害。",
+      "example_sentence": "颱風來的時候下了好大的雨，山下的村莊發生了水災。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-08.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "因久雨、河水氾濫、融雪或山洪暴發等因素而造成的災害",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K10:158e89a6",
+      "word": "旱災",
+      "zhuyin": "ㄏㄢˋ ㄗㄞ",
+      "meaning": "因長期雨水不足而造成的災害",
+      "example_sentence": "很久都沒下雨，水庫的水越來越少，農夫擔心會發生旱災。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-09.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:68d19cf9",
+      "word": "耗盡",
+      "zhuyin": "ㄏㄠˋ ㄐㄧㄣˋ",
+      "meaning": "全部用完。",
+      "example_sentence": "跑完馬拉松以後，他的力氣已經耗盡，一屁股坐在地上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-10.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "消耗殆盡",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K10:e92d3b30",
+      "word": "遺憾",
+      "zhuyin": "ㄧˊ ㄏㄢˋ",
+      "meaning": "覺得可惜、後悔。",
+      "example_sentence": "這次校外教學我因為生病沒去成，覺得很遺憾。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-11.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "遺恨、悔恨",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K10:355bdec4",
+      "word": "舒適",
+      "zhuyin": "ㄕㄨ ㄕˋ",
+      "meaning": "舒服安適",
+      "example_sentence": "新買的沙發又軟又大，坐起來很舒適。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-12.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:d8512fb7",
+      "word": "開眼界",
+      "zhuyin": "ㄎㄞ ㄧㄢˇ ㄐㄧㄝˋ",
+      "meaning": "體會前所未有的經驗，增長見聞",
+      "example_sentence": "跟著爸爸去海邊看鯨魚，真是讓我開眼界的一天。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-13.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:2851ffbc",
+      "word": "滾滾",
+      "zhuyin": "ㄍㄨㄣˇ ㄍㄨㄣˇ",
+      "meaning": "形容翻湧的樣子",
+      "example_sentence": "大雨過後，河水滾滾流過橋下，聲音好大。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson10/vocabulary/l10-14.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K10:d1aeaa95",
+      "idiom": "不著邊際",
+      "definition": "四邊都靠不了岸。比喻言論空泛或想法不切實際。",
+      "related_char": "際",
+      "image": "idioms/不著邊際.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K10:a35fa2a9",
+      "idiom": "集思廣益",
+      "definition": "集結眾人的智慧，廣泛吸收有益的意見。",
+      "related_char": "廣",
+      "image": "idioms/集思廣益.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K10:a89c4232",
+      "idiom": "一落千丈",
+      "definition": "比喻成績、地位、景況、情緒或聲望等急遽下降。",
+      "related_char": "丈",
+      "image": "idioms/一落千丈.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "本指琴聲由高驟然下降到很低。後用來比喻成績、地位、景況、情緒或聲望等急遽下降。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K10:b3614e0f",
+      "idiom": "無妄之災",
+      "definition": "比喻意外的災禍。",
+      "related_char": "災",
+      "image": "idioms/無妄之災.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K10:55d549a9",
+      "idiom": "不遺餘力",
+      "definition": "不保留一點力氣。形容竭盡全力，毫無保留。",
+      "related_char": "遺",
+      "image": "idioms/不遺餘力.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K10:3debcdc5",
+      "idiom": "滄海遺珠",
+      "definition": "比喻被埋沒的人才或被人忽視的珍貴事物。",
+      "related_char": "遺",
+      "image": "idioms/滄海遺珠.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "被採珠人遺漏在大海的珍珠。比喻被埋沒的人才或被人忽視的珍貴事物。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K10:不著邊際:4883a4c6",
+      "idiom_id": "idiom:115BG4K10:d1aeaa95",
+      "rewritten": "弟弟說要一步跳上月亮，這個想法真是不著邊際。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:集思廣益:4dd27d4f",
+      "idiom_id": "idiom:115BG4K10:a35fa2a9",
+      "rewritten": "園遊會要擺什麼攤位，老師請大家集思廣益，每個人都提出一個點子。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:一落千丈:9049270c",
+      "idiom_id": "idiom:115BG4K10:a89c4232",
+      "rewritten": "這家餐廳換了廚師以後，菜變得不好吃，生意一落千丈。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:無妄之災:27d08304",
+      "idiom_id": "idiom:115BG4K10:b3614e0f",
+      "rewritten": "他只是站在路邊，卻被經過的車子濺了一身水，真是無妄之災。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:不遺餘力:369c5aed",
+      "idiom_id": "idiom:115BG4K10:55d549a9",
+      "rewritten": "志工阿姨不遺餘力的整理校園，連最小的角落也不放過。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:滄海遺珠:252e5ed1",
+      "idiom_id": "idiom:115BG4K10:3debcdc5",
+      "rewritten": "這位畫家的作品很棒，卻多年沒人注意，真是滄海遺珠。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K10:ae62b133",
+      "category": "造句練習",
+      "head": "禁不住",
+      "structure": "禁不住",
+      "description": "抑制不住、忍耐不住。",
+      "guide": "教師引導學生回想生活經驗，在什麼情況下，曾經有迫不及待、耐不住性子的心情感受。",
+      "analysis": "",
+      "examples": [
+        "看到爸爸學貓叫，我禁不住大笑起來。",
+        "聞到烤地瓜的香味，妹妹禁不住跑到攤位前。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:ddf11ab0",
+      "category": "造句練習",
+      "head": "一望無際",
+      "structure": "一望無際",
+      "description": "一眼望去看不著邊際。形容寬廣、遼闊。",
+      "guide": "教師引導學生觀察周遭景象，或是回顧日常經驗，發表自己曾經在何處觀賞景色時，體驗過無法一眼望盡的經驗。",
+      "analysis": "",
+      "examples": [
+        "站在海邊，放眼都是一望無際的海水。",
+        "火車穿過一望無際的草原，窗外看不到房子。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:659f7500",
+      "category": "句型練習",
+      "head": "既……也……",
+      "structure": "既……也……",
+      "description": "並列複句，由兩個或兩個以上的分句並列組合而成，分句之間的關係是平行或對立的。",
+      "guide": "教師設定情境，先請學生思考哪一件事情會造成兩種情形或好處，再利用句型說出完整的句子。",
+      "analysis": "用「既」和「也」把兩個特點放在一起，表示兩件事同時成立。",
+      "analysis_status": "approved",
+      "examples": [
+        "這個週末，我既想去看電影，也想去圖書館。",
+        "小狗既聰明，也很聽話。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:c30cec56",
+      "category": "句型練習",
+      "head": "就算……也……",
+      "structure": "就算……也……",
+      "description": "假設複句，由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種狀況，後一個分句說明由這種假設的情況產生的結果。",
+      "guide": "教師先提問：「就算」是已經發生的事情，還是假設會發生的事情？「也」是在什麼情況下會發生的結果呢？引導學生從日常生活經驗思考。",
+      "analysis": "「就算」先假設一種情況，後面用「也」說明就算這樣，結果還是不變。",
+      "analysis_status": "approved",
+      "examples": [
+        "就算明天下雨，我們也要去參加運動會。",
+        "就算題目很難，我也要自己想想看。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:4d53ed28",
+      "category": "教冊句型總表",
+      "head": "並列複句",
+      "structure": "並列複句",
+      "description": "由兩個或兩個以上的分句並列組合而成，分句之間的關係是平行或相對的。多用「也」、「又」、「既……又……」、「一方面……另一方面……」等關聯詞來連結。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "這座公園既有溜滑梯，也有蹺蹺板。",
+        "奶奶煮的湯既好喝，又很營養。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:634ce433",
+      "category": "教冊句型總表",
+      "head": "假設複句",
+      "structure": "假設複句",
+      "description": "由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種情況，後一個分句說明由這種假設情況產生的結果。常用的關聯詞有：「如果（倘若）……就（那麼）……」、「就是……也……」、「假如」、「假使」、「假若」、「要是」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "如果明天放假，我就和朋友去騎腳踏車。",
+        "就算再累，我也要把這本書讀完。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K10:3dc33224",
+      "figure": "誇飾",
+      "note": "以誇張鋪飾的手法，超過客觀的事實，來作記敘描述。",
+      "example": "弟弟餓得﹁可以吃下一頭牛﹂，一口氣把三碗飯都吃光了。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "故意把事情說得比真實的更大、更多或更誇張，讓人印象深刻。"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K10:d67d7773",
+      "para_no": 1,
+      "summary": "小青蛙有一口大井，覺得很自豪。",
+      "structure_role": "背景",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "structure_block": "背景"
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:440251f5",
+      "para_no": 2,
+      "summary": "有一天，小青蛙在井邊唱歌時，看見海龜走過，高興的叫牠過來。",
+      "structure_role": "起因",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 2,
+      "structure_block": "起因"
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:3583a95b",
+      "para_no": 3,
+      "summary": "小青蛙得意的請海龜來看自己的家，還說住在井底多麼快樂。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 3,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:3c81f537",
+      "para_no": 4,
+      "summary": "海龜說這口井比不上東海，因為大海又深又廣，不會隨著雨下得多或少而改變。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 4,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:c3300191",
+      "para_no": 5,
+      "summary": "小青蛙很想親眼看看大海有多大，就出發去旅行了。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 5,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:408a7e19",
+      "para_no": 6,
+      "summary": "小青蛙還沒看到大海，但他試過了，心裡沒有遺憾，夢裡還和海龜一起到了海邊。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 6,
+      "structure_block": "結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K10:f123b0c1",
+    "gist": "小青蛙很自豪自己有一口大井，遇到海龜後，才聽說東海比井大得多。他很想看看大海，就踏上了旅程。雖然還沒看見大海，但他試過了，心裡沒有遺憾。",
+    "theme": "世界比我們看到的更大，只要願意嘗試去看看，就不會留下遺憾。",
+    "status": "approved",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG4K10:vague",
+        "type": "vague",
+        "text": "這個故事寫出小青蛙的心情變化，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      },
+      {
+        "id": "main_idea_distractor:115BG4K10:offtopic",
+        "type": "offtopic",
+        "text": "這個故事介紹青蛙怎麼蓋房子，還教我們怎麼養海龜。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K10:6bbf946e",
+      "stem": "小青蛙最自豪的是什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他有一口很大的井。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:e98714b6",
+      "stem": "小青蛙為什麼主動叫住海龜？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為很少有客人經過，他覺得海龜來得很難得，想請牠過來。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:95aa2e28",
+      "stem": "小青蛙是怎麼誇自己的家的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他得意的請海龜來參觀，還說住在井底可以游水，也可以在泥巴裡玩，快樂沒有人比得上。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:8e4a900b",
+      "stem": "海龜看了井裡之後皺起眉頭，這表示牠覺得小青蛙的家怎麼樣？說說你的理由。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "牠覺得不太好。因為井底只有一灘灘長著青苔的泥水，還有一股怪味道，海龜才會皺眉。課文沒有直接說出來，但從牠的表情可以猜到。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:b94ed65c",
+      "stem": "海龜是怎麼介紹牠住的東海的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "牠說大海大得看不到邊，就算有很多年下大雨或不下雨，海水也不會變多或變少。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:adef32a6",
+      "stem": "從課文前四段來看，小青蛙是個怎麼樣的青蛙？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "他很自滿、愛炫耀，也不知道外面的世界有多大。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:c3d02ed1",
+      "stem": "如果可以選，你想當小青蛙還是海龜？為什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：我想當海龜，可以到處游，看到很多不一樣的地方。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    },
+    {
+      "id": "reading_question:115BG4K10:53818495",
+      "stem": "小青蛙為什麼會出發去旅行？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他想親眼看看海龜說的大海到底有多大。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:c7cf97a5",
+      "stem": "從故事開頭到結尾，小青蛙的心情有哪些變化？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一開始很自豪，看到海龜時很開心，接著得意的炫耀；聽到海龜說井比不上大海，他生氣了；後來很渴望看見大海；最後雖然沒到海邊，心裡卻很知足，沒有遺憾。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "table_answer": true
+    },
+    {
+      "id": "reading_question:115BG4K10:f2701af1",
+      "stem": "如果你是小青蛙，聽完海龜說的話，你也會出發去看大海嗎？為什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：我會去，因為我想親眼看看那麼大的海；也可以說：我不會馬上去，因為路上可能有危險，我想先做好準備再出發。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    },
+    {
+      "id": "reading_question:115BG4K10:381d50ba",
+      "stem": "小青蛙出發去看海，帶給你什麼想法？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：想做的事要鼓起勇氣去試，就算沒有完成，也不會後悔。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG4K10:1ea5c7fb",
+      "char": "苔",
+      "readings": [
+        {
+          "zhuyin": "ㄊㄞˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「青苔」讀 ㄊㄞˊ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "青苔",
+                "苔蘚"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄊㄞ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「胎」讀 ㄊㄞ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "舌苔"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K10:3669d7c7",
+      "char": "禁",
+      "readings": [
+        {
+          "zhuyin": "ㄐㄧㄣ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「今」讀 ㄐㄧㄣ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "禁不住",
+                "不禁"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧㄣˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「禁止」讀 ㄐㄧㄣˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "禁止",
+                "門禁"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K10:5c96dc93",
+      "char": "遺",
+      "readings": [
+        {
+          "zhuyin": "ㄧˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「遺憾」讀 ㄧˊ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "遺憾",
+                "遺忘"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄨㄟˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「未」讀 ㄨㄟˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "厚遺",
+                "贈遺"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K10:d1c6e705",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "豪",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "自豪、豪邁"
+        },
+        {
+          "char": "毫",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "揮毫、毫不留情"
+        },
+        {
+          "char": "嚎",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "嚎啕、鬼哭神嚎"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:ce2bb346",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "瞧",
+          "zhuyin": "ㄑㄧㄠˊ",
+          "example": "瞧見、瞧熱鬧"
+        },
+        {
+          "char": "礁",
+          "zhuyin": "ㄐㄧㄠ",
+          "example": "礁岩、珊瑚礁"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:1136f10a",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "灘",
+          "zhuyin": "ㄊㄢ",
+          "example": "海灘、一灘水"
+        },
+        {
+          "char": "攤",
+          "zhuyin": "ㄊㄢ",
+          "example": "攤平、攤開"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:66a57a5c",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "旱",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "旱災、乾旱"
+        },
+        {
+          "char": "汗",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "汗水、流汗"
+        },
+        {
+          "char": "肝",
+          "zhuyin": "ㄍㄢ",
+          "example": "肝炎、心肝寶貝"
+        },
+        {
+          "char": "竿",
+          "zhuyin": "ㄍㄢ",
+          "example": "標竿、釣竿"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:075f0011",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "遺",
+          "zhuyin": "ㄧˊ",
+          "example": "遺憾、遺失"
+        },
+        {
+          "char": "遣",
+          "zhuyin": "ㄑㄧㄢˇ",
+          "example": "派遣、遣返"
+        },
+        {
+          "char": "潰",
+          "zhuyin": "ㄎㄨㄟˋ",
+          "example": "崩潰、潰敗"
+        },
+        {
+          "char": "饋",
+          "zhuyin": "ㄎㄨㄟˋ",
+          "example": "回饋、饋贈"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:7babf850",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "憾",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "遺憾、缺憾"
+        },
+        {
+          "char": "撼",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "震撼、搖撼"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG4K10:01",
+      "passage": "小青蛙有一口很大的井，他覺得很自豪。",
+      "stem": "小青蛙有一口很大的井，他覺得很自豪。",
+      "question": "小青蛙對什麼事覺得很自豪？",
+      "options": [
+        "有一口大井",
+        "跑得很快",
+        "會游得很遠"
+      ],
+      "answer": "有一口大井",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K10:02",
+      "passage": "海龜說東海又大又深，就算下很多年的雨，海水也不會變多。",
+      "stem": "海龜說東海又大又深，就算下很多年的雨，海水也不會變多。",
+      "question": "海龜說東海怎麼樣？",
+      "options": [
+        "又大又深",
+        "又小又淺",
+        "又乾又熱"
+      ],
+      "answer": "又大又深",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K10:03",
+      "passage": "小青蛙聽完海龜說的大海，很想親眼去看看，所以出發去旅行。",
+      "stem": "小青蛙聽完海龜說的大海，很想親眼去看看，所以出發去旅行。",
+      "question": "小青蛙為什麼出發去旅行？",
+      "options": [
+        "想親眼看看大海",
+        "要去找新的井",
+        "想和海龜比賽"
+      ],
+      "answer": "想親眼看看大海",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:bc1800f1",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%B1%AA%E5%BF%BD%E7%9E%A7%E7%81%98%E8%8B%94%E6%BB%BE%E7%A6%81%E9%9A%9B%E5%BB%A3%E4%B8%88%E7%81%BD%E6%97%B1%E8%80%97%E9%81%BA%E6%86%BE",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・康軒・4年級・第10課",
+      "login_required": false,
+      "checked_at": "2026-12-10",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K10:c3d02ed1",
+      "stem": "如果可以選，你想當小青蛙還是海龜？為什麼？",
+      "answer_hint": "自由回答，例如：我想當海龜，可以到處游，看到很多不一樣的地方。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）；官方標「學生自由作答」的開放題，移到說說看（2026-12-10 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K10:c3d02ed1",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "discussion_question:115BG4K10:f2701af1",
+      "stem": "如果你是小青蛙，聽完海龜說的話，你也會出發去看大海嗎？為什麼？",
+      "answer_hint": "自由回答，例如：我會去，因為我想親眼看看那麼大的海；也可以說：我不會馬上去，因為路上可能有危險，我想先做好準備再出發。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）；官方標「學生自由作答」的開放題，移到說說看（2026-12-10 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K10:f2701af1",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "discussion_question:115BG4K10:381d50ba",
+      "stem": "小青蛙出發去看海，帶給你什麼想法？",
+      "answer_hint": "自由回答，例如：想做的事要鼓起勇氣去試，就算沒有完成，也不會後悔。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）；官方標「學生自由作答」的開放題，移到說說看（2026-12-10 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K10:381d50ba",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K10",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-10",
+    "kind": "導覽說明",
+    "situation": "海洋館的入口處放著一張導覽說明。",
+    "title": "海洋館參觀導覽",
+    "passage": "歡迎來到海洋館！\n一樓的大水池裡有許多海龜和魚，大家可以在池邊舒適的休息，慢慢欣賞。\n二樓的展示廳寬廣明亮，能看到一望無際的海洋影片。\n請不要敲打玻璃，也不要餵食動物。",
+    "signature": "海洋館",
+    "lesson_words": [
+      "舒適",
+      "寬廣",
+      "一望無際"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K10:q1",
+        "question": "一樓的大水池裡有什麼？",
+        "options": [
+          "海龜和魚",
+          "企鵝和北極熊",
+          "各種小鳥"
+        ],
+        "answer": "海龜和魚",
+        "explanation": "導覽上寫：「一樓的大水池裡有許多海龜和魚。」",
+        "evidence": [
+          "海龜和魚"
+        ]
+      },
+      {
+        "id": "application:115BG4K10:q2",
+        "question": "參觀時不可以做什麼？",
+        "options": [
+          "敲打玻璃、餵食動物",
+          "在池邊休息",
+          "看海洋影片"
+        ],
+        "answer": "敲打玻璃、餵食動物",
+        "explanation": "導覽上寫：「請不要敲打玻璃，也不要餵食動物。」",
+        "evidence": [
+          "敲打玻璃"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K10:response",
+      "question": "你看到有同學用手敲玻璃，哪一句話最適合提醒他？",
+      "options": [
+        "敲玻璃會讓魚嚇一跳，我們一起輕聲欣賞好嗎？",
+        "你好吵，不要動！",
+        "沒關係，我也想敲一敲。"
+      ],
+      "answer": "敲玻璃會讓魚嚇一跳，我們一起輕聲欣賞好嗎？",
+      "explanation": "提醒別人時，說出原因，語氣和善，對方比較容易接受。"
+    },
+    "write": {
+      "prompt": "用「就算……也……」寫一句，說說你很想去海洋館的決心。",
+      "model": "就算外面下雨，我也想去海洋館看海龜。",
+      "pattern_id": "sentence_pattern:115BG4K10:c30cec56"
+    }
+  }
+}

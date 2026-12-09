@@ -744,7 +744,7 @@
     },
     {
       "grade": 4,
-      "label": "康軒四上",
+      "label": "康軒四上、康軒四下",
       "volumes": [
         {
           "code": "115AG4K",
@@ -921,6 +921,136 @@
                   "title": "課文偵探密室",
                   "description": "找線索、排事件、解機關，用證據破案（1 人或小組；單課／跨課）",
                   "url": "../Chinese/Review-Games/detective.html?g=G4A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "115BG4K",
+          "publisher": "康軒",
+          "term": "下",
+          "label": "115 學年下學期",
+          "units": [
+            {
+              "no": 1,
+              "title": "四下國語課程",
+              "lessons": [
+                {
+                  "lesson_id": "115BG4K01",
+                  "lesson_no": 1,
+                  "title": "一束鮮花",
+                  "data": "data/115BG4K/lesson01.json"
+                },
+                {
+                  "lesson_id": "115BG4K02",
+                  "lesson_no": 2,
+                  "title": "心動不如行動",
+                  "data": "data/115BG4K/lesson02.json"
+                },
+                {
+                  "lesson_id": "115BG4K03",
+                  "lesson_no": 3,
+                  "title": "選拔動物之星",
+                  "data": "data/115BG4K/lesson03.json"
+                },
+                {
+                  "lesson_id": "115BG4K04",
+                  "lesson_no": 4,
+                  "title": "米食飄香",
+                  "data": "data/115BG4K/lesson04.json"
+                },
+                {
+                  "lesson_id": "115BG4K05",
+                  "lesson_no": 5,
+                  "title": "讀書報告——藍色小洋裝",
+                  "data": "data/115BG4K/lesson05.json"
+                },
+                {
+                  "lesson_id": "115BG4K06",
+                  "lesson_no": 6,
+                  "title": "我愛鹿港",
+                  "data": "data/115BG4K/lesson06.json"
+                },
+                {
+                  "lesson_id": "115BG4K07",
+                  "lesson_no": 7,
+                  "title": "未來的模樣",
+                  "data": "data/115BG4K/lesson07.json"
+                },
+                {
+                  "lesson_id": "115BG4K08",
+                  "lesson_no": 8,
+                  "title": "動物老師的智慧",
+                  "data": "data/115BG4K/lesson08.json"
+                },
+                {
+                  "lesson_id": "115BG4K09",
+                  "lesson_no": 9,
+                  "title": "向太空出發",
+                  "data": "data/115BG4K/lesson09.json"
+                },
+                {
+                  "lesson_id": "115BG4K10",
+                  "lesson_no": 10,
+                  "title": "小青蛙想看海",
+                  "data": "data/115BG4K/lesson10.json"
+                },
+                {
+                  "lesson_id": "115BG4K11",
+                  "lesson_no": 11,
+                  "title": "窗前的月光",
+                  "data": "data/115BG4K/lesson11.json"
+                },
+                {
+                  "lesson_id": "115BG4K12",
+                  "lesson_no": 12,
+                  "title": "如來佛的手掌心",
+                  "data": "data/115BG4K/lesson12.json"
+                }
+              ]
+            }
+          ],
+          "reviews": [
+            {
+              "from": 1,
+              "to": 6,
+              "items": [
+                {
+                  "title": "寵物餵食（生字語詞朗讀）",
+                  "description": "大聲念生字和語詞，餵肉肉給寵物蛋，能量滿了就破蛋（1 人；要用麥克風）",
+                  "url": "../Chinese/Read-Aloud/pet.html?g=G4B"
+                },
+                {
+                  "title": "朗讀打怪（生字語詞朗讀）",
+                  "description": "大聲念生字和語詞，用聲波趕跑怪物，最後挑戰大魔王（1 人；要用麥克風）",
+                  "url": "../Chinese/Read-Aloud/monster.html?g=G4B"
+                },
+                {
+                  "title": "形似字跑酷",
+                  "description": "只吃用字正確的語詞，閃開錯別字（1 人；初級／中級／高級）",
+                  "url": "../Chinese/Shape-Run-G4B/"
+                }
+              ]
+            },
+            {
+              "from": 7,
+              "to": 12,
+              "items": [
+                {
+                  "title": "寵物餵食（生字語詞朗讀）",
+                  "description": "大聲念生字和語詞，餵肉肉給寵物蛋，能量滿了就破蛋（1 人；要用麥克風）",
+                  "url": "../Chinese/Read-Aloud/pet.html?g=G4B2"
+                },
+                {
+                  "title": "朗讀打怪（生字語詞朗讀）",
+                  "description": "大聲念生字和語詞，用聲波趕跑怪物，最後挑戰大魔王（1 人；要用麥克風）",
+                  "url": "../Chinese/Read-Aloud/monster.html?g=G4B2"
+                },
+                {
+                  "title": "形似字跑酷",
+                  "description": "只吃用字正確的語詞，閃開錯別字（1 人；初級／中級／高級）",
+                  "url": "../Chinese/Shape-Run-G4B2/"
                 }
               ]
             }

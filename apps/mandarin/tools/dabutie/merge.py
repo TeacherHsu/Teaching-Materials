@@ -34,8 +34,11 @@ def index_existing(existing_lesson: dict | None, key: str) -> dict:
     return {it.get("id"): it for it in items if isinstance(it, dict) and it.get("id")}
 
 
-def build_characters(char_raw: dict, pedia: dict, lesson_id: str) -> tuple[list[dict], list[str]]:
+def build_characters(char_raw: dict, pedia: dict, lesson_id: str, existing_chars: list[dict] | None = None) -> tuple[list[dict], list[str]]:
+    """existing_chars：既有生字（重跑冪等）。fill_char_examples.py 填的 examples／examples_source
+    不是 02 來源抽得出來的，重跑匯入時原樣帶過去，不得洗掉。"""
     todos = []
+    existing_by_char = {c.get("char"): c for c in (existing_chars or []) if isinstance(c, dict)}
     pedia_chars = pedia.get("characters", {})
     basic = char_raw.get("basic_chars", [])
     extended = char_raw.get("extended_chars", [])
@@ -68,6 +71,10 @@ def build_characters(char_raw: dict, pedia: dict, lesson_id: str) -> tuple[list[
             "source": char_raw.get("source", "dabutie:02各冊生字"),
             "status": "ready",
         })
+        prev = existing_by_char.get(ch)
+        if prev and "examples_source" in prev:  # fill_char_examples 處理過（含「寧可留空」的字）
+            out[-1]["examples"] = prev.get("examples")
+            out[-1]["examples_source"] = prev["examples_source"]
     return out, todos
 
 
@@ -118,7 +125,15 @@ def build_words_from_vocab_explanations(vocab_raw: dict, lesson_id: str, existin
         example_status = "todo_rewrite"
         example_sentence = None
         status = "ready"
+        zhuyin = None
+        carry = {}
         if existing:
+            # 語詞注音由 fetch-word-zhuyin／apply_word_zhuyin_concised 另行補上，重跑匯入不得洗掉
+            zhuyin = existing.get("zhuyin")
+            if existing.get("zhuyin_source"):
+                carry["zhuyin_source"] = existing["zhuyin_source"]
+            if existing.get("image"):
+                carry["image"] = existing["image"]
             if existing.get("example_status") in PRESERVED_STATUSES:
                 example_status = existing["example_status"]
                 example_sentence = existing.get("example_sentence")
@@ -127,14 +142,15 @@ def build_words_from_vocab_explanations(vocab_raw: dict, lesson_id: str, existin
         out.append({
             "id": item_id,
             "word": w["word"],
-            "zhuyin": None,
+            "zhuyin": zhuyin,
             "meaning": w.get("meaning"),
             "example_sentence": example_sentence,
             "example_status": example_status,
             "level": "basic",
-            "image": None,
+            "image": carry.get("image"),
             "status": status,
             "source": vocab_raw.get("source", "dabutie:05形音輕鬆學（語詞解釋）"),
+            **({"zhuyin_source": carry["zhuyin_source"]} if "zhuyin_source" in carry else {}),
         })
     if out:
         todos.append(f"words: {len(out)} 筆 zhuyin 皆為 null（pedia 參考檔無語詞層級注音，僅有單字），待教師/後續工具補上")
@@ -186,13 +202,21 @@ def build_idioms(idiom_raw: dict, lesson_id: str, existing_by_id: dict, existing
     return idioms_out, sentences_out
 
 
-def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, existing_by_id: dict):
+def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, existing_by_id: dict, kangxuan: bool = False):
+    """kangxuan=True：康軒 07 的短語練習標題是課文短語、解析引用課文句子，都不直接公開——
+    短語標題改用「結構」（沒有才留標題），解析留 work/rewrite-queue，待改寫（analysis_status）。"""
     out = []
+    used_ids: set[str] = set()
+    seen_in_cat: dict[str, int] = {}
     sections = phrase_raw.get("sections", {})
     for section_name, items in sections.items():
         for it in items:
             structure = it.get("structure") or it.get("head")
             pat_id = stable_id(f"sentence_pattern:{lesson_id}", section_name, structure or it.get("head", ""))
+            if pat_id in used_ids:
+                # 同一課同類別兩項的「結構」相同（康軒短語練習常見）：加上標題區分，id 仍是穩定雜湊
+                pat_id = stable_id(f"sentence_pattern:{lesson_id}", section_name, structure or "", it.get("head", ""))
+            used_ids.add(pat_id)
             examples_ids = []
             examples_status = "todo_rewrite"
             examples = []
@@ -200,14 +224,27 @@ def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, exis
             if existing_entry and existing_entry.get("examples_status") in PRESERVED_STATUSES:
                 examples_status = existing_entry["examples_status"]
                 examples = existing_entry.get("examples") or []
+            head, analysis = it.get("head", ""), it.get("analysis", "")
+            extra = {}
+            if kangxuan:
+                if section_name == "短語練習" and it.get("structure"):
+                    head = it["structure"]
+                if analysis:
+                    extra["analysis_status"] = "todo_rewrite"
+                analysis = ""
+                # 已改寫（draft／approved／rejected）的解析原樣保留，重跑匯入不得洗成 todo_rewrite
+                if existing_entry and existing_entry.get("analysis_status") in PRESERVED_STATUSES:
+                    analysis = existing_entry.get("analysis") or ""
+                    extra["analysis_status"] = existing_entry["analysis_status"]
             out.append({
                 "id": pat_id,
                 "category": section_name,
-                "head": it.get("head", ""),
+                "head": head,
                 "structure": structure,
                 "description": it.get("description", ""),
                 "guide": it.get("guide", ""),
-                "analysis": it.get("analysis", ""),
+                "analysis": analysis,
+                **extra,
                 "examples": examples,  # 待改寫，原文於 rewrite-queue
                 "examples_status": examples_status,
                 "status": "ready",  # 結構/說明本身可公開
@@ -215,6 +252,11 @@ def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, exis
             })
     for it in sp_raw.get("items", []):
         pat_id = stable_id(f"sentence_pattern:{lesson_id}", "教冊句型總表", it.get("category", ""))
+        if pat_id in used_ids:  # 同一課同一類別有兩個例句（康軒 08 常見）：依該類別第幾句區分
+            seen_in_cat[it.get("category", "")] = seen_in_cat.get(it.get("category", ""), 0) + 1
+            pat_id = stable_id(f"sentence_pattern:{lesson_id}", "教冊句型總表", it.get("category", ""),
+                               str(seen_in_cat[it.get("category", "")]))
+        used_ids.add(pat_id)
         existing_entry = existing_by_id.get(pat_id)
         examples_status = "todo_rewrite"
         examples = []
@@ -273,21 +315,40 @@ def build_rhetoric(rhetoric_raw: dict, lesson_id: str, existing_by_id: dict | No
     return out
 
 
-def build_paragraph_summary(summary_raw: dict, structure_raw: dict, lesson_id: str, existing_by_id: dict | None = None):
+def build_paragraph_summary(summary_raw: dict, structure_raw: dict, lesson_id: str, existing_by_id: dict | None = None,
+                            kangxuan: bool = False):
+    """段落大意骨架（summary 本身待改寫）。
+
+    康軒（kangxuan=True）另輸出 reading.js 課文地圖讀的整數 paragraph_no、範圍段 paragraph_span、
+    區名 section 與 structure_block（結構區塊：人工對應檔提供，沒有就空字串）；
+    id 以「區名｜段號｜段尾」編，避免「內容簡介／讀後心得」兩區段號重複。
+    """
     existing_by_id = existing_by_id or {}
     out = []
-    role_by_para = {it["para_no"]: it["structure_role"] for it in structure_raw.get("items", [])}
+    role_by_para = {it["para_no"]: it["structure_role"] for it in structure_raw.get("items", []) if "para_no" in it}
+    role_by_key = {(it.get("section", ""), it["para_no"]): it["structure_role"]
+                   for it in structure_raw.get("items", []) if "para_no" in it}
     for p in summary_raw.get("paragraphs", []):
-        pid = stable_id(f"paragraph_summary:{lesson_id}", str(p["para_no"]))
+        span = p.get("para_span") if kangxuan else None
+        key = f"{p.get('section', '')}|{p['para_no']}|{span[1] if span else ''}" if kangxuan else str(p["para_no"])
+        pid = stable_id(f"paragraph_summary:{lesson_id}", key)
         existing = _preserved(existing_by_id, pid)
+        role = role_by_key.get((p.get("section", ""), p["para_no"]), role_by_para.get(p["para_no"], ""))
         entry = {
             "id": pid,
             "para_no": p["para_no"],
             "summary": existing.get("summary") if existing else None,
-            "structure_role": role_by_para.get(p["para_no"], ""),
+            "structure_role": role,
             "status": existing["status"] if existing else "todo_rewrite",
             "source": summary_raw.get("source", "dabutie:12"),
         }
+        if kangxuan:
+            entry["paragraph_no"] = p["para_no"]
+            if span:
+                entry["paragraph_span"] = span
+            if p.get("section"):
+                entry["section"] = p["section"]
+            entry["structure_block"] = role
         if existing and existing.get("review_note"):
             entry["review_note"] = existing["review_note"]
         out.append(entry)
@@ -306,6 +367,8 @@ def build_main_idea(summary_raw: dict, lesson_id: str, existing_main_idea: dict 
         }
         if existing_main_idea.get("review_note"):
             entry["review_note"] = existing_main_idea["review_note"]
+        if existing_main_idea.get("distractors"):  # apply-main-idea-distractors.mjs 寫入，重跑不得洗掉
+            entry["distractors"] = existing_main_idea["distractors"]
         return entry
     return {
         "id": mid,
@@ -330,6 +393,10 @@ def build_reading_questions(rq_raw: dict, lesson_id: str, existing_by_id: dict |
             "status": existing["status"] if existing else "todo_rewrite",
             "source": rq_raw.get("source", "dabutie:15閱讀理解提問"),
         }
+        # 康軒：自由作答題（移到說說看）與表格作答題（答案是表格，人工處理）的旗標
+        for flag in ("free_response", "table_answer"):
+            if it.get(flag):
+                entry[flag] = True
         if existing and existing.get("review_note"):
             entry["review_note"] = existing["review_note"]
         out.append(entry)
@@ -430,8 +497,10 @@ def build_polyphones(vocab_raw: dict, lesson_id: str, existing_by_id: dict | Non
             "char": char,
             "readings": [
                 {
-                    "zhuyin": vz[i] if i < len(vz) else None,
+                    # 翰林：教師查證表；康軒：06 同音提示字／例詞查簡編本的結果（raw reading 自帶 zhuyin）
+                    "zhuyin": vz[i] if i < len(vz) else r.get("zhuyin"),
                     "dabutie_zhuyin": None,
+                    **({"zhuyin_basis": r["zhuyin_basis"]} if r.get("zhuyin_basis") else {}),
                     # 例詞必須含該字；多音字段落的例句會被逗號切成片段（例：「沒出門」），濾掉
                     "senses": [
                         {**sense, "examples": [e for e in sense.get("examples", []) if char in e]}
@@ -443,6 +512,10 @@ def build_polyphones(vocab_raw: dict, lesson_id: str, existing_by_id: dict | Non
             "status": existing["status"] if existing else "ready",
             "source": vocab_raw.get("source", "dabutie:05形音輕鬆學（認識多音字）"),
         }
+        # 康軒：只要有一個讀音簡編本判不出來，整字先 draft，等 CF 裁定（D3：未裁定不得核准上線）
+        if not existing and any(r.get("zhuyin_basis") and not r.get("zhuyin") for r in item.get("readings", [])):
+            entry["status"] = "draft"
+            entry["review_note"] = "讀音待 CF 裁定（簡編本無法唯一判定）"
         out.append(entry)
     return out
 
@@ -463,7 +536,7 @@ def build_lookalikes(vocab_raw: dict, lesson_id: str, pedia: dict, existing_by_i
             "chars": [
                 {
                     "char": c["char"],
-                    "zhuyin": (pedia_chars.get(c["char"]) or {}).get("zhuyin"),
+                    "zhuyin": c.get("zhuyin") or (pedia_chars.get(c["char"]) or {}).get("zhuyin"),
                     "example": c.get("example"),
                 }
                 for c in group.get("chars", [])

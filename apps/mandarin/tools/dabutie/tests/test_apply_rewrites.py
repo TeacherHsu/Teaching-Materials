@@ -65,3 +65,28 @@ def test_apply_upsert_listening_skips_rejected():
     assert applied == 0
     assert lesson["listening"][0]["stem"] == "舊題目"
     assert lesson["listening"][0]["status"] == "rejected"
+
+
+def test_sentence_pattern_analysis_unified_and_legacy_formats():
+    """句型解析：統一格式（sentence_patterns[].analysis）與舊格式（sentence_pattern_analysis）都能套用，
+    analysis_status 設 draft；已核准的不覆蓋。"""
+    def mk():
+        return {"sentence_patterns": [
+            {"id": "sp:1", "examples": [], "examples_status": "todo_rewrite", "analysis": "", "analysis_status": "todo_rewrite"},
+            {"id": "sp:2", "examples": [], "examples_status": "todo_rewrite", "analysis": "", "analysis_status": "todo_rewrite"},
+            {"id": "sp:3", "examples": [], "examples_status": "todo_rewrite", "analysis": "舊", "analysis_status": "approved"},
+        ]}
+    rewrites = {
+        "sentence_patterns": [
+            {"id": "sp:1", "examples": ["甲"], "analysis": "新格式解析"},
+            {"id": "sp:2", "examples": ["乙"], "analysis": None},
+            {"id": "sp:3", "examples": ["丙"], "analysis": "不得覆蓋"},
+        ],
+        "sentence_pattern_analysis": [{"id": "sp:2", "analysis": "舊格式解析"}],
+    }
+    lesson = mk()
+    ar.apply_rewrites(lesson, rewrites)
+    sp = {s["id"]: s for s in lesson["sentence_patterns"]}
+    assert sp["sp:1"]["analysis"] == "新格式解析" and sp["sp:1"]["analysis_status"] == "draft"
+    assert sp["sp:2"]["analysis"] == "舊格式解析" and sp["sp:2"]["analysis_status"] == "draft"
+    assert sp["sp:3"]["analysis"] == "舊" and sp["sp:3"]["analysis_status"] == "approved"

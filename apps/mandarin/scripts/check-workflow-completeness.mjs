@@ -28,6 +28,9 @@ const requiredFiles = [
   ['官方來源匯入器', 'tools/dabutie/import_lesson.py'],
   ['來源合併器', 'tools/dabutie/merge.py'],
   ['來源驗證器', 'tools/dabutie/validate.py'],
+  ['康軒版大補帖抽取器', 'tools/dabutie/extractors/kangxuan.py'],
+  ['康軒抽取器測試（自造假資料）', 'tools/dabutie/tests/test_kangxuan_extractors.py'],
+  ['公開資料與官方課文重合檢查器', 'tools/dabutie/check_source_overlap.py'],
   ['閱讀選擇題答案鍵物化器', 'scripts/materialize-reading-answer-keys.mjs'],
 ];
 

@@ -1,0 +1,3157 @@
+{
+  "lesson_id": "115BG4K11",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "故事變裝秀"
+  },
+  "lesson_no": 11,
+  "title": "窗前的月光",
+  "author": "",
+  "blurb": "從秋夜裡望著月亮的心情，感受思念家鄉的情感，以及朋友的陪伴帶來的安慰。",
+  "characters": [
+    {
+      "char": "皎",
+      "zhuyin": "ㄐㄧㄠˇ",
+      "stroke_count": 11,
+      "radical": "白",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=皎",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "瘦",
+      "zhuyin": "ㄕㄡˋ",
+      "stroke_count": 15,
+      "radical": "疒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瘦",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "嫦",
+      "zhuyin": "ㄔㄤˊ",
+      "stroke_count": 14,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嫦",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "娥",
+      "zhuyin": "ㄜˊ",
+      "stroke_count": 10,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=娥",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "搗",
+      "zhuyin": "ㄉㄠˇ",
+      "stroke_count": 13,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=搗",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "吳",
+      "zhuyin": "ㄨˊ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=吳",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "霜",
+      "zhuyin": "ㄕㄨㄤ",
+      "stroke_count": 17,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=霜",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "映",
+      "zhuyin": "ㄧㄥˋ",
+      "stroke_count": 9,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=映",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "勾",
+      "zhuyin": "ㄍㄡ",
+      "stroke_count": 4,
+      "radical": "勹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "浮",
+      "zhuyin": "ㄈㄨˊ",
+      "stroke_count": 10,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=浮",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "盞",
+      "zhuyin": "ㄓㄢˇ",
+      "stroke_count": 13,
+      "radical": "皿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=盞",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "否",
+      "zhuyin": "ㄈㄡˇ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=否",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "舊",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "stroke_count": 18,
+      "radical": "臼",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=舊",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "淚",
+      "zhuyin": "ㄌㄟˋ",
+      "stroke_count": 11,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=淚",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "孤",
+      "zhuyin": "ㄍㄨ",
+      "stroke_count": 8,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=孤",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K11:d0cb0b39",
+      "word": "皎潔",
+      "zhuyin": "ㄐㄧㄠˇ ㄐㄧㄝˊ",
+      "meaning": "明亮潔白",
+      "example_sentence": "中秋節的夜晚，天上的月亮又圓又皎潔。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-01.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:e41244ef",
+      "word": "嫦娥",
+      "zhuyin": "ㄔㄤˊ ㄜˊ",
+      "meaning": "神話中飛到月宮、成為仙女的女子。",
+      "example_sentence": "媽媽說起嫦娥飛到月亮上的故事，我聽得很入迷。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-02.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；嫦、娥各只有一讀（皆本課生字）",
+      "meaning_original": "后羿的妻子。相傳因偷吃不死之藥而飛升月宮，成為仙女",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K11:904f1f80",
+      "word": "吳剛",
+      "zhuyin": "ㄨˊ ㄍㄤ",
+      "meaning": "神話裡被罰到月宮砍桂樹的人。",
+      "example_sentence": "傳說吳剛在月亮上不停的砍著桂花樹。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-03.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：人名，簡編本無整詞；吳、剛各只有一讀",
+      "meaning_original": "古代神話中的人物。舊傳為漢 西河（今山西省 離石縣）人，學仙有過，遭天帝懲罰到月宮砍伐桂樹",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K11:5dc78358",
+      "word": "冰霜",
+      "zhuyin": "ㄅㄧㄥ ㄕㄨㄤ",
+      "meaning": "冰和霜",
+      "example_sentence": "清晨的草地上結了一層冰霜，踩上去咔嚓咔嚓響。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-04.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；冰、霜各只有一讀"
+    },
+    {
+      "id": "word:115BG4K11:c53c3efe",
+      "word": "映照",
+      "zhuyin": "ㄧㄥˋ ㄓㄠˋ",
+      "meaning": "映射、照射",
+      "example_sentence": "夕陽映照在湖面上，水面閃著金黃色的光。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-05.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:971156c6",
+      "word": "浮現",
+      "zhuyin": "ㄈㄨˊ ㄒㄧㄢˋ",
+      "meaning": "顯現、呈現",
+      "example_sentence": "看到舊照片，和奶奶玩耍的畫面又浮現在腦海裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-06.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:61bdcfcc",
+      "word": "是否",
+      "zhuyin": "ㄕˋ ㄈㄡˇ",
+      "meaning": "是不是。",
+      "example_sentence": "出門前，我再檢查一次是否帶了水壺。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "疑問副詞。指對不對，是不是",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K11:a9501e96",
+      "word": "依舊",
+      "zhuyin": "ㄧ ㄐㄧㄡˋ",
+      "meaning": "延續舊有的樣子",
+      "example_sentence": "老師搬到新教室，笑容依舊那麼溫暖。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-08.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:83ff713e",
+      "word": "淚水",
+      "zhuyin": "ㄌㄟˋ ㄕㄨㄟˇ",
+      "meaning": "眼淚",
+      "example_sentence": "小妹看完感人的電影，眼眶裡含著淚水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-09.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:a10dbac6",
+      "word": "孤單",
+      "zhuyin": "ㄍㄨ ㄉㄢ",
+      "meaning": "只有自己一個人，沒有依靠。",
+      "example_sentence": "外婆一個人住在鄉下，我們常打電話給她，讓她不孤單。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-10.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "單獨無依",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K11:9dd210fb",
+      "word": "翻來覆去",
+      "zhuyin": "ㄈㄢ ㄌㄞˊ ㄈㄨˋ ㄑㄩˋ",
+      "meaning": "來回翻轉身體。指因某種原因輾轉不安，不能入睡",
+      "example_sentence": "明天要上臺比賽，我緊張得在床上翻來覆去睡不著。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-11.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K11:f88a8172",
+      "word": "春去秋來",
+      "zhuyin": "ㄔㄨㄣ ㄑㄩˋ ㄑㄧㄡ ㄌㄞˊ",
+      "meaning": "形容光陰匆匆流逝，歲月如梭",
+      "example_sentence": "春去秋來，院子裡的小樹已經長得比我還高了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson11/vocabulary/l11-12.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；四字各只有一讀"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K11:15e5bc69",
+      "idiom": "骨瘦如柴",
+      "definition": "形容非常消瘦的樣子。",
+      "related_char": "瘦",
+      "image": "idioms/骨瘦如柴.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "人身骨架瘦得露出來，根根像木材一樣。形容非常消瘦的樣子。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K11:9f47a4ec",
+      "idiom": "直搗黃龍",
+      "definition": "指直接攻進對方最重要的地方。",
+      "related_char": "搗",
+      "image": "idioms/直搗黃龍.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "指直接進擊敵方都城、巢穴。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K11:0062f6b6",
+      "idiom": "雪上加霜",
+      "definition": "雪害又加上霜害，是害上加害。比喻苦上加苦。",
+      "related_char": "霜",
+      "image": "idioms/雪上加霜.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K11:bf7faddf",
+      "idiom": "不置可否",
+      "definition": "形容不表示任何意見。",
+      "related_char": "否",
+      "image": "idioms/不置可否.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K11:4c39f8cf",
+      "idiom": "聲淚俱下",
+      "definition": "邊說邊哭。形容極度悲慟、激動。",
+      "related_char": "淚",
+      "image": "idioms/聲淚俱下.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K11:57ace229",
+      "idiom": "孤陋寡聞",
+      "definition": "形容學識淺薄，見聞不廣。",
+      "related_char": "孤",
+      "image": "idioms/孤陋寡聞.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K11:骨瘦如柴:b58df5c0",
+      "idiom_id": "idiom:115BG4K11:15e5bc69",
+      "rewritten": "這隻流浪狗剛被救回來時骨瘦如柴，現在已經胖嘟嘟了。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:直搗黃龍:36e7f3b9",
+      "idiom_id": "idiom:115BG4K11:9f47a4ec",
+      "rewritten": "玩搶旗遊戲時，哥哥繞過防守，直搗黃龍，拿到對方的旗子。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:雪上加霜:caa7fe44",
+      "idiom_id": "idiom:115BG4K11:0062f6b6",
+      "rewritten": "我今天已經感冒了，下午又不小心扭到腳，真是雪上加霜。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:不置可否:ac30aa34",
+      "idiom_id": "idiom:115BG4K11:bf7faddf",
+      "rewritten": "老師問大家想不想去爬山，小明笑一笑，不置可否。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:聲淚俱下:60c95175",
+      "idiom_id": "idiom:115BG4K11:4c39f8cf",
+      "rewritten": "畢業典禮上，班長說到老師的照顧，感動得聲淚俱下。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:孤陋寡聞:92994018",
+      "idiom_id": "idiom:115BG4K11:57ace229",
+      "rewritten": "我從來沒看過這種水果，真是孤陋寡聞，趕快向同學請教。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K11:497d1d49",
+      "category": "短語練習",
+      "head": "（形容詞）又（形容詞）的（名詞）",
+      "structure": "（形容詞）又（形容詞）的（名詞）",
+      "description": "用兩個形容詞來強調事物的短語。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "香又軟的麵包",
+        "高又壯的大樹",
+        "清又涼的溪水"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:123516d4",
+      "category": "短語練習",
+      "head": "（動詞）也（動詞）不完的（名詞）",
+      "structure": "（動詞）也（動詞）不完的（名詞）",
+      "description": "用「也」來加強語氣，強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "吃也吃不完的零食",
+        "玩也玩不完的遊戲",
+        "聊也聊不完的話題"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:c3924f07",
+      "category": "短語練習",
+      "head": "（單位量詞）又（單位量詞）的（名詞）",
+      "structure": "（單位量詞）又（單位量詞）的（名詞）",
+      "description": "用「又」來加強語氣，強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一朵又一朵的白雲",
+        "一顆又一顆的星星",
+        "一隻又一隻的小鳥"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:fca5439e",
+      "category": "短語練習",
+      "head": "（單位量詞）（四字詞語）的（名詞）",
+      "structure": "（單位量詞）（四字詞語）的（名詞）",
+      "description": "用四字詞語強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一朵朵五顏六色的花",
+        "一顆顆香甜可口的糖果",
+        "一道道色彩繽紛的彩虹"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:4daac6ac",
+      "category": "短語練習",
+      "head": "（名詞）有（疊字詞語）的（名詞）。",
+      "structure": "（名詞）有（疊字詞語）的（名詞）。",
+      "description": "用疊字詞語強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "書架上有厚厚薄薄的書。",
+        "天空中有紅紅綠綠的氣球。",
+        "操場邊有彎彎曲曲的小路。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:d9b5a309",
+      "category": "造句練習",
+      "head": "……就像……",
+      "structure": "……就像……",
+      "description": "運用有相似點的事物來比喻另一個事物，句子會變得更加生動、易懂。",
+      "guide": "教師引導學生找出兩件事物的相似點，用Ａ來形容Ｂ，使Ｂ更具體。",
+      "analysis": "",
+      "examples": [
+        "雲朵就像一團團白白的棉花糖。",
+        "時間就像流水，一下子就過去了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:41b1f5b2",
+      "category": "造句練習",
+      "head": "翻來覆去",
+      "structure": "翻來覆去",
+      "description": "來回翻轉身體。指因某種因素輾轉不安，不能入睡。",
+      "guide": "教師提問：「在什麼樣的情況下，夜晚時你會翻來覆去，難以入睡呢？」",
+      "analysis": "",
+      "examples": [
+        "天氣太熱，我在床上翻來覆去，很久才睡著。",
+        "想到明天要考試，哥哥翻來覆去，怎麼也睡不好。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:fcf2dba1",
+      "category": "造句練習",
+      "head": "春去秋來",
+      "structure": "春去秋來",
+      "description": "形容光陰匆匆流逝，歲月如梭。",
+      "guide": "教師提問：「想一想，你身邊的事物在經歷了多年之後，會產生什麼樣的變化呢？」",
+      "analysis": "",
+      "examples": [
+        "春去秋來，爺爺種的橘子樹已經結了好幾次果實。",
+        "春去秋來，我們已經在這個班級一起讀了兩年書。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K11:5ad70666",
+      "figure": "設問",
+      "note": "說話行文時，刻意設計問句，不直接陳述意見、想法，採自問自答或問而不答等形式來表達內容，目的在強調某個意思，引起對方注意或思考的修辭法。",
+      "example": "﹁你知道蝸牛為什麼要背著殼嗎？﹂因為殼就像牠的小房子，可以躲雨，也可以保護身體。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "先問一個問題，再自己回答，讓人更想知道答案。"
+    },
+    {
+      "id": "rhetoric:115BG4K11:40006829",
+      "figure": "譬喻",
+      "note": "兩種不同的事物，只要有相同的地方，就可以拿來互相比方，叫做「譬喻」。用「譬喻」的方式說話或寫作，可以把事物說得更清楚，將情感表達得更生動，使聽的人或讀的人更容易了解和更加深印象。",
+      "example": "彎彎的月亮﹁像一艘小船﹂，在夜空裡慢慢航行。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "把兩樣不同、卻有相似處的東西比在一起，常用「像」「好像」，讓畫面更清楚。"
+    },
+    {
+      "id": "rhetoric:115BG4K11:9b1af722",
+      "figure": "類疊",
+      "note": "同一個詞彙、語句，接連反覆的使用著，以加強表達的效果，使字句具備音律之美，就叫做「類疊」。類疊可分為：字的類疊、詞的類疊、句的類疊。",
+      "example": "小河﹁嘩啦嘩啦﹂，小雨﹁滴答滴答﹂，一起唱著歌。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "同一個字或詞接連出現，讀起來像唱歌一樣有節奏。"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K11:441c0318",
+      "para_no": 1,
+      "summary": "主角喜歡月亮，覺得它圓圓亮亮像白玉盤，變胖變瘦還像在變魔術。",
+      "structure_role": "月亮的介紹",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "paragraph_span": [
+        1,
+        2
+      ],
+      "structure_block": "月亮的介紹"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:242a7517",
+      "para_no": 3,
+      "summary": "關於月亮有許多神話故事，例如嫦娥、玉兔和吳剛。",
+      "structure_role": "月亮的介紹",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 3,
+      "structure_block": "月亮的介紹"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:9e7e05a4",
+      "para_no": 4,
+      "summary": "秋天的夜裡，主角心事很多，翻來覆去睡不著，月亮好像悄悄來關心他。",
+      "structure_role": "起因",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 4,
+      "structure_block": "起因"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:730319cc",
+      "para_no": 5,
+      "summary": "月光灑進房間，地板白白的，像結了一層冰霜；主角望著月亮，想到故鄉也看得見它。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 5,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:428b2222",
+      "para_no": 6,
+      "summary": "月光讓主角想起家鄉，想念河邊的樹、小黃花，也想念和家人一起散步的日子。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 6,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:3a29621d",
+      "para_no": 7,
+      "summary": "離開家鄉好多年，主角擔心家人和景物，忍不住流下想家的淚水。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 7,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:ffaeda67",
+      "para_no": 8,
+      "summary": "有月亮陪著，主角的心情慢慢平靜，不再覺得孤單。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 8,
+      "structure_block": "結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K11:41e41807",
+    "gist": "寒冷的秋夜裡，主角心事重重，睡不著覺。他看著月光灑進房間，想起了遠方的家鄉和家人，忍不住流下淚水。有月亮陪著他，他的心情慢慢平靜，不再那麼孤單。",
+    "theme": "朋友的陪伴和關心，能讓傷心、孤單的心情慢慢好起來。",
+    "status": "approved",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG4K11:vague",
+        "type": "vague",
+        "text": "這篇文章寫出主角晚上的心情，讀起來很溫柔。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      },
+      {
+        "id": "main_idea_distractor:115BG4K11:offtopic",
+        "type": "offtopic",
+        "text": "這篇文章介紹月亮有多大、離地球有多遠，還有怎麼觀測月亮。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K11:465a95fe",
+      "stem": "這個故事裡的主要角色有誰？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "主角「我」就是詩人李白，另一個重要的角色是月亮。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:8d47d8e1",
+      "stem": "課文說月亮「時胖時瘦」，是指月亮怎麼了？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "指月亮有時圓圓的，有時只剩彎彎的一道，形狀會一直改變。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:0f1938b5",
+      "stem": "主角夜裡睡不著的原因是什麼？請從課文找找看。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為他離開家鄉很多年了，常常想念家人和故鄉的景色，心裡很思念，所以夜裡睡不著。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:f7c4a146",
+      "stem": "月亮從雲裡探出頭來，好像在關心主角。這樣寫表示主角把月亮當成什麼？為什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "表示主角把月亮當成朋友。朋友才會懂你的心事，也會在意你好不好。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:4594fb69",
+      "stem": "主角說這一輪明月也照著故鄉，是什麼意思？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他看著月亮，想到家鄉的親人也許正看著同一個月亮，這是在表達他對家人的思念。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:bdc742aa",
+      "stem": "主角想起家鄉的哪些景物和事情？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他想念河邊的樹、小黃花，還有和家人一起散步賞景的日子。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:82e2071b",
+      "stem": "課文裡有哪些句子，讓我們知道主角把月亮當成了朋友？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "例如月亮悄悄探出頭來關心他；最後月亮陪著他，讓他心情慢慢平靜、不再孤單。這些都像是朋友才會做的事。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:5dfe506f",
+      "stem": "你覺得這篇文章想告訴我們什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "朋友的陪伴和關心，能讓傷心、孤單的心情好起來。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG4K11:7c5af722",
+      "char": "校",
+      "readings": [
+        {
+          "zhuyin": "ㄒㄧㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「學校」讀 ㄒㄧㄠˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "學校",
+                "校車"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「較」讀 ㄐㄧㄠˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "校稿",
+                "校對"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K11:440b2455",
+      "char": "勾",
+      "readings": [
+        {
+          "zhuyin": "ㄍㄡ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「勾勒」讀 ㄍㄡ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "勾起",
+                "勾勒"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄍㄡˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「購」讀 ㄍㄡˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "勾當",
+                "勾不到"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K11:6af7b46a",
+      "char": "否",
+      "readings": [
+        {
+          "zhuyin": "ㄈㄡˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「是否」讀 ㄈㄡˇ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "是否",
+                "否則"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄆㄧˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「痞」讀 ㄆㄧˇ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "否極泰來"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K11:e7b39149",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "皎",
+          "zhuyin": "ㄐㄧㄠˇ",
+          "example": "皎潔、風清月皎"
+        },
+        {
+          "char": "校",
+          "zhuyin": "ㄒㄧㄠˋ",
+          "example": "學校、校車"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:d92f2ee5",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "霜",
+          "zhuyin": "ㄕㄨㄤ",
+          "example": "冰霜、面霜"
+        },
+        {
+          "char": "霧",
+          "zhuyin": "ㄨˋ",
+          "example": "雲霧、濃霧"
+        },
+        {
+          "char": "雲",
+          "zhuyin": "ㄩㄣˊ",
+          "example": "雲霧、白雲"
+        },
+        {
+          "char": "雪",
+          "zhuyin": "ㄒㄩㄝˇ",
+          "example": "雪地、雪花"
+        },
+        {
+          "char": "露",
+          "zhuyin": "ㄌㄨˋ",
+          "example": "露珠、顯露"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:e0d2aae8",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "映",
+          "zhuyin": "ㄧㄥˋ",
+          "example": "映照、倒映"
+        },
+        {
+          "char": "殃",
+          "zhuyin": "ㄧㄤ",
+          "example": "遭殃、禍國殃民"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:50daa27a",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "浮",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "浮現、漂浮"
+        },
+        {
+          "char": "俘",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "俘虜、戰俘"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:18ac8bd6",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "淚",
+          "zhuyin": "ㄌㄟˋ",
+          "example": "淚水、流淚"
+        },
+        {
+          "char": "捩",
+          "zhuyin": "ㄌㄧㄝˋ",
+          "example": "轉捩點"
+        },
+        {
+          "char": "戾",
+          "zhuyin": "ㄌㄧˋ",
+          "example": "戾氣、暴戾"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:c15fe2ab",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "孤",
+          "zhuyin": "ㄍㄨ",
+          "example": "孤單、孤獨"
+        },
+        {
+          "char": "弧",
+          "zhuyin": "ㄏㄨˊ",
+          "example": "弧線、弧形"
+        },
+        {
+          "char": "瓢",
+          "zhuyin": "ㄆㄧㄠˊ",
+          "example": "瓢蟲、水瓢"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG4K11:01",
+      "passage": "秋天的夜裡很冷，主角在床上翻來覆去，怎麼樣也睡不著。",
+      "stem": "秋天的夜裡很冷，主角在床上翻來覆去，怎麼樣也睡不著。",
+      "question": "主角是在什麼時候睡不著？",
+      "options": [
+        "寒冷的秋夜",
+        "炎熱的中午",
+        "下雨的早上"
+      ],
+      "answer": "寒冷的秋夜",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K11:02",
+      "passage": "月光灑進房間，照在地上白白亮亮的，好像結了一層冰霜。",
+      "stem": "月光灑進房間，照在地上白白亮亮的，好像結了一層冰霜。",
+      "question": "月光照在地上，看起來像什麼？",
+      "options": [
+        "一層冰霜",
+        "一張綠地毯",
+        "一片海"
+      ],
+      "answer": "一層冰霜",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K11:03",
+      "passage": "月亮陪著主角，主角的心情慢慢平靜，不再覺得孤單。",
+      "stem": "月亮陪著主角，主角的心情慢慢平靜，不再覺得孤單。",
+      "question": "誰陪著主角，讓他不再孤單？",
+      "options": [
+        "月亮",
+        "小狗",
+        "同學"
+      ],
+      "answer": "月亮",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ],
+      "11": [
+        "皎",
+        "瘦",
+        "嫦",
+        "娥",
+        "搗",
+        "吳",
+        "霜",
+        "映",
+        "勾",
+        "浮",
+        "盞",
+        "否",
+        "舊",
+        "淚",
+        "孤"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:a7605ba0",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%9A%8E%E7%98%A6%E5%AB%A6%E5%A8%A5%E6%90%97%E5%90%B3%E9%9C%9C%E6%98%A0%E5%8B%BE%E6%B5%AE%E7%9B%9E%E5%90%A6%E8%88%8A%E6%B7%9A%E5%AD%A4",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・康軒・4年級・第11課",
+      "login_required": false,
+      "checked_at": "2026-12-10",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG4K11:01",
+      "pattern_ref": "sentence_pattern:115BG4K11:497d1d49",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（形容詞）又（形容詞）的（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "adj1",
+          "label": "怎麼樣",
+          "ask": "它是怎麼樣的？"
+        },
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "adj2",
+          "label": "還有什麼特點",
+          "ask": "它還有什麼特點？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        }
+      ],
+      "explain": "「又」「的」照抄，前面放兩個形容詞，最後放事物；兩個形容詞都要適合這個事物。",
+      "example": {
+        "chunks": [
+          "香",
+          "又",
+          "軟",
+          "的",
+          "麵包"
+        ]
+      },
+      "bank": [
+        {
+          "text": "香",
+          "role": "adj1"
+        },
+        {
+          "text": "高",
+          "role": "adj1"
+        },
+        {
+          "text": "清",
+          "role": "adj1"
+        },
+        {
+          "text": "軟",
+          "role": "adj2"
+        },
+        {
+          "text": "壯",
+          "role": "adj2"
+        },
+        {
+          "text": "涼",
+          "role": "adj2"
+        },
+        {
+          "text": "麵包",
+          "role": "noun"
+        },
+        {
+          "text": "大樹",
+          "role": "noun"
+        },
+        {
+          "text": "溪水",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "香",
+          "又",
+          "軟",
+          "的",
+          "麵包"
+        ],
+        [
+          "高",
+          "又",
+          "壯",
+          "的",
+          "大樹"
+        ],
+        [
+          "清",
+          "又",
+          "涼",
+          "的",
+          "溪水"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "香",
+            "又",
+            "軟",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「香又軟」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "軟",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「香又軟」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "壯",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「香又壯」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "壯",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「香又壯」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "壯",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「香又壯」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "涼",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「香又涼」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "涼",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「香又涼」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "香",
+            "又",
+            "涼",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「香又涼」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "軟",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「高又軟」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "軟",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「高又軟」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "軟",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「高又軟」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "壯",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「高又壯」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "壯",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「高又壯」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "涼",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「高又涼」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "涼",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「高又涼」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "高",
+            "又",
+            "涼",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「高又涼」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "軟",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「清又軟」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "軟",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「清又軟」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "軟",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「清又軟」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "壯",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「清又壯」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "壯",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「清又壯」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "壯",
+            "的",
+            "溪水"
+          ],
+          "feedback": "順序對了。不過「清又壯」不太適合形容「溪水」，想一想溪水有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "涼",
+            "的",
+            "麵包"
+          ],
+          "feedback": "順序對了。不過「清又涼」不太適合形容「麵包」，想一想麵包有什麼特點。"
+        },
+        {
+          "chunks": [
+            "清",
+            "又",
+            "涼",
+            "的",
+            "大樹"
+          ],
+          "feedback": "順序對了。不過「清又涼」不太適合形容「大樹」，想一想大樹有什麼特點。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-adj-tree.webp",
+            "alt": "一棵又高又粗壯的大樹，旁邊站著一個小朋友",
+            "prompt": "a very tall old tree with a thick strong trunk standing on a grassy hill, a small child standing beside it for scale",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這棵樹是什麼樣子？",
+          "answer": [
+            "高",
+            "又",
+            "壯",
+            "的",
+            "大樹"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "高又壯的大樹",
+                "correct": true,
+                "feedback": "對！這棵樹又高又壯。"
+              },
+              {
+                "text": "高又軟的大樹",
+                "correct": false,
+                "feedback": "大樹的樹幹很硬，不能說軟；圖裡的樹是又高又壯。"
+              }
+            ]
+          },
+          "scene": "一棵又高又壯的大樹站在草地上。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-adj-stream.webp",
+            "alt": "一條水很清、看起來很涼的小溪",
+            "prompt": "a clear shallow stream with clean cool water flowing over smooth stones, ferns on the banks",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這條溪的水是什麼樣子？",
+          "answer": [
+            "清",
+            "又",
+            "涼",
+            "的",
+            "溪水"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "清又涼的溪水",
+                "correct": true,
+                "feedback": "對！溪水又清又涼。"
+              },
+              {
+                "text": "香又涼的溪水",
+                "correct": false,
+                "feedback": "溪水沒有香味；圖裡的水是又清又涼。"
+              }
+            ]
+          },
+          "scene": "小溪的水又清又涼，可以看見底下的石頭。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "phrase-builder:115BG4K11:02",
+      "pattern_ref": "sentence_pattern:115BG4K11:123516d4",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（動詞）也（動詞）不完的（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "動作",
+          "ask": "一直在做什麼動作？"
+        },
+        {
+          "fixed": "也"
+        },
+        {
+          "role": "verb",
+          "label": "同一個動作",
+          "copy_of": 0
+        },
+        {
+          "fixed": "不完的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼東西",
+          "ask": "做不完的是什麼東西？"
+        }
+      ],
+      "explain": "前後放同一個動作，中間用「也」，後面接「不完的」，表示東西多到做不完。",
+      "example": {
+        "chunks": [
+          "吃",
+          "也",
+          "吃",
+          "不完的",
+          "零食"
+        ]
+      },
+      "bank": [
+        {
+          "text": "吃",
+          "role": "verb"
+        },
+        {
+          "text": "看",
+          "role": "verb"
+        },
+        {
+          "text": "玩",
+          "role": "verb"
+        },
+        {
+          "text": "零食",
+          "role": "noun"
+        },
+        {
+          "text": "書",
+          "role": "noun"
+        },
+        {
+          "text": "遊戲",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "吃",
+          "也",
+          "吃",
+          "不完的",
+          "零食"
+        ],
+        [
+          "看",
+          "也",
+          "看",
+          "不完的",
+          "書"
+        ],
+        [
+          "玩",
+          "也",
+          "玩",
+          "不完的",
+          "遊戲"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "吃",
+            "也",
+            "吃",
+            "不完的",
+            "書"
+          ],
+          "feedback": "順序對了。想一想：「吃」這個動作，適合用在「書」上嗎？"
+        },
+        {
+          "chunks": [
+            "吃",
+            "也",
+            "吃",
+            "不完的",
+            "遊戲"
+          ],
+          "feedback": "順序對了。想一想：「吃」這個動作，適合用在「遊戲」上嗎？"
+        },
+        {
+          "chunks": [
+            "看",
+            "也",
+            "看",
+            "不完的",
+            "零食"
+          ],
+          "feedback": "順序對了。想一想：「看」這個動作，適合用在「零食」上嗎？"
+        },
+        {
+          "chunks": [
+            "看",
+            "也",
+            "看",
+            "不完的",
+            "遊戲"
+          ],
+          "feedback": "順序對了。想一想：「看」這個動作，適合用在「遊戲」上嗎？"
+        },
+        {
+          "chunks": [
+            "玩",
+            "也",
+            "玩",
+            "不完的",
+            "零食"
+          ],
+          "feedback": "順序對了。想一想：「玩」這個動作，適合用在「零食」上嗎？"
+        },
+        {
+          "chunks": [
+            "玩",
+            "也",
+            "玩",
+            "不完的",
+            "書"
+          ],
+          "feedback": "順序對了。想一想：「玩」這個動作，適合用在「書」上嗎？"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-verb-books.webp",
+            "alt": "小朋友坐在許多書中間，手裡拿著一本打開的書",
+            "prompt": "a child sitting on the floor surrounded by tall stacks of colorful books and a full bookshelf, reading one open book",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友身邊有很多什麼？他在做什麼？",
+          "answer": [
+            "看",
+            "也",
+            "看",
+            "不完的",
+            "書"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "看也看不完的書",
+                "correct": true,
+                "feedback": "對！書多到看也看不完。"
+              },
+              {
+                "text": "吃也吃不完的書",
+                "correct": false,
+                "feedback": "書不能吃；圖裡的小朋友是在看書。"
+              }
+            ]
+          },
+          "scene": "小朋友身邊有好多書，多到看也看不完。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-verb-games.webp",
+            "alt": "小朋友坐在地上，四周放著許多桌遊和積木",
+            "prompt": "a child sitting on the floor surrounded by many board games, wooden building blocks and puzzle boxes",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友身邊有很多什麼？",
+          "answer": [
+            "玩",
+            "也",
+            "玩",
+            "不完的",
+            "遊戲"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "玩也玩不完的遊戲",
+                "correct": true,
+                "feedback": "對！遊戲多到玩也玩不完。"
+              },
+              {
+                "text": "看也看不完的遊戲",
+                "correct": false,
+                "feedback": "遊戲是拿來玩的；圖裡的小朋友是在玩。"
+              }
+            ]
+          },
+          "scene": "小朋友身邊有好多遊戲，多到玩也玩不完。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "phrase-builder:115BG4K11:03",
+      "pattern_ref": "sentence_pattern:115BG4K11:c3924f07",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（單位量詞）又（單位量詞）的（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "cls",
+          "label": "單位",
+          "ask": "這些東西用什麼單位來數？"
+        },
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "cls",
+          "label": "同一個單位",
+          "copy_of": 0
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼東西",
+          "ask": "一個又一個的是什麼東西？"
+        }
+      ],
+      "explain": "前後放同一個單位，中間用「又」，表示東西一個接著一個、很多很多；單位要和東西配得上。",
+      "example": {
+        "chunks": [
+          "一朵",
+          "又",
+          "一朵",
+          "的",
+          "白雲"
+        ]
+      },
+      "bank": [
+        {
+          "text": "一朵",
+          "role": "cls"
+        },
+        {
+          "text": "一顆",
+          "role": "cls"
+        },
+        {
+          "text": "一隻",
+          "role": "cls"
+        },
+        {
+          "text": "白雲",
+          "role": "noun"
+        },
+        {
+          "text": "星星",
+          "role": "noun"
+        },
+        {
+          "text": "小鳥",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "一朵",
+          "又",
+          "一朵",
+          "的",
+          "白雲"
+        ],
+        [
+          "一顆",
+          "又",
+          "一顆",
+          "的",
+          "星星"
+        ],
+        [
+          "一隻",
+          "又",
+          "一隻",
+          "的",
+          "小鳥"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一朵",
+            "又",
+            "一朵",
+            "的",
+            "星星"
+          ],
+          "feedback": "順序對了。不過「一朵」不是用來數「星星」的單位，想一想要用哪一個。"
+        },
+        {
+          "chunks": [
+            "一朵",
+            "又",
+            "一朵",
+            "的",
+            "小鳥"
+          ],
+          "feedback": "順序對了。不過「一朵」不是用來數「小鳥」的單位，想一想要用哪一個。"
+        },
+        {
+          "chunks": [
+            "一顆",
+            "又",
+            "一顆",
+            "的",
+            "白雲"
+          ],
+          "feedback": "順序對了。不過「一顆」不是用來數「白雲」的單位，想一想要用哪一個。"
+        },
+        {
+          "chunks": [
+            "一顆",
+            "又",
+            "一顆",
+            "的",
+            "小鳥"
+          ],
+          "feedback": "順序對了。不過「一顆」不是用來數「小鳥」的單位，想一想要用哪一個。"
+        },
+        {
+          "chunks": [
+            "一隻",
+            "又",
+            "一隻",
+            "的",
+            "白雲"
+          ],
+          "feedback": "順序對了。不過「一隻」不是用來數「白雲」的單位，想一想要用哪一個。"
+        },
+        {
+          "chunks": [
+            "一隻",
+            "又",
+            "一隻",
+            "的",
+            "星星"
+          ],
+          "feedback": "順序對了。不過「一隻」不是用來數「星星」的單位，想一想要用哪一個。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-cls-stars.webp",
+            "alt": "夜空裡有好多小星星",
+            "prompt": "a calm night sky filled with many small shining stars above a quiet hill",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：夜空裡有什麼？一個一個數得完嗎？",
+          "answer": [
+            "一顆",
+            "又",
+            "一顆",
+            "的",
+            "星星"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一顆又一顆的星星",
+                "correct": true,
+                "feedback": "對！星星一顆又一顆，數也數不完。"
+              },
+              {
+                "text": "一隻又一隻的星星",
+                "correct": false,
+                "feedback": "星星不是用「隻」來數的；圖裡是一顆又一顆的星星。"
+              }
+            ]
+          },
+          "scene": "夜空裡有一顆又一顆的星星。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-cls-birds.webp",
+            "alt": "電線上停著一隻又一隻的小鳥",
+            "prompt": "many small birds perched in a row on a wire against a pale sky, a few more flying in",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：電線上停著什麼？",
+          "answer": [
+            "一隻",
+            "又",
+            "一隻",
+            "的",
+            "小鳥"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一隻又一隻的小鳥",
+                "correct": true,
+                "feedback": "對！小鳥一隻又一隻，排成一排。"
+              },
+              {
+                "text": "一朵又一朵的小鳥",
+                "correct": false,
+                "feedback": "小鳥不是用「朵」來數的，要用「隻」。"
+              }
+            ]
+          },
+          "scene": "電線上停著一隻又一隻的小鳥。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "phrase-builder:115BG4K11:04",
+      "pattern_ref": "sentence_pattern:115BG4K11:fca5439e",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（單位量詞）（四字詞語）的（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "cls",
+          "label": "疊字單位",
+          "ask": "這些東西用什麼單位來數？"
+        },
+        {
+          "role": "four",
+          "label": "四字詞語",
+          "ask": "用哪一個四字詞語來形容？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼東西",
+          "ask": "說的是什麼東西？"
+        }
+      ],
+      "explain": "第一塊放數量單位（疊成「一朵朵」的樣子），第二塊放四字詞語形容，最後放東西；三塊要彼此配得上。",
+      "example": {
+        "chunks": [
+          "一顆顆",
+          "香甜可口",
+          "的",
+          "糖果"
+        ]
+      },
+      "bank": [
+        {
+          "text": "一朵朵",
+          "role": "cls"
+        },
+        {
+          "text": "一顆顆",
+          "role": "cls"
+        },
+        {
+          "text": "一道道",
+          "role": "cls"
+        },
+        {
+          "text": "五顏六色",
+          "role": "four"
+        },
+        {
+          "text": "香甜可口",
+          "role": "four"
+        },
+        {
+          "text": "色彩繽紛",
+          "role": "four"
+        },
+        {
+          "text": "花",
+          "role": "noun"
+        },
+        {
+          "text": "糖果",
+          "role": "noun"
+        },
+        {
+          "text": "彩虹",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "一朵朵",
+          "五顏六色",
+          "的",
+          "花"
+        ],
+        [
+          "一朵朵",
+          "色彩繽紛",
+          "的",
+          "花"
+        ],
+        [
+          "一顆顆",
+          "香甜可口",
+          "的",
+          "糖果"
+        ],
+        [
+          "一道道",
+          "五顏六色",
+          "的",
+          "彩虹"
+        ],
+        [
+          "一道道",
+          "色彩繽紛",
+          "的",
+          "彩虹"
+        ],
+        [
+          "一顆顆",
+          "五顏六色",
+          "的",
+          "糖果"
+        ],
+        [
+          "一顆顆",
+          "色彩繽紛",
+          "的",
+          "糖果"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一朵朵",
+            "五顏六色",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「五顏六色」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "五顏六色",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「五顏六色」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "香甜可口",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「香甜可口」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "香甜可口",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「香甜可口」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "香甜可口",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「香甜可口」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "色彩繽紛",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「色彩繽紛」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一朵朵",
+            "色彩繽紛",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一朵朵」「色彩繽紛」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "五顏六色",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「五顏六色」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "五顏六色",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「五顏六色」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "香甜可口",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「香甜可口」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "香甜可口",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「香甜可口」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "色彩繽紛",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「色彩繽紛」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一顆顆",
+            "色彩繽紛",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一顆顆」「色彩繽紛」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "五顏六色",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一道道」「五顏六色」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "五顏六色",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一道道」「五顏六色」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "香甜可口",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一道道」「香甜可口」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "香甜可口",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一道道」「香甜可口」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "香甜可口",
+            "的",
+            "彩虹"
+          ],
+          "feedback": "順序對了。不過「一道道」「香甜可口」放在「彩虹」前面不太自然，想一想彩虹用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "色彩繽紛",
+            "的",
+            "花"
+          ],
+          "feedback": "順序對了。不過「一道道」「色彩繽紛」放在「花」前面不太自然，想一想花用什麼單位來數、可以怎麼形容。"
+        },
+        {
+          "chunks": [
+            "一道道",
+            "色彩繽紛",
+            "的",
+            "糖果"
+          ],
+          "feedback": "順序對了。不過「一道道」「色彩繽紛」放在「糖果」前面不太自然，想一想糖果用什麼單位來數、可以怎麼形容。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-four-flowers.webp",
+            "alt": "花園裡開著許多不同顏色的花",
+            "prompt": "a garden bed full of flowers in many different colors, red, yellow, pink, purple and white, seen from slightly above",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：花園裡開著什麼？它們是什麼顏色？",
+          "answer": [
+            "一朵朵",
+            "五顏六色",
+            "的",
+            "花"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一朵朵五顏六色的花",
+                "correct": true,
+                "feedback": "對！一朵朵五顏六色的花。"
+              },
+              {
+                "text": "一顆顆五顏六色的花",
+                "correct": false,
+                "feedback": "花是用「朵」來數的，不是「顆」。"
+              }
+            ]
+          },
+          "scene": "花園裡開著一朵朵五顏六色的花。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-four-rainbow.webp",
+            "alt": "雨後天空出現顏色鮮明的彩虹",
+            "prompt": "a bright rainbow arching over green hills after rain, with soft clouds in a pale sky",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：雨後的天空出現了什麼？",
+          "answer": [
+            "一道道",
+            "色彩繽紛",
+            "的",
+            "彩虹"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一道道色彩繽紛的彩虹",
+                "correct": true,
+                "feedback": "對！一道道色彩繽紛的彩虹。"
+              },
+              {
+                "text": "一朵朵色彩繽紛的彩虹",
+                "correct": false,
+                "feedback": "彩虹是用「道」來數的，不是「朵」。"
+              }
+            ]
+          },
+          "scene": "雨後天空出現一道道色彩繽紛的彩虹。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "phrase-builder:115BG4K11:05",
+      "pattern_ref": "sentence_pattern:115BG4K11:4daac6ac",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（名詞）有（疊字詞語）的（名詞）。"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "place",
+          "label": "哪裡",
+          "ask": "在哪個地方？"
+        },
+        {
+          "fixed": "有"
+        },
+        {
+          "role": "dup",
+          "label": "疊字詞語",
+          "ask": "用哪一個疊字詞語來形容？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "那裡有什麼東西？"
+        }
+      ],
+      "explain": "「有」「的」照抄，前面放地方，中間放疊字詞語，最後放東西；疊字詞語要適合形容這個東西。",
+      "example": {
+        "chunks": [
+          "天空中",
+          "有",
+          "紅紅綠綠",
+          "的",
+          "氣球"
+        ]
+      },
+      "bank": [
+        {
+          "text": "天空中",
+          "role": "place"
+        },
+        {
+          "text": "書架上",
+          "role": "place"
+        },
+        {
+          "text": "操場邊",
+          "role": "place"
+        },
+        {
+          "text": "紅紅綠綠",
+          "role": "dup"
+        },
+        {
+          "text": "厚厚薄薄",
+          "role": "dup"
+        },
+        {
+          "text": "彎彎曲曲",
+          "role": "dup"
+        },
+        {
+          "text": "氣球",
+          "role": "thing"
+        },
+        {
+          "text": "書",
+          "role": "thing"
+        },
+        {
+          "text": "小路",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "天空中",
+          "有",
+          "紅紅綠綠",
+          "的",
+          "氣球"
+        ],
+        [
+          "書架上",
+          "有",
+          "紅紅綠綠",
+          "的",
+          "書"
+        ],
+        [
+          "書架上",
+          "有",
+          "厚厚薄薄",
+          "的",
+          "書"
+        ],
+        [
+          "操場邊",
+          "有",
+          "彎彎曲曲",
+          "的",
+          "小路"
+        ],
+        [
+          "操場邊",
+          "有",
+          "紅紅綠綠",
+          "的",
+          "氣球"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「天空中」「紅紅綠綠」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「天空中」「紅紅綠綠」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「天空中」「厚厚薄薄」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「天空中」「厚厚薄薄」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「天空中」「厚厚薄薄」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「天空中」「彎彎曲曲」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「天空中」「彎彎曲曲」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "天空中",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「天空中」「彎彎曲曲」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「書架上」「紅紅綠綠」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「書架上」「紅紅綠綠」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「書架上」「厚厚薄薄」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「書架上」「厚厚薄薄」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「書架上」「彎彎曲曲」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「書架上」「彎彎曲曲」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "書架上",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「書架上」「彎彎曲曲」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「操場邊」「紅紅綠綠」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "紅紅綠綠",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「操場邊」「紅紅綠綠」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「操場邊」「厚厚薄薄」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「操場邊」「厚厚薄薄」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。不過「操場邊」「厚厚薄薄」「小路」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "氣球"
+          ],
+          "feedback": "順序對了。不過「操場邊」「彎彎曲曲」「氣球」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        },
+        {
+          "chunks": [
+            "操場邊",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "書"
+          ],
+          "feedback": "順序對了。不過「操場邊」「彎彎曲曲」「書」湊在一起不太自然，想一想那個地方會有什麼、它是什麼樣子。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-dup-shelf.webp",
+            "alt": "書架上放著有厚有薄的書",
+            "prompt": "a wooden bookshelf holding books of different thickness, some thick and some thin, neatly lined up",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：書架上放著什麼？它們有什麼不同？",
+          "answer": [
+            "書架上",
+            "有",
+            "厚厚薄薄",
+            "的",
+            "書"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "書架上有厚厚薄薄的書",
+                "correct": true,
+                "feedback": "對！書架上有厚厚薄薄的書。"
+              },
+              {
+                "text": "書架上有彎彎曲曲的書",
+                "correct": false,
+                "feedback": "書不會彎彎曲曲；圖裡的書有的厚、有的薄。"
+              }
+            ]
+          },
+          "scene": "書架上有厚厚薄薄的書。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K11-dup-path.webp",
+            "alt": "操場旁邊有一條彎彎曲曲的小路",
+            "prompt": "a winding narrow footpath curving along the edge of a school playground with grass on both sides",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：操場旁邊有什麼？它是什麼形狀？",
+          "answer": [
+            "操場邊",
+            "有",
+            "彎彎曲曲",
+            "的",
+            "小路"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "操場邊有彎彎曲曲的小路",
+                "correct": true,
+                "feedback": "對！操場邊有彎彎曲曲的小路。"
+              },
+              {
+                "text": "操場邊有厚厚薄薄的小路",
+                "correct": false,
+                "feedback": "小路不能說厚厚薄薄；圖裡的小路是彎彎曲曲的。"
+              }
+            ]
+          },
+          "scene": "操場邊有一條彎彎曲曲的小路。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K11:x01",
+      "stem": "你心情不好或睡不著的時候，會做什麼事讓自己好一點？",
+      "answer_hint": "自由回答，例如：聽輕輕的音樂、和家人聊天，或抱著玩偶慢慢深呼吸。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "discussion_question:115BG4K11:x02",
+      "stem": "你看過月亮嗎？它是什麼形狀？讓你想到什麼？",
+      "answer_hint": "自由回答，例如：我看過像香蕉一樣彎彎的月亮，讓我想到一艘小船。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K11",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-10",
+    "kind": "活動通知",
+    "situation": "放學前，老師發下一張學校的活動通知。",
+    "title": "中秋賞月晚會",
+    "passage": "星期五晚上六點，操場有賞月晚會。\n請帶一張自己畫的月亮，也請爸媽在聯絡簿上回答是否可以來參加。\n如果天氣好，大家一起欣賞皎潔的月亮；如果下雨，活動依舊舉行，改在體育館。",
+    "signature": "學務處",
+    "lesson_words": [
+      "是否",
+      "皎潔",
+      "依舊"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K11:q1",
+        "question": "賞月晚會什麼時候開始？",
+        "options": [
+          "星期五晚上六點",
+          "星期五早上六點",
+          "星期六晚上六點"
+        ],
+        "answer": "星期五晚上六點",
+        "explanation": "通知上寫：「星期五晚上六點，操場有賞月晚會。」",
+        "evidence": [
+          "星期五晚上六點"
+        ]
+      },
+      {
+        "id": "application:115BG4K11:q2",
+        "question": "如果下雨，活動會怎麼辦？",
+        "options": [
+          "改在體育館舉行",
+          "取消活動",
+          "改到下星期"
+        ],
+        "answer": "改在體育館舉行",
+        "explanation": "通知上寫：「如果下雨，活動依舊舉行，改在體育館。」",
+        "evidence": [
+          "改在體育館"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K11:response",
+      "question": "媽媽問你有沒有準備月亮的圖畫，哪一句回答最合適？",
+      "options": [
+        "有，我已經放進書包了，明天會帶去。",
+        "不知道。",
+        "你自己去看。"
+      ],
+      "answer": "有，我已經放進書包了，明天會帶去。",
+      "explanation": "把事情說清楚，家人才知道你準備好了，不用替你擔心。"
+    },
+    "write": {
+      "prompt": "看到圓圓的月亮，你會想到什麼？用「……就像……」寫一句。",
+      "model": "圓圓的月亮就像一個大餅乾。",
+      "pattern_id": "sentence_pattern:115BG4K11:d9b5a309"
+    }
+  }
+}

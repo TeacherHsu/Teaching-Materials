@@ -4,6 +4,7 @@
 並在課次 JSON 標 image／image_layout。原始 PNG 留在 ~/mandarin-work/<冊別>/idiom-images/。
 已存在的 WebP 不重畫（要重畫先刪檔）。規格：apps/mandarin/AGENTS.md「產圖規格」。
 用法：python3 tools/dabutie/gen_idiom_images.py --lesson 115BG1H01 [--jobs 3] [--dry-run]
+--no-write：只產私有 PNG（~/mandarin-work/<冊別>/idiom-images/），不轉 WebP、不碰 public/ 與課次 JSON。
 """
 from __future__ import annotations
 
@@ -30,6 +31,9 @@ def jobs(lesson_id: str):
         yield idiom, subject, png, out
 
 
+NO_WRITE = False
+
+
 def run(job) -> str:
     idiom, subject, png, out = job
     if not png.exists():
@@ -38,6 +42,17 @@ def run(job) -> str:
                            capture_output=True, text=True)
         if r.returncode or not png.exists():
             return f"FAIL {idiom}: {r.stderr.strip()[-300:]}"
+    if NO_WRITE:
+        from PIL import Image
+        with Image.open(png) as im:
+            im = im.convert("RGB")
+            if im.size != (960, 960):
+                im.thumbnail((960, 960), Image.Resampling.LANCZOS)
+                canvas = Image.new("RGB", (960, 960), "white")
+                canvas.paste(im, ((960 - im.width) // 2, (960 - im.height) // 2))
+                im = canvas
+                im.save(png, "PNG")
+        return f"OK {idiom} (png only)"
     out.parent.mkdir(parents=True, exist_ok=True)
     for q in (82, 74, 66, 58, 50):
         r = subprocess.run(["cwebp", "-quiet", "-q", str(q), "-resize", "960", "960", str(png), "-o", str(out)],
@@ -70,9 +85,11 @@ if __name__ == "__main__":
     ap.add_argument("--lesson", required=True, action="append")
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-write", action="store_true", help="只產私有 PNG，不寫 public/ WebP 與課次 JSON")
     ap.add_argument("--mark-only", action="store_true", help="只把已存在的圖寫進課次 JSON")
     a = ap.parse_args()
-    todo = [j for lid in a.lesson for j in jobs(lid) if not j[3].exists()]
+    NO_WRITE = a.no_write
+    todo = [j for lid in a.lesson for j in jobs(lid) if (not j[2].exists() if NO_WRITE else not j[3].exists())]
     if not a.mark_only:
         print(f"{len(todo)} 張要畫", flush=True)
         if a.dry_run:
@@ -81,5 +98,5 @@ if __name__ == "__main__":
         with ThreadPoolExecutor(a.jobs) as ex:
             for line in ex.map(run, todo):
                 print(line, flush=True)
-    for lid in a.lesson:
+    for lid in ([] if NO_WRITE else a.lesson):
         print(f"{lid}：{mark_lesson(lid)} 個成語已標圖")

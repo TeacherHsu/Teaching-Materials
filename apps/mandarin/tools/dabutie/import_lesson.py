@@ -19,7 +19,7 @@ sys.path.insert(0, str(HERE))
 from common import SourceNotFoundError, desensitize_l0, read_json, write_json  # noqa: E402
 import merge  # noqa: E402
 import source_profiles  # noqa: E402
-from volumes import DEFAULT_VOLUME, get_volume, pedia_path, source_root  # noqa: E402
+from volumes import DEFAULT_VOLUME, get_volume, is_kangxuan, pedia_path, source_root  # noqa: E402
 from extractors import (  # noqa: E402
     characters as ex_characters,
     idioms as ex_idioms,
@@ -32,6 +32,7 @@ from extractors import (  # noqa: E402
     summary as ex_summary,
     vocab_explanations as ex_vocab_explanations,
     word_meanings as ex_word_meanings,
+    kangxuan as ex_kangxuan,
 )
 
 def load_pedia(volume: dict | None = None) -> dict:
@@ -77,6 +78,8 @@ def validate_src(src: Path, volume: dict | None = None) -> None:
 def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volume: dict | None = None) -> dict:
     volume = volume or get_volume(DEFAULT_VOLUME)
     validate_src(src, volume)
+    if is_kangxuan(volume):
+        return run_extractors_kangxuan(src, lesson_no, work, volume)
     lay = volume["layout"]
     steps = [
         ("characters", lambda: ex_characters.extract(
@@ -124,6 +127,49 @@ def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volu
     return raw
 
 
+def run_extractors_kangxuan(src: Path, lesson_no: int, work: Path, volume: dict) -> dict:
+    """康軒版：全冊一份 .doc 的來源由 extractors/kangxuan.py 一次抽完（不需 Word 轉檔、不需 work/converted）。
+    12 課文結構表的段落對應是人工作業：work/raw/lessonNN/structure_map.json 若標 manual: true 就原樣保留。"""
+    try:
+        raw = ex_kangxuan.extract_all(src, lesson_no, volume, ex_kangxuan.default_resolver())
+    except SourceNotFoundError as e:
+        print(f"[匯入失敗] {e}", file=sys.stderr)
+        sys.exit(2)
+    raw.pop("title", None)
+    lesson_dir = work / "raw" / f"lesson{lesson_no:02d}"
+    manual = lesson_dir / "structure_map.json"
+    if manual.exists():
+        try:
+            kept = read_json(manual)
+        except Exception:
+            kept = None
+        if kept and kept.get("manual"):
+            raw["structure_map"] = kept
+    for key, data in raw.items():
+        write_json(lesson_dir / f"{key}.json", data)
+    return raw
+
+
+def _sentence_pattern_raw_items(raw: dict) -> list[dict]:
+    """與 sentence_patterns 同序的原始項目（康軒：head／analysis 的原文只進 work/rewrite-queue）。"""
+    out = []
+    for items in raw["phrases_sentences"].get("sections", {}).values():
+        out.extend(items)
+    out.extend({} for _ in raw["sentence_patterns"].get("items", []))
+    return out
+
+
+def _sentence_pattern_textbook(raw: dict) -> list[list[str]]:
+    """康軒 07 的「原」行（課文原句，與 _sentence_pattern_originals 同序）；只進 work/rewrite-queue。"""
+    out = []
+    for items in raw["phrases_sentences"].get("sections", {}).values():
+        for it in items:
+            out.append(it.get("originals", []))
+    for _ in raw["sentence_patterns"].get("items", []):
+        out.append([])
+    return out
+
+
 def _sentence_pattern_originals(raw: dict) -> list[list[str]]:
     """對應 merge.build_sentence_patterns 的組裝順序：先 08 各分類項目，後 09 反向歸課項目。"""
     out = []
@@ -133,6 +179,15 @@ def _sentence_pattern_originals(raw: dict) -> list[list[str]]:
     for it in raw["sentence_patterns"].get("items", []):
         out.append([it.get("sentence", "")])
     return out
+
+
+def keep_unapproved_listening(module: dict, existing: dict | None, items: list[dict]) -> dict:
+    """聽聽看題目還有未核准（draft／rejected）的，既有 modules.listening 是 missing 就維持 missing；
+    不得因匯入器重算題數就翻成 available（2026-12-10 康軒四下冪等重建）。"""
+    prev = ((existing or {}).get("modules") or {}).get("listening")
+    if prev and prev.get("status") == "missing" and any(it.get("status") != "approved" for it in items):
+        return prev
+    return module
 
 
 def module_entry(label: str, activity: str, count: int, threshold: int = 3, note: str = "") -> dict:
@@ -154,6 +209,15 @@ def carry_site_authored(lesson: dict, existing: dict | None) -> dict:
         if existing and key in existing:
             lesson[key] = existing[key]
     return lesson
+
+
+def _unit_for(raw: dict, existing: dict | None, kangxuan: bool) -> dict:
+    """康軒單元名稱取 11 課文導讀（事實欄位）；其他冊別沿用既有或 TODO。"""
+    if kangxuan:
+        unit = raw["summary"].get("unit") or {}
+        if unit.get("no") and unit.get("title"):
+            return {"no": unit["no"], "title": unit["title"]}
+    return (existing or {}).get("unit", {"no": 1, "title": "TODO: 單元名稱待補"})
 
 
 def main():
@@ -179,6 +243,9 @@ def main():
     if pedia_title and "：" in pedia_title:
         pedia_title = pedia_title.split("：", 1)[1]
     lesson_title = pedia_title or ""
+    kangxuan = is_kangxuan(volume)
+    if kangxuan:  # 康軒課名以 03 課文檔檔名為準（只列目錄，不讀課文內容）
+        lesson_title = ex_kangxuan.lesson_titles(src, volume["layout"]).get(lesson_no, lesson_title)
 
     existing = None
     if out_path.exists():
@@ -190,7 +257,7 @@ def main():
     raw = run_extractors(src, lesson_no, work, lesson_title, volume)
 
     # ---- characters ----
-    characters, char_todos = merge.build_characters(raw["characters"], pedia, lesson_id)
+    characters, char_todos = merge.build_characters(raw["characters"], pedia, lesson_id, (existing or {}).get("characters"))
 
     # ---- pedia 生字一致性比對 ----
     pedia_chars = pedia_entry.get("習寫字", []) + pedia_entry.get("認讀字", [])
@@ -210,7 +277,8 @@ def main():
             "words: 05語詞解釋不可用（" + (profile.get("note") or "來源缺檔或本課尚未轉檔") +
             "），fallback 回 06字義分析 造詞，非課本目標語詞正本"
         )
-    word_meanings = merge.build_word_meanings(raw["word_meanings"])  # 生字卡造詞，維持用 06
+    # 生字卡造詞，維持用 06；康軒 09 字義前端沒有用到且屬一字多義備料，只留 work raw，公開檔不放
+    word_meanings = [] if kangxuan else merge.build_word_meanings(raw["word_meanings"])
 
     # ---- idioms ----
     existing_idioms_by_id = merge.index_existing(existing, "idioms")
@@ -222,7 +290,7 @@ def main():
     # ---- sentence_patterns ----
     existing_sp_by_id = merge.index_existing(existing, "sentence_patterns")
     sentence_patterns = merge.build_sentence_patterns(
-        raw["phrases_sentences"], raw["sentence_patterns"], lesson_id, existing_sp_by_id
+        raw["phrases_sentences"], raw["sentence_patterns"], lesson_id, existing_sp_by_id, kangxuan=kangxuan
     )
 
     # ---- rhetoric ----
@@ -231,7 +299,8 @@ def main():
 
     # ---- paragraph_summary / main_idea ----
     existing_paragraph_by_id = merge.index_existing(existing, "paragraph_summary")
-    paragraph_summary = merge.build_paragraph_summary(raw["summary"], raw["structure_map"], lesson_id, existing_paragraph_by_id)
+    paragraph_summary = merge.build_paragraph_summary(raw["summary"], raw["structure_map"], lesson_id, existing_paragraph_by_id,
+                                                      kangxuan=kangxuan)
     main_idea = merge.build_main_idea(raw["summary"], lesson_id, (existing or {}).get("main_idea"))
 
     # ---- reading_questions ----
@@ -241,7 +310,10 @@ def main():
     # ---- polysemy（一字多義；權威字義來源 05■字義辨正，翰林 profile）----
     existing_polysemy_by_id = merge.index_existing(existing, "polysemy")
     polysemy_authority = raw["vocab_explanations"].get("polysemy_groups", []) if profile.get("polysemy_authority_source") == "vocab_explanations" else []
-    polysemy = merge.build_polysemy(raw["word_meanings"], lesson_id, existing_polysemy_by_id, authority_records=polysemy_authority)
+    if kangxuan:
+        polysemy = []  # D2：康軒四下一字多義本次不做，模組維持未開放（09 字義只留 work raw，供日後使用）
+    else:
+        polysemy = merge.build_polysemy(raw["word_meanings"], lesson_id, existing_polysemy_by_id, authority_records=polysemy_authority)
 
     # ---- polysemy_senses（05字義辨正權威字義本體）／polyphones（一字多音）／lookalikes（形似字）----
     existing_polysemy_senses_by_id = merge.index_existing(existing, "polysemy_senses")
@@ -258,7 +330,7 @@ def main():
     lesson = {
         "lesson_id": lesson_id,
         "volume": {"code": volume["code"], "publisher": volume["publisher"], "grade": volume["grade"], "term": volume["term"]},
-        "unit": (existing or {}).get("unit", {"no": 1, "title": "TODO: 單元名稱待補"}),
+        "unit": _unit_for(raw, existing, kangxuan),
         "lesson_no": lesson_no,
         "title": lesson_title or (existing or {}).get("title", "TODO"),
         "author": (existing or {}).get("author", ""),
@@ -299,9 +371,11 @@ def main():
             "polyphones": module_entry("一字多音", "polyphones", len(polyphones), threshold=1),
             "lookalikes": module_entry("形似字", "lookalikes", len(lookalikes), threshold=1),
             "structure_map": module_entry("課文地圖", "structure-map", len(paragraph_summary)),
-            "listening": module_entry("聽聽看", "listening-quiz", len(listening["items"]),
-                                       note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
-            "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric)),
+            "listening": keep_unapproved_listening(
+                module_entry("聽聽看", "listening-quiz", len(listening["items"]),
+                             note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
+                existing, listening["items"]),
+            "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric), threshold=1 if kangxuan else 3),
             "review": module_entry("舊字新詞", "review-words", 0, note="教材待補：需累積跨課 review_words.by_lesson 後才可用"),
             # 照樣造短語：內容（phrase_builders）由網站端另行撰寫，模組狀態由前端依資料判斷
             "phrase_builder": {"label": "照樣造短語"},
@@ -325,11 +399,16 @@ def main():
             ])
         ],
         "sentence_pattern_examples": [
-            {"id": p["id"], "category": p["category"], "original_examples": raw_examples}
-            for p, raw_examples in zip(sentence_patterns, _sentence_pattern_originals(raw))
+            {"id": p["id"], "category": p["category"], "original_examples": raw_examples,
+             **({"textbook_originals": tb} if tb else {}),
+             **({"head_original": ri.get("head"), "analysis_original": ri.get("analysis")} if kangxuan and ri else {})}
+            for p, raw_examples, tb, ri in zip(sentence_patterns, _sentence_pattern_originals(raw),
+                                               _sentence_pattern_textbook(raw), _sentence_pattern_raw_items(raw))
         ],
         "paragraph_summary": [
-            {"id": p["id"], "para_no": p["para_no"], "original": orig.get("summary")}
+            {"id": p["id"], "para_no": p["para_no"], "original": orig.get("summary"),
+             **({"question": orig["question"], "section": orig.get("section"), "para_span": orig.get("para_span")}
+                if "question" in orig else {})}
             for p, orig in zip(paragraph_summary, raw["summary"].get("paragraphs", []))
         ],
         "main_idea": {
@@ -337,7 +416,9 @@ def main():
             "theme_original": raw["summary"].get("theme"),
         },
         "reading_questions": [
-            {"id": q["id"], "stem_original": it.get("stem"), "answer_hint_original": it.get("answer_hint")}
+            {"id": q["id"], "stem_original": it.get("stem"), "answer_hint_original": it.get("answer_hint"),
+             **({"free_response": it.get("free_response"), "table_answer": it.get("table_answer"),
+                 "table_original": it.get("table")} if "free_response" in it else {})}
             for q, it in zip(reading_questions, raw["reading_questions"].get("items", []))
         ],
         "rhetoric_examples": [
@@ -386,7 +467,7 @@ def main():
     ]
     report_lines += (pedia_diff or ["（無差異）"])
     report_lines += ["", "## TODO"]
-    todos = char_todos + word_todos + raw["vocab_explanations"].get("todos", [])
+    todos = char_todos + word_todos + raw["vocab_explanations"].get("todos", []) + raw["characters"].get("todos", [])
     if listening["status"] == "missing":
         todos.append("16聆聽練習：第1課無對應檔案，modules.listening 標 missing（規格 §6 風險3 已預告）")
     if not sentence_patterns:

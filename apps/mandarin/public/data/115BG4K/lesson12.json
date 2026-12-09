@@ -1,0 +1,2097 @@
+{
+  "lesson_id": "115BG4K12",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "故事變裝秀"
+  },
+  "lesson_no": 12,
+  "title": "如來佛的手掌心",
+  "author": "",
+  "blurb": "從孫悟空與如來佛比本領的故事，看見驕傲自大的後果，也學習用謙虛的態度面對別人。",
+  "characters": [
+    {
+      "char": "乖",
+      "zhuyin": "ㄍㄨㄞ",
+      "stroke_count": 8,
+      "radical": "丿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=乖",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "筋",
+      "zhuyin": "ㄐㄧㄣ",
+      "stroke_count": 12,
+      "radical": "竹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=筋",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "斗",
+      "zhuyin": "ㄉㄡˇ",
+      "stroke_count": 4,
+      "radical": "斗",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=斗",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "箍",
+      "zhuyin": "ㄍㄨ",
+      "stroke_count": 14,
+      "radical": "竹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=箍",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "喚",
+      "zhuyin": "ㄏㄨㄢˋ",
+      "stroke_count": 12,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=喚",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "掀",
+      "zhuyin": "ㄒㄧㄢ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=掀",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "修",
+      "zhuyin": "ㄒㄧㄡ",
+      "stroke_count": 10,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=修",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "咒",
+      "zhuyin": "ㄓㄡˋ",
+      "stroke_count": 8,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=咒",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "橘",
+      "zhuyin": "ㄐㄩˊ",
+      "stroke_count": 16,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=橘",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "擋",
+      "zhuyin": "ㄉㄤˇ",
+      "stroke_count": 16,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=擋",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "掏",
+      "zhuyin": "ㄊㄠ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=掏",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "齊",
+      "zhuyin": "ㄑㄧˊ",
+      "stroke_count": 14,
+      "radical": "齊",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=齊",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "聖",
+      "zhuyin": "ㄕㄥˋ",
+      "stroke_count": 13,
+      "radical": "耳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=聖",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "砰",
+      "zhuyin": "ㄆㄥ",
+      "stroke_count": 10,
+      "radical": "石",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=砰",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    },
+    {
+      "char": "壓",
+      "zhuyin": "ㄧㄚ",
+      "stroke_count": 17,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=壓",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K12:a4b4ae25",
+      "word": "乖乖",
+      "zhuyin": "ㄍㄨㄞ ㄍㄨㄞ",
+      "meaning": "安靜、順從",
+      "example_sentence": "弟弟乖乖的坐在椅子上，等媽媽幫他擦藥。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-01.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "義項判讀（待 CF 確認）：官方語詞解釋「安靜、順從」對應簡編本「乖乖」(一) ㄍㄨㄞ ㄍㄨㄞ 第1義；(二) ㄍㄨㄞ ˙ㄍㄨㄞ 是表驚嘆的助詞，不合本課語境"
+    },
+    {
+      "id": "word:115BG4K12:21716f4c",
+      "word": "筋斗雲",
+      "zhuyin": "ㄐㄧㄣ ㄉㄡˇ ㄩㄣˊ",
+      "meaning": "西遊記中，孫悟空飛行時所乘的雲",
+      "example_sentence": "孫悟空一翻身，就跳上筋斗雲飛走了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-02.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本詞＋字（待 CF 確認）：簡編本有「筋斗」ㄐㄧㄣ ㄉㄡˇ，「雲」只有一讀"
+    },
+    {
+      "id": "word:115BG4K12:4d9c6825",
+      "word": "金箍棒",
+      "zhuyin": "ㄐㄧㄣ ㄍㄨ ㄅㄤˋ",
+      "meaning": "孫悟空使用的兵器，可大可小。",
+      "example_sentence": "孫悟空的金箍棒可以變大，也可以變小，平常藏在耳朵裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-03.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；金、箍、棒各只有一讀",
+      "meaning_original": "西遊記中主角孫悟空所持的兵器，原為大禹治水時，定江海深淺的一塊神鐵，重一萬三千五百斤，可大可小，兩端套有金箍，中間為一段烏鐵，上刻﹁如意金箍棒﹂，是一件十分厲害的特殊武器",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K12:8257b69e",
+      "word": "呼風喚雨",
+      "zhuyin": "ㄏㄨ ㄈㄥ ㄏㄨㄢˋ ㄩˇ",
+      "meaning": "形容神仙或道士法力強大，能夠召喚風雨。",
+      "example_sentence": "故事裡的龍王能呼風喚雨，讓大地下起及時雨。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-04.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "比喻人神通廣大，深具影響力",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K12:3068256f",
+      "word": "掀翻",
+      "zhuyin": "ㄒㄧㄢ ㄈㄢ",
+      "meaning": "掀起翻倒",
+      "example_sentence": "一陣強風吹來，把路邊攤位的帳篷都掀翻了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-05.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:64c79351",
+      "word": "修行",
+      "zhuyin": "ㄒㄧㄡ ㄒㄧㄥˊ",
+      "meaning": "學佛、學道",
+      "example_sentence": "故事裡的小和尚每天早起打掃、念經，認真修行。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-06.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:6ca3106c",
+      "word": "咒語",
+      "zhuyin": "ㄓㄡˋ ㄩˇ",
+      "meaning": "宗教上認為有特殊力量的話。",
+      "example_sentence": "仙女念出咒語，南瓜就變成了一輛馬車。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-07.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "宗教上稱具有特殊力量的詞語或語句",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K12:b11202a3",
+      "word": "掏出",
+      "zhuyin": "ㄊㄠ ㄔㄨ",
+      "meaning": "取出、拿出",
+      "example_sentence": "他從口袋裡掏出一顆糖，送給哭泣的妹妹。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-08.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；掏、出各只有一讀"
+    },
+    {
+      "id": "word:115BG4K12:a7160416",
+      "word": "齊天大聖",
+      "zhuyin": "ㄑㄧˊ ㄊㄧㄢ ㄉㄚˋ ㄕㄥˋ",
+      "meaning": "西遊記中美猴王 孫悟空的稱號",
+      "example_sentence": "孫悟空給自己取了一個響亮的名號，叫作齊天大聖。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-09.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字＋詞（待 CF 確認）：簡編本有「大聖」ㄉㄚˋ ㄕㄥˋ；「齊」本課生字已判 ㄑㄧˊ（齊等義）；「大」ㄉㄞˋ 簡編本只用於「大夫」"
+    },
+    {
+      "id": "word:115BG4K12:f0175274",
+      "word": "壓住",
+      "zhuyin": "ㄧㄚ ㄓㄨˋ",
+      "meaning": "用東西壓在上面。",
+      "example_sentence": "我把紙條放在桌上，用石頭壓住，免得被風吹走。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-10.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "以物品覆蓋其上",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K12:143be3d4",
+      "word": "日日夜夜",
+      "zhuyin": "ㄖˋ ㄖˋ ㄧㄝˋ ㄧㄝˋ",
+      "meaning": "每天每夜，形容時時刻刻、隨時",
+      "example_sentence": "為了參加比賽，姐姐日日夜夜都在練習彈琴。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-11.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:5345feb4",
+      "word": "形影不離",
+      "zhuyin": "ㄒㄧㄥˊ ㄧㄥˇ ㄅㄨˋ ㄌㄧˊ",
+      "meaning": "形容關係親密，無時無刻不在一起",
+      "example_sentence": "我和同桌是好朋友，上學、下課都形影不離。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-12.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:1b943927",
+      "word": "曾幾何時",
+      "zhuyin": "ㄘㄥˊ ㄐㄧˇ ㄏㄜˊ ㄕˊ",
+      "meaning": "時間沒過多久，有感慨之意",
+      "example_sentence": "曾幾何時，這棵小樹苗已經長得比屋頂還高了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:fc89b314",
+      "word": "落花流水",
+      "zhuyin": "ㄌㄨㄛˋ ㄏㄨㄚ ㄌㄧㄡˊ ㄕㄨㄟˇ",
+      "meaning": "形容殘敗零落、亂七八糟的樣子；常說「被打得落花流水」，表示輸得很慘。",
+      "example_sentence": "躲避球比賽時，我們班把對手打得落花流水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-14.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "形容零落殘敗、亂七八糟的景象",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-10"
+    },
+    {
+      "id": "word:115BG4K12:59ee2e44",
+      "word": "洋洋得意",
+      "zhuyin": "ㄧㄤˊ ㄧㄤˊ ㄉㄜˊ ㄧˋ",
+      "meaning": "十分得意的樣子",
+      "example_sentence": "他考了一百分，洋洋得意的把考卷拿給大家看。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-15.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K12:3b2d70ba",
+      "word": "十萬八千里",
+      "zhuyin": "ㄕˊ ㄨㄢˋ ㄅㄚ ㄑㄧㄢ ㄌㄧˇ",
+      "meaning": "形容距離極遠或相差懸殊",
+      "example_sentence": "外婆住在很遠的國外，離我家好像有十萬八千里。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG4K/lesson12/vocabulary/l12-16.webp",
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "簡編本逐字（待 CF 確認）：簡編本無整詞；五字各只有一讀"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K12:d8ab44f8",
+      "idiom": "才高八斗",
+      "definition": "比喻才學極高。",
+      "related_char": "斗",
+      "image": "idioms/才高八斗.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K12:09f2e376",
+      "idiom": "不修邊幅",
+      "definition": "形容不講究衣飾儀容，或形容不拘形式小節。",
+      "related_char": "修",
+      "image": "idioms/不修邊幅.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K12:af6b47b9",
+      "idiom": "並駕齊驅",
+      "definition": "比喻彼此實力差不多，不分高下。",
+      "related_char": "齊",
+      "image": "idioms/並駕齊驅.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "多匹馬並排駕車，齊頭奔馳。比喻彼此實力相當，不分軒輊。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K12:a9d2ed27",
+      "idiom": "雙管齊下",
+      "definition": "手握雙管同時作畫。比喻同時採用兩種辦法來做事。",
+      "related_char": "齊",
+      "image": "idioms/雙管齊下.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K12:4392bbd1",
+      "idiom": "參差不齊",
+      "definition": "雜亂不整齊。",
+      "related_char": "齊",
+      "image": "idioms/參差不齊.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG4K12:3dac97ac",
+      "idiom": "泰山壓卵",
+      "definition": "比喻強的一方和弱的一方差很多，強的一定會贏。",
+      "related_char": "壓",
+      "image": "idioms/泰山壓卵.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）",
+      "definition_original": "用巨大的泰山來壓渺小脆弱的雞蛋。比喻強弱懸殊，穩操勝算。",
+      "definition_approved_by": "CF",
+      "definition_approved_on": "2026-12-10",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K12:才高八斗:915f2ff2",
+      "idiom_id": "idiom:115BG4K12:d8ab44f8",
+      "rewritten": "他寫的詩又美又有創意，同學都說他才高八斗。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K12:不修邊幅:6d91eec1",
+      "idiom_id": "idiom:115BG4K12:09f2e376",
+      "rewritten": "那位老科學家總是不修邊幅，頭髮亂亂的，可是一談到實驗就眼睛發亮。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K12:並駕齊驅:06309900",
+      "idiom_id": "idiom:115BG4K12:af6b47b9",
+      "rewritten": "兩位選手的實力差不多，在跑道上並駕齊驅，誰也沒有落後。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K12:雙管齊下:bd1af9fd",
+      "idiom_id": "idiom:115BG4K12:a9d2ed27",
+      "rewritten": "要把字寫好，要多練習，也要多觀察，雙管齊下才進步得快。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K12:參差不齊:b03edd0b",
+      "idiom_id": "idiom:115BG4K12:4392bbd1",
+      "rewritten": "花園裡的小草長得參差不齊，爸爸拿出剪刀把它們修整齊。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K12:泰山壓卵:537895a5",
+      "idiom_id": "idiom:115BG4K12:3dac97ac",
+      "rewritten": "冠軍隊對上剛成立的新隊，就像泰山壓卵，輸贏早就知道了。",
+      "status": "approved",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K12:35b9f653",
+      "category": "短語練習",
+      "head": "（疊字詞）（動詞）著（名詞）",
+      "structure": "（疊字詞）（動詞）著（名詞）",
+      "description": "描述動作狀態的短語。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "靜靜看著星星",
+        "輕輕抱著小貓",
+        "慢慢吃著蘋果"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:a8485da4",
+      "category": "短語練習",
+      "head": "（名詞）般的（名詞）",
+      "structure": "（名詞）般的（名詞）",
+      "description": "描述事物的短語。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "棉花般的雲朵",
+        "彩虹般的橋",
+        "星星般的眼睛"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:f5018b51",
+      "category": "造句練習",
+      "head": "日日夜夜",
+      "structure": "日日夜夜",
+      "description": "每天每夜，形容時時刻刻、隨時。",
+      "guide": "請學生先假設一個生活情境，再說出這種情況會時時刻刻發生什麼事。",
+      "analysis": "",
+      "examples": [
+        "外婆日日夜夜照顧著生病的小狗，直到牠康復。",
+        "為了這次演講，小美日日夜夜都在練習。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:1d30e325",
+      "category": "造句練習",
+      "head": "形影不離",
+      "structure": "形影不離",
+      "description": "形容關係親密，無時無刻不在一起。",
+      "guide": "教師先引導學生思考哪些人會一直在一起，或是什麼樣的人會和哪種東西關係緊密，再請學生造句練習。",
+      "analysis": "",
+      "examples": [
+        "小狗和小主人形影不離，走到哪裡都跟著。",
+        "那對雙胞胎姐妹感情很好，上學放學都形影不離。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:4fc464bf",
+      "category": "造句練習",
+      "head": "呼風喚雨",
+      "structure": "呼風喚雨",
+      "description": "比喻人神通廣大，深具影響力。",
+      "guide": "請學生先假設什麼樣的人物會有深遠的影響力，再搭配說出這種情況會發生什麼事。",
+      "analysis": "",
+      "examples": [
+        "神話故事裡的龍王能呼風喚雨，想下雨就下雨。",
+        "這位籃球明星在球場上呼風喚雨，帶領球隊拿下冠軍。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:dd0fb04e",
+      "category": "造句練習",
+      "head": "曾幾何時",
+      "structure": "曾幾何時",
+      "description": "時間沒過多久，有感慨之意。",
+      "guide": "教師先假設某種情境，再請學生聯想，隔了一段時間後，可能有什麼改變，並用「曾幾何時」把對事物改變的感慨寫出來。",
+      "analysis": "",
+      "examples": [
+        "曾幾何時，這條小路已經鋪上了新的柏油。",
+        "曾幾何時，我已經從一年級的小朋友，變成四年級的學生了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:b6db6dfa",
+      "category": "造句練習",
+      "head": "落花流水",
+      "structure": "落花流水",
+      "description": "形容零落殘敗、亂七八糟的景象。",
+      "guide": "教師先引導學生思考在哪些情況下會有殘敗的可能，再請學生造句練習。",
+      "analysis": "",
+      "examples": [
+        "颱風過後，花園被吹得落花流水，到處都是斷枝。",
+        "下棋時，爺爺把我打得落花流水，我決定再多練習。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:e9021b16",
+      "category": "造句練習",
+      "head": "洋洋得意",
+      "structure": "洋洋得意",
+      "description": "十分得意的樣子。",
+      "guide": "請學生先連結生活經驗，思考哪種情境會讓人非常得意，再請學生練習造句。",
+      "analysis": "",
+      "examples": [
+        "他贏了棋賽，洋洋得意的笑著。",
+        "弟弟穿上新球鞋，洋洋得意的在家裡走來走去。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:84ddfcb1",
+      "category": "造句練習",
+      "head": "十萬八千里",
+      "structure": "十萬八千里",
+      "description": "形容距離極遠或相差懸殊。",
+      "guide": "教師先引導學生思考哪些情況的差距很大，再請學生造句練習。",
+      "analysis": "",
+      "examples": [
+        "我的畫和老師的畫比起來，還差十萬八千里。",
+        "這雙鞋子的價錢和我的零用錢，簡直差了十萬八千里。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:a4b5b038",
+      "category": "句型練習",
+      "head": "如果……就……",
+      "structure": "如果……就……",
+      "description": "假設複句，由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種情況，後一個分句說明由這種假設情況產生的結果。",
+      "guide": "教師先引導學生提出一個假設的情境，接著請學生說出這個情境下會發生的狀態。",
+      "analysis": "「如果」先假設一件事，「就」說明這件事真的發生時，會有什麼結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "如果明天天氣好，我們就去郊遊。",
+        "如果你願意幫忙，這件事就能早點完成。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:bf35851d",
+      "category": "句型練習",
+      "head": "不僅……還……",
+      "structure": "不僅……還……",
+      "description": "遞進複句，由兩個或兩個以上的分句組成，前一個分句表示一個意思，後一個分句在範圍、數量、程度、時間等方面所表示的意思，則比前句更進一層。",
+      "guide": "教師可先設定情境或提供圖片，請學生設想兩種呈現的狀態，安排的後句在範圍、數量或程度等要比前句更進一層。",
+      "analysis": "「還」後面說的事，比「不僅」前面更進一步，也比較不容易做到。",
+      "analysis_status": "approved",
+      "examples": [
+        "小狗不僅會坐下，還會握手。",
+        "這個故事不僅很有趣，還教我們做人的道理。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:dcea6be6",
+      "category": "教冊句型總表",
+      "head": "遞進複句",
+      "structure": "遞進複句",
+      "description": "由兩個或兩個以上的分句組成，前一個分句表示一個意思，後一個分句在範圍、數量、程度、時間等方面所表示的意思，則比前句更進一層。常用的關聯詞有「更」、「並且」、「不但……而且……」、「不僅……還……」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟不僅把功課寫完，還幫媽媽洗了碗。",
+        "這家書店不僅有很多新書，還有舒服的座位。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K12:8ed10dba",
+      "category": "教冊句型總表",
+      "head": "假設複句",
+      "structure": "假設複句",
+      "description": "由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種情況，後一個分句說明由這種假設情況產生的結果。常用的關聯詞有：「如果（倘若）……就（那麼）……」、「就是……也……」、「假如」、「假使」、「假若」、「要是」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "如果你能準時到校，老師就不會擔心了。",
+        "假如明天下雨，運動會就改期。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K12:179da843",
+      "figure": "排比",
+      "note": "三個以上結構相同或相似的短語或句子，表達同一範圍或性質相關的意念，清楚的表達物象多樣化的性質，以加強語勢與節奏感的修辭方法。",
+      "example": "我喜歡﹁在草地上奔跑﹂，我喜歡﹁在樹下乘涼﹂，我喜歡﹁在河邊聽流水﹂。",
+      "status": "approved",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）",
+      "child_note": "三句以上、結構相似的句子排在一起，讀起來有節奏，意思也更有力量。"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K12:52a3bb89",
+      "para_no": 1,
+      "summary": "孫悟空只能乖乖待著，每天望著天空，懷念以前呼風喚雨、自由自在的日子。",
+      "structure_role": "感受",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "structure_block": "感受"
+    },
+    {
+      "id": "paragraph_summary:115BG4K12:e6edebc3",
+      "para_no": 2,
+      "summary": "孫悟空大鬧東海、掀翻天宮，如來佛出面要收服他，兩人約好比一比，看孫悟空能不能逃出手掌心。",
+      "structure_role": "起因",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 2,
+      "paragraph_span": [
+        2,
+        4
+      ],
+      "structure_block": "起因"
+    },
+    {
+      "id": "paragraph_summary:115BG4K12:16e41cc9",
+      "para_no": 5,
+      "summary": "孫悟空很有自信，覺得自己的筋斗雲那麼快，如來佛一定會輸。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 5,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K12:793c5c6e",
+      "para_no": 6,
+      "summary": "孫悟空飛得很遠，看到五根大柱子，以為到了西天的盡頭，還在柱子上留下記號。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 6,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG4K12:b35f91ac",
+      "para_no": 7,
+      "summary": "回去之後，孫悟空才發現記號寫在如來佛的手指上；他想開溜，卻被一座大山壓住，失去了自由。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 7,
+      "paragraph_span": [
+        7,
+        10
+      ],
+      "structure_block": "結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K12:cdcdc5de",
+    "gist": "孫悟空大鬧天宮，如來佛出面和他比賽，說只要他逃得出手掌心，就讓出天宮。孫悟空以為自己飛到了西天的盡頭，還留下記號，沒想到記號寫在如來佛的手指上。最後他被壓在一座山下，失去了自由。",
+    "theme": "做人要謙虛，不要太驕傲，也要勇敢面對自己犯的錯。",
+    "status": "approved",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG4K12:vague",
+        "type": "vague",
+        "text": "這個故事寫了孫悟空的一些事，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      },
+      {
+        "id": "main_idea_distractor:115BG4K12:offtopic",
+        "type": "offtopic",
+        "text": "這個故事介紹孫悟空怎麼學會七十二變，還教我們怎麼做筋斗雲。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-10"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K12:683a0365",
+      "stem": "這一課有哪些角色？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "有孫悟空和如來佛。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:da0ed133",
+      "stem": "如來佛為什麼要來收服孫悟空？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為孫悟空到處搗亂，連天宮的神仙都對付不了，天上亂成一團。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:004f5f3e",
+      "stem": "孫悟空聽到有人喊「住手」，還質問對方是誰，這表示他當時心情怎麼樣？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他正得意的時候被人打斷，所以覺得不高興、有點生氣。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:391a4f87",
+      "stem": "孫悟空一開始為什麼這麼有自信，覺得自己會贏？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為他的筋斗雲一下子就能飛得很遠，又打贏了天宮的神仙，覺得沒有人比得過他。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:e038f70b",
+      "stem": "孫悟空為了飛出如來佛的手掌，一共做了哪些準備和動作？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他先拿出金箍棒，站上筋斗雲，再跳到如來佛的手掌上，念過咒語後，快速往西邊飛。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:cafdedb4",
+      "stem": "為什麼孫悟空會以為五根大柱子是西天的盡頭？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他已經飛了很遠，而且大柱子擋在前面，怎麼飛都過不去，他就以為到了盡頭。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:97dfb6f2",
+      "stem": "如來佛為什麼一邊笑，一邊伸出手掌給孫悟空看？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為孫悟空以為自己寫在柱子上的記號，其實是寫在如來佛的手指上，他根本沒有飛出去。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:81644a17",
+      "stem": "孫悟空為什麼會失去自由？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他比賽輸了，想要逃走時被如來佛抓住，被一座山壓住了。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:ec19528d",
+      "stem": "你覺得如來佛是個怎麼樣的人？請從課文裡找理由。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空自己認輸。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    },
+    {
+      "id": "reading_question:115BG4K12:39dbf7bb",
+      "stem": "課文一開頭就說孫悟空沒有了自由，後面才講原因，這樣安排有什麼好處？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "先讓讀的人知道結果，會很好奇孫悟空怎麼會變成這樣，就會想繼續讀下去。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K12:a0d06168",
+      "stem": "課文為什麼取名叫「如來佛的手掌心」？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "因為孫悟空飛得再遠，還是在如來佛的手掌裡，沒有真正離開。這件事是整個故事的關鍵，所以拿來當題目。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K12:89328dd1",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "喚",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "呼風喚雨、召喚"
+        },
+        {
+          "char": "換",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "交換、更換"
+        },
+        {
+          "char": "煥",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "煥發、煥然一新"
+        },
+        {
+          "char": "渙",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "渙散、渙然冰釋"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K12:bcce8987",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "掀",
+          "zhuyin": "ㄒㄧㄢ",
+          "example": "掀翻、掀開"
+        },
+        {
+          "char": "欣",
+          "zhuyin": "ㄒㄧㄣ",
+          "example": "欣賞、欣慰"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K12:808628b8",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "擋",
+          "zhuyin": "ㄉㄤˇ",
+          "example": "阻擋、擋箭牌"
+        },
+        {
+          "char": "檔",
+          "zhuyin": "ㄉㄤˇ",
+          "example": "檔案、檔期"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K12:254cd370",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "掏",
+          "zhuyin": "ㄊㄠ",
+          "example": "掏出、掏錢"
+        },
+        {
+          "char": "淘",
+          "zhuyin": "ㄊㄠˊ",
+          "example": "淘汰、淘氣"
+        },
+        {
+          "char": "陶",
+          "zhuyin": "ㄊㄠˊ",
+          "example": "陶罐、陶醉"
+        },
+        {
+          "char": "啕",
+          "zhuyin": "ㄊㄠˊ",
+          "example": "嚎啕大哭"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K12:92d25158",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "砰",
+          "zhuyin": "ㄆㄥ",
+          "example": "砰的一聲"
+        },
+        {
+          "char": "評",
+          "zhuyin": "ㄆㄧㄥˊ",
+          "example": "評分、書評"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG4K12:01",
+      "passage": "孫悟空鬧翻了天宮，如來佛出現說要收服他。",
+      "stem": "孫悟空鬧翻了天宮，如來佛出現說要收服他。",
+      "question": "誰來收服孫悟空？",
+      "options": [
+        "如來佛",
+        "玉皇大帝",
+        "哪吒"
+      ],
+      "answer": "如來佛",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K12:02",
+      "passage": "如來佛說，只要孫悟空能逃出他的手掌心，就把天宮讓給他。",
+      "stem": "如來佛說，只要孫悟空能逃出他的手掌心，就把天宮讓給他。",
+      "question": "孫悟空做到什麼事，就能得到天宮？",
+      "options": [
+        "從如來佛的手掌飛出去",
+        "打贏玉皇大帝",
+        "學會七十二變"
+      ],
+      "answer": "從如來佛的手掌飛出去",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    },
+    {
+      "id": "listening:115BG4K12:03",
+      "passage": "孫悟空在大柱子上留下記號，回頭才發現，記號寫在如來佛的手指上。",
+      "stem": "孫悟空在大柱子上留下記號，回頭才發現，記號寫在如來佛的手指上。",
+      "question": "孫悟空發現記號其實在哪裡？",
+      "options": [
+        "如來佛的手指上",
+        "天宮的大門上",
+        "金箍棒上"
+      ],
+      "answer": "如來佛的手指上",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ],
+      "11": [
+        "皎",
+        "瘦",
+        "嫦",
+        "娥",
+        "搗",
+        "吳",
+        "霜",
+        "映",
+        "勾",
+        "浮",
+        "盞",
+        "否",
+        "舊",
+        "淚",
+        "孤"
+      ],
+      "12": [
+        "乖",
+        "筋",
+        "斗",
+        "箍",
+        "喚",
+        "掀",
+        "修",
+        "咒",
+        "橘",
+        "擋",
+        "掏",
+        "齊",
+        "聖",
+        "砰",
+        "壓"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:de94bb24",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E4%B9%96%E7%AD%8B%E6%96%97%E7%AE%8D%E5%96%9A%E6%8E%80%E4%BF%AE%E5%92%92%E6%A9%98%E6%93%8B%E6%8E%8F%E9%BD%8A%E8%81%96%E7%A0%B0%E5%A3%93",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・康軒・4年級・第12課",
+      "login_required": false,
+      "checked_at": "2026-12-10",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG4K12:01",
+      "pattern_ref": "sentence_pattern:115BG4K12:35b9f653",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（疊字詞）（動詞）著（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "dup",
+          "label": "疊字詞",
+          "ask": "動作是怎麼樣的？"
+        },
+        {
+          "role": "verb",
+          "label": "動作",
+          "ask": "做了什麼動作？"
+        },
+        {
+          "fixed": "著"
+        },
+        {
+          "role": "noun",
+          "label": "什麼東西",
+          "ask": "動作的對象是什麼？"
+        }
+      ],
+      "explain": "第一塊放疊字詞，說明動作怎麼樣；第二塊放動作；「著」照抄；最後放動作的對象。三塊要連起來說得通。",
+      "example": {
+        "chunks": [
+          "靜靜",
+          "看",
+          "著",
+          "星星"
+        ]
+      },
+      "bank": [
+        {
+          "text": "靜靜",
+          "role": "dup"
+        },
+        {
+          "text": "輕輕",
+          "role": "dup"
+        },
+        {
+          "text": "慢慢",
+          "role": "dup"
+        },
+        {
+          "text": "看",
+          "role": "verb"
+        },
+        {
+          "text": "抱",
+          "role": "verb"
+        },
+        {
+          "text": "吃",
+          "role": "verb"
+        },
+        {
+          "text": "星星",
+          "role": "noun"
+        },
+        {
+          "text": "小貓",
+          "role": "noun"
+        },
+        {
+          "text": "蘋果",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "靜靜",
+          "看",
+          "著",
+          "星星"
+        ],
+        [
+          "靜靜",
+          "看",
+          "著",
+          "小貓"
+        ],
+        [
+          "靜靜",
+          "抱",
+          "著",
+          "小貓"
+        ],
+        [
+          "靜靜",
+          "吃",
+          "著",
+          "蘋果"
+        ],
+        [
+          "輕輕",
+          "抱",
+          "著",
+          "小貓"
+        ],
+        [
+          "慢慢",
+          "看",
+          "著",
+          "星星"
+        ],
+        [
+          "慢慢",
+          "吃",
+          "著",
+          "蘋果"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "靜靜",
+            "看",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「看著蘋果」說得通嗎？「靜靜」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "靜靜",
+            "抱",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「抱著星星」說得通嗎？「靜靜」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "靜靜",
+            "抱",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「抱著蘋果」說得通嗎？「靜靜」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "靜靜",
+            "吃",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「吃著星星」說得通嗎？「靜靜」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "靜靜",
+            "吃",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「吃著小貓」說得通嗎？「靜靜」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "看",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「看著星星」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "看",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「看著小貓」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "看",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「看著蘋果」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "抱",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「抱著星星」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "抱",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「抱著蘋果」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "吃",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「吃著星星」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "吃",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「吃著小貓」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "輕輕",
+            "吃",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「吃著蘋果」說得通嗎？「輕輕」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "看",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「看著小貓」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "看",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「看著蘋果」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "抱",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「抱著星星」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "抱",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「抱著小貓」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "抱",
+            "著",
+            "蘋果"
+          ],
+          "feedback": "順序對了。想一想：「抱著蘋果」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "吃",
+            "著",
+            "星星"
+          ],
+          "feedback": "順序對了。想一想：「吃著星星」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        },
+        {
+          "chunks": [
+            "慢慢",
+            "吃",
+            "著",
+            "小貓"
+          ],
+          "feedback": "順序對了。想一想：「吃著小貓」說得通嗎？「慢慢」適合用在這個動作上嗎？"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K12-act-kitten.webp",
+            "alt": "小朋友輕輕抱著一隻小貓",
+            "prompt": "a child gently holding a small kitten in both arms, sitting on a soft rug, calm and quiet",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友在做什麼？他的動作是怎麼樣的？",
+          "answer": [
+            "輕輕",
+            "抱",
+            "著",
+            "小貓"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "輕輕抱著小貓",
+                "correct": true,
+                "feedback": "對！小朋友輕輕抱著小貓。"
+              },
+              {
+                "text": "輕輕吃著小貓",
+                "correct": false,
+                "feedback": "小貓不能吃；圖裡的小朋友是在抱著小貓。"
+              }
+            ]
+          },
+          "scene": "小朋友輕輕抱著小貓。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K12-act-apple.webp",
+            "alt": "小朋友坐在桌旁，慢慢吃著一顆蘋果",
+            "prompt": "a child sitting at a small wooden table slowly eating a red apple, relaxed and happy",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友在做什麼？",
+          "answer": [
+            "慢慢",
+            "吃",
+            "著",
+            "蘋果"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "慢慢吃著蘋果",
+                "correct": true,
+                "feedback": "對！小朋友慢慢吃著蘋果。"
+              },
+              {
+                "text": "慢慢抱著蘋果",
+                "correct": false,
+                "feedback": "圖裡的小朋友是在吃蘋果，不是抱著蘋果。"
+              }
+            ]
+          },
+          "scene": "小朋友慢慢吃著蘋果。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "phrase-builder:115BG4K12:02",
+      "pattern_ref": "sentence_pattern:115BG4K12:a8485da4",
+      "status": "approved",
+      "source": "115BG4K／康軒四下官方教材（07 語句練習的短語結構）；示範與詞塊為本站自編（2026-12-10 草擬）",
+      "official": {
+        "structure": "（名詞）般的（名詞）"
+      },
+      "authored_note": "示範短語、詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材原句），需教師確認。",
+      "slots": [
+        {
+          "role": "sim",
+          "label": "像什麼",
+          "ask": "它像什麼東西一樣？"
+        },
+        {
+          "fixed": "般的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        }
+      ],
+      "explain": "前面放「像的東西」，「般的」照抄，最後放要形容的事物；兩個東西要有相像的地方。",
+      "example": {
+        "chunks": [
+          "棉花",
+          "般的",
+          "雲朵"
+        ]
+      },
+      "bank": [
+        {
+          "text": "棉花",
+          "role": "sim"
+        },
+        {
+          "text": "彩虹",
+          "role": "sim"
+        },
+        {
+          "text": "星星",
+          "role": "sim"
+        },
+        {
+          "text": "雲朵",
+          "role": "thing"
+        },
+        {
+          "text": "橋",
+          "role": "thing"
+        },
+        {
+          "text": "眼睛",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "棉花",
+          "般的",
+          "雲朵"
+        ],
+        [
+          "彩虹",
+          "般的",
+          "橋"
+        ],
+        [
+          "星星",
+          "般的",
+          "眼睛"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "棉花",
+            "般的",
+            "橋"
+          ],
+          "feedback": "順序對了。不過「橋」和「棉花」好像沒有相像的地方，想一想它們哪裡一樣。"
+        },
+        {
+          "chunks": [
+            "棉花",
+            "般的",
+            "眼睛"
+          ],
+          "feedback": "順序對了。不過「眼睛」和「棉花」好像沒有相像的地方，想一想它們哪裡一樣。"
+        },
+        {
+          "chunks": [
+            "彩虹",
+            "般的",
+            "雲朵"
+          ],
+          "feedback": "順序對了。不過「雲朵」和「彩虹」好像沒有相像的地方，想一想它們哪裡一樣。"
+        },
+        {
+          "chunks": [
+            "彩虹",
+            "般的",
+            "眼睛"
+          ],
+          "feedback": "順序對了。不過「眼睛」和「彩虹」好像沒有相像的地方，想一想它們哪裡一樣。"
+        },
+        {
+          "chunks": [
+            "星星",
+            "般的",
+            "雲朵"
+          ],
+          "feedback": "順序對了。不過「雲朵」和「星星」好像沒有相像的地方，想一想它們哪裡一樣。"
+        },
+        {
+          "chunks": [
+            "星星",
+            "般的",
+            "橋"
+          ],
+          "feedback": "順序對了。不過「橋」和「星星」好像沒有相像的地方，想一想它們哪裡一樣。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K12-like-bridge.webp",
+            "alt": "一座彎彎的橋，橋面有七種柔和的顏色",
+            "prompt": "a small arched footbridge over a pond painted in seven soft rainbow colors, surrounded by green grass",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這座橋的顏色像什麼？",
+          "answer": [
+            "彩虹",
+            "般的",
+            "橋"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "彩虹般的橋",
+                "correct": true,
+                "feedback": "對！這座橋像彩虹一樣，是彩虹般的橋。"
+              },
+              {
+                "text": "棉花般的橋",
+                "correct": false,
+                "feedback": "橋不像棉花；圖裡的橋有彩虹一樣的顏色。"
+              }
+            ]
+          },
+          "scene": "橋的顏色像彩虹，是彩虹般的橋。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG4K12-like-eyes.webp",
+            "alt": "小朋友睜著又大又亮的眼睛，眼裡有小小的光點",
+            "prompt": "a close-up portrait of a smiling child from the shoulders up, the face fills most of the frame, very large bright eyes with small star-shaped sparkles in each eye",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這雙眼睛看起來像什麼？",
+          "answer": [
+            "星星",
+            "般的",
+            "眼睛"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "星星般的眼睛",
+                "correct": true,
+                "feedback": "對！眼睛又亮又閃，像星星，是星星般的眼睛。"
+              },
+              {
+                "text": "彩虹般的眼睛",
+                "correct": false,
+                "feedback": "圖裡的眼睛又亮又閃，像星星，不像彩虹。"
+              }
+            ]
+          },
+          "scene": "小朋友的眼睛又亮又閃，像星星一樣。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K12:ec19528d",
+      "stem": "你覺得如來佛是個怎麼樣的人？請從課文裡找理由。",
+      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空自己認輸。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）；官方標「學生自由作答」的開放題，移到說說看（2026-12-10 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K12:ec19528d",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    },
+    {
+      "id": "discussion_question:115BG4K12:x01",
+      "stem": "孫悟空太有自信，沒想清楚就答應比賽。如果你是他，比賽前會先想一想什麼？",
+      "answer_hint": "自由回答，例如：我會先想想如來佛為什麼敢和我比，說不定有我不知道的本領，不要太早說自己一定贏。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-10"
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K12",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-10",
+    "kind": "演出海報",
+    "situation": "社區活動中心的門口貼著一張演出海報。",
+    "title": "兒童布偶劇《齊天大聖》",
+    "passage": "週六下午兩點，活動中心有兒童布偶劇《齊天大聖》。\n孫悟空會駕著筋斗雲出場，還會把金箍棒變大又變小。\n演出約四十分鐘，免費入場，座位有一百個。\n看戲時請關掉手機，不要大聲說話。",
+    "signature": "社區活動中心",
+    "lesson_words": [
+      "齊天大聖",
+      "筋斗雲",
+      "金箍棒"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K12:q1",
+        "question": "孫悟空在布偶劇裡會怎麼出場？",
+        "options": [
+          "駕著筋斗雲出場",
+          "騎著白馬出場",
+          "坐著大船出場"
+        ],
+        "answer": "駕著筋斗雲出場",
+        "explanation": "海報上寫：「孫悟空會駕著筋斗雲出場。」",
+        "evidence": [
+          "駕著筋斗雲出場"
+        ]
+      },
+      {
+        "id": "application:115BG4K12:q2",
+        "question": "看戲時要注意什麼？",
+        "options": [
+          "關掉手機，不要大聲說話",
+          "帶自己的金箍棒來",
+          "一直站在椅子上看"
+        ],
+        "answer": "關掉手機，不要大聲說話",
+        "explanation": "海報上寫：「看戲時請關掉手機，不要大聲說話。」",
+        "evidence": [
+          "關掉手機，不要大聲說話"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K12:response",
+      "question": "你想約好朋友一起去看，哪一句說法最合適？",
+      "options": [
+        "週六下午兩點有《齊天大聖》布偶劇，你想和我一起去看嗎？",
+        "你一定要陪我去。",
+        "我不告訴你要去看什麼。"
+      ],
+      "answer": "週六下午兩點有《齊天大聖》布偶劇，你想和我一起去看嗎？",
+      "explanation": "邀請別人時，說清楚時間和活動，再問對方想不想去，對方比較好決定。",
+      "evidence": [
+        "週六下午兩點"
+      ]
+    },
+    "write": {
+      "prompt": "如果你也有一樣孫悟空的寶貝，你會用它做什麼？用「如果……就……」寫一句。",
+      "model": "如果我有筋斗雲，我就飛去國外看外婆。",
+      "pattern_id": "sentence_pattern:115BG4K12:a4b5b038"
+    }
+  }
+}

@@ -24,6 +24,8 @@ let missing = 0;
 
 for (const name of readdirSync(overrideRoot).filter((f) => f.endsWith('.json'))) {
   const set = JSON.parse(readFileSync(join(overrideRoot, name), 'utf8'));
+  // 草稿清單（尚未經 CF 核准）不套用：套用會寫入 meaning_approved_by，等於替教師蓋章
+  if (set.status === 'draft') { console.log(`  略過草稿清單 ${name}（待 CF 核准）`); continue; }
   const byLesson = new Map();
   for (const item of set.items) byLesson.set(item.lesson, [...(byLesson.get(item.lesson) || []), item]);
   // 成語解釋短版（同一份清單的 idioms）：寫進 definition，原文留在 definition_original
