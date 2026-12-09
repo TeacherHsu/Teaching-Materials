@@ -40,6 +40,8 @@ SETS = {
              'taught_before': [('115AG1H', 1, 7), ('115BG1H', 1, 6)]},
     'G2B': {'volume': '115BG2H', 'from': 1, 'to': 6, 'label': '翰林二下', 'grade': 2},
     'G2B2': {'volume': '115BG2H', 'from': 7, 'to': 12, 'label': '翰林二下', 'grade': 2},
+    'G4B': {'volume': '115BG4K', 'from': 1, 'to': 6, 'label': '康軒四下', 'grade': 4},
+    'G4B2': {'volume': '115BG4K', 'from': 7, 'to': 12, 'label': '康軒四下', 'grade': 4},
 }
 
 TONE = re.compile('[ˊˇˋ˙]')
