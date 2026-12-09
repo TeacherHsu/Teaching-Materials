@@ -84,6 +84,9 @@ def apply_rewrites(lesson: dict, rewrites: dict) -> int:
     applied += _apply_list("idiom_sentences", lesson, rewrites.get("idiom_sentences", []), ["rewritten"])
     applied += _apply_list("paragraph_summary", lesson, rewrites.get("paragraph_summary", []), ["summary"])
     applied += _apply_list("reading_questions", lesson, rewrites.get("reading_questions", []), ["stem", "answer_hint"])
+    # 教師另外要求新增、大補帖沒有的提問（例：二下第 10 課「不以外表評價別人」反思題）
+    applied += _apply_upsert("reading_questions", lesson, rewrites.get("reading_questions_extra", []),
+                             ["stem", "strategy_tag", "answer_hint"])
     applied += _apply_list("rhetoric", lesson, rewrites.get("rhetoric", []), ["example", "child_note"])
     applied += _apply_list("polysemy", lesson, rewrites.get("polysemy", []), ["sentence"])
     applied += _apply_upsert("listening", lesson, rewrites.get("listening", []), ["passage", "stem", "question", "options", "answer"])

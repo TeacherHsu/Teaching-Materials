@@ -254,6 +254,8 @@ python3 Chinese/Review-Games/tools/check_data.py   # 全部 ✅ 才算過
   - 這次補進剔除清單的例子：圓型、收獲（通用寫法）；膀子、秦國、盆子、陣列、數次、網格、米醋（真詞）；跑酷另剔「候車」「狂逛」，商標名「東京晴空塔®」不出題。
   - `build_data.py` 寫檔前統一整理：直式引號（﹁﹂）改橫式、濾掉「®」。
 
+- 2026-12-09 補（CF 指定）：**一下、二下**先做寵物餵食、朗讀打怪、形似字跑酷三款，代號 `G1B`／`G1B2`／`G2B`／`G2B2`（第 1～6、7～12 課）。下學期代號用 `B`，Read-Aloud `SETS` 的 `taught_before` 讓一下的造詞可用一上學過的字。棋盤類四款與偵探密室尚未做，所以 `common.js`、`check_data.py`、遊戲大廳 `index.html` 都還沒有 B 冊；年級頁入口寫在 `course-index.json` 該冊 `reviews`。
+
 ### 課文偵探密室（第六款，2026-10-16 加入）
 
 - 檔案：`detective.html`（頁面）、`detective.js`（流程與介面）、`detective-core.js`（純邏輯：組局、檢查答案、解鎖、提示、紀錄）、`detective3d.js`（Three.js r128 房間；減少動態／WebGL 失敗改 2D 平面圖）、`detective.css`。網址 `detective.html?g=G1A`。

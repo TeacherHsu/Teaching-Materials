@@ -33,6 +33,13 @@ SETS = {
     'G4A2': {'volume': '115AG4K', 'from': 7, 'to': 12, 'label': '康軒四上', 'grade': 4},
     'G6A': {'volume': '115AG6H', 'from': 1, 'to': 6, 'label': '翰林六上', 'grade': 6},
     'G6A2': {'volume': '115AG6H', 'from': 7, 'to': 12, 'label': '翰林六上', 'grade': 6},
+    # 下學期：taught_before 列出「之前已教過」的冊別課次，一下的造詞也可以用一上學過的字
+    'G1B': {'volume': '115BG1H', 'from': 1, 'to': 6, 'label': '翰林一下', 'grade': 1, 'taught_only': True,
+            'taught_before': [('115AG1H', 1, 7)]},
+    'G1B2': {'volume': '115BG1H', 'from': 7, 'to': 12, 'label': '翰林一下', 'grade': 1, 'taught_only': True,
+             'taught_before': [('115AG1H', 1, 7), ('115BG1H', 1, 6)]},
+    'G2B': {'volume': '115BG2H', 'from': 1, 'to': 6, 'label': '翰林二下', 'grade': 2},
+    'G2B2': {'volume': '115BG2H', 'from': 7, 'to': 12, 'label': '翰林二下', 'grade': 2},
 }
 
 TONE = re.compile('[ˊˇˋ˙]')
@@ -109,6 +116,12 @@ def build(code, cfg, table, lex, supplement, say):
     common = {ch for w in lex_words for ch in w if HAN.match(ch)}
     lessons, problems = [], []
     taught, set_words = set(), {}
+    for vol, a, b in cfg.get('taught_before', []):
+        for no in range(a, b + 1):
+            f = LESSON_DIR / vol / f'lesson{no:02d}.json'
+            if f.exists():
+                taught.update(c['char'] for c in json.loads(f.read_text(encoding='utf-8'))['characters']
+                              if c.get('status') in ('ready', 'approved'))
     for no in range(cfg['from'], cfg['to'] + 1):
         L = json.loads((LESSON_DIR / cfg['volume'] / f'lesson{no:02d}.json').read_text(encoding='utf-8'))
         ok = lambda x: x.get('status') in ('ready', 'approved')
