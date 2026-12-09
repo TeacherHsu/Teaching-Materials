@@ -1257,7 +1257,7 @@
         "車子裡"
       ],
       "answer": "草地上",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1271,7 +1271,7 @@
         "黃色"
       ],
       "answer": "粉紅色",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1285,7 +1285,7 @@
         "一片草地"
       ],
       "answer": "會動的花",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1356,7 +1356,7 @@
     {
       "id": "phrase-builder:115BG1H03:01",
       "pattern_ref": "sentence_pattern:115BG1H03:5157b7b3",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "跑來跑去",
@@ -1493,13 +1493,15 @@
           },
           "scene": "小兔子在草地上一直跳來跳去。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h03",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%B6%BC%E5%9C%B0%E7%9C%9F%E6%9C%B5%E6%8B%8D%E7%85%A7%E7%B2%89%E7%B4%85%E8%89%B2%E8%A1%A3%E6%9C%8D%E5%A6%B9%E5%83%8F%E6%9C%83%E5%8B%95%E5%B8%B6%E7%B5%A6%E9%B3%A5%E6%BB%BF%E7%A9%BF",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1535,9 +1537,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1567,9 +1568,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1592,7 +1592,7 @@
       "stem": "你和家人一起出去玩過嗎？哪一天讓你覺得很美好？",
       "answer_hint": "自由回答，例如：全家去公園野餐，一起吃東西、拍照，很開心。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1601,15 +1601,17 @@
       "stem": "春天出門玩，你最想去哪裡？想做什麼？",
       "answer_hint": "自由回答，例如：想去山上看花，還想在草地上放風箏。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H03",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

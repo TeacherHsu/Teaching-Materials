@@ -1119,7 +1119,7 @@
         "草地上"
       ],
       "answer": "雞窩裡",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1133,7 +1133,7 @@
         "買小雞回來"
       ],
       "answer": "把母雞趕走",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1147,7 +1147,7 @@
         "為什麼雞蛋長得圓圓的"
       ],
       "answer": "為什麼自己孵不出小雞",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1161,7 +1161,7 @@
         "小學老師"
       ],
       "answer": "大發明家",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1351,7 +1351,7 @@
     {
       "id": "phrase-builder:115BG2H08:01",
       "pattern_ref": "sentence_pattern:115BG2H08:a3a452db",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "誰也沒想到",
@@ -1467,13 +1467,15 @@
           },
           "scene": "小狐狸躲得太好了，誰也找不到。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h08",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%94%B7%E5%AD%A9%E9%9D%9C%E6%99%A8%E5%82%B3%E9%9B%9E%E5%90%B5%E9%9B%9C%E5%A5%B3%E7%AA%A9%E6%A0%B9%E7%BE%BD%E5%95%84%E6%AF%8D%E6%B1%82%E5%8A%A9%E5%87%A1%E5%AD%B5%E9%9B%A2",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1509,9 +1511,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1541,9 +1542,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1566,7 +1566,7 @@
       "stem": "小男孩一直問怪問題，把老師問倒了，老師可能會有什麼反應？為什麼？",
       "answer_hint": "自由回答，例如：老師可能會摸摸頭、覺得不好意思，因為他一時回答不出小男孩的問題。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L08閱讀理解提問-孵蛋的男孩.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H08:0ec9b09f",
       "converted_to_choice": false
@@ -1576,15 +1576,17 @@
       "stem": "你對什麼事情最好奇？你會用什麼方法找到答案？",
       "answer_hint": "自由回答，例如：我好奇月亮為什麼會變形狀，會去圖書館找書，或是問老師。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H08",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "說明牌",
     "situation": "你到學校的自然角參觀，看到箱子旁邊有一張說明牌。",
     "title": "孵蛋箱說明",

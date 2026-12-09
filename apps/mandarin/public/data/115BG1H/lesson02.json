@@ -1159,7 +1159,7 @@
         "畫畫"
       ],
       "answer": "唱歌",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1173,7 +1173,7 @@
         "小朋友"
       ],
       "answer": "稻苗",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1187,7 +1187,7 @@
         "大聲哭"
       ],
       "answer": "向她招手",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1236,7 +1236,7 @@
     {
       "id": "phrase-builder:115BG1H02:01",
       "pattern_ref": "sentence_pattern:115BG1H02:a5a705a1",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "輕輕的唱",
@@ -1412,12 +1412,14 @@
           },
           "scene": "烏龜一步一步，慢慢的走。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     },
     {
       "id": "phrase-builder:115BG1H02:02",
       "pattern_ref": "sentence_pattern:115BG1H02:acb0fc58",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "河裡的小魚",
@@ -1605,13 +1607,15 @@
           },
           "scene": "一隻小鳥停在樹上唱歌。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h02",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%9B%A8%E5%94%B1%E6%AD%8C%E9%81%8E%E6%B2%B3%E8%BC%95%E5%BF%AB%E6%A8%82%E8%A1%97%E8%88%88%E9%AD%9A%E6%9C%8B%E5%8F%8B%E6%8B%9B%E6%89%8B%E6%84%9B%E7%A8%BB%E8%8B%97",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1647,9 +1651,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1680,9 +1683,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1705,7 +1707,7 @@
       "stem": "小雨輕輕唱、快樂唱和高興唱，有什麼不一樣？",
       "answer_hint": "自由回答，例如：越來越高興的時候，雨聲越來越大，聽起來也越熱鬧。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H02:ec419e8e",
       "converted_to_choice": false
@@ -1715,7 +1717,7 @@
       "stem": "課文把小雨寫得像人一樣在走路，你讀了有什麼感覺？",
       "answer_hint": "自由回答，例如：覺得小雨很可愛，像在和我們做朋友。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H02:0d4d5e05",
       "converted_to_choice": false
@@ -1723,8 +1725,10 @@
   ],
   "application": {
     "id": "application:115BG1H02",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

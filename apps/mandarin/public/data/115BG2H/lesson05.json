@@ -1210,7 +1210,7 @@
         "他總是愛哭"
       ],
       "answer": "他常對同學大叫",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1224,7 +1224,7 @@
         "皺著眉頭"
       ],
       "answer": "面帶微笑",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1238,7 +1238,7 @@
         "一句話都不說"
       ],
       "answer": "用好聲好氣的話",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1252,7 +1252,7 @@
         "變得很安靜"
       ],
       "answer": "又有了笑聲",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1379,7 +1379,7 @@
     {
       "id": "phrase-builder:115BG2H05:01",
       "pattern_ref": "sentence_pattern:115BG2H05:b249dd54",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "笑容越來越少",
@@ -1559,13 +1559,15 @@
           "scene": "笑臉越來越多、越來越開心。",
           "adapted": true
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h05",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%AE%B9%E4%B8%9F%E8%B2%A0%E8%B2%AC%E6%94%B6%E6%BC%B8%E8%87%89%E9%9B%96%E6%8F%9B%E5%B7%A5%E7%B8%BD%E8%A6%AA%E5%88%87%E6%85%A2%E5%88%A9%E5%90%88%E5%BC%8F%E9%9C%B2%E4%BA%82%E8%B3%87%E6%BA%90%E8%AC%9D%E5%BE%AE",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1601,9 +1603,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1633,9 +1634,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1658,7 +1658,7 @@
       "stem": "請同學幫忙的時候，怎麼說，別人會比較願意幫你？",
       "answer_hint": "自由回答，例如：「請你幫我把紙放進回收箱，謝謝你！」",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1667,15 +1667,17 @@
       "stem": "你在班上負責什麼工作？做這個工作時，你會怎麼和同學說話？",
       "answer_hint": "自由回答，例如：我負責發作業本，會說「這是你的本子，請收好喔」。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H05",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "海報",
     "situation": "你走過資源回收站，看到牆上貼著一張海報。",
     "title": "資源回收，大家一起來",

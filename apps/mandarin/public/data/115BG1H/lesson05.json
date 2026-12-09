@@ -1084,7 +1084,7 @@
         "弟弟"
       ],
       "answer": "小麻雀",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1098,7 +1098,7 @@
         "吃飯"
       ],
       "answer": "寫好字",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1112,7 +1112,7 @@
         "明天早上"
       ],
       "answer": "下課以後",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1221,7 +1221,7 @@
     {
       "id": "phrase-builder:115BG1H05:01",
       "pattern_ref": "sentence_pattern:115BG1H05:a2554538",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "又叫又跳",
@@ -1416,13 +1416,15 @@
           },
           "scene": "兩個小朋友又說又笑，聊得好開心。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h05",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%AA%97%E5%A4%96%E9%BA%BB%E9%9B%80%E6%89%BE%E5%AD%97%E4%BD%86%E8%AA%B2%E6%89%8D%E5%8F%AF%E4%BB%A5%E6%80%A5%E8%B7%B3%E5%85%88%E5%86%8D%E9%81%8A%E6%88%B2",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1458,9 +1460,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1491,9 +1492,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1516,7 +1516,7 @@
       "stem": "上課時很想出去玩，你會怎麼提醒自己？",
       "answer_hint": "自由回答，例如：告訴自己先把字寫好，下課再去玩。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1525,15 +1525,17 @@
       "stem": "如果你是主角，你會對窗外的小麻雀說什麼？",
       "answer_hint": "自由回答，例如：小麻雀，請等我一下，我寫完字就去找你。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H05",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

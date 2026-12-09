@@ -1,6 +1,6 @@
 {
  "volume": "115BG1H",
- "status": "draft",
+ "status": "approved",
  "drafted_on": "2026-12-09",
  "drafted_by": "Claude 草擬",
  "note": "一年級：看圖選一句話（比照 115AG1H，CF 2026-11-15）。本冊語詞沒有語詞圖，每題另產一張依正確句畫的圖（image_prompt）。",
@@ -389,5 +389,7 @@
     }
    ]
   }
- ]
+ ],
+ "approved_by": "CF",
+ "approved_on": "2026-12-09"
 }

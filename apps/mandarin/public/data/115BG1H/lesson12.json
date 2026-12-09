@@ -1177,7 +1177,7 @@
         "在家寫字"
       ],
       "answer": "上臺說故事",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1191,7 +1191,7 @@
         "小鳥"
       ],
       "answer": "小羊",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1205,7 +1205,7 @@
         "走出教室"
       ],
       "answer": "一起拍手",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1454,7 +1454,7 @@
     {
       "id": "phrase-builder:115BG1H12:01",
       "pattern_ref": "sentence_pattern:115BG1H12:47cc64db",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "想了又想",
@@ -1591,13 +1591,15 @@
           },
           "scene": "小朋友拿著放大鏡，看了又看這隻瓢蟲。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h12",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%95%85%E4%BA%8B%E6%9C%9F%E5%85%A8%E7%8F%AD%E8%A8%98%E9%BA%BC%E8%83%BD%E6%B1%BA%E5%AE%9A%E7%8B%BC%E9%96%93%E5%AE%8C%E6%AE%B5%E7%89%A9%E5%90%8C%E8%87%BA%E6%BC%94",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1633,9 +1635,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1665,9 +1666,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1690,7 +1690,7 @@
       "stem": "課文最後為什麼寫了兩次「做到了」？有什麼不同？",
       "answer_hint": "自由回答，例如：第一次是「我」很興奮，第二次是「我們」，說明成功是大家一起努力來的。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L12閱讀理解提問-上臺說故事.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H12:05c4005c",
       "converted_to_choice": false
@@ -1700,15 +1700,17 @@
       "stem": "要上臺說話時，你會用什麼方法讓自己不緊張？",
       "answer_hint": "自由回答，例如：先在家多練習幾次，或請好朋友陪我一起上臺。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H12",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

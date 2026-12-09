@@ -1093,7 +1093,7 @@
         "走路比較慢"
       ],
       "answer": "身體比較大",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1107,7 +1107,7 @@
         "天鵝"
       ],
       "answer": "黑貓",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1121,7 +1121,7 @@
         "因為下大雪了"
       ],
       "answer": "因為沒有誰陪他",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1135,7 +1135,7 @@
         "老母雞"
       ],
       "answer": "天鵝",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1367,7 +1367,7 @@
     {
       "id": "phrase-builder:115BG2H10:01",
       "pattern_ref": "sentence_pattern:115BG2H10:1ea8aeaf",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "雪花一片片落下",
@@ -1743,12 +1743,14 @@
           },
           "scene": "星星一顆顆亮起。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     },
     {
       "id": "phrase-builder:115BG2H10:02",
       "pattern_ref": "sentence_pattern:115BG2H10:d2e3ddea",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "又冷又餓的醜小鴨",
@@ -2184,13 +2186,15 @@
           },
           "scene": "一棵又高又大的樹。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h10",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%86%9C%E9%B4%A8%E5%85%B6%E7%89%B9%E6%8A%B1%E7%A0%B4%E7%A2%97%E7%85%A9%E9%9B%AA%E9%A4%93%E7%B8%AE%E5%AD%A4%E5%96%AE%E6%8E%89%E6%B7%9A%E9%B5%9D%E9%A3%9B%E8%BF%8E%E8%98%86%E8%91%A6",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -2226,9 +2230,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -2259,9 +2262,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -2284,7 +2286,7 @@
       "stem": "大狼狗為什麼聞了聞醜小鴨就走開？",
       "answer_hint": "自由回答，例如：因為醜小鴨看起來很奇怪，不是狼狗想找的東西。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H10:6127c094",
       "converted_to_choice": false
@@ -2294,7 +2296,7 @@
       "stem": "請用自己的話，把醜小鴨的故事說一遍。",
       "answer_hint": "自由回答，例如：鴨媽媽的孩子裡有一隻又大又灰，沒有人想理他，他自己去找朋友，卻被母雞和黑貓嫌棄，只好離開。冬天他躲在蘆葦裡，看到天鵝，心裡又羨慕又難過。春天來了，他變成美麗的天鵝，和同伴一起飛回家。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H10:aece40b5",
       "converted_to_choice": false
@@ -2304,7 +2306,7 @@
       "stem": "如果班上來了一位新同學，你想怎麼認識他？",
       "answer_hint": "自由回答，例如：先和他說說話、問他喜歡什麼，再看看他做了什麼事，不要只看外表就決定喜不喜歡他。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（教師自撰，無對應大補帖來源）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H10:a0e1b2c3",
       "converted_to_choice": false
@@ -2312,8 +2314,10 @@
   ],
   "application": {
     "id": "application:115BG2H10",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "愛心小任務卡",
     "situation": "老師發下一張愛心小任務卡，要大家這個星期完成。",
     "title": "愛心小任務",

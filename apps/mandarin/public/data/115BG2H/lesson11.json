@@ -1068,7 +1068,7 @@
         "窩被風吹倒了"
       ],
       "answer": "蛋裂開了一條縫",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1082,7 +1082,7 @@
         "龜兔賽跑"
       ],
       "answer": "女媧補天",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1096,7 +1096,7 @@
         "一條長繩子"
       ],
       "answer": "自己吐的細絲",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1110,7 +1110,7 @@
         "鴿子媽媽去找食物以後"
       ],
       "answer": "小鴿子孵出來以後",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1361,7 +1361,7 @@
     {
       "id": "phrase-builder:115BG2H11:01",
       "pattern_ref": "sentence_pattern:115BG2H11:8d16977f",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "一道細長的裂痕",
@@ -1761,13 +1761,15 @@
           },
           "scene": "桌上有一杯熱熱的牛奶。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h11",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%9C%98%E8%9B%9B%E9%B4%BF%E8%A3%82%E7%97%95%E6%8B%9C%E8%A8%97%E5%AF%B6%E8%B2%9D%E8%99%95%E8%A3%9C%E5%85%A7%E7%9F%B3%E7%AE%97%E5%90%90%E9%A1%A7%E9%9B%A2",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1803,9 +1805,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1835,9 +1836,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1860,7 +1860,7 @@
       "stem": "你覺得小蜘蛛有什麼優點？請從課文找出證明。",
       "answer_hint": "自由回答，例如：小蜘蛛很聰明，也很熱心。牠想起女媧補天的故事，就用蜘蛛絲補蛋，還主動去幫忙。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H11:d029d5c0",
       "converted_to_choice": false
@@ -1870,15 +1870,17 @@
       "stem": "如果你是小蜘蛛，還可以用什麼方法幫鴿子媽媽？",
       "answer_hint": "自由回答，例如：找其他動物一起想辦法，或陪在鴿子媽媽身邊幫忙看著蛋。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H11",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "尋找啟事",
     "situation": "走廊的布告欄上，貼了一張尋找啟事。",
     "title": "兔子小白不見了",

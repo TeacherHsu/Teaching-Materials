@@ -1378,7 +1378,7 @@
         "小狗叫"
       ],
       "answer": "打雷的聲音",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1392,7 +1392,7 @@
         "麻雀"
       ],
       "answer": "小羊",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1406,7 +1406,7 @@
         "一株小草"
       ],
       "answer": "一棵小樹",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1614,7 +1614,7 @@
     {
       "id": "phrase-builder:115BG1H10:01",
       "pattern_ref": "sentence_pattern:115BG1H10:c1f821f9",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "勇敢的長大",
@@ -1790,13 +1790,15 @@
           },
           "scene": "小朋友安靜的看書。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h10",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%A3%B5%E6%A8%B9%E6%89%93%E9%9B%B7%E5%9C%9F%E6%8A%96%E5%AE%B3%E6%80%95%E9%95%B7%E5%92%AC%E7%BE%8A%E5%90%83%E5%8B%87%E6%95%A2%E9%80%99%E7%99%BC%E6%9F%94%E8%81%BD",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1832,9 +1834,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1864,9 +1865,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1889,7 +1889,7 @@
       "stem": "你有害怕過什麼事嗎？後來是怎麼變勇敢的？",
       "answer_hint": "自由回答，例如：第一次上臺很害怕，媽媽為我加油，我就勇敢的上臺了。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1898,15 +1898,17 @@
       "stem": "如果你是小草，你會對害怕的種子說什麼？",
       "answer_hint": "自由回答，例如：不要怕，我們會陪著你，你一定可以長大。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H10",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

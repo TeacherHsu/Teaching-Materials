@@ -696,7 +696,7 @@
   "reading_questions": [
     {
       "id": "reading_question:115BG1H01:8c0f7b64",
-      "stem": "從圖和課文看，這一課裡有哪些人？",
+      "stem": "從課文看，這一課裡有哪些人？",
       "strategy_tag": "提取訊息",
       "answer_hint": "媽媽和弟弟。",
       "status": "approved",
@@ -1161,7 +1161,7 @@
         "操場"
       ],
       "answer": "花園",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1175,7 +1175,7 @@
         "草為什麼綠"
       ],
       "answer": "春天是誰",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1189,7 +1189,7 @@
         "變很熱"
       ],
       "answer": "變暖和",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1217,7 +1217,7 @@
   "extensions": [
     {
       "id": "ext:stroke-115bg1h01",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%98%A5%E8%A3%A1%E7%B6%A0%E7%BE%8E%E5%91%80%E5%AA%BD%E5%BC%9F%E5%9D%90%E9%82%84%E8%B7%AF%E8%91%97%E6%B0%A3%E6%9A%96%E5%B0%B1%E5%9C%92",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1254,9 +1254,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1286,9 +1285,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1312,7 +1310,7 @@
       "stem": "你在哪裡發現過春天？說說你看到、聽到或聞到了什麼。",
       "answer_hint": "自由回答，例如：在公園看到花開了，還聽到小鳥在唱歌。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1321,15 +1319,17 @@
       "stem": "如果弟弟問你「春天是誰」，你會怎麼回答他？",
       "answer_hint": "自由回答，例如：春天不是一個人，是天氣變暖、花開的季節。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H01",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

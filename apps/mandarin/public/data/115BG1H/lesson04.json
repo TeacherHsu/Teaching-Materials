@@ -1223,7 +1223,7 @@
         "姐姐"
       ],
       "answer": "媽媽",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1237,7 +1237,7 @@
         "蛋糕"
       ],
       "answer": "卡片",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1251,7 +1251,7 @@
         "蛋糕"
       ],
       "answer": "花",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1341,7 +1341,7 @@
     {
       "id": "phrase-builder:115BG1H04:01",
       "pattern_ref": "sentence_pattern:115BG1H04:205d5223",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "想了想",
@@ -1468,13 +1468,15 @@
           },
           "scene": "小朋友伸出手，摸了摸小狗的頭。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h04",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%80%81%E4%BB%80%E5%91%A2%E7%94%9F%E6%97%A5%E8%A6%81%E7%88%B8%E5%A7%90%E6%9D%9F%E5%81%9A%E5%BC%B5%E5%8D%A1%E7%89%87%E7%95%AB%E5%AF%AB%E8%A9%B1%E9%BA%BC",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1510,9 +1512,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1542,9 +1543,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1567,7 +1567,7 @@
       "stem": "主角和媽媽的感情好嗎？你是從哪裡看出來的？",
       "answer_hint": "自由回答，例如：很好，因為主角很用心的想要送媽媽禮物。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H04:bc98f5a4",
       "converted_to_choice": false
@@ -1577,7 +1577,7 @@
       "stem": "送別人禮物時，你覺得要注意什麼？",
       "answer_hint": "自由回答，例如：想想對方喜歡什麼，還要有真心，自己做的禮物也很特別。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H04:ca5a50f9",
       "converted_to_choice": false
@@ -1585,8 +1585,10 @@
   ],
   "application": {
     "id": "application:115BG1H04",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

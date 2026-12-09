@@ -1108,7 +1108,7 @@
         "做體操"
       ],
       "answer": "搗藥",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1122,7 +1122,7 @@
         "跟著她做體操"
       ],
       "answer": "把桂樹砍倒",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1136,7 +1136,7 @@
         "沒有改變"
       ],
       "answer": "漸漸變小了",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1150,7 +1150,7 @@
         "多睡覺"
       ],
       "answer": "多活動身體",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1419,7 +1419,7 @@
   "extensions": [
     {
       "id": "ext:stroke-115bg2h12",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%8E%89%E5%85%94%E6%90%97%E8%97%A5%E5%A7%91%E5%A8%98%E9%A4%8A%E4%BB%99%E9%87%8D%E9%AC%A7%E6%A1%82%E7%A0%8D%E5%9A%87%E6%A3%8D%E6%93%8D%E5%A4%9C%E9%81%8B",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1456,9 +1456,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1488,9 +1487,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1513,7 +1511,7 @@
       "stem": "玉兔搗仙藥的「搗」是什麼意思？請猜猜看。",
       "answer_hint": "自由回答，例如：「搗」是把藥放在容器裡，用棒子用力敲碎。",
       "strategy_tag": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H12:1005bd24",
       "converted_to_choice": false
@@ -1523,7 +1521,7 @@
       "stem": "吳剛躺在地上又哭又鬧，讓人有什麼感覺？他可以用什麼方法拿到仙藥？",
       "answer_hint": "自由回答，例如：他像在鬧脾氣的小孩，讓人覺得好笑；他可以客氣的向姑娘請教，也許姑娘會願意幫忙。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H12:431b2dfc",
       "converted_to_choice": false
@@ -1531,8 +1529,10 @@
   ],
   "application": {
     "id": "application:115BG2H12",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "聯絡簿",
     "situation": "你打開聯絡簿，看到老師寫的今日提醒。",
     "title": "今日提醒",

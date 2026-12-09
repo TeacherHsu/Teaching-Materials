@@ -1270,7 +1270,7 @@
         "畫畫"
       ],
       "answer": "散步",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1284,7 +1284,7 @@
         "小馬和小牛"
       ],
       "answer": "小貓和小狗",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1298,7 +1298,7 @@
         "落下的雨"
       ],
       "answer": "吹來的風",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1312,7 +1312,7 @@
         "很無聊"
       ],
       "answer": "很奇妙",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1348,7 +1348,7 @@
     {
       "id": "phrase-builder:115BG2H01:01",
       "pattern_ref": "sentence_pattern:115BG2H01:59166976",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "車子快快跑",
@@ -1680,13 +1680,15 @@
           },
           "scene": "小鳥高高的飛在天空中。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h01",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%97%85%E8%A1%8C%E5%A6%99%E5%85%AC%E5%9C%92%E9%87%9D%E5%B0%96%E7%8B%97%E5%A3%AB%E8%B2%93%E6%8E%A2%E9%9A%AA%E9%BB%91%E5%82%98%E7%94%B1%E5%93%87%E4%B8%96%E7%95%8C%E9%AC%BC%E5%88%BA%E6%98%AD%E9%A3%9B",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1722,9 +1724,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1754,9 +1755,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1780,7 +1780,7 @@
       "stem": "課文把種子散播寫成「去旅行」，你喜歡這樣的寫法嗎？為什麼？",
       "answer_hint": "自由回答，例如：很有趣，好像種子也會坐車、乘著風出去玩。",
       "strategy_tag": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H01:1186461a",
       "converted_to_choice": false
@@ -1790,15 +1790,17 @@
       "stem": "你在校園或公園裡看過哪些植物的種子？它們長什麼樣子？",
       "answer_hint": "自由回答，例如：看過蒲公英的種子，白白的像小傘，一吹就飛走了。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H01",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "通知",
     "situation": "早上，老師在黑板旁貼了一張通知，要大家去觀察校園裡的種子。",
     "title": "觀察種子通知",

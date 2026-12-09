@@ -1210,7 +1210,7 @@
         "卡片"
       ],
       "answer": "筆",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1224,7 +1224,7 @@
         "請她吃東西"
       ],
       "answer": "不跟她說話",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1238,7 +1238,7 @@
         "回教室"
       ],
       "answer": "自己先走",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1387,7 +1387,7 @@
     {
       "id": "phrase-builder:115BG1H07:01",
       "pattern_ref": "sentence_pattern:115BG1H07:fb8cb2f4",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "把筆拿走了",
@@ -1578,13 +1578,15 @@
           },
           "scene": "玩具都整理好，放進箱子裡了。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h07",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%80%9F%E7%AD%86%E8%B7%9F%E5%A5%B9%E6%8A%8A%E6%8B%BF%E5%BE%88%E9%83%BD%E6%AF%8F%E5%AE%B6%E4%BB%8A%E8%87%AA%E5%B7%B1%E8%83%8C%E6%9B%B8%E5%8C%85%E5%89%9B%E6%95%B4",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1620,9 +1622,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1652,9 +1653,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1677,7 +1677,7 @@
       "stem": "兩位同學原來的感情怎麼樣？你怎麼知道？",
       "answer_hint": "自由回答，例如：原來是好朋友，因為他們以前都一起回家。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H07:4a635a32",
       "converted_to_choice": false
@@ -1687,7 +1687,7 @@
       "stem": "這一課還可以取什麼名字？",
       "answer_hint": "自由回答，例如：「不問就拿」、「好朋友生氣了」。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H07:b890a339",
       "converted_to_choice": false
@@ -1695,8 +1695,10 @@
   ],
   "application": {
     "id": "application:115BG1H07",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

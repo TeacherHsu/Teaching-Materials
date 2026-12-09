@@ -1207,7 +1207,7 @@
         "鉛筆盒"
       ],
       "answer": "橡皮擦",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1221,7 +1221,7 @@
         "手受傷了"
       ],
       "answer": "字不好看",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1235,7 +1235,7 @@
         "跳舞"
       ],
       "answer": "畫畫",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1464,7 +1464,7 @@
     {
       "id": "phrase-builder:115BG1H11:01",
       "pattern_ref": "sentence_pattern:115BG1H11:d28d5803",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "又正確又漂亮",
@@ -1658,13 +1658,15 @@
           },
           "scene": "一顆西瓜又大又圓。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h11",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%89%9B%E7%9A%AE%E5%B8%B8%E9%8C%AF%E4%B9%85%E5%93%AD%E5%8A%A0%E6%B2%B9%E8%A9%A6%E5%BE%8C%E6%AD%A3%E6%BC%82%E4%BA%AE%E9%80%B2%E9%9C%80%E5%AD%B8%E6%A9%A1%E6%93%A6%E7%A2%BA",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1700,9 +1702,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1732,9 +1733,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1757,7 +1757,7 @@
       "stem": "你覺得鉛筆是個怎麼樣的人？",
       "answer_hint": "自由回答，例如：會擔心自己寫不好，但是會努力改進。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H11:65a0b653",
       "converted_to_choice": false
@@ -1767,7 +1767,7 @@
       "stem": "你覺得橡皮擦是個怎麼樣的人？",
       "answer_hint": "自由回答，例如：很開朗，喜歡幫助別人。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H11:be25de4a",
       "converted_to_choice": false
@@ -1775,8 +1775,10 @@
   ],
   "application": {
     "id": "application:115BG1H11",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

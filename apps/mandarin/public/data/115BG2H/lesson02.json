@@ -1385,7 +1385,7 @@
         "他想去找沙漠"
       ],
       "answer": "聽朋友說很好玩",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1399,7 +1399,7 @@
         "好生氣"
       ],
       "answer": "好害怕",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1413,7 +1413,7 @@
         "雲"
       ],
       "answer": "水",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1427,7 +1427,7 @@
         "下起了雪"
       ],
       "answer": "開滿了花",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1485,7 +1485,7 @@
     {
       "id": "phrase-builder:115BG2H02:01",
       "pattern_ref": "sentence_pattern:115BG2H02:03d681bb",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "更新奇的探險",
@@ -1682,13 +1682,15 @@
           },
           "scene": "小探險家走進發光的森林，這是更新奇的探險。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h02",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%BB%B4%E8%BA%BA%E6%AC%A1%E8%90%BD%E8%8D%B7%E7%8F%8D%E7%8F%A0%E7%AC%AC%E8%A2%AB%E8%BD%89%E7%94%A9%E6%B5%AA%E6%95%91%E6%A4%8D%E6%8F%90%E6%BC%A0%E4%BB%A4%E5%8F%8A%E6%BB%BE%E5%9C%88",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1724,9 +1726,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1756,9 +1757,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1781,7 +1781,7 @@
       "stem": "你覺得波波是怎樣的小水滴？請用課文的事說說看。",
       "answer_hint": "自由回答，例如：他很勇敢，因為聽了雲媽媽的話以後，就不怕再出門幫助花草。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L02閱讀理解提問-小水滴愛上探險.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H02:8a87c4f2",
       "converted_to_choice": false
@@ -1791,15 +1791,17 @@
       "stem": "你有沒有很想試試看、又有點害怕的事？後來你怎麼做？",
       "answer_hint": "自由回答，例如：想學騎腳踏車又怕跌倒，爸爸在旁邊扶著，我就慢慢學會了。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H02",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "便條",
     "situation": "你放學回到家，看到桌上有一張媽媽留的便條。",
     "title": "小安：",

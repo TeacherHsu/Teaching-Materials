@@ -1239,7 +1239,7 @@
         "想搬去別的地方"
       ],
       "answer": "很想念好朋友",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1253,7 +1253,7 @@
         "話說得太慢"
       ],
       "answer": "話沒有說完整",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1267,7 +1267,7 @@
         "又短又難懂"
       ],
       "answer": "又完整又客氣",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1281,7 +1281,7 @@
         "打電話來"
       ],
       "answer": "趕快回信",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1430,7 +1430,7 @@
   "extensions": [
     {
       "id": "ext:stroke-115bg2h06",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%BE%9E%E8%87%BA%E5%A4%A0%E6%98%A8%E7%90%83%E6%8D%A7%E8%85%B9%E5%91%8A%E8%A8%B4%E6%95%B4%E5%BB%81%E6%89%80%E8%B8%A2%E8%B6%B3%E6%AF%94%E6%A0%A1%E4%BF%A1%E7%A5%9D%E6%90%AC%E7%A6%AE%E8%B2%8C",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1466,9 +1466,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1498,9 +1497,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1523,7 +1521,7 @@
       "stem": "同學想告訴老師，下課想先去上廁所，再去踢球。這句話可以怎麼說，才完整又有禮貌？",
       "answer_hint": "自由回答，例如：老師，我下課想先去上廁所，再去操場踢足球。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H06:e253a98b",
       "converted_to_choice": false
@@ -1533,15 +1531,17 @@
       "stem": "你想寫信給誰？你想告訴他什麼事？",
       "answer_hint": "自由回答，例如：想寫信給住在外地的奶奶，告訴她我學會游泳了。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H06",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "說話小卡",
     "situation": "班長做了一張說話小卡，貼在黑板旁邊。",
     "title": "向老師說話的小提醒",

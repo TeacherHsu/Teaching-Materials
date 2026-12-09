@@ -1111,7 +1111,7 @@
         "太大又太吵"
       ],
       "answer": "不安全又不夠亮",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1125,7 +1125,7 @@
         "去找別人做"
       ],
       "answer": "繼續做實驗",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1139,7 +1139,7 @@
         "被別人做完了"
       ],
       "answer": "終於成功了",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1153,7 +1153,7 @@
         "很暗、耐用、不貴"
       ],
       "answer": "很亮、耐用、不貴",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1363,7 +1363,7 @@
     {
       "id": "phrase-builder:115BG2H09:01",
       "pattern_ref": "sentence_pattern:115BG2H09:9f4111be",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "一種又一種的材料",
@@ -1592,13 +1592,15 @@
           },
           "scene": "天空中飄著一朵又一朵的雲。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h09",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%AD%B2%E7%87%88%E8%B3%A3%E9%9D%9E%E8%B2%B4%E8%B2%B7%E7%87%92%E5%A3%9E%E5%8A%9F%E8%B2%BB%E7%B5%B2%E6%95%97%E5%AF%A6%E9%A9%97%E5%91%BC%E8%89%AF%E6%8C%81%E5%AE%9C",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1634,9 +1636,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1666,9 +1667,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1691,7 +1691,7 @@
       "stem": "愛迪生改良電燈時，可能遇到哪些挫折？他做了哪些努力？",
       "answer_hint": "自由回答，例如：燈泡常常燒壞或破掉；他連晚上也在實驗，換了很多種材料做燈絲，還測試燈能亮多久。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H09:736d81ae",
       "converted_to_choice": false
@@ -1701,7 +1701,7 @@
       "stem": "你覺得愛迪生為什麼能成功？請從第八、九課舉出例子。",
       "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說已經知道一千多種材料不能用，這也是收穫。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H09:8cd5a417",
       "converted_to_choice": false
@@ -1709,8 +1709,10 @@
   ],
   "application": {
     "id": "application:115BG2H09",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "實驗小卡",
     "situation": "科學課開始前，老師發下一張實驗小卡。",
     "title": "科學課實驗小卡",

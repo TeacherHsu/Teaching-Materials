@@ -1142,7 +1142,7 @@
         "花園裡"
       ],
       "answer": "河的另一邊",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1156,7 +1156,7 @@
         "小羊"
       ],
       "answer": "小魚",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1170,7 +1170,7 @@
         "小木板"
       ],
       "answer": "大葉子",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1299,7 +1299,7 @@
     {
       "id": "phrase-builder:115BG1H06:01",
       "pattern_ref": "sentence_pattern:115BG1H06:010c3b0c",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "站在河邊真著急",
@@ -1475,12 +1475,14 @@
           },
           "scene": "小狗回到家裡，趴在墊子上，真安心。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     },
     {
       "id": "phrase-builder:115BG1H06:02",
       "pattern_ref": "sentence_pattern:115BG1H06:dfbf49ca",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "招招手",
@@ -1650,13 +1652,15 @@
           },
           "scene": "小朋友高興地拍拍手。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h06",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%AF%9B%E9%99%BD%E5%85%89%E5%85%92%E7%AB%99%E4%B8%AD%E6%B8%B8%E9%9D%92%E5%B9%AB%E5%BF%99%E9%9D%A2%E8%91%89%E8%88%B9%E6%8B%89%E6%8E%A8%E8%9F%B2%E9%82%8A%E8%9B%99",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1692,9 +1696,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1724,9 +1727,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1749,7 +1751,7 @@
       "stem": "你遇到困難的時候，有誰幫過你？他怎麼幫你？",
       "answer_hint": "自由回答，例如：我的鞋帶鬆了，同學教我把它綁好。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     },
@@ -1758,15 +1760,17 @@
       "stem": "看到別人需要幫忙時，你可以怎麼做？",
       "answer_hint": "自由回答，例如：先問他需不需要幫忙，再一起想辦法。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H06",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

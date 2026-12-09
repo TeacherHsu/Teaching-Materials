@@ -1154,7 +1154,7 @@
         "一枝筆"
       ],
       "answer": "一張卡片",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1168,7 +1168,7 @@
         "都生氣了"
       ],
       "answer": "都笑了",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1182,7 +1182,7 @@
         "不理他"
       ],
       "answer": "把自己的借他",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1351,7 +1351,7 @@
     {
       "id": "phrase-builder:115BG1H08:01",
       "pattern_ref": "sentence_pattern:115BG1H08:f862b0f3",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
       "official": {
         "head": "一起用",
@@ -1476,13 +1476,15 @@
           },
           "scene": "兩個小朋友一起掃地。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg1h08",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%85%A9%E6%95%99%E5%AE%A4%E8%A6%8B%E6%A1%8C%E7%AD%89%E6%84%8F%E6%80%9D%E5%BF%8D%E4%BD%8F%E5%BF%BD%E7%84%B6%E5%95%8A%E5%BF%98%E7%94%A8%E5%90%A7%E5%B0%8D%E6%A8%A3",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1518,9 +1520,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1550,9 +1551,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1575,7 +1575,7 @@
       "stem": "拿筆的同學的卡片上，可能寫了什麼？",
       "answer_hint": "自由回答，例如：對不起，我不該沒問就拿你的筆，請你原諒我。",
       "strategy_tag": "推論訊息",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG1H08:57710e8b",
       "converted_to_choice": false
@@ -1585,15 +1585,17 @@
       "stem": "和好朋友吵架以後，你會用什麼方法和好？",
       "answer_hint": "自由回答，例如：先說對不起，或是寫一張卡片給他。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG1H08",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "看圖選一句話",
     "variant": "picture",
     "items": [

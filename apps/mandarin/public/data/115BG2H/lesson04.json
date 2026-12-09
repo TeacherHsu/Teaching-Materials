@@ -1023,7 +1023,7 @@
         "小河"
       ],
       "answer": "農夫",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1037,7 +1037,7 @@
         "小河變得太乾"
       ],
       "answer": "蚯蚓的家被淹了",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1051,7 +1051,7 @@
         "剛剛好"
       ],
       "answer": "不夠",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1065,7 +1065,7 @@
         "覺得農夫說得最對"
       ],
       "answer": "想不出雨是多還是少",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1167,7 +1167,7 @@
     {
       "id": "phrase-builder:115BG2H04:01",
       "pattern_ref": "sentence_pattern:115BG2H04:3d0de48c",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "不多也不少",
@@ -1370,12 +1370,14 @@
           },
           "scene": "小熊戴的帽子不大也不小，剛剛好。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     },
     {
       "id": "phrase-builder:115BG2H04:02",
       "pattern_ref": "sentence_pattern:115BG2H04:4e7aa691",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "想爬出淹水的家",
@@ -1775,13 +1777,15 @@
           },
           "scene": "小老鼠想爬出淹水的家。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h04",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%A0%B4%E8%BE%B2%E5%A4%AB%E6%B8%B4%E7%A8%BB%E5%96%9D%E9%A3%BD%E6%B4%97%E8%9A%AF%E8%9A%93%E6%89%AD%E5%B0%BE%E6%B3%A5%E8%9D%8C%E8%9A%AA%E5%8A%AA%E7%88%BA%E5%89%9B%E6%B7%B9",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1817,9 +1821,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1850,9 +1853,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1875,7 +1877,7 @@
       "stem": "同一場雨，大家的感覺卻不一樣，你覺得這是好事還是壞事？",
       "answer_hint": "自由回答，例如：不能說是好或壞，因為每個人需要的水量不同，一場雨沒辦法讓大家都滿意。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L04閱讀理解提問-一場雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H04:82a43801",
       "converted_to_choice": false
@@ -1885,15 +1887,17 @@
       "stem": "同一件事，你和家人的想法曾經不一樣嗎？後來怎麼解決？",
       "answer_hint": "自由回答，例如：我想去公園，弟弟想在家，我們說好上午去公園、下午在家玩。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H04",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "班級公告",
     "situation": "早上，你走進教室，看到黑板上寫著一則公告。",
     "title": "體育課公告",

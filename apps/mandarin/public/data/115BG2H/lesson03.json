@@ -1040,7 +1040,7 @@
         "往下飛"
       ],
       "answer": "往北飛",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1054,7 +1054,7 @@
         "說可以明年再去"
       ],
       "answer": "說大家會一起出發",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1068,7 +1068,7 @@
         "他飛得比別人快"
       ],
       "answer": "同伴都在他身邊",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     },
     {
@@ -1082,7 +1082,7 @@
         "再飛回南方"
       ],
       "answer": "認識新朋友",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
     }
   ],
@@ -1163,7 +1163,7 @@
     {
       "id": "phrase-builder:115BG2H03:01",
       "pattern_ref": "sentence_pattern:115BG2H03:126e8675",
-      "status": "draft",
+      "status": "approved",
       "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
       "official": {
         "head": "一隻隻飛上天空",
@@ -1527,13 +1527,15 @@
           },
           "scene": "葉子一片片飄進池塘。"
         }
-      ]
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-09"
     }
   ],
   "extensions": [
     {
       "id": "ext:stroke-115bg2h03",
-      "status": "draft",
+      "status": "approved",
       "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%B4%AB%E5%8C%97%E6%82%84%E6%93%94%E7%BF%85%E8%86%80%E8%AE%93%E6%BA%9C%E6%BB%91%E6%A2%AF%E7%A2%B0%E9%81%87%E9%B3%A5%E7%B5%82%E6%96%BC%E6%9C%A8%E4%BA%9B%E4%BC%B4%E6%96%91%E8%9D%B6%E7%9B%AA",
       "title": "筆順練習(雄筆順)",
       "provider": "雄::gsyan 筆順練習選單",
@@ -1569,9 +1571,8 @@
     },
     "application": {
       "label": "我會應用",
-      "status": "missing",
-      "activity": "application",
-      "note": "生活任務已草擬，待 CF 審核。"
+      "status": "available",
+      "activity": "application"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1602,9 +1603,8 @@
     },
     "listening": {
       "label": "聽聽看",
-      "status": "missing",
-      "activity": "listening-quiz",
-      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
+      "status": "available",
+      "activity": "listening-quiz"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1627,7 +1627,7 @@
       "stem": "紫斑蝶一路上碰到不少困難，都一一撐過去了。你遇到困難時會怎麼做？",
       "answer_hint": "自由回答，例如：我會先請家人幫忙，再多練習幾次，不輕易放棄。",
       "strategy_tag": "詮釋整合",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
       "from_reading_question": "reading_question:115BG2H03:822f7f64",
       "converted_to_choice": false
@@ -1637,15 +1637,17 @@
       "stem": "和同伴一起完成一件事，比一個人做好在哪裡？",
       "answer_hint": "自由回答，例如：有人陪著比較不會害怕，累的時候大家還能互相打氣。",
       "strategy_tag": "比較評估",
-      "status": "draft",
+      "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
     }
   ],
   "application": {
     "id": "application:115BG2H03",
-    "status": "draft",
-    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-09",
     "kind": "遠足提醒單",
     "situation": "遠足的前一天，老師發下一張提醒單。",
     "title": "遠足提醒單",
