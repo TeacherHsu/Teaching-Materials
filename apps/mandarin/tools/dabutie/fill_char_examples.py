@@ -38,6 +38,17 @@ EXCLUDE = set("""
 醜惡 餓鬼 大爺 師爺 虎爺 膽敢 敢言 浮游 乾爸 拘束 假借 捉拿 把玩 利己 拄枴杖 鉛管 昭示 每下愈況 束脩 鞘翅 鴿笭 幾何 異己 咖啡吧 吧嗒聲 敢當 豈敢 狼煙 昭然 昭和草 落第 夠勁
 """.split())
 
+# CF 指定的造詞（教師裁定，優先於工具挑選；2026-12-09，自動挑不到讀音相符的破音字）
+TEACHER = {
+    ('115BG1H', '著'): ['看著'],
+    ('115BG1H', '呢'): ['為什麼呢'],
+    ('115BG1H', '都'): ['都是'],
+    ('115BG1H', '吧'): ['好吧'],
+    ('115BG2H', '喝'): ['喝水', '喝斥'],
+    ('115BG2H', '呵'): ['好呵'],
+}
+TEACHER_SOURCE = '教師指定（CF 2026-12-09）'
+
 
 def parse_range(s):
     a, _, b = s.partition('-')
@@ -107,6 +118,11 @@ def main():
             if c.get('examples') and not args.force:
                 continue
             ch, z = c['char'], (c.get('zhuyin') or '').strip()
+            if (args.volume, ch) in TEACHER:
+                c['examples'], c['examples_source'] = TEACHER[(args.volume, ch)], TEACHER_SOURCE
+                filled += 1
+                changed = True
+                continue
             picked = [t for t in terms.get(ch, []) if t not in EXCLUDE and fits(t, ch, z)][:3]
             for w, own in lesson_words:
                 if len(picked) >= 3:

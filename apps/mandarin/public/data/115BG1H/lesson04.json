@@ -59,13 +59,15 @@
       "radical": "口",
       "type": "習寫字",
       "level": "basic",
-      "examples": null,
+      "examples": [
+        "為什麼呢"
+      ],
       "image": null,
       "audio_override": null,
       "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=呢",
       "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
       "status": "ready",
-      "examples_source": null
+      "examples_source": "教師指定（CF 2026-12-09）"
     },
     {
       "char": "生",
@@ -340,7 +342,7 @@
       "zhuyin": "ㄙㄨㄥˋ",
       "meaning": "贈給",
       "example_sentence": "小美送我一個好看的髮夾。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -353,7 +355,7 @@
       "zhuyin": "ㄕㄣˊ ˙ㄇㄜ",
       "meaning": "指示代名詞，泛指一般事物",
       "example_sentence": "你的書包裡有什麼？",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -366,7 +368,7 @@
       "zhuyin": "˙ㄋㄜ",
       "meaning": "表示疑問的語氣",
       "example_sentence": "明天的天氣會怎麼樣呢？",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -379,7 +381,7 @@
       "zhuyin": "ㄕㄥ ㄖˋ",
       "meaning": "誕生的日子",
       "example_sentence": "今天是妹妹的生日，我們一起唱生日快樂歌。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -392,7 +394,7 @@
       "zhuyin": "ㄧㄠˋ",
       "meaning": "應該、必須",
       "example_sentence": "下雨了，出門要帶傘。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -405,7 +407,7 @@
       "zhuyin": "ㄅㄚˋ ˙ㄅㄚ",
       "meaning": "對父親的稱呼",
       "example_sentence": "我的爸爸每天騎車去上班。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -418,7 +420,7 @@
       "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
       "meaning": "稱比自己先出生的同胞女子",
       "example_sentence": "姐姐今天要教我折紙。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -431,7 +433,7 @@
       "zhuyin": "ㄧˊ ㄕㄨˋ",
       "meaning": "量詞。計算聚集成一綑或成條狀的單位",
       "example_sentence": "花店裡有人在包一束紅玫瑰。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -444,7 +446,7 @@
       "zhuyin": "ㄗㄨㄛˋ",
       "meaning": "進行某種工作或活動",
       "example_sentence": "我和弟弟一起做勞作。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -457,7 +459,7 @@
       "zhuyin": "ㄧˋ ㄓㄤ",
       "meaning": "量詞。計算平面物品的單位",
       "example_sentence": "老師發給每個人一張圖畫紙。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -470,7 +472,7 @@
       "zhuyin": "ㄎㄚˇ ㄆㄧㄢˋ",
       "meaning": "內含文字、圖片，用以贈人的硬紙片",
       "example_sentence": "小花寫了一張卡片給好朋友。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -483,7 +485,7 @@
       "zhuyin": "ㄏㄨㄚˋ",
       "meaning": "描繪",
       "example_sentence": "我喜歡在白紙上畫小房子。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -496,7 +498,7 @@
       "zhuyin": "ㄒㄧㄝˇ",
       "meaning": "拿筆記錄文字",
       "example_sentence": "哥哥坐在書桌前寫日記。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -509,7 +511,7 @@
       "zhuyin": "ㄏㄨㄚˋ",
       "meaning": "言語",
       "example_sentence": "小明對我說了一句很溫暖的話。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -607,42 +609,42 @@
       "id": "idiom_sentence:115BG1H04:雪中送炭:066d98e4",
       "idiom_id": "idiom:115BG1H04:3167c9dd",
       "rewritten": "下大雨時，鄰居借我們傘，真是雪中送炭。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H04:栩栩如生:c06d2360",
       "idiom_id": "idiom:115BG1H04:77859066",
       "rewritten": "這幅畫裡的小貓栩栩如生，好像會跳出來。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H04:指日可待:04046584",
       "idiom_id": "idiom:115BG1H04:bb00d90d",
       "rewritten": "你每天認真練習，比賽得獎就指日可待了。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H04:日新月異:0a353bc8",
       "idiom_id": "idiom:115BG1H04:2010e374",
       "rewritten": "手機的功能每年都不一樣，變得更好用，真是日新月異。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H04:東張西望:c19ed5d6",
       "idiom_id": "idiom:115BG1H04:cb00ebbf",
       "rewritten": "小熊走進新教室，東張西望，想找自己的座位。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H04:畫蛇添足:37745311",
       "idiom_id": "idiom:115BG1H04:18745c13",
       "rewritten": "小花的畫已經畫好了，她又在天空加了很多線，反而變亂了，真是畫蛇添足。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     }
   ],
@@ -659,7 +661,7 @@
         "笑了笑",
         "摸了摸"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L04短語句型造句-送什麼呢.doc）"
     },
@@ -675,7 +677,7 @@
         "你想吃什麼點心呢？",
         "弟弟什麼時候才會長高呢？"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L04短語句型造句-送什麼呢.doc）"
     },
@@ -692,7 +694,7 @@
         "哥哥會騎腳踏車。",
         "妹妹會唱好幾首歌。"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L04短語句型造句-送什麼呢.doc）"
     }
@@ -704,7 +706,7 @@
       "para_no": 1,
       "summary": "主角不知道媽媽生日要送什麼，就去問爸爸和姐姐。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
     {
@@ -712,7 +714,7 @@
       "para_no": 2,
       "summary": "爸爸說要送花，姐姐說要送卡片。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
     {
@@ -720,7 +722,7 @@
       "para_no": 3,
       "summary": "主角想自己做卡片，在上面畫花，還寫下心裡的話。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
   ],
@@ -728,20 +730,24 @@
     "id": "main_idea:115BG1H04:6f94e9e6",
     "gist": "媽媽的生日快到了，主角不知道要送什麼，問過爸爸和姐姐後，決定做一張充滿愛的卡片送給媽媽。",
     "theme": "遇到不知道怎麼決定的事，可以去問問別人的想法。",
-    "status": "draft",
+    "status": "approved",
     "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
     "distractors": [
       {
         "id": "main_idea_distractor:115BG1H04:vague",
         "type": "vague",
         "text": "課文寫了一些準備禮物的事，讀起來很溫馨。",
-        "status": "draft"
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
       },
       {
         "id": "main_idea_distractor:115BG1H04:offtopic",
         "type": "offtopic",
         "text": "課文介紹各種花的名字，還教我們怎麼種花。",
-        "status": "draft"
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
       }
     ]
   },
@@ -751,7 +757,7 @@
       "stem": "大家為什麼要準備禮物？",
       "strategy_tag": "提取訊息",
       "answer_hint": "因為媽媽的生日快到了。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -759,7 +765,7 @@
       "stem": "爸爸打算送媽媽什麼？",
       "strategy_tag": "提取訊息",
       "answer_hint": "送一束花。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -767,7 +773,7 @@
       "stem": "主角遇到的煩惱是什麼？",
       "strategy_tag": "提取訊息",
       "answer_hint": "不知道該送媽媽什麼禮物。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -775,7 +781,7 @@
       "stem": "主角用什麼方法解決問題？",
       "strategy_tag": "提取訊息",
       "answer_hint": "去問身邊的人。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -783,7 +789,7 @@
       "stem": "主角想自己做禮物送媽媽，他做了什麼？",
       "strategy_tag": "提取訊息",
       "answer_hint": "做了一張卡片，在上面畫花，還寫下心裡的話。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -791,7 +797,7 @@
       "stem": "主角和媽媽的感情好嗎？你是從哪裡看出來的？",
       "strategy_tag": "詮釋整合",
       "answer_hint": "自由回答，例如：很好，因為主角很用心的想要送媽媽禮物。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -799,7 +805,7 @@
       "stem": "主角送的禮物，和爸爸、姐姐送的有什麼一樣和不一樣？",
       "strategy_tag": "比較評估",
       "answer_hint": "不一樣的是，卡片上畫了花，把兩人的想法放在一起；一樣的是，大家都是想讓媽媽開心。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     },
     {
@@ -807,7 +813,7 @@
       "stem": "送別人禮物時，你覺得要注意什麼？",
       "strategy_tag": "比較評估",
       "answer_hint": "自由回答，例如：想想對方喜歡什麼，還要有真心，自己做的禮物也很特別。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L04閱讀理解提問-送什麼呢.doc）"
     }
   ],

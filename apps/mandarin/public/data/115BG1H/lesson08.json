@@ -303,13 +303,15 @@
       "radical": "口",
       "type": "習寫字",
       "level": "basic",
-      "examples": null,
+      "examples": [
+        "好吧"
+      ],
       "image": null,
       "audio_override": null,
       "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=吧",
       "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
       "status": "ready",
-      "examples_source": null
+      "examples_source": "教師指定（CF 2026-12-09）"
     },
     {
       "char": "對",
@@ -357,7 +359,7 @@
       "zhuyin": "ㄌㄧㄤˇ",
       "meaning": "數目字，二的意思",
       "example_sentence": "我家有兩隻小狗，一隻黑色，一隻白色。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -370,7 +372,7 @@
       "zhuyin": "ㄐㄧㄠˋ ㄕˋ",
       "meaning": "學校裡進行教學活動的場所",
       "example_sentence": "下課後，同學們在教室裡看書。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -383,7 +385,7 @@
       "zhuyin": "ㄎㄢˋ ㄐㄧㄢˋ",
       "meaning": "看到、見到",
       "example_sentence": "我在公園看見一隻很大的蝴蝶。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -396,7 +398,7 @@
       "zhuyin": "ㄓㄨㄛ ㄕㄤˋ",
       "meaning": "桌子的上面",
       "example_sentence": "桌上有一杯牛奶和一片麵包。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -409,7 +411,7 @@
       "zhuyin": "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ",
       "meaning": "向人表示歉意或賠罪",
       "example_sentence": "我不小心踩到同學，馬上說對不起。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -422,7 +424,7 @@
       "zhuyin": "ㄉㄥˇ",
       "meaning": "待、候",
       "example_sentence": "我們在門口等爸爸來接我。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -435,7 +437,7 @@
       "zhuyin": "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ",
       "meaning": "表示歉意或感到害羞",
       "example_sentence": "不好意思，我踩到你的腳了。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -448,7 +450,7 @@
       "zhuyin": "ㄖㄣˇ ㄅㄨˋ ㄓㄨˋ",
       "meaning": "不能忍受",
       "example_sentence": "電影演到好笑的地方，大家忍不住笑起來。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -461,7 +463,7 @@
       "zhuyin": "ㄏㄨ ㄖㄢˊ",
       "meaning": "突然",
       "example_sentence": "走著走著，天空忽然黑了起來。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -474,7 +476,7 @@
       "zhuyin": "ㄚ",
       "meaning": "嘆詞。表示驚嘆或疑問的語氣",
       "example_sentence": "啊，你的新帽子真漂亮！",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -487,7 +489,7 @@
       "zhuyin": "ㄨㄤˋ",
       "meaning": "不記得",
       "example_sentence": "我忘了帶水壺，只好向同學借。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -500,7 +502,7 @@
       "zhuyin": "ㄩㄥˋ",
       "meaning": "施行、使用",
       "example_sentence": "這支剪刀可以用來剪紙。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -513,7 +515,7 @@
       "zhuyin": "˙ㄅㄚ",
       "meaning": "語助詞。表示同意",
       "example_sentence": "好吧，我陪你一起去。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -526,7 +528,7 @@
       "zhuyin": "ㄧˊ ㄧㄤˋ",
       "meaning": "相同、相似",
       "example_sentence": "妹妹和我穿一樣的紅鞋子。",
-      "example_status": "draft",
+      "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
@@ -624,42 +626,42 @@
       "id": "idiom_sentence:115BG1H08:三言兩語:f4773699",
       "idiom_id": "idiom:115BG1H08:6809ae58",
       "rewritten": "老師三言兩語，就把遊戲的玩法說清楚了。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H08:見義勇為:fe4a080c",
       "idiom_id": "idiom:115BG1H08:3e631a19",
       "rewritten": "看到有人跌倒了，哥哥見義勇為，馬上跑過去扶他起來，還叫老師來幫忙。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H08:意氣用事:4468c9da",
       "idiom_id": "idiom:115BG1H08:1a78f927",
       "rewritten": "小熊輸了比賽，意氣用事的把球丟掉，後來又自己去撿回來。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H08:飲水思源:2c77bb1f",
       "idiom_id": "idiom:115BG1H08:299fe950",
       "rewritten": "每次吃到好吃的水果，小明都飲水思源，想起種水果的農夫伯伯。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H08:三思而行:4d5f404c",
       "idiom_id": "idiom:115BG1H08:56604811",
       "rewritten": "買新書包以前，我三思而行，先想想舊書包還能不能用。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG1H08:流連忘返:f8d4a3aa",
       "idiom_id": "idiom:115BG1H08:94b7f176",
       "rewritten": "遊樂園太好玩了，弟弟流連忘返，不想回家。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     }
   ],
@@ -677,7 +679,7 @@
         "一起畫",
         "一起掃地"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L08短語句型造句-兩張卡片.doc）"
     },
@@ -694,7 +696,7 @@
         "妹妹聽到好笑的故事，忍不住大笑。",
         "我看見小貓打哈欠，忍不住也打了哈欠。"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L08短語句型造句-兩張卡片.doc）"
     },
@@ -711,7 +713,7 @@
         "哥哥和我一起打掃吧！",
         "大家一起唱歌吧！"
       ],
-      "examples_status": "draft",
+      "examples_status": "approved",
       "status": "ready",
       "source": "dabutie:08各課短語句型練習（1下L08短語句型造句-兩張卡片.doc）"
     }
@@ -723,7 +725,7 @@
       "para_no": 1,
       "summary": "一位同學走進教室，發現桌上有一張卡片。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
     {
@@ -731,7 +733,7 @@
       "para_no": 2,
       "summary": "兩位好朋友各自寫了一張卡片，要送給對方，兩個人都笑了。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
     {
@@ -739,7 +741,7 @@
       "para_no": 3,
       "summary": "上畫畫課時，有一位同學沒帶彩色筆，另一位把自己的借他，一起使用。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
     {
@@ -747,7 +749,7 @@
       "para_no": 4,
       "summary": "他們又像以前那樣，開心的玩，也開心的一起回家。",
       "structure_role": "",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
   ],
@@ -755,20 +757,24 @@
     "id": "main_idea:115BG1H08:9dc570cf",
     "gist": "兩位好朋友都寫了道歉的卡片給對方，兩個人都笑了，又和好了，像以前一樣一起玩、一起回家。",
     "theme": "好朋友只要肯道歉、肯原諒，友情就能繼續下去。",
-    "status": "draft",
+    "status": "approved",
     "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
     "distractors": [
       {
         "id": "main_idea_distractor:115BG1H08:vague",
         "type": "vague",
         "text": "課文寫了好朋友之間的事，讀起來很溫暖。",
-        "status": "draft"
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
       },
       {
         "id": "main_idea_distractor:115BG1H08:offtopic",
         "type": "offtopic",
         "text": "課文介紹各種卡片的做法，還有節日要寄什麼卡片。",
-        "status": "draft"
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
       }
     ]
   },
@@ -778,7 +784,7 @@
       "stem": "拿筆的同學是什麼時候發現桌上有卡片的？",
       "strategy_tag": "提取訊息",
       "answer_hint": "第二天早上一到學校的時候。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -786,7 +792,7 @@
       "stem": "桌上的卡片是誰寫的？為什麼要寫？",
       "strategy_tag": "提取訊息",
       "answer_hint": "是筆的主人寫的，因為他前一天沒有等朋友一起回家，想要道歉。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -794,7 +800,7 @@
       "stem": "拿筆的同學看到卡片時，心裡覺得怎麼樣？",
       "strategy_tag": "提取訊息",
       "answer_hint": "她覺得自己太晚說對不起，心裡很不好意思。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -802,7 +808,7 @@
       "stem": "拿筆的同學的卡片上，可能寫了什麼？",
       "strategy_tag": "推論訊息",
       "answer_hint": "自由回答，例如：對不起，我不該沒問就拿你的筆，請你原諒我。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -810,7 +816,7 @@
       "stem": "兩個人為什麼看著卡片，忍不住笑出來？",
       "strategy_tag": "推論訊息",
       "answer_hint": "因為他們事先沒有說好，卻都寫了道歉的卡片，覺得很巧，也很開心。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -818,7 +824,7 @@
       "stem": "兩個人為什麼能和好？",
       "strategy_tag": "詮釋整合",
       "answer_hint": "因為他們都發現自己有做錯，願意真心道歉，而且本來就是好朋友，不想失去彼此。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -826,7 +832,7 @@
       "stem": "從第七課到第八課，筆的主人的心情有什麼變化？",
       "strategy_tag": "詮釋整合",
       "answer_hint": "先是找不到筆很著急，接著發現沒被問就被拿走，很生氣。後來覺得自己也有錯，就寫卡片道歉，最後又開心了。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     },
     {
@@ -834,7 +840,7 @@
       "stem": "你覺得第七課和第八課想告訴我們什麼？",
       "strategy_tag": "比較評估",
       "answer_hint": "好朋友借東西也要先問，做錯事就快點道歉，還可以寫卡片。",
-      "status": "draft",
+      "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）"
     }
   ],
