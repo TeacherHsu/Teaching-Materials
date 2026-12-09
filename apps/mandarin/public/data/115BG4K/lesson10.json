@@ -1,0 +1,1345 @@
+{
+  "lesson_id": "115BG4K10",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "故事變裝秀"
+  },
+  "lesson_no": 10,
+  "title": "小青蛙想看海",
+  "author": "",
+  "blurb": "TODO: 課次簡介待教師撰寫",
+  "characters": [
+    {
+      "char": "豪",
+      "zhuyin": "ㄏㄠˊ",
+      "stroke_count": 14,
+      "radical": "豕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "豪雨",
+        "自豪",
+        "豪華"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=豪",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "忽",
+      "zhuyin": "ㄏㄨ",
+      "stroke_count": 8,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "忽然",
+        "輕忽",
+        "忽略"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=忽",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "瞧",
+      "zhuyin": "ㄑㄧㄠˊ",
+      "stroke_count": 17,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "瞧瞧",
+        "瞧不起",
+        "瞧見"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瞧",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "灘",
+      "zhuyin": "ㄊㄢ",
+      "stroke_count": 22,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "沙灘",
+        "海灘",
+        "淺灘"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=灘",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "苔",
+      "zhuyin": "ㄊㄞˊ",
+      "stroke_count": 9,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "青苔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=苔",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "滾",
+      "zhuyin": "ㄍㄨㄣˇ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "滾動",
+        "翻滾",
+        "滾滾"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "禁",
+      "zhuyin": "ㄐㄧㄣ",
+      "stroke_count": 13,
+      "radical": "示",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "不禁",
+        "禁不住"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=禁",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "際",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 14,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "際遇",
+        "國際",
+        "實際"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=際",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "廣",
+      "zhuyin": "ㄍㄨㄤˇ",
+      "stroke_count": 15,
+      "radical": "广",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "廣告",
+        "推廣",
+        "廣場"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=廣",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "丈",
+      "zhuyin": "ㄓㄤˋ",
+      "stroke_count": 3,
+      "radical": "一",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "丈夫",
+        "姑丈",
+        "姨丈"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=丈",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "災",
+      "zhuyin": "ㄗㄞ",
+      "stroke_count": 7,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "災害",
+        "防災",
+        "災難"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=災",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "旱",
+      "zhuyin": "ㄏㄢˋ",
+      "stroke_count": 7,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "旱災",
+        "乾旱",
+        "旱象"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=旱",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "耗",
+      "zhuyin": "ㄏㄠˋ",
+      "stroke_count": 10,
+      "radical": "耒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "耗費",
+        "消耗",
+        "耗時"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=耗",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "遺",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 16,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "遺憾",
+        "遺產",
+        "遺傳"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遺",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "憾",
+      "zhuyin": "ㄏㄢˋ",
+      "stroke_count": 16,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "憾事",
+        "遺憾",
+        "缺憾"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=憾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K10:1696416e",
+      "word": "自豪",
+      "zhuyin": "ㄗˋ ㄏㄠˊ",
+      "meaning": "極其自負、自得",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%AA%E8%B1%AA"
+    },
+    {
+      "id": "word:115BG4K10:3d2cf17f",
+      "word": "忽然",
+      "zhuyin": "ㄏㄨ ㄖㄢˊ",
+      "meaning": "表示情況的發生，迅速得出乎意料",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%BF%BD%E7%84%B6"
+    },
+    {
+      "id": "word:115BG4K10:201b6810",
+      "word": "打滾",
+      "zhuyin": "ㄉㄚˇ ㄍㄨㄣˇ",
+      "meaning": "躺在地上來回翻滾",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%89%93%E6%BB%BE"
+    },
+    {
+      "id": "word:115BG4K10:3e36a8be",
+      "word": "禁不住",
+      "zhuyin": "ㄐㄧㄣ ㄅㄨˋ ㄓㄨˋ",
+      "meaning": "抑制不住、忍耐不住",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:7753555d",
+      "word": "一望無際",
+      "zhuyin": "ㄧˊ ㄨㄤˋ ㄨˊ ㄐㄧˋ",
+      "meaning": "一眼望去看不著邊際。形容寬廣、遼闊",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG4K10:163fafca",
+      "word": "寬廣",
+      "zhuyin": "ㄎㄨㄢ ㄍㄨㄤˇ",
+      "meaning": "面積或範圍廣大",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%AF%AC%E5%BB%A3"
+    },
+    {
+      "id": "word:115BG4K10:7fa46b65",
+      "word": "萬丈",
+      "zhuyin": "ㄨㄢˋ ㄓㄤˋ",
+      "meaning": "形容極高或極深",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%90%AC%E4%B8%88"
+    },
+    {
+      "id": "word:115BG4K10:92b5b194",
+      "word": "水災",
+      "zhuyin": "ㄕㄨㄟˇ ㄗㄞ",
+      "meaning": "因久雨、河水氾濫、融雪或山洪暴發等因素而造成的災害",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%B0%B4%E7%81%BD"
+    },
+    {
+      "id": "word:115BG4K10:158e89a6",
+      "word": "旱災",
+      "zhuyin": "ㄏㄢˋ ㄗㄞ",
+      "meaning": "因長期雨水不足而造成的災害",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%97%B1%E7%81%BD"
+    },
+    {
+      "id": "word:115BG4K10:68d19cf9",
+      "word": "耗盡",
+      "zhuyin": "ㄏㄠˋ ㄐㄧㄣˋ",
+      "meaning": "消耗殆盡",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%80%97%E7%9B%A1"
+    },
+    {
+      "id": "word:115BG4K10:e92d3b30",
+      "word": "遺憾",
+      "zhuyin": "ㄧˊ ㄏㄢˋ",
+      "meaning": "遺恨、悔恨",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%81%BA%E6%86%BE"
+    },
+    {
+      "id": "word:115BG4K10:355bdec4",
+      "word": "舒適",
+      "zhuyin": "ㄕㄨ ㄕˋ",
+      "meaning": "舒服安適",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%88%92%E9%81%A9"
+    },
+    {
+      "id": "word:115BG4K10:d8512fb7",
+      "word": "開眼界",
+      "zhuyin": "ㄎㄞ ㄧㄢˇ ㄐㄧㄝˋ",
+      "meaning": "體會前所未有的經驗，增長見聞",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%96%8B%E7%9C%BC%E7%95%8C"
+    },
+    {
+      "id": "word:115BG4K10:2851ffbc",
+      "word": "滾滾",
+      "zhuyin": "ㄍㄨㄣˇ ㄍㄨㄣˇ",
+      "meaning": "形容翻湧的樣子",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%BB%BE%E6%BB%BE"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K10:d1aeaa95",
+      "idiom": "不著邊際",
+      "definition": "四邊都靠不了岸。比喻言論空泛或想法不切實際。",
+      "related_char": "際",
+      "image": "idioms/不著邊際.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K10:a35fa2a9",
+      "idiom": "集思廣益",
+      "definition": "集結眾人的智慧，廣泛吸收有益的意見。",
+      "related_char": "廣",
+      "image": "idioms/集思廣益.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K10:a89c4232",
+      "idiom": "一落千丈",
+      "definition": "本指琴聲由高驟然下降到很低。後用來比喻成績、地位、景況、情緒或聲望等急遽下降。",
+      "related_char": "丈",
+      "image": "idioms/一落千丈.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K10:b3614e0f",
+      "idiom": "無妄之災",
+      "definition": "比喻意外的災禍。",
+      "related_char": "災",
+      "image": "idioms/無妄之災.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K10:55d549a9",
+      "idiom": "不遺餘力",
+      "definition": "不保留一點力氣。形容竭盡全力，毫無保留。",
+      "related_char": "遺",
+      "image": "idioms/不遺餘力.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K10:3debcdc5",
+      "idiom": "滄海遺珠",
+      "definition": "被採珠人遺漏在大海的珍珠。比喻被埋沒的人才或被人忽視的珍貴事物。",
+      "related_char": "遺",
+      "image": "idioms/滄海遺珠.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K10:不著邊際:4883a4c6",
+      "idiom_id": "idiom:115BG4K10:d1aeaa95",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:集思廣益:4dd27d4f",
+      "idiom_id": "idiom:115BG4K10:a35fa2a9",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:一落千丈:9049270c",
+      "idiom_id": "idiom:115BG4K10:a89c4232",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:無妄之災:27d08304",
+      "idiom_id": "idiom:115BG4K10:b3614e0f",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:不遺餘力:369c5aed",
+      "idiom_id": "idiom:115BG4K10:55d549a9",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K10:滄海遺珠:252e5ed1",
+      "idiom_id": "idiom:115BG4K10:3debcdc5",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K10:ae62b133",
+      "category": "造句練習",
+      "head": "禁不住",
+      "structure": "禁不住",
+      "description": "抑制不住、忍耐不住。",
+      "guide": "教師引導學生回想生活經驗，在什麼情況下，曾經有迫不及待、耐不住性子的心情感受。",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:ddf11ab0",
+      "category": "造句練習",
+      "head": "一望無際",
+      "structure": "一望無際",
+      "description": "一眼望去看不著邊際。形容寬廣、遼闊。",
+      "guide": "教師引導學生觀察周遭景象，或是回顧日常經驗，發表自己曾經在何處觀賞景色時，體驗過無法一眼望盡的經驗。",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:659f7500",
+      "category": "句型練習",
+      "head": "既……也……",
+      "structure": "既……也……",
+      "description": "並列複句，由兩個或兩個以上的分句並列組合而成，分句之間的關係是平行或對立的。",
+      "guide": "教師設定情境，先請學生思考哪一件事情會造成兩種情形或好處，再利用句型說出完整的句子。",
+      "analysis": "",
+      "analysis_status": "todo_rewrite",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:c30cec56",
+      "category": "句型練習",
+      "head": "就算……也……",
+      "structure": "就算……也……",
+      "description": "假設複句，由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種狀況，後一個分句說明由這種假設的情況產生的結果。",
+      "guide": "教師先提問：「就算」是已經發生的事情，還是假設會發生的事情？「也」是在什麼情況下會發生的結果呢？引導學生從日常生活經驗思考。",
+      "analysis": "",
+      "analysis_status": "todo_rewrite",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:4d53ed28",
+      "category": "教冊句型總表",
+      "head": "並列複句",
+      "structure": "並列複句",
+      "description": "由兩個或兩個以上的分句並列組合而成，分句之間的關係是平行或相對的。多用「也」、「又」、「既……又……」、「一方面……另一方面……」等關聯詞來連結。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K10:634ce433",
+      "category": "教冊句型總表",
+      "head": "假設複句",
+      "structure": "假設複句",
+      "description": "由兩個有假設關係的分句組成，前一個分句假設存在或出現了某種情況，後一個分句說明由這種假設情況產生的結果。常用的關聯詞有：「如果（倘若）……就（那麼）……」、「就是……也……」、「假如」、「假使」、「假若」、「要是」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:08句型總表（國小國語4下句型總表.doc，反向歸課）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K10:3dc33224",
+      "figure": "誇飾",
+      "note": "以誇張鋪飾的手法，超過客觀的事實，來作記敘描述。",
+      "example": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K10:d67d7773",
+      "para_no": 1,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:440251f5",
+      "para_no": 2,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 2,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:3583a95b",
+      "para_no": 3,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 3,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:3c81f537",
+      "para_no": 4,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 4,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:c3300191",
+      "para_no": 5,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 5,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K10:408a7e19",
+      "para_no": 6,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 6,
+      "structure_block": ""
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K10:f123b0c1",
+    "gist": null,
+    "theme": null,
+    "status": "todo_rewrite",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）"
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K10:6bbf946e",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:e98714b6",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:95aa2e28",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:8e4a900b",
+      "stem": null,
+      "strategy_tag": "推論訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:b94ed65c",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:adef32a6",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:c3d02ed1",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    },
+    {
+      "id": "reading_question:115BG4K10:53818495",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K10:c7cf97a5",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "table_answer": true
+    },
+    {
+      "id": "reading_question:115BG4K10:f2701af1",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    },
+    {
+      "id": "reading_question:115BG4K10:381d50ba",
+      "stem": null,
+      "strategy_tag": "比較評估",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
+      "free_response": true
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG4K10:1ea5c7fb",
+      "char": "苔",
+      "readings": [
+        {
+          "zhuyin": "ㄊㄞˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「青苔」讀 ㄊㄞˊ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "青苔",
+                "苔蘚"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄊㄞ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「胎」讀 ㄊㄞ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "舌苔"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K10:3669d7c7",
+      "char": "禁",
+      "readings": [
+        {
+          "zhuyin": "ㄐㄧㄣ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「今」讀 ㄐㄧㄣ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "禁不住",
+                "不禁"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧㄣˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「禁止」讀 ㄐㄧㄣˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "禁止",
+                "門禁"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K10:5c96dc93",
+      "char": "遺",
+      "readings": [
+        {
+          "zhuyin": "ㄧˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「遺憾」讀 ㄧˊ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "遺憾",
+                "遺忘"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄨㄟˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「未」讀 ㄨㄟˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "厚遺",
+                "贈遺"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K10:d1c6e705",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "豪",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "自豪、豪邁"
+        },
+        {
+          "char": "毫",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "揮毫、毫不留情"
+        },
+        {
+          "char": "嚎",
+          "zhuyin": "ㄏㄠˊ",
+          "example": "嚎啕、鬼哭神嚎"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:ce2bb346",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "瞧",
+          "zhuyin": "ㄑㄧㄠˊ",
+          "example": "瞧見、瞧熱鬧"
+        },
+        {
+          "char": "礁",
+          "zhuyin": "ㄐㄧㄠ",
+          "example": "礁岩、珊瑚礁"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:1136f10a",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "灘",
+          "zhuyin": "ㄊㄢ",
+          "example": "海灘、一灘水"
+        },
+        {
+          "char": "攤",
+          "zhuyin": "ㄊㄢ",
+          "example": "攤平、攤開"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:66a57a5c",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "旱",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "旱災、乾旱"
+        },
+        {
+          "char": "汗",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "汗水、流汗"
+        },
+        {
+          "char": "肝",
+          "zhuyin": "ㄍㄢ",
+          "example": "肝炎、心肝寶貝"
+        },
+        {
+          "char": "竿",
+          "zhuyin": "ㄍㄢ",
+          "example": "標竿、釣竿"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:075f0011",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "遺",
+          "zhuyin": "ㄧˊ",
+          "example": "遺憾、遺失"
+        },
+        {
+          "char": "遣",
+          "zhuyin": "ㄑㄧㄢˇ",
+          "example": "派遣、遣返"
+        },
+        {
+          "char": "潰",
+          "zhuyin": "ㄎㄨㄟˋ",
+          "example": "崩潰、潰敗"
+        },
+        {
+          "char": "饋",
+          "zhuyin": "ㄎㄨㄟˋ",
+          "example": "回饋、饋贈"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K10:7babf850",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "憾",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "遺憾、缺憾"
+        },
+        {
+          "char": "撼",
+          "zhuyin": "ㄏㄢˋ",
+          "example": "震撼、搖撼"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：結構未確認，待人工比對"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

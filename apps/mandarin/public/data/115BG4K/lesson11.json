@@ -1,0 +1,1353 @@
+{
+  "lesson_id": "115BG4K11",
+  "volume": {
+    "code": "115BG4K",
+    "publisher": "康軒",
+    "grade": 4,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "故事變裝秀"
+  },
+  "lesson_no": 11,
+  "title": "窗前的月光",
+  "author": "",
+  "blurb": "TODO: 課次簡介待教師撰寫",
+  "characters": [
+    {
+      "char": "皎",
+      "zhuyin": "ㄐㄧㄠˇ",
+      "stroke_count": 11,
+      "radical": "白",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "皎潔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=皎",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "瘦",
+      "zhuyin": "ㄕㄡˋ",
+      "stroke_count": 15,
+      "radical": "疒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "瘦小",
+        "瘦弱",
+        "消瘦"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瘦",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "嫦",
+      "zhuyin": "ㄔㄤˊ",
+      "stroke_count": 14,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嫦娥"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嫦",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "娥",
+      "zhuyin": "ㄜˊ",
+      "stroke_count": 10,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嫦娥"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=娥",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "搗",
+      "zhuyin": "ㄉㄠˇ",
+      "stroke_count": 13,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "搗蛋",
+        "搗亂",
+        "搗碎"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=搗",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "吳",
+      "zhuyin": "ㄨˊ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "吳剛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=吳",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "霜",
+      "zhuyin": "ㄕㄨㄤ",
+      "stroke_count": 17,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "霜降",
+        "糖霜",
+        "風霜"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=霜",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "映",
+      "zhuyin": "ㄧㄥˋ",
+      "stroke_count": 9,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "映照",
+        "反映",
+        "映襯"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=映",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "勾",
+      "zhuyin": "ㄍㄡ",
+      "stroke_count": 4,
+      "radical": "勹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "勾勒",
+        "勾結",
+        "勾引"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勾",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "浮",
+      "zhuyin": "ㄈㄨˊ",
+      "stroke_count": 10,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "浮現",
+        "漂浮",
+        "浮潛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=浮",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "盞",
+      "zhuyin": "ㄓㄢˇ",
+      "stroke_count": 13,
+      "radical": "皿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=盞",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": null
+    },
+    {
+      "char": "否",
+      "zhuyin": "ㄈㄡˇ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "否則",
+        "是否",
+        "否認"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=否",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "舊",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "stroke_count": 18,
+      "radical": "臼",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "舊書",
+        "依舊",
+        "舊事"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=舊",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "淚",
+      "zhuyin": "ㄌㄟˋ",
+      "stroke_count": 11,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "淚水",
+        "眼淚",
+        "淚珠"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=淚",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "孤",
+      "zhuyin": "ㄍㄨ",
+      "stroke_count": 8,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "孤獨",
+        "孤單",
+        "孤立"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=孤",
+      "source": "dabutie:生字 xlsx（康軒）＋01生字表交叉核對",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG4K11:d0cb0b39",
+      "word": "皎潔",
+      "zhuyin": "ㄐㄧㄠˇ ㄐㄧㄝˊ",
+      "meaning": "明亮潔白",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%9A%8E%E6%BD%94"
+    },
+    {
+      "id": "word:115BG4K11:e41244ef",
+      "word": "嫦娥",
+      "zhuyin": "ㄔㄤˊ ㄜˊ",
+      "meaning": "后羿的妻子。相傳因偷吃不死之藥而飛升月宮，成為仙女",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%AB%A6%E5%A8%A5"
+    },
+    {
+      "id": "word:115BG4K11:904f1f80",
+      "word": "吳剛",
+      "zhuyin": "ㄨˊ ㄍㄤ",
+      "meaning": "古代神話中的人物。舊傳為漢 西河（今山西省 離石縣）人，學仙有過，遭天帝懲罰到月宮砍伐桂樹",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%90%B3%E5%89%9B"
+    },
+    {
+      "id": "word:115BG4K11:5dc78358",
+      "word": "冰霜",
+      "zhuyin": "ㄅㄧㄥ ㄕㄨㄤ",
+      "meaning": "冰和霜",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%86%B0%E9%9C%9C"
+    },
+    {
+      "id": "word:115BG4K11:c53c3efe",
+      "word": "映照",
+      "zhuyin": "ㄧㄥˋ ㄓㄠˋ",
+      "meaning": "映射、照射",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%A0%E7%85%A7"
+    },
+    {
+      "id": "word:115BG4K11:971156c6",
+      "word": "浮現",
+      "zhuyin": "ㄈㄨˊ ㄒㄧㄢˋ",
+      "meaning": "顯現、呈現",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%B5%AE%E7%8F%BE"
+    },
+    {
+      "id": "word:115BG4K11:61bdcfcc",
+      "word": "是否",
+      "zhuyin": "ㄕˋ ㄈㄡˇ",
+      "meaning": "疑問副詞。指對不對，是不是",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%AF%E5%90%A6"
+    },
+    {
+      "id": "word:115BG4K11:a9501e96",
+      "word": "依舊",
+      "zhuyin": "ㄧ ㄐㄧㄡˋ",
+      "meaning": "延續舊有的樣子",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%BE%9D%E8%88%8A"
+    },
+    {
+      "id": "word:115BG4K11:83ff713e",
+      "word": "淚水",
+      "zhuyin": "ㄌㄟˋ ㄕㄨㄟˇ",
+      "meaning": "眼淚",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%B7%9A%E6%B0%B4"
+    },
+    {
+      "id": "word:115BG4K11:a10dbac6",
+      "word": "孤單",
+      "zhuyin": "ㄍㄨ ㄉㄢ",
+      "meaning": "單獨無依",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%AD%A4%E5%96%AE"
+    },
+    {
+      "id": "word:115BG4K11:9dd210fb",
+      "word": "翻來覆去",
+      "zhuyin": "ㄈㄢ ㄌㄞˊ ㄈㄨˋ ㄑㄩˋ",
+      "meaning": "來回翻轉身體。指因某種原因輾轉不安，不能入睡",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%BF%BB%E4%BE%86%E8%A6%86%E5%8E%BB"
+    },
+    {
+      "id": "word:115BG4K11:f88a8172",
+      "word": "春去秋來",
+      "zhuyin": "ㄔㄨㄣ ㄑㄩˋ ㄑㄧㄡ ㄌㄞˊ",
+      "meaning": "形容光陰匆匆流逝，歲月如梭",
+      "example_sentence": null,
+      "example_status": "todo_rewrite",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%A5%E5%8E%BB%E7%A7%8B%E4%BE%86"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG4K11:15e5bc69",
+      "idiom": "骨瘦如柴",
+      "definition": "人身骨架瘦得露出來，根根像木材一樣。形容非常消瘦的樣子。",
+      "related_char": "瘦",
+      "image": "idioms/骨瘦如柴.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K11:9f47a4ec",
+      "idiom": "直搗黃龍",
+      "definition": "指直接進擊敵方都城、巢穴。",
+      "related_char": "搗",
+      "image": "idioms/直搗黃龍.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K11:0062f6b6",
+      "idiom": "雪上加霜",
+      "definition": "雪害又加上霜害，是害上加害。比喻苦上加苦。",
+      "related_char": "霜",
+      "image": "idioms/雪上加霜.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K11:bf7faddf",
+      "idiom": "不置可否",
+      "definition": "形容不表示任何意見。",
+      "related_char": "否",
+      "image": "idioms/不置可否.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K11:4c39f8cf",
+      "idiom": "聲淚俱下",
+      "definition": "邊說邊哭。形容極度悲慟、激動。",
+      "related_char": "淚",
+      "image": "idioms/聲淚俱下.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom:115BG4K11:57ace229",
+      "idiom": "孤陋寡聞",
+      "definition": "形容學識淺薄，見聞不廣。",
+      "related_char": "孤",
+      "image": "idioms/孤陋寡聞.webp",
+      "status": "ready",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG4K11:骨瘦如柴:b58df5c0",
+      "idiom_id": "idiom:115BG4K11:15e5bc69",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:直搗黃龍:36e7f3b9",
+      "idiom_id": "idiom:115BG4K11:9f47a4ec",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:雪上加霜:caa7fe44",
+      "idiom_id": "idiom:115BG4K11:0062f6b6",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:不置可否:ac30aa34",
+      "idiom_id": "idiom:115BG4K11:bf7faddf",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:聲淚俱下:60c95175",
+      "idiom_id": "idiom:115BG4K11:4c39f8cf",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    },
+    {
+      "id": "idiom_sentence:115BG4K11:孤陋寡聞:92994018",
+      "idiom_id": "idiom:115BG4K11:57ace229",
+      "rewritten": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG4K11:497d1d49",
+      "category": "短語練習",
+      "head": "（形容詞）又（形容詞）的（名詞）",
+      "structure": "（形容詞）又（形容詞）的（名詞）",
+      "description": "用兩個形容詞來強調事物的短語。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:123516d4",
+      "category": "短語練習",
+      "head": "（動詞）也（動詞）不完的（名詞）",
+      "structure": "（動詞）也（動詞）不完的（名詞）",
+      "description": "用「也」來加強語氣，強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:c3924f07",
+      "category": "短語練習",
+      "head": "（單位量詞）又（單位量詞）的（名詞）",
+      "structure": "（單位量詞）又（單位量詞）的（名詞）",
+      "description": "用「又」來加強語氣，強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:fca5439e",
+      "category": "短語練習",
+      "head": "（單位量詞）（四字詞語）的（名詞）",
+      "structure": "（單位量詞）（四字詞語）的（名詞）",
+      "description": "用四字詞語強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:4daac6ac",
+      "category": "短語練習",
+      "head": "（名詞）有（疊字詞語）的（名詞）。",
+      "structure": "（名詞）有（疊字詞語）的（名詞）。",
+      "description": "用疊字詞語強調所描述的事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:d9b5a309",
+      "category": "造句練習",
+      "head": "……就像……",
+      "structure": "……就像……",
+      "description": "運用有相似點的事物來比喻另一個事物，句子會變得更加生動、易懂。",
+      "guide": "教師引導學生找出兩件事物的相似點，用Ａ來形容Ｂ，使Ｂ更具體。",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:41b1f5b2",
+      "category": "造句練習",
+      "head": "翻來覆去",
+      "structure": "翻來覆去",
+      "description": "來回翻轉身體。指因某種因素輾轉不安，不能入睡。",
+      "guide": "教師提問：「在什麼樣的情況下，夜晚時你會翻來覆去，難以入睡呢？」",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG4K11:fcf2dba1",
+      "category": "造句練習",
+      "head": "春去秋來",
+      "structure": "春去秋來",
+      "description": "形容光陰匆匆流逝，歲月如梭。",
+      "guide": "教師提問：「想一想，你身邊的事物在經歷了多年之後，會產生什麼樣的變化呢？」",
+      "analysis": "",
+      "examples": [],
+      "examples_status": "todo_rewrite",
+      "status": "ready",
+      "source": "dabutie:07語句練習（國小國語4下語句練習.doc）"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG4K11:5ad70666",
+      "figure": "設問",
+      "note": "說話行文時，刻意設計問句，不直接陳述意見、想法，採自問自答或問而不答等形式來表達內容，目的在強調某個意思，引起對方注意或思考的修辭法。",
+      "example": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）"
+    },
+    {
+      "id": "rhetoric:115BG4K11:40006829",
+      "figure": "譬喻",
+      "note": "兩種不同的事物，只要有相同的地方，就可以拿來互相比方，叫做「譬喻」。用「譬喻」的方式說話或寫作，可以把事物說得更清楚，將情感表達得更生動，使聽的人或讀的人更容易了解和更加深印象。",
+      "example": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）"
+    },
+    {
+      "id": "rhetoric:115BG4K11:9b1af722",
+      "figure": "類疊",
+      "note": "同一個詞彙、語句，接連反覆的使用著，以加強表達的效果，使字句具備音律之美，就叫做「類疊」。類疊可分為：字的類疊、詞的類疊、句的類疊。",
+      "example": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:10修辭分析（國小國語4下修辭分析.doc）"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG4K11:441c0318",
+      "para_no": 1,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 1,
+      "paragraph_span": [
+        1,
+        2
+      ],
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:242a7517",
+      "para_no": 3,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 3,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:9e7e05a4",
+      "para_no": 4,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 4,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:730319cc",
+      "para_no": 5,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 5,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:428b2222",
+      "para_no": 6,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 6,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:3a29621d",
+      "para_no": 7,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 7,
+      "structure_block": ""
+    },
+    {
+      "id": "paragraph_summary:115BG4K11:ffaeda67",
+      "para_no": 8,
+      "summary": null,
+      "structure_role": "",
+      "status": "todo_rewrite",
+      "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）",
+      "paragraph_no": 8,
+      "structure_block": ""
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG4K11:41e41807",
+    "gist": null,
+    "theme": null,
+    "status": "todo_rewrite",
+    "source": "dabutie:14課文大意、段落大意＋11課文導讀（主旨）"
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG4K11:465a95fe",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:8d47d8e1",
+      "stem": null,
+      "strategy_tag": "推論訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:0f1938b5",
+      "stem": null,
+      "strategy_tag": "推論訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:f7c4a146",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:4594fb69",
+      "stem": null,
+      "strategy_tag": "推論訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:bdc742aa",
+      "stem": null,
+      "strategy_tag": "提取訊息",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:82e2071b",
+      "stem": null,
+      "strategy_tag": "詮釋整合",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    },
+    {
+      "id": "reading_question:115BG4K11:5dfe506f",
+      "stem": null,
+      "strategy_tag": "比較評估",
+      "answer_hint": null,
+      "status": "todo_rewrite",
+      "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG4K11:7c5af722",
+      "char": "校",
+      "readings": [
+        {
+          "zhuyin": "ㄒㄧㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「學校」讀 ㄒㄧㄠˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "學校",
+                "校車"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「較」讀 ㄐㄧㄠˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "校稿",
+                "校對"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K11:440b2455",
+      "char": "勾",
+      "readings": [
+        {
+          "zhuyin": "ㄍㄡ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「勾勒」讀 ㄍㄡ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "勾起",
+                "勾勒"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄍㄡˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「購」讀 ㄍㄡˋ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "勾當",
+                "勾不到"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "polyphone:115BG4K11:6af7b46a",
+      "char": "否",
+      "readings": [
+        {
+          "zhuyin": "ㄈㄡˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞條「是否」讀 ㄈㄡˇ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "是否",
+                "否則"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄆㄧˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本：同音提示字「痞」讀 ㄆㄧˇ",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "否極泰來"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG4K11:e7b39149",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "皎",
+          "zhuyin": "ㄐㄧㄠˇ",
+          "example": "皎潔、風清月皎"
+        },
+        {
+          "char": "校",
+          "zhuyin": "ㄒㄧㄠˋ",
+          "example": "學校、校車"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:d92f2ee5",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "霜",
+          "zhuyin": "ㄕㄨㄤ",
+          "example": "冰霜、面霜"
+        },
+        {
+          "char": "霧",
+          "zhuyin": "ㄨˋ",
+          "example": "雲霧、濃霧"
+        },
+        {
+          "char": "雲",
+          "zhuyin": "ㄩㄣˊ",
+          "example": "雲霧、白雲"
+        },
+        {
+          "char": "雪",
+          "zhuyin": "ㄒㄩㄝˇ",
+          "example": "雪地、雪花"
+        },
+        {
+          "char": "露",
+          "zhuyin": "ㄌㄨˋ",
+          "example": "露珠、顯露"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:e0d2aae8",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "映",
+          "zhuyin": "ㄧㄥˋ",
+          "example": "映照、倒映"
+        },
+        {
+          "char": "殃",
+          "zhuyin": "ㄧㄤ",
+          "example": "遭殃、禍國殃民"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:50daa27a",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "浮",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "浮現、漂浮"
+        },
+        {
+          "char": "俘",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "俘虜、戰俘"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:18ac8bd6",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "淚",
+          "zhuyin": "ㄌㄟˋ",
+          "example": "淚水、流淚"
+        },
+        {
+          "char": "捩",
+          "zhuyin": "ㄌㄧㄝˋ",
+          "example": "轉捩點"
+        },
+        {
+          "char": "戾",
+          "zhuyin": "ㄌㄧˋ",
+          "example": "戾氣、暴戾"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    },
+    {
+      "id": "lookalike:115BG4K11:c15fe2ab",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "孤",
+          "zhuyin": "ㄍㄨ",
+          "example": "孤單、孤獨"
+        },
+        {
+          "char": "弧",
+          "zhuyin": "ㄏㄨˊ",
+          "example": "弧線、弧形"
+        },
+        {
+          "char": "瓢",
+          "zhuyin": "ㄆㄧㄠˊ",
+          "example": "瓢蟲、水瓢"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ],
+      "11": [
+        "皎",
+        "瘦",
+        "嫦",
+        "娥",
+        "搗",
+        "吳",
+        "霜",
+        "映",
+        "勾",
+        "浮",
+        "盞",
+        "否",
+        "舊",
+        "淚",
+        "孤"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：結構未確認，待人工比對"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

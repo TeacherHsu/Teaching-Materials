@@ -1,0 +1,25 @@
+{
+  "volume": "115BG4K",
+  "status": "draft",
+  "approved_by": null,
+  "approved_on": null,
+  "review": "草稿：Claude 依官方語詞解釋縮寫，每則都只取官方解釋已有的事實；待 CF 逐則核准後，把 status 改成 approved 並填 approved_by／approved_on，apply-word-meaning-overrides.mjs 才會套用（草稿不套用）。",
+  "items": [
+    { "lesson": 1, "word": "環境", "meaning": "身邊影響人和生物生活的空間與事物。", "note": "縮短（原 37 字）", "status": "draft" },
+    { "lesson": 2, "word": "四川", "meaning": "中國西南方的一個省分。", "note": "縮短（原 66 字，含江名與別稱）", "status": "draft" },
+    { "lesson": 2, "word": "化緣", "meaning": "和尚、尼姑、道士向人請求施捨。", "note": "縮短（原 32 字）", "status": "draft" },
+    { "lesson": 3, "word": "蝸牛", "meaning": "背著圓圓的殼、爬得很慢的軟體動物。", "note": "縮短（原 58 字，含觸角與雌雄同體）", "status": "draft" },
+    { "lesson": 3, "word": "駱駝", "meaning": "背上有駝峰、能在沙漠裡載人運貨的大型動物。", "note": "縮短（原 103 字，含產地與生理）", "status": "draft" },
+    { "lesson": 4, "word": "米漿", "meaning": "用米加水磨成的汁液。", "note": "只留「本課是指」的義項（原 30 字含花生粉義）", "status": "draft" },
+    { "lesson": 4, "word": "艾草", "meaning": "葉子有香氣的植物，能做成艾絨，也能用來治病。", "note": "縮短（原 50 字，含葉形與花色）", "status": "draft" },
+    { "lesson": 4, "word": "粽子", "meaning": "端午節常吃的食物，用竹葉或蘆葉包著糯米做成。", "note": "縮短（原 43 字）", "status": "draft" },
+    { "lesson": 4, "word": "五花八門", "meaning": "形容花樣很多、變化多端。", "note": "縮短（原 40 字，含兵法典故）", "status": "draft" },
+    { "lesson": 5, "word": "三峽", "meaning": "新北市西南邊的一個地區。", "note": "縮短（原 127 字，含沿革與人口）", "status": "draft" },
+    { "lesson": 5, "word": "麥芽糖", "meaning": "用穀物裡的澱粉分解做成的糖。", "note": "縮短（原 89 字，含化學與工業用途）", "status": "draft" },
+    { "lesson": 6, "word": "葫蘆", "meaning": "莖細長、會用卷鬚攀爬的植物，瓜果可以吃，也能入藥。", "note": "縮短（原 83 字，含葉花與別名）", "status": "draft" },
+    { "lesson": 9, "word": "太空總署", "meaning": "研究太空、規畫太空計畫的機構。", "note": "縮短（原 35 字）", "status": "draft" },
+    { "lesson": 9, "word": "阿姆斯壯", "meaning": "第一位登上月球的美國太空人。", "note": "縮短（原 102 字，含學歷與經歷）", "status": "draft" },
+    { "lesson": 11, "word": "吳剛", "meaning": "神話裡被罰到月宮砍桂樹的人。", "note": "縮短（原 45 字，含籍貫）", "status": "draft" },
+    { "lesson": 12, "word": "金箍棒", "meaning": "孫悟空使用的兵器，可大可小。", "note": "縮短（原 85 字，含重量與刻字）", "status": "draft" }
+  ]
+}

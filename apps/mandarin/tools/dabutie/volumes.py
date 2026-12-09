@@ -31,6 +31,9 @@ SOURCE_KEYS = (
     "structure_map",       # 課文結構表
     "reading_questions",   # 閱讀理解提問
     "listening",           # 聆聽練習
+    "lookalikes_polyphones",  # 字音字形（康軒 06；翰林在 05 形音輕鬆學裡，故填 None）
+    "theme",               # 課文導讀含主旨、單元名稱（康軒 11；翰林填 None）
+    "lesson_text",         # 課文 Word 檔（康軒 03）：只用檔名取課名，檔內容不讀進公開資料
 )
 
 # 三上（115AG3H）：大補帖解壓後外層多一層「1.備課資料」。
@@ -47,6 +50,9 @@ LAYOUT_G3_UPPER = {
     "structure_map": ("13課文結構表", "PDF"),
     "reading_questions": ("15閱讀理解提問",),
     "listening": ("16聆聽練習",),
+    "lookalikes_polyphones": None,
+    "theme": None,
+    "lesson_text": None,
 }
 
 # 一下、二下（低年級版大補帖）：01～15 直接放在大補帖根目錄。
@@ -62,6 +68,9 @@ _LAYOUT_LOW_COMMON = {
     "rhetoric": None,
     "summary": ("07主旨、課文大意、段落大意",),
     "reading_questions": ("10閱讀理解提問",),
+    "lookalikes_polyphones": None,
+    "theme": None,
+    "lesson_text": None,
 }
 LAYOUT_G1_LOWER = {
     **_LAYOUT_LOW_COMMON,
@@ -72,6 +81,27 @@ LAYOUT_G2_LOWER = {
     **_LAYOUT_LOW_COMMON,
     "structure_map": ("08課文結構表", "PDF檔"),
     "listening": ("11聆聽練習",),  # 依統整活動／課次分檔
+}
+
+# 康軒四下（115BG4K）：每項來源幾乎都是「全冊一份 .doc」，檔內依「第N課」分課。
+# 2026-12-10 依 ~/mandarin-work/115BG4K/raw/大補帖 實際資料夾逐項核對。
+# 注意 11 資料夾名「11.國語4課文導讀(含主旨)」少「下」字，是來源原樣。
+LAYOUT_KANGXUAN_LOWER = {
+    "root": (),
+    "characters": ("01.國語4下生字表",),
+    "vocab_explanations": ("05.國語4下詞語解釋及例句",),  # 01 生字詞語＋02 課文詞語兩份
+    "word_meanings": ("09.國語4下生字解釋",),
+    "idioms": ("04.國語4下生字延伸成語",),
+    "phrases_sentences": ("07.國語4下語句練習",),
+    "sentence_patterns": ("08.國語4下句型總表",),
+    "rhetoric": ("10.國語4下修辭分析",),
+    "summary": ("14.國語4下課文大意、段落大意",),
+    "structure_map": ("12.國語4下課文結構表",),
+    "reading_questions": ("15.國語4下閱讀理解",),
+    "listening": None,  # 16 是聆聽故事，非可公開的聽聽看來源
+    "lookalikes_polyphones": ("06.國語4下字音字形",),
+    "theme": ("11.國語4課文導讀(含主旨)",),
+    "lesson_text": ("03.國語4下課文word檔",),
 }
 
 VOLUMES: dict[str, dict] = {
@@ -95,6 +125,13 @@ VOLUMES: dict[str, dict] = {
         "characters_file": "114上下翰林版生字.doc",
         "pedia": "~/mandarin-work/115BG2H/char-reference.json",  # build_char_reference.py 產生
     },
+    "115BG4K": {
+        "publisher": "康軒", "grade": 4, "term": "下", "label": "康軒四下",
+        "lessons": 12, "layout": LAYOUT_KANGXUAN_LOWER, "format": "kangxuan",
+        "characters_file": "國小國語4下生字表.doc",  # 01 生字表（只做交叉核對）
+        "characters_xlsx": "~/mandarin-work/115上114下學期生字表_大腦與語言實驗室_20260723.xlsx",  # 康軒工作表為正本
+        "pedia": "~/mandarin-work/115BG4K/char-reference.json",  # build_char_reference.py 產生
+    },
 }
 
 DEFAULT_VOLUME = "115AG3H"
@@ -107,6 +144,10 @@ def pedia_path(volume: dict) -> Optional[Path]:
     if not name:
         return None
     return Path(name).expanduser() if name.startswith("~") else PEDIA_DIR / name
+
+
+def is_kangxuan(volume: dict) -> bool:
+    return volume.get("format") == "kangxuan"
 
 
 def get_volume(code: str) -> dict:

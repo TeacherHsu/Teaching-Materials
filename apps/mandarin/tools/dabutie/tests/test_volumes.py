@@ -13,6 +13,17 @@ def test_every_volume_declares_every_source(code):
     assert vol["code"][5] == str(vol["grade"])
 
 
+def test_kangxuan_volume_layout_and_profile(tmp_path):
+    import source_profiles
+    vol = get_volume("115BG4K")
+    assert (vol["publisher"], vol["grade"], vol["term"], vol["lessons"], vol["format"]) == ("康軒", 4, "下", 12, "kangxuan")
+    src = _make_flat_src(tmp_path, vol["layout"])
+    import_lesson.validate_src(src, vol)
+    assert source_folder(src, vol["layout"], "listening") is None  # 16 聆聽故事不是聽聽看來源
+    assert source_folder(src, vol["layout"], "theme").name.startswith("11.")
+    assert source_profiles.get_profile("康軒")["words_primary_source"] == "vocab_explanations"
+
+
 def test_unknown_volume_fails_loudly():
     with pytest.raises(SystemExit):
         get_volume("115BG9H")
