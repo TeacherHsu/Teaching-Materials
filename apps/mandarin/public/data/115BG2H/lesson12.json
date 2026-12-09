@@ -1,0 +1,1348 @@
+{
+  "lesson_id": "115BG2H12",
+  "volume": {
+    "code": "115BG2H",
+    "publisher": "翰林",
+    "grade": 2,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "二年級下學期國語課程"
+  },
+  "lesson_no": 12,
+  "title": "玉兔搗藥",
+  "author": "",
+  "blurb": "找找看：玉兔怎麼變健康？",
+  "characters": [
+    {
+      "char": "玉",
+      "zhuyin": "ㄩˋ",
+      "stroke_count": 5,
+      "radical": "玉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=玉",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "兔",
+      "zhuyin": "ㄊㄨˋ",
+      "stroke_count": 8,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=兔",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "搗",
+      "zhuyin": "ㄉㄠˇ",
+      "stroke_count": 13,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=搗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "藥",
+      "zhuyin": "ㄧㄠˋ",
+      "stroke_count": 19,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=藥",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "姑",
+      "zhuyin": "ㄍㄨ",
+      "stroke_count": 8,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=姑",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "娘",
+      "zhuyin": "ㄋㄧㄤˊ",
+      "stroke_count": 10,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=娘",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "養",
+      "zhuyin": "ㄧㄤˇ",
+      "stroke_count": 15,
+      "radical": "食",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=養",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "仙",
+      "zhuyin": "ㄒㄧㄢ",
+      "stroke_count": 5,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=仙",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "重",
+      "zhuyin": "ㄓㄨㄥˋ",
+      "stroke_count": 9,
+      "radical": "里",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=重",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "鬧",
+      "zhuyin": "ㄋㄠˋ",
+      "stroke_count": 15,
+      "radical": "鬥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鬧",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "桂",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "stroke_count": 10,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=桂",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "砍",
+      "zhuyin": "ㄎㄢˇ",
+      "stroke_count": 9,
+      "radical": "石",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=砍",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "嚇",
+      "zhuyin": "ㄒㄧㄚˋ",
+      "stroke_count": 17,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嚇",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "棍",
+      "zhuyin": "ㄍㄨㄣˋ",
+      "stroke_count": 12,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=棍",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "操",
+      "zhuyin": "ㄘㄠ",
+      "stroke_count": 16,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=操",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "夜",
+      "zhuyin": "ㄧㄝˋ",
+      "stroke_count": 8,
+      "radical": "夕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=夜",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "運",
+      "zhuyin": "ㄩㄣˋ",
+      "stroke_count": 13,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=運",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG2H12:3745dcbc",
+      "word": "玉兔",
+      "zhuyin": "ㄩˋ ㄊㄨˋ",
+      "meaning": "本指傳說在月亮中的兔子。後亦借指為月亮",
+      "example_sentence": "小朋友在夜空中看著圓圓的月亮，說那裡有玉兔。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H12:cb325e51",
+      "word": "搗藥",
+      "zhuyin": "ㄉㄠˇ ㄧㄠˋ",
+      "meaning": "以杵臼撞擊藥材加以磨碎",
+      "example_sentence": "奶奶把藥草放進小缽，用杵慢慢的搗藥。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:d5eb7c45",
+      "word": "姑",
+      "zhuyin": "ㄍㄨ",
+      "meaning": "年輕女子",
+      "example_sentence": "故事裡的姑娘提著花籃，走進了森林。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H12:90291ebf",
+      "word": "養",
+      "zhuyin": "ㄧㄤˇ",
+      "meaning": "照顧、飼養",
+      "example_sentence": "表姊家養了一隻乖巧的小烏龜。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H12:4bddcd6c",
+      "word": "仙藥",
+      "zhuyin": "ㄒㄧㄢ ㄧㄠˋ",
+      "meaning": "具有特殊療效的物質",
+      "example_sentence": "傳說只要吃下仙藥，生病的人就能馬上好起來。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:f0bef74a",
+      "word": "減重",
+      "zhuyin": "ㄐㄧㄢˇ ㄓㄨㄥˋ",
+      "meaning": "減輕體重",
+      "example_sentence": "他最近想減重，所以不再喝含糖的飲料。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:60ee9546",
+      "word": "鬧",
+      "zhuyin": "ㄋㄠˋ",
+      "meaning": "情緒的發作",
+      "example_sentence": "弟弟睡不夠，一起床就鬧起脾氣。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H12:d6aa8593",
+      "word": "桂樹",
+      "zhuyin": "ㄍㄨㄟˋ ㄕㄨˋ",
+      "meaning": "肉桂樹或桂花樹的統稱",
+      "example_sentence": "桂樹開花的時候，整條街都是香香的。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:331e50ab",
+      "word": "砍倒",
+      "zhuyin": "ㄎㄢˇ ㄉㄠˇ",
+      "meaning": "用刀斧劈倒",
+      "example_sentence": "伐木工人用斧頭，把那棵枯樹砍倒了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:94dc22ad",
+      "word": "嚇一跳",
+      "zhuyin": "ㄒㄧㄚˋ ㄧˊ ㄊㄧㄠˋ",
+      "meaning": "形容突然受到驚嚇的樣子",
+      "example_sentence": "蟑螂突然跑出來，讓我嚇一跳。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H12:1794fe7e",
+      "word": "棍",
+      "zhuyin": "ㄍㄨㄣˋ",
+      "meaning": "棒子",
+      "example_sentence": "老爺爺拄著一根木棍慢慢走上山坡。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H12:52f0b1b3",
+      "word": "體操",
+      "zhuyin": "ㄊㄧˇ ㄘㄠ",
+      "meaning": "鍛鍊身體的運動",
+      "example_sentence": "上體育課時，老師帶我們做暖身體操。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H12:49806973",
+      "word": "夜夜",
+      "zhuyin": "ㄧㄝˋ ㄧㄝˋ",
+      "meaning": "每天夜晚",
+      "example_sentence": "夏天夜夜都有青蛙的叫聲。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H12:93a898e8",
+      "word": "運動",
+      "zhuyin": "ㄩㄣˋ ㄉㄨㄥˋ",
+      "meaning": "活動筋骨，使血脈暢通，以增進身體健康",
+      "example_sentence": "每天跑步和打球，是我最喜歡的運動。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG2H12:fb20cbcf",
+      "idiom": "錦衣玉食",
+      "definition": "華麗的衣服，精緻的美食。形容豪華奢侈的生活。",
+      "related_char": "玉",
+      "image": "idioms/錦衣玉食.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H12:ef3dc3e2",
+      "idiom": "狡兔三窟",
+      "definition": "比喻有多處藏身的地方或多種避禍的準備。",
+      "related_char": "兔",
+      "image": "idioms/狡兔三窟.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H12:1b36b502",
+      "idiom": "對症下藥",
+      "definition": "比喻針對癥結所在，做有效的處理。",
+      "related_char": "藥",
+      "image": "idioms/對症下藥.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H12:308ac45c",
+      "idiom": "無理取鬧",
+      "definition": "比喻不合情理的吵鬧或故意搗亂。",
+      "related_char": "鬧",
+      "image": "idioms/無理取鬧.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H12:b830b869",
+      "idiom": "夜以繼日",
+      "definition": "形容工作勤奮，日夜不停。",
+      "related_char": "夜",
+      "image": "idioms/夜以繼日.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H12:1d00b191",
+      "idiom": "運用自如",
+      "definition": "靈活使用，非常流利。",
+      "related_char": "運",
+      "image": "idioms/運用自如.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG2H12:錦衣玉食:e77b98e8",
+      "idiom_id": "idiom:115BG2H12:fb20cbcf",
+      "rewritten": "故事裡的國王住在城堡，過著錦衣玉食的日子。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H12:狡兔三窟:10fa5d89",
+      "idiom_id": "idiom:115BG2H12:ef3dc3e2",
+      "rewritten": "小狐狸準備了三個洞穴躲獵人，真是狡兔三窟。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H12:對症下藥:12ac0f01",
+      "idiom_id": "idiom:115BG2H12:1b36b502",
+      "rewritten": "醫生先找出肚子痛的原因，再對症下藥，病就好了。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H12:無理取鬧:f4604b73",
+      "idiom_id": "idiom:115BG2H12:308ac45c",
+      "rewritten": "弟弟沒有道理的躺在地上哭，真是無理取鬧。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H12:夜以繼日:8c7b2d3a",
+      "idiom_id": "idiom:115BG2H12:b830b869",
+      "rewritten": "為了趕在天亮前做好蛋糕，師傅們夜以繼日的工作。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H12:運用自如:a740fffb",
+      "idiom_id": "idiom:115BG2H12:1d00b191",
+      "rewritten": "他練了好久，現在筷子已經運用自如，夾豆子也不會掉。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG2H12:42f19b58",
+      "category": "句型練習",
+      "head": "姑要吳剛把桂樹先砍倒，才教他減重新妙招。",
+      "structure": "姑要吳剛把桂樹先砍倒，才教他減重新妙招。",
+      "description": "「要」先達成某種條件，「才」能得到想要的結果。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "媽媽要我先寫完功課，才讓我看電視。",
+        "老師要大家先排好隊，才帶我們去操場。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L12短語句型練習-玉兔搗藥.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H12:ba3c98ae",
+      "category": "短句練習",
+      "head": "玉兔天天搗仙藥。",
+      "structure": "名詞（誰）＋疊字名詞（時間）＋動詞（動作）＋名詞（什麼事物）。",
+      "description": "利用疊字的時間詞，強調固定會做的事情。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "媽媽天天煮晚餐。",
+        "弟弟夜夜聽故事。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L12短語句型練習-玉兔搗藥.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG2H12:f6133960",
+      "para_no": 1,
+      "summary": "月亮上住著一位姑娘和玉兔，玉兔每天都在搗仙藥。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H12:cda4bea8",
+      "para_no": 2,
+      "summary": "胖胖的吳剛到月亮上想要仙藥減重，姑娘要他先把桂樹砍倒。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H12:ea70f83b",
+      "para_no": 3,
+      "summary": "吳剛不停砍樹，桂樹沒倒，他的身體卻瘦了下來。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H12:47a8ca80",
+      "para_no": 4,
+      "summary": "吳剛才明白，是運動讓他變瘦了。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG2H12:db8ee584",
+    "gist": "吳剛為了求仙藥來到月亮上，姑娘要他每天去砍桂樹。吳剛砍了又砍，肚子慢慢變小，才知道玉兔搗藥其實是在做體操，每天運動才是最好的減重辦法。",
+    "theme": "每天運動，才能讓身體健康、體重變輕。",
+    "status": "draft",
+    "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG2H12:vague",
+        "type": "vague",
+        "text": "課文是一個關於月亮的故事，大家都很喜歡。",
+        "status": "draft"
+      },
+      {
+        "id": "main_idea_distractor:115BG2H12:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹月亮每天的樣子，會一天一天改變。",
+        "status": "draft"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG2H12:3c1ed4fa",
+      "stem": "課文裡出現了哪些角色？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "姑娘、玉兔和吳剛。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:f1e76667",
+      "stem": "吳剛為什麼要到月亮上？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他想找能讓自己變瘦的仙藥。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:0cb3537f",
+      "stem": "吳剛為什麼躺在地上又哭又鬧？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他找不到仙藥，覺得很失望。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:1005bd24",
+      "stem": "請看插圖，玉兔搗仙藥的「搗」是什麼意思？",
+      "strategy_tag": "",
+      "answer_hint": "可以回答：玉兔拿著棒子在大容器裡敲打，所以「搗」是把東西放在容器裡，用棒子用力敲碎。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:431b2dfc",
+      "stem": "請看課本第123頁，吳剛躺在地上哭鬧，你有什麼感覺？他可以用什麼方法拿到仙藥？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他像在鬧脾氣的小孩，讓人覺得好笑。他可以客氣的請教姑娘，也許姑娘會願意幫忙。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:e502d484",
+      "stem": "姑娘是用什麼方法幫吳剛變瘦的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "她請吳剛每天去砍一棵怎麼也砍不倒的桂樹，讓他天天運動。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:622c45bb",
+      "stem": "這一課的玉兔搗藥，和大家聽過的傳說有什麼不一樣？為什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "傳說裡，月亮上的姑娘是嫦娥，吳剛是被罰去砍桂樹；這一課把吳剛寫成想減重的人，故事變得更有趣，也更有創意。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H12:b13192e6",
+      "stem": "你覺得作者想告訴我們什麼道理？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "運動才是最好的減重方法，比仙藥還有效。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG2H12:ef046134",
+      "char": "養",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "照顧、撫育",
+              "examples": [
+                "養育",
+                "撫養"
+              ]
+            },
+            {
+              "definition": "培植花木，或飼養動物",
+              "examples": [
+                "養魚"
+              ]
+            },
+            {
+              "definition": "修練",
+              "examples": [
+                "修養"
+              ]
+            },
+            {
+              "definition": "治療、調護",
+              "examples": [
+                "養病",
+                "保養"
+              ]
+            },
+            {
+              "definition": "對生長或保健有益的",
+              "examples": [
+                "養分",
+                "養料"
+              ]
+            },
+            {
+              "definition": "⑥\t經認領撫育而沒有親生關係的",
+              "examples": [
+                "養母",
+                "養子"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "晚輩供養長輩",
+              "examples": [
+                "奉養父母"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H12:f32829fd",
+      "char": "重",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "人或物的重量",
+              "examples": [
+                "體重"
+              ]
+            },
+            {
+              "definition": "重量大。與「輕」相對",
+              "examples": [
+                "那箱書太重了"
+              ]
+            },
+            {
+              "definition": "程度深，有濃厚、劇烈、嚴峻、繁多等意思",
+              "examples": [
+                "重傷"
+              ]
+            },
+            {
+              "definition": "用力大的",
+              "examples": [
+                "腳步重"
+              ]
+            },
+            {
+              "definition": "尊崇",
+              "examples": [
+                "尊重",
+                "敬重"
+              ]
+            },
+            {
+              "definition": "⑥\t態度不輕率",
+              "examples": [
+                "莊重",
+                "慎重"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H12:d8665515",
+      "char": "蟲",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "再、另",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H12:76736fe1",
+      "char": "了",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "表示完成。與「得」、「不」等連用，表示可能完成或不可能完成",
+              "examples": [
+                "辦得了",
+                "走不了"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "助詞。表示動作結束或不耐煩、勸止等的語氣",
+              "examples": [
+                "到了",
+                "夠了"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H12:b691e982",
+      "char": "嚇",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "害怕、使人害怕",
+              "examples": [
+                "驚嚇",
+                "嚇一跳"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "用言語怒叱或武力逼迫，使人害怕",
+              "examples": [
+                "恐嚇",
+                "嚇阻"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG2H12:ffb4154b",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "燥",
+          "zhuyin": null,
+          "example": "乾燥、枯燥"
+        },
+        {
+          "char": "澡",
+          "zhuyin": null,
+          "example": "洗澡、泡澡"
+        },
+        {
+          "char": "操",
+          "zhuyin": "ㄘㄠ",
+          "example": "操心、操場"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H12:f3470fc7",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "昆",
+          "zhuyin": null,
+          "example": "昆蟲、昆布"
+        },
+        {
+          "char": "混",
+          "zhuyin": "ㄏㄨㄣˋ",
+          "example": "混合、混淆"
+        },
+        {
+          "char": "棍",
+          "zhuyin": "ㄍㄨㄣˋ",
+          "example": "棍棒、木棍"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H12:90061182",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "封",
+          "zhuyin": null,
+          "example": "信封、封面"
+        },
+        {
+          "char": "佳",
+          "zhuyin": null,
+          "example": "佳作、佳句"
+        },
+        {
+          "char": "蛙",
+          "zhuyin": null,
+          "example": "青蛙、蛙鏡"
+        },
+        {
+          "char": "桂",
+          "zhuyin": "ㄍㄨㄟˋ",
+          "example": "桂花、桂圓"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "旅",
+        "行",
+        "妙",
+        "公",
+        "園",
+        "針",
+        "尖",
+        "狗",
+        "士",
+        "貓",
+        "探",
+        "險",
+        "黑",
+        "傘",
+        "由",
+        "哇",
+        "世",
+        "界",
+        "鬼",
+        "刺",
+        "昭",
+        "飛"
+      ],
+      "2": [
+        "滴",
+        "躺",
+        "次",
+        "落",
+        "荷",
+        "珍",
+        "珠",
+        "第",
+        "被",
+        "轉",
+        "甩",
+        "浪",
+        "救",
+        "植",
+        "提",
+        "漠",
+        "令",
+        "及",
+        "滾",
+        "圈"
+      ],
+      "3": [
+        "紫",
+        "北",
+        "悄",
+        "擔",
+        "翅",
+        "膀",
+        "讓",
+        "溜",
+        "滑",
+        "梯",
+        "碰",
+        "遇",
+        "鳥",
+        "終",
+        "於",
+        "木",
+        "些",
+        "伴",
+        "斑",
+        "蝶",
+        "盪"
+      ],
+      "4": [
+        "場",
+        "農",
+        "夫",
+        "渴",
+        "稻",
+        "喝",
+        "飽",
+        "洗",
+        "蚯",
+        "蚓",
+        "扭",
+        "尾",
+        "泥",
+        "蝌",
+        "蚪",
+        "努",
+        "爺",
+        "剛",
+        "淹"
+      ],
+      "5": [
+        "容",
+        "丟",
+        "負",
+        "責",
+        "收",
+        "漸",
+        "臉",
+        "雖",
+        "換",
+        "工",
+        "總",
+        "親",
+        "切",
+        "慢",
+        "利",
+        "合",
+        "式",
+        "露",
+        "亂",
+        "資",
+        "源",
+        "謝",
+        "微"
+      ],
+      "6": [
+        "從",
+        "臺",
+        "夠",
+        "昨",
+        "球",
+        "捧",
+        "腹",
+        "告",
+        "訴",
+        "整",
+        "廁",
+        "所",
+        "踢",
+        "足",
+        "比",
+        "校",
+        "信",
+        "祝",
+        "搬",
+        "禮",
+        "貌"
+      ],
+      "7": [
+        "調",
+        "盤",
+        "配",
+        "藍",
+        "顏",
+        "魔",
+        "料",
+        "幾",
+        "已",
+        "經",
+        "趣",
+        "呵",
+        "將",
+        "混",
+        "橙",
+        "棒",
+        "神"
+      ],
+      "8": [
+        "男",
+        "孩",
+        "靜",
+        "晨",
+        "傳",
+        "雞",
+        "吵",
+        "雜",
+        "女",
+        "窩",
+        "根",
+        "羽",
+        "啄",
+        "母",
+        "求",
+        "助",
+        "凡",
+        "孵",
+        "離"
+      ],
+      "9": [
+        "歲",
+        "燈",
+        "賣",
+        "非",
+        "貴",
+        "買",
+        "燒",
+        "壞",
+        "功",
+        "費",
+        "絲",
+        "敗",
+        "實",
+        "驗",
+        "呼",
+        "良",
+        "持",
+        "宜"
+      ],
+      "10": [
+        "醜",
+        "鴨",
+        "其",
+        "特",
+        "抱",
+        "破",
+        "碗",
+        "煩",
+        "雪",
+        "餓",
+        "縮",
+        "孤",
+        "單",
+        "掉",
+        "淚",
+        "鵝",
+        "飛",
+        "迎",
+        "蘆",
+        "葦"
+      ],
+      "11": [
+        "蜘",
+        "蛛",
+        "鴿",
+        "裂",
+        "痕",
+        "拜",
+        "託",
+        "寶",
+        "貝",
+        "處",
+        "補",
+        "內",
+        "石",
+        "算",
+        "吐",
+        "顧",
+        "離"
+      ],
+      "12": [
+        "玉",
+        "兔",
+        "搗",
+        "藥",
+        "姑",
+        "娘",
+        "養",
+        "仙",
+        "重",
+        "鬧",
+        "桂",
+        "砍",
+        "嚇",
+        "棍",
+        "操",
+        "夜",
+        "運"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "missing",
+      "activity": "sentence-practice",
+      "note": "教材審核中（僅 2 筆，未達門檻 3）"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

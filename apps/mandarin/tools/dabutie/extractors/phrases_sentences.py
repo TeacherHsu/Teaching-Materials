@@ -70,7 +70,9 @@ def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
     if path is None:
         return {"status": "missing", "source": str(folder), "sections": {}}
     if path.suffix.lower() == ".doc":  # 一下二下版只有 .doc
-        sections = parse_lines(read_doc_via_textutil(path).split("\n"), low_grade=True)
+        # 來源有直書括號「︵︶」（一下第 2 課），橫書網站統一成全形括號
+        text = read_doc_via_textutil(path).translate(str.maketrans({"︵": "（", "︶": "）", "﹙": "（", "﹚": "）"}))
+        sections = parse_lines(text.split("\n"), low_grade=True)
     else:
         sections = parse_lines(read_pdf_text(path, layout=True).split("\n"))
     has_any = any(sections.values())

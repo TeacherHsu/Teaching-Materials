@@ -1,5 +1,14 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下第 2～12 課匯入完成，等 CF 審核草稿（分支 `feat/volumes-115b`，審核前不合併）
+<!-- AUTO-RESUME: none -->
+- 22 課匯入；成語圖 134 張（Codex OAuth，`gen_idiom_images.py`，總覽已給 CF 看）；改寫草稿由兩個子代理寫、Claude 抽查修 3 句並補 12 條成語句；誘答草稿 `~/mandarin-work/main-idea-distractors-115B-L02-12.json`；單元名稱與首頁簡介直接寫入 JSON。
+- 讀音：多音字依大補帖語詞解釋對簡編本義項判定；語詞注音因教育百科 HTTP 429 改用簡編本離線詞庫（新工具 `apply_word_zhuyin_concised.py`，覆寫檔 `~/mandarin-work/<冊別>/word-zhuyin-overrides.json`）。CF 已確認全部 86 筆（謝謝＝ㄒㄧㄝˋ ˙ㄒㄧㄝ、一步一步＝ㄧˊ ㄅㄨˋ ㄧˊ ㄅㄨˋ、兒＝ㄦˊ），已改為教師裁定字串。
+- 修匯入器：略過 Word 鎖定檔 `~$*`（一下第 9 課抓錯檔）；段落大意課界 regex 只收數字（「下課」被當課界）；低年級成語例句同行與行首「⎢」；Word EQ 專名號欄位碼殘留（二下第 10、11 課語詞解釋）；直書括號「︵︶」→「（）」。`fetch-word-zhuyin.mjs` 加 `--delay`；`test-main-idea.mjs` 課數改讀 course-index。pytest 74 項。
+- Word 轉檔卡相容模式（一下第 10 課、二下第 7 課）：手動另存，作法寫進 `docs/lesson-generation-workflow.md`。
+- 驗收：只剩 `test-idiom-sentence-contexts`（等 CF 核准）；其餘 test-*、validate、build、check-dist、pytest 全過；變動檔 L0 通過（兩筆既有誤判：test_extractors.py:28、workflow 文件第 324 行）。
+- 下一步：CF 審核 `?preview=1#/review/<課次>`（22 課）→ `apply_review.py --work`；語詞例句與誘答另列清單核准 → 全綠才合併。未做：聆聽、課文結構表、應用任務、照樣造短語、討論題、延伸連結。
+
 ## 2026-12-09（晚上）｜家中 Mac｜Claude Code｜狀態：✅ 第 1 課補齊且 CF 已審核（分支 `feat/volumes-115b`，可合併）
 <!-- AUTO-RESUME: none -->
 - CF 指示：(1) 生圖呼叫 Codex (2) 呀＝˙ㄧㄚ、著＝˙ㄓㄜ、哇＝˙ㄨㄚ 已確認，override 改為教師裁定 (3) 補齊第 1 課。

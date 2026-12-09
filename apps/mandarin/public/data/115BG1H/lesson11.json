@@ -1,0 +1,1398 @@
+{
+  "lesson_id": "115BG1H11",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 11,
+  "title": "鉛筆和橡皮擦",
+  "author": "",
+  "blurb": "說說看：鉛筆和橡皮擦怎麼互相幫忙？",
+  "characters": [
+    {
+      "char": "鉛",
+      "zhuyin": "ㄑㄧㄢ",
+      "stroke_count": 13,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鉛",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "皮",
+      "zhuyin": "ㄆㄧˊ",
+      "stroke_count": 5,
+      "radical": "皮",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=皮",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "常",
+      "zhuyin": "ㄔㄤˊ",
+      "stroke_count": 11,
+      "radical": "巾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=常",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "錯",
+      "zhuyin": "ㄘㄨㄛˋ",
+      "stroke_count": 16,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=錯",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "久",
+      "zhuyin": "ㄐㄧㄡˇ",
+      "stroke_count": 3,
+      "radical": "丿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=久",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "哭",
+      "zhuyin": "ㄎㄨ",
+      "stroke_count": 10,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=哭",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "加",
+      "zhuyin": "ㄐㄧㄚ",
+      "stroke_count": 5,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=加",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "油",
+      "zhuyin": "ㄧㄡˊ",
+      "stroke_count": 8,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=油",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "試",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 13,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=試",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "後",
+      "zhuyin": "ㄏㄡˋ",
+      "stroke_count": 9,
+      "radical": "彳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=後",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "正",
+      "zhuyin": "ㄓㄥˋ",
+      "stroke_count": 5,
+      "radical": "止",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=正",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "漂",
+      "zhuyin": "ㄆㄧㄠˋ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=漂",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "亮",
+      "zhuyin": "ㄌㄧㄤˋ",
+      "stroke_count": 9,
+      "radical": "亠",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=亮",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "進",
+      "zhuyin": "ㄐㄧㄣˋ",
+      "stroke_count": 12,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=進",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "需",
+      "zhuyin": "ㄒㄩ",
+      "stroke_count": 14,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=需",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "學",
+      "zhuyin": "ㄒㄩㄝˊ",
+      "stroke_count": 16,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=學",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "橡",
+      "zhuyin": "ㄒㄧㄤˋ",
+      "stroke_count": 16,
+      "radical": "木",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=橡",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "擦",
+      "zhuyin": "ㄘㄚ",
+      "stroke_count": 17,
+      "radical": "手",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=擦",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "確",
+      "zhuyin": "ㄑㄩㄝˋ",
+      "stroke_count": 15,
+      "radical": "石",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=確",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H11:df2efb27",
+      "word": "鉛筆",
+      "zhuyin": "ㄑㄧㄢ ㄅㄧˇ",
+      "meaning": "寫字的工具",
+      "example_sentence": "我用鉛筆寫下今天的日記。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:ea472a83",
+      "word": "橡皮擦",
+      "zhuyin": "ㄒㄧㄤˋ ㄆㄧˊ ㄘㄚ",
+      "meaning": "用橡皮製成，可擦拭掉鉛筆筆跡的文具",
+      "example_sentence": "弟弟用橡皮擦把畫錯的線擦掉了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:636df780",
+      "word": "常常",
+      "zhuyin": "ㄔㄤˊ ㄔㄤˊ",
+      "meaning": "經常、時常",
+      "example_sentence": "小花貓常常趴在窗邊曬太陽。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:e8acfcc6",
+      "word": "錯字",
+      "zhuyin": "ㄘㄨㄛˋ ㄗˋ",
+      "meaning": "字形錯誤的字",
+      "example_sentence": "這個字被我寫成了錯字。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:ffd93114",
+      "word": "不久",
+      "zhuyin": "ㄅㄨˋ ㄐㄧㄡˇ",
+      "meaning": "短暫的時間",
+      "example_sentence": "下完雨，不久就出現彩虹了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:d4c28303",
+      "word": "哭",
+      "zhuyin": "ㄎㄨ",
+      "meaning": "因痛苦而哭號、流淚",
+      "example_sentence": "弟弟跌倒了，痛得哭起來。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H11:3b860eab",
+      "word": "加油",
+      "zhuyin": "ㄐㄧㄚ ㄧㄡˊ",
+      "meaning": "替人打氣時的用語",
+      "example_sentence": "大家一起為我加油，我跑得更快了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:1c6563a9",
+      "word": "試",
+      "zhuyin": "ㄕˋ",
+      "meaning": "實驗、探看",
+      "example_sentence": "我想試一試，能不能一口氣吹熄蠟燭。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H11:d57cb730",
+      "word": "後來",
+      "zhuyin": "ㄏㄡˋ ㄌㄞˊ",
+      "meaning": "之後、以後",
+      "example_sentence": "他先去上課，後來才去玩。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:bac06c41",
+      "word": "正確",
+      "zhuyin": "ㄓㄥˋ ㄑㄩㄝˋ",
+      "meaning": "準確、無誤",
+      "example_sentence": "這題的答案正確，老師給了一顆星。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:1daac5ca",
+      "word": "漂亮",
+      "zhuyin": "ㄆㄧㄠˋ ㄌㄧㄤˋ",
+      "meaning": "美麗、好看",
+      "example_sentence": "這朵花開得好漂亮。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:9d682f40",
+      "word": "進步",
+      "zhuyin": "ㄐㄧㄣˋ ㄅㄨˋ",
+      "meaning": "逐漸往好的方面進展",
+      "example_sentence": "我天天練習，跳繩進步了很多。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:9aa8b200",
+      "word": "需要",
+      "zhuyin": "ㄒㄩ ㄧㄠˋ",
+      "meaning": "應該要有的或必須要有的",
+      "example_sentence": "天冷了，我需要一件外套。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H11:6b38cc59",
+      "word": "學",
+      "zhuyin": "ㄒㄩㄝˊ",
+      "meaning": "研究、修習",
+      "example_sentence": "我想學游泳，夏天就能去玩水。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H11:260db533",
+      "idiom": "反覆無常",
+      "definition": "形容變動不定，沒有定準。",
+      "related_char": "常",
+      "image": "idioms/反覆無常.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H11:9e7b5ed5",
+      "idiom": "鬼哭神號",
+      "definition": "形容悲慘恐怖的聲音。",
+      "related_char": "哭",
+      "image": "idioms/鬼哭神號.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H11:55a79b36",
+      "idiom": "牛刀小試",
+      "definition": "比喻有大才能，在小事上施展。",
+      "related_char": "試",
+      "image": "idioms/牛刀小試.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H11:fe45efad",
+      "idiom": "爭先恐後",
+      "definition": "指競相爭先，惟恐落後。",
+      "related_char": "後",
+      "image": "idioms/爭先恐後.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H11:74772cf6",
+      "idiom": "循序漸進",
+      "definition": "按照一定的次序與步驟逐漸推進。",
+      "related_char": "進",
+      "image": "idioms/循序漸進.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H11:反覆無常:49a948e4",
+      "idiom_id": "idiom:115BG1H11:260db533",
+      "rewritten": "今天晴天，下午又下雨，天氣反覆無常，讓人不知道要不要帶傘。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H11:鬼哭神號:97ca61ed",
+      "idiom_id": "idiom:115BG1H11:9e7b5ed5",
+      "rewritten": "風吹在窗戶上，聽起來像鬼哭神號，我有點怕。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H11:牛刀小試:f4c58c06",
+      "idiom_id": "idiom:115BG1H11:55a79b36",
+      "rewritten": "他才練了一個星期，就在班上牛刀小試，表演得很好。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H11:爭先恐後:4c23bac2",
+      "idiom_id": "idiom:115BG1H11:fe45efad",
+      "rewritten": "下課鐘一響，大家爭先恐後跑到操場玩。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H11:循序漸進:4a0e3a17",
+      "idiom_id": "idiom:115BG1H11:74772cf6",
+      "rewritten": "學游泳要循序漸進，先練浮在水上，再學划手。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H11:d28d5803",
+      "category": "短語練習",
+      "head": "又正確又漂亮",
+      "structure": "又＋形容詞＋又＋形容詞",
+      "description": "運用「又」的疊字詞來描述事物的形象狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "又香又甜",
+        "又高又壯"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L11短語句型造句-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H11:d7e6a5fd",
+      "category": "造句練習",
+      "head": "鉛筆常常說：「我一直寫錯字！」",
+      "structure": "鉛筆常常說：「我一直寫錯字！」",
+      "description": "用「常常」來描述某個動作或行為經常會發生。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟常常幫媽媽擦桌子。",
+        "小狗常常在草地上玩球。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L11短語句型造句-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H11:f90e2735",
+      "category": "造句練習",
+      "head": "不久，鉛筆哭著說：「我的字寫得不好看。」",
+      "structure": "不久，鉛筆哭著說：「我的字寫得不好看。」",
+      "description": "表示事情發生前沒有經過太長的時間。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "太陽下山了，不久，天就黑了。",
+        "弟弟吃完飯，不久就睡著了。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L11短語句型造句-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H11:f4879d3f",
+      "category": "短句練習",
+      "head": "我的字寫得不好看。",
+      "structure": "名詞（人或物）＋動詞（動作）＋得＋形容詞（怎麼樣）。",
+      "description": "句子裡有了動作，後面要加上「得」。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟跑得好快。",
+        "妹妹唱得很好聽。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L11短語句型造句-鉛筆和橡皮擦.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H11:d56912f6",
+      "para_no": 1,
+      "summary": "鉛筆和橡皮擦是好朋友。鉛筆常常寫錯字，橡皮擦就來幫忙擦掉。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H11:a62aaaec",
+      "para_no": 2,
+      "summary": "有一次，鉛筆難過的哭了，說字寫得不好看，橡皮擦便擦掉它，請它再試一次。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H11:afeef276",
+      "para_no": 3,
+      "summary": "後來鉛筆的字寫得又對又漂亮，不過牠還要學畫畫，仍然需要橡皮擦的幫忙。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H11:60c6d424",
+    "gist": "鉛筆寫錯字，橡皮擦就替它擦掉，還鼓勵它再試。後來鉛筆把字寫好了，橡皮擦以為自己沒用了，可是鉛筆說還需要它。",
+    "theme": "朋友互相幫忙，一起進步，把事情做得更好。",
+    "status": "draft",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H11:vague",
+        "type": "vague",
+        "text": "課文寫了文具的一些事，讀起來很有趣。",
+        "status": "draft"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H11:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹文具要怎麼選，還有文具怎麼收納。",
+        "status": "draft"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H11:c0043927",
+      "stem": "看看圖，鉛筆和橡皮擦的表情有什麼不一樣？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "鉛筆的眉毛垂下來，看起來很煩惱；橡皮擦張開嘴笑咪咪。鉛筆又高又瘦，橡皮擦比較矮胖。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:4255201e",
+      "stem": "鉛筆的煩惱是什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "常常寫錯字。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:142b69ca",
+      "stem": "橡皮擦怎麼幫助鉛筆？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "把鉛筆寫錯的字擦掉。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:1db8d2f7",
+      "stem": "鉛筆和橡皮擦的表情，前後有什麼變化？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "鉛筆前面是擔心、哭泣，橡皮擦一直笑著。最後兩個人手牽手，都很開心。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:65a0b653",
+      "stem": "你覺得鉛筆是個怎麼樣的人？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如：容易擔心，對自己沒有信心。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:be25de4a",
+      "stem": "你覺得橡皮擦是個怎麼樣的人？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如：很開朗，喜歡幫助別人。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:115f2d6e",
+      "stem": "為什麼鉛筆的字後來寫得又對又漂亮？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為鉛筆知道自己哪裡不好，努力改，又有橡皮擦幫忙，就慢慢進步了。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:7a4659b8",
+      "stem": "從哪裡看得出來鉛筆和橡皮擦是好朋友？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "橡皮擦常常幫忙、鼓勵鉛筆；鉛筆進步後，還是希望橡皮擦留在身邊。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H11:6f14c868",
+      "stem": "讀完這一課，你覺得作者想告訴我們什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "好朋友會互相鼓勵，一起變得更好，也會一起分享開心的事。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L11閱讀理解提問-鉛筆和橡皮擦.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H11:d883bd2f",
+      "char": "正",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "不偏斜的",
+              "examples": [
+                "正中",
+                "公正"
+              ]
+            },
+            {
+              "definition": "合規矩、常理的",
+              "examples": [
+                "端正"
+              ]
+            },
+            {
+              "definition": "恰巧、剛好",
+              "examples": [
+                "正好"
+              ]
+            },
+            {
+              "definition": "動作在進行中",
+              "examples": [
+                "他正在讀書"
+              ]
+            },
+            {
+              "definition": "修改錯誤",
+              "examples": [
+                "改正",
+                "訂正"
+              ]
+            },
+            {
+              "definition": "⑥\t肯定的。與「反」相對",
+              "examples": [
+                "正面"
+              ]
+            },
+            {
+              "definition": "⑦\t原本的、正式的",
+              "examples": [
+                "正職"
+              ]
+            },
+            {
+              "definition": "正—\t農曆的第一個月",
+              "examples": [
+                "正月"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H11:ae95e6fd",
+      "char": "漂",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "美麗、好看",
+              "examples": [
+                "漂亮女孩"
+              ]
+            },
+            {
+              "definition": "精彩、出色",
+              "examples": [
+                "這件事你做得很漂亮"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "用水沖洗",
+              "examples": [
+                "用水漂一漂"
+              ]
+            },
+            {
+              "definition": "加上藥劑洗物，使顏色發生變化",
+              "examples": [
+                "漂白",
+                "漂染"
+              ]
+            },
+            {
+              "definition": "漂—\t浮在液面上",
+              "examples": [
+                "漂浮",
+                "漂流"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H11:348486da",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "雪",
+          "zhuyin": null,
+          "example": "白雪、雪亮"
+        },
+        {
+          "char": "需",
+          "zhuyin": "ㄒㄩ",
+          "example": "需求、供需"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:3460bb2e",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "亭",
+          "zhuyin": null,
+          "example": "涼亭、亭臺"
+        },
+        {
+          "char": "亮",
+          "zhuyin": "ㄌㄧㄤˋ",
+          "example": "明亮、亮光"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:40432e35",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "止",
+          "zhuyin": null,
+          "example": "停止、防止"
+        },
+        {
+          "char": "正",
+          "zhuyin": "ㄓㄥˋ",
+          "example": "正好、反正"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:b6c7a772",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "式",
+          "zhuyin": null,
+          "example": "方式、招式"
+        },
+        {
+          "char": "試",
+          "zhuyin": "ㄕˋ",
+          "example": "考試、嘗試"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:9060bdd3",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "柚",
+          "zhuyin": null,
+          "example": "柚子、柚木"
+        },
+        {
+          "char": "油",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "加油、汽油"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:ee3a8205",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "措",
+          "zhuyin": null,
+          "example": "措施"
+        },
+        {
+          "char": "借",
+          "zhuyin": "ㄐㄧㄝˋ",
+          "example": "借過、借用"
+        },
+        {
+          "char": "錯",
+          "zhuyin": "ㄘㄨㄛˋ",
+          "example": "過錯、犯錯"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:9d90da24",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "器",
+          "zhuyin": null,
+          "example": "機器、樂器"
+        },
+        {
+          "char": "哭",
+          "zhuyin": "ㄎㄨ",
+          "example": "哭泣、哭訴"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:50a6a60b",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "當",
+          "zhuyin": null,
+          "example": "當時、便當"
+        },
+        {
+          "char": "堂",
+          "zhuyin": null,
+          "example": "禮堂、課堂"
+        },
+        {
+          "char": "常",
+          "zhuyin": "ㄔㄤˊ",
+          "example": "時常、平常"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:b304aa77",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "察",
+          "zhuyin": null,
+          "example": "觀察、警察"
+        },
+        {
+          "char": "擦",
+          "zhuyin": "ㄘㄚ",
+          "example": "擦傷、板擦"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:947bb11f",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "象",
+          "zhuyin": null,
+          "example": "大象、氣象"
+        },
+        {
+          "char": "像",
+          "zhuyin": "ㄒㄧㄤˋ",
+          "example": "好像、雕像"
+        },
+        {
+          "char": "橡",
+          "zhuyin": "ㄒㄧㄤˋ",
+          "example": "橡皮筋、橡膠"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H11:6da809a6",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "沿",
+          "zhuyin": null,
+          "example": "沿路、沿岸"
+        },
+        {
+          "char": "鉛",
+          "zhuyin": "ㄑㄧㄢ",
+          "example": "鉛筆盒、鉛球"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ],
+      "4": [
+        "送",
+        "什",
+        "呢",
+        "生",
+        "日",
+        "要",
+        "爸",
+        "姐",
+        "束",
+        "做",
+        "張",
+        "卡",
+        "片",
+        "畫",
+        "寫",
+        "話",
+        "麼"
+      ],
+      "5": [
+        "窗",
+        "外",
+        "麻",
+        "雀",
+        "找",
+        "字",
+        "但",
+        "課",
+        "才",
+        "可",
+        "以",
+        "急",
+        "跳",
+        "先",
+        "再",
+        "遊",
+        "戲"
+      ],
+      "6": [
+        "毛",
+        "陽",
+        "光",
+        "兒",
+        "站",
+        "中",
+        "游",
+        "青",
+        "幫",
+        "忙",
+        "面",
+        "葉",
+        "船",
+        "拉",
+        "推",
+        "蟲",
+        "邊",
+        "蛙"
+      ],
+      "7": [
+        "借",
+        "筆",
+        "跟",
+        "她",
+        "把",
+        "拿",
+        "很",
+        "都",
+        "每",
+        "家",
+        "今",
+        "自",
+        "己",
+        "背",
+        "書",
+        "包",
+        "剛",
+        "整"
+      ],
+      "8": [
+        "兩",
+        "教",
+        "室",
+        "見",
+        "桌",
+        "等",
+        "意",
+        "思",
+        "忍",
+        "住",
+        "忽",
+        "然",
+        "啊",
+        "忘",
+        "用",
+        "吧",
+        "對",
+        "樣"
+      ],
+      "9": [
+        "情",
+        "杖",
+        "時",
+        "受",
+        "傷",
+        "疼",
+        "直",
+        "步",
+        "健",
+        "康",
+        "覺",
+        "得",
+        "溫",
+        "雙",
+        "枴",
+        "蹲",
+        "矮"
+      ],
+      "10": [
+        "棵",
+        "樹",
+        "打",
+        "雷",
+        "土",
+        "抖",
+        "害",
+        "怕",
+        "長",
+        "咬",
+        "羊",
+        "吃",
+        "勇",
+        "敢",
+        "這",
+        "發",
+        "柔",
+        "聽"
+      ],
+      "11": [
+        "鉛",
+        "皮",
+        "常",
+        "錯",
+        "久",
+        "哭",
+        "加",
+        "油",
+        "試",
+        "後",
+        "正",
+        "漂",
+        "亮",
+        "進",
+        "需",
+        "學",
+        "橡",
+        "擦",
+        "確"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

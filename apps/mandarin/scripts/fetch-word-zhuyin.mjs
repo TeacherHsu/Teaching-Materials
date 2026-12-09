@@ -12,7 +12,7 @@
  * 注音藏在 <div class="zhuyin-h-item tone-N-M"><span class="bottom">符號</span></div>，
  * **聲調編在 class 名稱裡，不在文字內**——只讀可見文字會整批掉聲調。
  *
- *   node scripts/fetch-word-zhuyin.mjs --volume 115AG3H [--limit 20]
+ *   node scripts/fetch-word-zhuyin.mjs --volume 115AG3H [--limit 20] [--delay 1500]
  */
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -23,6 +23,7 @@ const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : null; };
 const volume = opt('volume');
 const limit = Number(opt('limit') || 0);
+const delayMs = Number(opt('delay') || 350);   // 教育百科會回 HTTP 429，大量補抓時加大間隔
 if (!volume) { console.error('需要 --volume'); process.exit(1); }
 
 const TONE_MARK = { 0: '˙', 1: '', 2: 'ˊ', 3: 'ˇ', 4: 'ˋ' };
@@ -70,7 +71,7 @@ for (const [i, item] of todo.entries()) {
   }
   results.push({ ...item, url, readings, error, needsCheck: readings.length !== 1 });
   process.stdout.write(`\r  ${i + 1}/${todo.length} ${item.word}   `);
-  await new Promise((r) => setTimeout(r, 350));   // 對公家網站客氣一點
+  await new Promise((r) => setTimeout(r, delayMs));   // 對公家網站客氣一點
 }
 console.log('');
 

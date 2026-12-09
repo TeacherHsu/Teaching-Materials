@@ -93,6 +93,15 @@ def stable_id(*parts: str) -> str:
     return f"{parts[0]}:{h}"
 
 
+_FIELD_AC_RE = re.compile(r"\s*eq\s*\\o\\ac\([\s　]*,([^)]*)\)\s*")
+
+
+def strip_word_field_codes(s: str) -> str:
+    """Word 用 EQ 欄位碼標專名號（例：`eq \\o\\ac(　　　,安徒生)`），轉檔後欄位碼字面留在文字裡；
+    只保留括號內的名字。二下第 10、11 課的語詞解釋曾因此公開出殘留。"""
+    return _FIELD_AC_RE.sub(lambda m: m.group(1), s) if s and "eq" in s else s
+
+
 def read_docx_tables(path: Path):
     if docx is None:
         raise RuntimeError("python-docx 未安裝")
@@ -165,6 +174,9 @@ def find_lesson_file(dir_: Path, lesson_no: int, exts=(".doc", ".docx", ".pdf"))
     pat = re.compile(rf"L0*{lesson_no}(?!\d)")
     candidates = []
     for p in dir_.rglob("*"):
+        # ~$ 開頭是 Word 的鎖定暫存檔（大補帖壓縮檔裡就有遺留，曾讓一下第 9 課抓到別課的暫存檔）
+        if p.name.startswith(("~$", "._")):
+            continue
         if p.is_file() and p.suffix.lower() in exts and pat.search(p.name):
             candidates.append(p)
     if not candidates:

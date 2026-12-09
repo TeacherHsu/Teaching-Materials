@@ -64,3 +64,33 @@ def test_low_grade_phrases_short_sentence_section_and_plain_numbers():
     assert s["句型練習"][0]["examples"] == ["如果丙，就丁。"]
     # 三上版不吃無括號編號，避免誤抓
     assert parse_lines(lines)["短句練習"][0]["examples"] == []
+
+
+def test_find_lesson_file_skips_word_lock_files(tmp_path):
+    from common import find_lesson_file
+    (tmp_path / "~$L09成語統整-別課.doc").write_bytes(b"x")
+    real = tmp_path / "1下L09生字延伸成語-本課.doc"
+    real.write_bytes(b"x")
+    assert find_lesson_file(tmp_path, 9, exts=(".doc",)) == real
+
+
+def test_summary_paragraph_mentioning_class_is_not_a_lesson_boundary():
+    from extractors.summary import parse_paragraphs
+    ps = ["第九課 甲", "段落大意", "第一段：下課時，甲乙丙。", "第二段：丁戊。", "第十課 乙", "第一段：己。"]
+    r = parse_paragraphs(ps, 9)
+    assert [p["para_no"] for p in r["paragraphs"]] == [1, 2]
+
+
+def test_low_grade_idiom_example_on_same_line():
+    from extractors.idioms import parse_lines
+    lines = ["1.甲乙丙丁：解釋一。     例：例句前半", "接續後半。", "2.戊己庚辛：解釋二。", "例：例句二。"]
+    items = parse_lines(lines, low_grade=True)
+    assert items[0]["definition"] == "解釋一。"
+    assert items[0]["sentences"] == ["例句前半接續後半。"]
+    assert items[1]["sentences"] == ["例句二。"]
+
+
+def test_strip_word_field_codes_keeps_proper_name():
+    from common import strip_word_field_codes
+    assert strip_word_field_codes("eq \\o\\ac(　　　,安徒生)所寫的童話") == "安徒生所寫的童話"
+    assert strip_word_field_codes("一般解釋") == "一般解釋"

@@ -1,0 +1,1552 @@
+{
+  "lesson_id": "115BG1H10",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 10,
+  "title": "一棵小樹",
+  "author": "",
+  "blurb": "想想看：小樹怎麼變得勇敢？",
+  "characters": [
+    {
+      "char": "棵",
+      "zhuyin": "ㄎㄜ",
+      "stroke_count": 12,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=棵",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "樹",
+      "zhuyin": "ㄕㄨˋ",
+      "stroke_count": 16,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=樹",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "打",
+      "zhuyin": "ㄉㄚˇ",
+      "stroke_count": 5,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=打",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "雷",
+      "zhuyin": "ㄌㄟˊ",
+      "stroke_count": 13,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=雷",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "土",
+      "zhuyin": "ㄊㄨˇ",
+      "stroke_count": 3,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=土",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "抖",
+      "zhuyin": "ㄉㄡˇ",
+      "stroke_count": 7,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=抖",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "害",
+      "zhuyin": "ㄏㄞˋ",
+      "stroke_count": 10,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=害",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "怕",
+      "zhuyin": "ㄆㄚˋ",
+      "stroke_count": 8,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=怕",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "長",
+      "zhuyin": "ㄓㄤˇ",
+      "stroke_count": 8,
+      "radical": "長",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=長",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "咬",
+      "zhuyin": "ㄧㄠˇ",
+      "stroke_count": 9,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=咬",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "羊",
+      "zhuyin": "ㄧㄤˊ",
+      "stroke_count": 6,
+      "radical": "羊",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=羊",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "吃",
+      "zhuyin": "ㄔ",
+      "stroke_count": 6,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=吃",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "勇",
+      "zhuyin": "ㄩㄥˇ",
+      "stroke_count": 9,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勇",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "敢",
+      "zhuyin": "ㄍㄢˇ",
+      "stroke_count": 12,
+      "radical": "攴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=敢",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "這",
+      "zhuyin": "ㄓㄜˋ",
+      "stroke_count": 11,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=這",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "發",
+      "zhuyin": "ㄈㄚ",
+      "stroke_count": 12,
+      "radical": "癶",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=發",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "柔",
+      "zhuyin": "ㄖㄡˊ",
+      "stroke_count": 9,
+      "radical": "木",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=柔",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    },
+    {
+      "char": "聽",
+      "zhuyin": "ㄊㄧㄥ",
+      "stroke_count": 22,
+      "radical": "耳",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": null,
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=聽",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H10:2b55a8cd",
+      "word": "一棵",
+      "zhuyin": "ㄧˋ ㄎㄜ",
+      "meaning": "量詞，計算植物的單位",
+      "example_sentence": "院子裡有一棵很高的芒果樹。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H10:65665c00",
+      "word": "小樹",
+      "zhuyin": "ㄒㄧㄠˇ ㄕㄨˋ",
+      "meaning": "尚未長成大型木本植物的總稱",
+      "example_sentence": "我在花盆裡種了一棵小樹。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H10:daa1cd90",
+      "word": "打雷",
+      "zhuyin": "ㄉㄚˇ ㄌㄟˊ",
+      "meaning": "雲層因為放電而振動空氣所發出的巨響",
+      "example_sentence": "天空打雷了，小狗嚇得躲起來。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:c859629d",
+      "word": "土",
+      "zhuyin": "ㄊㄨˇ",
+      "meaning": "地上沙、泥等的混合物",
+      "example_sentence": "我們用土把種子蓋起來，再澆水。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H10:d3e2f4db",
+      "word": "發抖",
+      "zhuyin": "ㄈㄚ ㄉㄡˇ",
+      "meaning": "身體因寒冷或憤怒、恐懼而顫抖",
+      "example_sentence": "外面好冷，弟弟冷得直發抖。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:38f0bfea",
+      "word": "害怕",
+      "zhuyin": "ㄏㄞˋ ㄆㄚˋ",
+      "meaning": "心中恐懼不安",
+      "example_sentence": "我很害怕黑黑的房間。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:11934fe2",
+      "word": "長大",
+      "zhuyin": "ㄓㄤˇ ㄉㄚˋ",
+      "meaning": "成長壯大",
+      "example_sentence": "小豆芽天天喝水，慢慢長大了。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:46dd778b",
+      "word": "咬",
+      "zhuyin": "ㄧㄠˇ",
+      "meaning": "用牙齒切斷、壓迫或夾住東西",
+      "example_sentence": "小狗咬著球，跑回我身邊。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H10:4dee1cb3",
+      "word": "小羊",
+      "zhuyin": "ㄒㄧㄠˇ ㄧㄤˊ",
+      "meaning": "指還未長大的羊",
+      "example_sentence": "草地上有一隻小羊在吃草。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H10:006d16ec",
+      "word": "吃",
+      "zhuyin": "ㄔ",
+      "meaning": "咀嚼食物後吞下",
+      "example_sentence": "弟弟每天早上都吃一顆水煮蛋。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H10:72b31b20",
+      "word": "溫柔",
+      "zhuyin": "ㄨㄣ ㄖㄡˊ",
+      "meaning": "溫和柔順",
+      "example_sentence": "老師說話很溫柔，大家都喜歡她。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:c4d72ee8",
+      "word": "勇敢",
+      "zhuyin": "ㄩㄥˇ ㄍㄢˇ",
+      "meaning": "有勇氣、敢於作為",
+      "example_sentence": "小明很勇敢，一個人打針也不哭。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H10:6f603911",
+      "word": "聽見",
+      "zhuyin": "ㄊㄧㄥ ㄐㄧㄢˋ",
+      "meaning": "用耳朵接收聲音",
+      "example_sentence": "晚上，我聽見窗外有蟋蟀在叫。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H10:4fc1bca7",
+      "word": "這裡",
+      "zhuyin": "ㄓㄜˋ ㄌㄧˇ",
+      "meaning": "這個地方",
+      "example_sentence": "這裡有小朋友玩的溜滑梯。",
+      "example_status": "draft",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H10:1e910207",
+      "idiom": "火樹銀花",
+      "definition": "形容燈火通明燦爛的景象。",
+      "related_char": "樹",
+      "image": "idioms/火樹銀花.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H10:d0297115",
+      "idiom": "打草驚蛇",
+      "definition": "比喻對付敵人時，行事不密，使對方有所警覺，而預先防備。",
+      "related_char": "打",
+      "image": "idioms/打草驚蛇.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H10:71dde5d2",
+      "idiom": "大發雷霆",
+      "definition": "盛怒時大聲斥責，聲如雷霆，令人驚恐。形容大發脾氣，大聲責罵。",
+      "related_char": "雷",
+      "image": "idioms/大發雷霆.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H10:7aed6f90",
+      "idiom": "捲土重來",
+      "definition": "比喻失敗後，再次來過。",
+      "related_char": "土",
+      "image": "idioms/捲土重來.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H10:304bf8d0",
+      "idiom": "害群之馬",
+      "definition": "比喻危害大眾的人。",
+      "related_char": "害",
+      "image": "idioms/害群之馬.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H10:2fc2b089",
+      "idiom": "咬牙切齒",
+      "definition": "形容非常憤恨。",
+      "related_char": "咬",
+      "image": "idioms/咬牙切齒.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H10:火樹銀花:cfefa688",
+      "idiom_id": "idiom:115BG1H10:1e910207",
+      "rewritten": "過年的晚上，街上掛滿彩燈，一片火樹銀花，好漂亮。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H10:打草驚蛇:8067074d",
+      "idiom_id": "idiom:115BG1H10:d0297115",
+      "rewritten": "你別大聲吵鬧，打草驚蛇，小鳥就飛走了。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H10:大發雷霆:63127e66",
+      "idiom_id": "idiom:115BG1H10:71dde5d2",
+      "rewritten": "弟弟弄壞了玩具，爸爸沒有大發雷霆，只是慢慢告訴他要小心。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H10:捲土重來:797f6201",
+      "idiom_id": "idiom:115BG1H10:7aed6f90",
+      "rewritten": "這次比賽輸了，我們要努力練習，明年捲土重來。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H10:害群之馬:b8b0f18f",
+      "idiom_id": "idiom:115BG1H10:304bf8d0",
+      "rewritten": "他常常不守規矩，被同學說是班上的害群之馬。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H10:咬牙切齒:59a2d61e",
+      "idiom_id": "idiom:115BG1H10:2fc2b089",
+      "rewritten": "姐姐的玩具被弄壞了，氣得咬牙切齒。",
+      "status": "draft",
+      "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H10:c1f821f9",
+      "category": "短語練習",
+      "head": "勇敢的長大",
+      "structure": "副詞（如何）＋的＋動詞（動作）",
+      "description": "以副詞來強調動作的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "耐心的等待",
+        "安靜的看書"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L10短語句型造句-一棵小樹.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H10:1e3ce075",
+      "category": "句型練習",
+      "head": "種子好害怕一長大，會有小蟲來咬他。",
+      "structure": "種子好害怕一長大，會有小蟲來咬他。",
+      "description": "「一……會……」可以用來猜想以後可能會發生的事。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我希望一回家，會聞到飯菜香。",
+        "妹妹期待一睡醒，會看到禮物。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L10短語句型造句-一棵小樹.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H10:c9ffaa96",
+      "category": "短句練習",
+      "head": "我在土裡直發抖。",
+      "structure": "名詞（人或物）＋在＋名詞（地點）＋動詞（什麼狀態）。",
+      "description": "人或物在哪裡發生什麼事或呈現什麼狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小魚在水裡游泳。",
+        "哥哥在操場跑步。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L10短語句型造句-一棵小樹.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H10:781bd1f1",
+      "category": "短句練習",
+      "head": "陽光很溫暖。",
+      "structure": "名詞（什麼事物）＋很＋形容詞（怎麼樣）。",
+      "description": "形容事物的描寫，「很」字有強調的感覺。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "天空很藍。",
+        "湯很熱。"
+      ],
+      "examples_status": "draft",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L10短語句型造句-一棵小樹.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H10:35e10871",
+      "para_no": 1,
+      "summary": "種子躲在土裡，聽見打雷的聲音，很害怕。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H10:55e33007",
+      "para_no": 2,
+      "summary": "種子還怕長大後，會被小蟲咬，被小羊吃掉。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H10:cee997de",
+      "para_no": 3,
+      "summary": "小草和麻雀鼓勵他，他就打開雙手，勇敢的長大。",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H10:dd5510e5",
+      "para_no": 4,
+      "summary": "有一個小朋友看見他，大聲說：「這裡長出一棵小樹了！」",
+      "structure_role": "",
+      "status": "draft",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H10:7a88e617",
+    "gist": "種子怕打雷、怕蟲、怕小羊，不敢長大。在小草和麻雀的鼓勵下，他勇敢長大，最後變成一棵小樹，被小朋友發現了。",
+    "theme": "面對害怕的事，鼓起勇氣，就能慢慢成長。",
+    "status": "draft",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H10:vague",
+        "type": "vague",
+        "text": "課文寫了種子的一些事，讀起來很有意思。",
+        "status": "draft"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H10:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹種子要用多少水，還有種子的種類。",
+        "status": "draft"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H10:5c0e45fb",
+      "stem": "看看圖和課文，誰躲在土裡發抖？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "是小種子。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:6c2a9e18",
+      "stem": "「轟隆隆」是什麼意思？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "是打雷的聲音。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:3960bd1a",
+      "stem": "種子在害怕什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "怕長大後，被小蟲咬，被小羊吃掉。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:627df5f2",
+      "stem": "種子說「我要張開雙手，勇敢的長大」，「雙手」是指什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "指剛長出來的小葉子。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:938e9f32",
+      "stem": "種子最後能長成小樹，要謝謝誰？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "要謝謝小草和麻雀的鼓勵，還有種子自己的勇氣。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:83e0111d",
+      "stem": "種子變成小樹的過程中，心情有什麼變化？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一開始很害怕；長出小葉子後，變得開心；長成小樹時，更有自信了。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H10:3f9e217b",
+      "stem": "讀完這一課，你覺得作者想告訴我們什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "長大的路上會有害怕的事，但有朋友鼓勵，勇敢去做，就能成功。",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H10:7cc69db3",
+      "char": "吃",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "口中咀嚼食物後嚥下",
+              "examples": [
+                "吃飯",
+                "吃藥"
+              ]
+            },
+            {
+              "definition": "捱受、接納",
+              "examples": [
+                "吃驚",
+                "吃虧"
+              ]
+            },
+            {
+              "definition": "耗費",
+              "examples": [
+                "吃力"
+              ]
+            },
+            {
+              "definition": "吃—\t說話不流暢，有時重複或拉長字音",
+              "examples": [
+                "口吃"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H10:cb647628",
+      "char": "長",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "滋生、發育",
+              "examples": [
+                "長高",
+                "長進"
+              ]
+            },
+            {
+              "definition": "主管、領導人",
+              "examples": [
+                "校長"
+              ]
+            },
+            {
+              "definition": "年齡高過",
+              "examples": [
+                "哥哥長我三歲"
+              ]
+            },
+            {
+              "definition": "年紀大、輩分高的人",
+              "examples": [
+                "師長"
+              ]
+            },
+            {
+              "definition": "生成、顯得",
+              "examples": [
+                "那個小女孩長得很可愛"
+              ]
+            },
+            {
+              "definition": "⑥\t排行第一",
+              "examples": [
+                "長子",
+                "長女"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "⑴\t事物兩端的距離大的。與「短」相對：",
+              "examples": []
+            },
+            {
+              "definition": "指空間",
+              "examples": [
+                "長程",
+                "長跑"
+              ]
+            },
+            {
+              "definition": "指時間",
+              "examples": [
+                "晝長夜短"
+              ]
+            },
+            {
+              "definition": "⑵\t長度",
+              "examples": [
+                "繩子長十公尺"
+              ]
+            },
+            {
+              "definition": "⑶\t專精的技能、長處",
+              "examples": [
+                "專長"
+              ]
+            },
+            {
+              "definition": "⑷\t專精於、擅長於",
+              "examples": [
+                "他長於百米短跑"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H10:d314583e",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "士",
+          "zhuyin": null,
+          "example": "士兵、巴士"
+        },
+        {
+          "char": "土",
+          "zhuyin": "ㄊㄨˇ",
+          "example": "土地、泥土"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:f6036d1f",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "電",
+          "zhuyin": null,
+          "example": "電話、電燈"
+        },
+        {
+          "char": "需",
+          "zhuyin": "ㄒㄩ",
+          "example": "需要、必需品"
+        },
+        {
+          "char": "雪",
+          "zhuyin": null,
+          "example": "雪人、滑雪"
+        },
+        {
+          "char": "雲",
+          "zhuyin": null,
+          "example": "雲朵、烏雲"
+        },
+        {
+          "char": "雷",
+          "zhuyin": "ㄌㄟˊ",
+          "example": "雷射、打雷"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:eae700b2",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "釘",
+          "zhuyin": null,
+          "example": "鐵釘、釘鞋"
+        },
+        {
+          "char": "打",
+          "zhuyin": "ㄉㄚˇ",
+          "example": "打開、拍打"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:c45cf2b5",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "顆",
+          "zhuyin": null,
+          "example": "三顆糖"
+        },
+        {
+          "char": "棵",
+          "zhuyin": "ㄎㄜ",
+          "example": "一棵樹"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:d314583e",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "士",
+          "zhuyin": null,
+          "example": "士兵、巴士"
+        },
+        {
+          "char": "土",
+          "zhuyin": "ㄊㄨˇ",
+          "example": "土地、泥土"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:f6036d1f",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "電",
+          "zhuyin": null,
+          "example": "電話、電燈"
+        },
+        {
+          "char": "需",
+          "zhuyin": "ㄒㄩ",
+          "example": "需要、必需品"
+        },
+        {
+          "char": "雪",
+          "zhuyin": null,
+          "example": "雪人、滑雪"
+        },
+        {
+          "char": "雲",
+          "zhuyin": null,
+          "example": "雲朵、烏雲"
+        },
+        {
+          "char": "雷",
+          "zhuyin": "ㄌㄟˊ",
+          "example": "雷射、打雷"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:eae700b2",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "釘",
+          "zhuyin": null,
+          "example": "鐵釘、釘鞋"
+        },
+        {
+          "char": "打",
+          "zhuyin": "ㄉㄚˇ",
+          "example": "打開、拍打"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:c45cf2b5",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "顆",
+          "zhuyin": null,
+          "example": "三顆糖"
+        },
+        {
+          "char": "棵",
+          "zhuyin": "ㄎㄜ",
+          "example": "一棵樹"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:ec779b87",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "信",
+          "zhuyin": null,
+          "example": "相信、信封"
+        },
+        {
+          "char": "這",
+          "zhuyin": "ㄓㄜˋ",
+          "example": "這樣、這邊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:76dfe417",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "美",
+          "zhuyin": "ㄇㄟˇ",
+          "example": "美麗、甜美"
+        },
+        {
+          "char": "羊",
+          "zhuyin": "ㄧㄤˊ",
+          "example": "綿羊、羊毛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:362978ca",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "餃",
+          "zhuyin": null,
+          "example": "水餃、煎餃"
+        },
+        {
+          "char": "校",
+          "zhuyin": null,
+          "example": "學校、校慶"
+        },
+        {
+          "char": "咬",
+          "zhuyin": "ㄧㄠˇ",
+          "example": "咬斷、咬緊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:e4d441e1",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "柏",
+          "zhuyin": null,
+          "example": "柏樹、柏油"
+        },
+        {
+          "char": "伯",
+          "zhuyin": null,
+          "example": "伯父、伯母"
+        },
+        {
+          "char": "怕",
+          "zhuyin": "ㄆㄚˋ",
+          "example": "害怕、可怕"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:7b0fa079",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "撥",
+          "zhuyin": null,
+          "example": "撥開、挑撥"
+        },
+        {
+          "char": "發",
+          "zhuyin": "ㄈㄚ",
+          "example": "發現、發明"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:ec779b87",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "信",
+          "zhuyin": null,
+          "example": "相信、信封"
+        },
+        {
+          "char": "這",
+          "zhuyin": "ㄓㄜˋ",
+          "example": "這樣、這邊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:76dfe417",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "美",
+          "zhuyin": "ㄇㄟˇ",
+          "example": "美麗、甜美"
+        },
+        {
+          "char": "羊",
+          "zhuyin": "ㄧㄤˊ",
+          "example": "綿羊、羊毛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:362978ca",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "餃",
+          "zhuyin": null,
+          "example": "水餃、煎餃"
+        },
+        {
+          "char": "校",
+          "zhuyin": null,
+          "example": "學校、校慶"
+        },
+        {
+          "char": "咬",
+          "zhuyin": "ㄧㄠˇ",
+          "example": "咬斷、咬緊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:e4d441e1",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "柏",
+          "zhuyin": null,
+          "example": "柏樹、柏油"
+        },
+        {
+          "char": "伯",
+          "zhuyin": null,
+          "example": "伯父、伯母"
+        },
+        {
+          "char": "怕",
+          "zhuyin": "ㄆㄚˋ",
+          "example": "害怕、可怕"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:7b0fa079",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "撥",
+          "zhuyin": null,
+          "example": "撥開、挑撥"
+        },
+        {
+          "char": "發",
+          "zhuyin": "ㄈㄚ",
+          "example": "發現、發明"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ],
+      "4": [
+        "送",
+        "什",
+        "呢",
+        "生",
+        "日",
+        "要",
+        "爸",
+        "姐",
+        "束",
+        "做",
+        "張",
+        "卡",
+        "片",
+        "畫",
+        "寫",
+        "話",
+        "麼"
+      ],
+      "5": [
+        "窗",
+        "外",
+        "麻",
+        "雀",
+        "找",
+        "字",
+        "但",
+        "課",
+        "才",
+        "可",
+        "以",
+        "急",
+        "跳",
+        "先",
+        "再",
+        "遊",
+        "戲"
+      ],
+      "6": [
+        "毛",
+        "陽",
+        "光",
+        "兒",
+        "站",
+        "中",
+        "游",
+        "青",
+        "幫",
+        "忙",
+        "面",
+        "葉",
+        "船",
+        "拉",
+        "推",
+        "蟲",
+        "邊",
+        "蛙"
+      ],
+      "7": [
+        "借",
+        "筆",
+        "跟",
+        "她",
+        "把",
+        "拿",
+        "很",
+        "都",
+        "每",
+        "家",
+        "今",
+        "自",
+        "己",
+        "背",
+        "書",
+        "包",
+        "剛",
+        "整"
+      ],
+      "8": [
+        "兩",
+        "教",
+        "室",
+        "見",
+        "桌",
+        "等",
+        "意",
+        "思",
+        "忍",
+        "住",
+        "忽",
+        "然",
+        "啊",
+        "忘",
+        "用",
+        "吧",
+        "對",
+        "樣"
+      ],
+      "9": [
+        "情",
+        "杖",
+        "時",
+        "受",
+        "傷",
+        "疼",
+        "直",
+        "步",
+        "健",
+        "康",
+        "覺",
+        "得",
+        "溫",
+        "雙",
+        "枴",
+        "蹲",
+        "矮"
+      ],
+      "10": [
+        "棵",
+        "樹",
+        "打",
+        "雷",
+        "土",
+        "抖",
+        "害",
+        "怕",
+        "長",
+        "咬",
+        "羊",
+        "吃",
+        "勇",
+        "敢",
+        "這",
+        "發",
+        "柔",
+        "聽"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

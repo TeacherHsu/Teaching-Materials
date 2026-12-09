@@ -19,7 +19,7 @@ from pathlib import Path
 
 from lxml import etree
 
-from common import read_docx_paragraphs
+from common import read_docx_paragraphs, strip_word_field_codes
 
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 NS = {"w": W_NS}
@@ -292,6 +292,10 @@ def extract(work: Path, lesson_no: int) -> dict:
     words = _parse_words(sections.get("語詞解釋", []))
     if not words and "生字語詞解釋" in sections:
         words = _parse_low_grade_word_tables(path)
+    for w in words:
+        for k in ("word", "meaning", "example"):
+            if isinstance(w.get(k), str):
+                w[k] = strip_word_field_codes(w[k])
     if not words:
         todos.append("05形音輕鬆學：■語詞解釋段落抽到 0 筆，請確認段落標題文字是否一致")
 

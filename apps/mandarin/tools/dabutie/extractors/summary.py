@@ -10,7 +10,8 @@ from pathlib import Path
 from common import read_docx_paragraphs
 from volumes import not_in_volume, source_folder
 
-LESSON_HEAD_RE = re.compile(r"^第(.+?)課[　 ]*(.*)$")
+# 課號只收數字：段落大意常出現「第一段：下課時…」，用 .+? 會把「下課」誤判成課界（一下第 8、9 課曾因此掉段）
+LESSON_HEAD_RE = re.compile(r"^第([一二三四五六七八九十〇零0-9０-９]+)課[　 ]*(.*)$")
 PARA_RE = re.compile(r"^第(.+?)段[：:]\s*(.*)$")
 
 

@@ -16,12 +16,15 @@ python3 tools/dabutie/convert_doc.py --volume 115BG1H --src ~/mandarin-work/115B
 python3 tools/dabutie/build_char_reference.py --volume 115BG1H --lessons N
 # 3. 匯入課次
 python3 tools/dabutie/import_lesson.py --volume 115BG1H --src ~/mandarin-work/115BG1H/raw/大補帖 --lesson N --work ~/mandarin-work/115BG1H --out public/data/115BG1H/lessonNN.json
-# 4. 語詞注音（教育百科）→ 輕聲位置 → 登記索引 → 字形資料
-node scripts/fetch-word-zhuyin.mjs --volume 115BG1H && node scripts/apply-word-zhuyin.mjs --volume 115BG1H
-node scripts/normalize-zhuyin-light-tone.mjs --write
+# 4. 語詞注音：教育百科（--delay 加大間隔；回 HTTP 429 時改用下一行簡編本離線詞庫）→ 輕聲位置 →「一」變調 → 登記索引 → 字形資料
+node scripts/fetch-word-zhuyin.mjs --volume 115BG1H --delay 1500 && node scripts/apply-word-zhuyin.mjs --volume 115BG1H
+python3 tools/dabutie/apply_word_zhuyin_concised.py --volume 115BG1H --lessons N   # 只補仍空白的語詞；判讀寫 word-zhuyin-overrides.json
+node scripts/normalize-zhuyin-light-tone.mjs --write && node scripts/normalize-yi-sandhi.mjs --write
 python3 tools/dabutie/register_course_index.py --volume 115BG1H
 python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
 ```
+
+Word 轉檔卡住（相容模式文件會跳「存成 Open XML」確認框，AppleScript 會報 `active document 無法詮釋 save as`）：先 `osascript -e 'tell application "Microsoft Word" to close every document saving no'`，再把 .doc 複製成英文檔名，在 Word 手動另存 .docx（位置選「在我的 Mac 上」，不要選 OneDrive 雲端），放回 `converted/LNN-形音輕鬆學.docx`。2026-12-09 一下第 10 課、二下第 7 課都是這樣處理。
 
 多音字裁定寫在 `~/mandarin-work/<冊別>/char-reference-overrides.json`：字串＝CF 裁定；`{"zhuyin", "basis"}`＝有出處的比對、待 CF 確認。
 匯入後還要補齊成語圖、成語情境句、主旨、大項設定，並經 CF 核准，才會通過公開課次的完整性測試（`test-idiom-image-completeness` 等）。

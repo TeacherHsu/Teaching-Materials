@@ -30,9 +30,16 @@ def parse_lines(lines: list[str], related_chars: list[str] | None = None, low_gr
             else:
                 idiom, definition = rest, ""
             cur = {"no": int(no), "idiom": idiom.strip(), "definition": definition.strip(), "sentences": [], "related": ""}
+            # 一下第 2、6、9 課等 WORD 檔把「例：」接在解釋同一行（中間只隔空白）
+            if low_grade and "例：" in cur["definition"]:
+                definition, example = cur["definition"].split("例：", 1)
+                cur["definition"] = definition.strip()
+                cur["sentences"].append(example.strip())
             continue
         if line.startswith("近義"):
             continue  # 近義詞非本規格欄位，暫不落地
+        if low_grade:
+            line = re.sub(r"^[^\w]+", "", line)  # 一下第 9 課例句行首有「⎢」等符號
         if line.startswith("★") or (low_grade and line.strip().startswith("例：")):
             if cur:
                 cur["sentences"].append(line.strip().lstrip("★").removeprefix("例：").strip())
