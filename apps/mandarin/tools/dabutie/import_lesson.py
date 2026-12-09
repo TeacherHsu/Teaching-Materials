@@ -19,7 +19,7 @@ sys.path.insert(0, str(HERE))
 from common import SourceNotFoundError, desensitize_l0, read_json, write_json  # noqa: E402
 import merge  # noqa: E402
 import source_profiles  # noqa: E402
-from volumes import DEFAULT_VOLUME, PEDIA_DIR, get_volume, source_root  # noqa: E402
+from volumes import DEFAULT_VOLUME, get_volume, pedia_path, source_root  # noqa: E402
 from extractors import (  # noqa: E402
     characters as ex_characters,
     idioms as ex_idioms,
@@ -36,7 +36,7 @@ from extractors import (  # noqa: E402
 
 def load_pedia(volume: dict | None = None) -> dict:
     volume = volume or get_volume(DEFAULT_VOLUME)
-    path = PEDIA_DIR / volume["pedia"] if volume.get("pedia") else None
+    path = pedia_path(volume)
     if path is None or not path.exists():
         return {"lessons": {}, "characters": {}}
     return json.loads(path.read_text(encoding="utf-8"))

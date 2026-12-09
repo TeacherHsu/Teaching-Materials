@@ -79,7 +79,7 @@ VOLUMES: dict[str, dict] = {
         "publisher": "翰林", "grade": 3, "term": "上", "label": "翰林三上",
         "lessons": 12, "layout": LAYOUT_G3_UPPER,
         "characters_file": "115上翰林版生字.docx",
-        "pedia": "115AG3H-pedia.json",
+        "pedia": "115AG3H-pedia.json",  # sped-os reference（教育百科）
     },
     # 115 學年下學期沿用 114 下學期教材（CF 2026-12-09 確認內容完全一致），
     # 大補帖檔名帶 114 字樣屬正常。
@@ -87,18 +87,26 @@ VOLUMES: dict[str, dict] = {
         "publisher": "翰林", "grade": 1, "term": "下", "label": "翰林一下",
         "lessons": 12, "layout": LAYOUT_G1_LOWER,
         "characters_file": "114上下翰林版生字.doc",
-        "pedia": None,
+        "pedia": "~/mandarin-work/115BG1H/char-reference.json",  # build_char_reference.py 產生
     },
     "115BG2H": {
         "publisher": "翰林", "grade": 2, "term": "下", "label": "翰林二下",
         "lessons": 12, "layout": LAYOUT_G2_LOWER,
         "characters_file": "114上下翰林版生字.doc",
-        "pedia": None,
+        "pedia": "~/mandarin-work/115BG2H/char-reference.json",  # build_char_reference.py 產生
     },
 }
 
 DEFAULT_VOLUME = "115AG3H"
 PEDIA_DIR = Path.home() / "sped-os/30-materials/interactive/lesson-park/reference"
+
+
+def pedia_path(volume: dict) -> Optional[Path]:
+    """生字參考檔（注音／部首／筆畫）。「~」開頭是私有工作區路徑，其餘相對於 sped-os reference。"""
+    name = volume.get("pedia")
+    if not name:
+        return None
+    return Path(name).expanduser() if name.startswith("~") else PEDIA_DIR / name
 
 
 def get_volume(code: str) -> dict:

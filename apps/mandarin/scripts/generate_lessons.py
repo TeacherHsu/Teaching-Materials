@@ -81,6 +81,15 @@ def term_letter(profile: "Profile") -> str:
     return "B" if profile.term == "下" else "A"
 
 
+GRADE_CN = {1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六"}
+
+
+def grade_label(grade_no: int, volumes: list[dict]) -> str:
+    """年級卡片標題：各冊「出版社＋年級＋學期」以頓號相連，例：翰林一上、翰林一下。"""
+    cn = GRADE_CN.get(int(grade_no), str(grade_no))
+    return "、".join(f"{v.get('publisher', '')}{cn}{v.get('term', '')}" for v in volumes)
+
+
 def load_json(path: Path) -> object:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -954,9 +963,8 @@ def update_course_index(repo_root: Path, profile: Profile, lessons: list[dict]) 
                 existing["reviews"] = reviews
         # 上學期在前、下學期在後（同年級兩個冊別並存）。
         volumes.sort(key=lambda item: TERM_ORDER.get(item.get("term"), 9))
-        # 年級標題沿用上學期冊別的名稱；只有下學期冊別進來時不蓋掉既有的上學期標題。
-        if profile.term != "下" or len(volumes) == 1:
-            grade["label"] = profile.label
+        # 年級標題：單冊用該冊名稱；上下冊並存時寫「翰林一上、翰林一下」（CF 2026-12-09）。
+        grade["label"] = grade_label(grade["grade"], volumes) if len(volumes) > 1 else profile.label
     grades.sort(key=lambda item: int(item.get("grade", 10**9)))
     save_json(path, index)
 

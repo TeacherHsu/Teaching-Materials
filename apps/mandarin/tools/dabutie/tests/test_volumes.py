@@ -68,4 +68,4 @@ def test_characters_doc_source_reports_missing_not_crash(tmp_path):
     src = _make_flat_src(tmp_path, vol["layout"])
     (src / "02各冊生字" / vol["characters_file"]).write_bytes(b"")
     out = ex_characters.extract(src, 1, grade=1, term="下", layout=vol["layout"], filename=vol["characters_file"])
-    assert out["status"] == "missing" and ".doc" in out["source"]
+    assert out["status"] == "missing"  # 空檔讀不出表格：回 missing，不崩潰

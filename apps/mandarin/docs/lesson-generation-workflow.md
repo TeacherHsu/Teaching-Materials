@@ -4,6 +4,28 @@
 
 下學期冊別（115BG1H 翰林一下、115BG2H 翰林二下）走 `tools/dabutie` 匯入器，加 `--volume <冊別>`；各冊大補帖資料夾對照與「本冊沒有的來源」登記在 `tools/dabutie/volumes.py`。來源放在 `~/mandarin-work/<冊別>/raw/大補帖/`（01～15 直接在根目錄，沒有「1.備課資料」外層）。115 下學期沿用 114 下學期教材（CF 2026-12-09 確認內容一致），檔名帶 114 屬正常。
 
+### 下學期冊別（115BG1H、115BG2H）匯入步驟
+
+在家中 Mac 執行（要有 `~/mandarin-work/` 與 Microsoft Word）。以一下第 N 課為例，二下把冊別換成 115BG2H：
+
+```bash
+cd apps/mandarin
+# 1. 形音輕鬆學 .doc 轉 .docx（Word；轉完會比對課名，存錯檔會自動刪除並報錯）
+python3 tools/dabutie/convert_doc.py --volume 115BG1H --src ~/mandarin-work/115BG1H/raw/大補帖 --work ~/mandarin-work/115BG1H --lesson N
+# 2. 生字注音／部首／筆畫：查《國語辭典簡編本》開放資料；多音字依本課語詞消歧，判斷不了的列出待 CF 裁定
+python3 tools/dabutie/build_char_reference.py --volume 115BG1H --lessons N
+# 3. 匯入課次
+python3 tools/dabutie/import_lesson.py --volume 115BG1H --src ~/mandarin-work/115BG1H/raw/大補帖 --lesson N --work ~/mandarin-work/115BG1H --out public/data/115BG1H/lessonNN.json
+# 4. 語詞注音（教育百科）→ 輕聲位置 → 登記索引 → 字形資料
+node scripts/fetch-word-zhuyin.mjs --volume 115BG1H && node scripts/apply-word-zhuyin.mjs --volume 115BG1H
+node scripts/normalize-zhuyin-light-tone.mjs --write
+python3 tools/dabutie/register_course_index.py --volume 115BG1H
+python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
+```
+
+多音字裁定寫在 `~/mandarin-work/<冊別>/char-reference-overrides.json`：字串＝CF 裁定；`{"zhuyin", "basis"}`＝有出處的比對、待 CF 確認。
+匯入後還要補齊成語圖、成語情境句、主旨、大項設定，並經 CF 核准，才會通過公開課次的完整性測試（`test-idiom-image-completeness` 等）。
+
 ## 產出架構
 
 ```text

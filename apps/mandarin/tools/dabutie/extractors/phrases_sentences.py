@@ -7,19 +7,21 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_pdf_text
+from common import find_lesson_file, read_doc_via_textutil, read_pdf_text
 from volumes import not_in_volume, source_folder
 
 SECTION_RE = re.compile(r"^[一二三]、")
 HEAD_RE = re.compile(r"^[◎⒈⒉⒊⒋⒌]\s*(.+)$")
 NUM_HEAD_RE = re.compile(r"^[⒈⒉⒊⒋⒌⒍⒎⒏⒐]\s*(.+)$")
 EXAMPLE_RE = re.compile(r"^[⑴⑵⑶⑷⑸⑹⑺⑻]\s*(.+)$")
+# 一下二下版範例句編號為「１」「1.」
+LOW_EXAMPLE_RE = re.compile(r"^[0-9０-９]+[.．、]?\s*(.+)$")
 FIELD_RE = re.compile(r"^(結構|說明|引導|解析)[：:]\s*(.*)$")
 
 
-def parse_lines(lines: list[str]) -> dict:
+def parse_lines(lines: list[str], low_grade: bool = False) -> dict:
     sections = {"短語練習": [], "造句練習": [], "句型練習": []}
-    section_names = ["短語練習", "造句練習", "句型練習"]
+    section_names = ["短語練習", "造句練習", "句型練習", "短句練習"]  # 短句練習：一下二下版
     cur_section = None
     cur_item = None
 
@@ -37,6 +39,7 @@ def parse_lines(lines: list[str]) -> dict:
             for name in section_names:
                 if name in line:
                     cur_section = name
+                    sections.setdefault(name, [])
                     break
             continue
         if line.startswith("◎") or NUM_HEAD_RE.match(line):
@@ -50,7 +53,7 @@ def parse_lines(lines: list[str]) -> dict:
             mapping = {"結構": "structure", "說明": "description", "引導": "guide", "解析": "analysis"}
             cur_item[mapping[key]] = val
             continue
-        em = EXAMPLE_RE.match(line)
+        em = EXAMPLE_RE.match(line) or (low_grade and LOW_EXAMPLE_RE.match(line))
         if em and cur_item is not None:
             cur_item["examples"].append(em.group(1).strip())
             continue
@@ -63,12 +66,13 @@ def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
     folder = source_folder(src_dir, layout, "phrases_sentences")
     if folder is None:
         return not_in_volume("phrases_sentences", sections={})
-    path = find_lesson_file(folder, lesson_no, exts=(".pdf",))
+    path = find_lesson_file(folder, lesson_no, exts=(".pdf", ".doc"))
     if path is None:
         return {"status": "missing", "source": str(folder), "sections": {}}
-    text = read_pdf_text(path, layout=True)
-    lines = text.split("\n")
-    sections = parse_lines(lines)
+    if path.suffix.lower() == ".doc":  # 一下二下版只有 .doc
+        sections = parse_lines(read_doc_via_textutil(path).split("\n"), low_grade=True)
+    else:
+        sections = parse_lines(read_pdf_text(path, layout=True).split("\n"))
     has_any = any(sections.values())
     return {
         "status": "ready" if has_any else "todo",

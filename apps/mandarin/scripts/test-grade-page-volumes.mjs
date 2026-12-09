@@ -31,7 +31,7 @@ const lessonHrefs = (root) => find(root, (n) => hasClass(n, 'nav-card--lesson'))
   const sections = find(page, (n) => hasClass(n, 'course-volume'));
   assert.equal(sections.length, 2, '兩個冊別要分成兩段');
   const titles = sections.map((s) => find(s, (n) => hasClass(n, 'course-volume__title'))[0].textContent);
-  assert.deepEqual(titles, ['一上', '一下'], '標題由年級＋學期推得，上學期在前');
+  assert.deepEqual(titles, ['翰林一上', '翰林一下'], '標題為出版社＋年級＋學期，上學期在前');
   assert.deepEqual(lessonHrefs(sections[0]), ['#/lesson/115AG1H01', '#/lesson/115AG1H02']);
   assert.deepEqual(lessonHrefs(sections[1]), ['#/lesson/115BG1H01', '#/lesson/115BG1H02', '#/lesson/115BG1H03']);
   assert.equal(lessonHrefs(page).length, 5, '所有課次都在，且只出現一次');

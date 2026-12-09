@@ -6,10 +6,9 @@ import { getLastLesson } from '../utils/deviceSettings.js';
 const CN_NUM = ['', '一', '二', '三', '四', '五', '六'];
 const TERM_ORDER = { 上: 0, 下: 1 };
 
-// 分段標題：「一上」「一下」。同年級的冊別出版社不同時才加出版社名（頁面標題只寫得出一家）。
-function volumeSectionTitle(volume, gradeNo, samePublisher) {
-  const base = `${CN_NUM[Number(gradeNo)] || gradeNo}${volume.term || ''}`;
-  return samePublisher ? base : `${volume.publisher || ''}${base}`;
+// 分段標題：「翰林一上」「翰林一下」（CF 2026-12-09 指定，出版社名一律寫出）。
+export function volumeSectionTitle(volume, gradeNo) {
+  return `${volume.publisher || ''}${CN_NUM[Number(gradeNo)] || gradeNo}${volume.term || ''}`;
 }
 
 export function GradePage(courseIndex, gradeNo) {
@@ -148,11 +147,10 @@ export function GradePage(courseIndex, gradeNo) {
     // 同年級有上、下學期：依冊別分段，各段有標題，上學期在前，課次不混在一起
     const termRank = (v) => (TERM_ORDER[v.term] ?? 9);
     const ordered = [...grade.volumes].sort((a, b) => termRank(a) - termRank(b));
-    const samePublisher = new Set(ordered.map((v) => v.publisher)).size === 1;
     for (const volume of ordered) {
       const items = lessons.filter((item) => item.volume === volume);
       if (!items.length) continue;
-      const title = volumeSectionTitle(volume, grade.grade, samePublisher);
+      const title = volumeSectionTitle(volume, grade.grade);
       const body = h('div', { class: 'course-volume__body' });
       renderVolumeBody(body, items, [volume]);
       root.appendChild(h('section', { class: 'course-volume', 'aria-label': title }, [

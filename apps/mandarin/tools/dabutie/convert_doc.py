@@ -92,6 +92,21 @@ def convert_one(doc_path: Path, out_path: Path) -> None:
         tmp.unlink()
     if not out_path.exists():
         raise RuntimeError(f"轉檔後找不到輸出檔：{out_path}（AppleScript 回報成功但檔案未產生）")
+    verify_title(doc_path, out_path)
+
+
+def verify_title(doc_path: Path, out_path: Path) -> None:
+    """確認轉出的 docx 真的是這一課：檔名「…-課名.doc」的課名必須出現在內文。
+    2026-12-09 曾發生 Word 卡住時把前一份文件存成下一課的輸出（二下第 1 課變成一下內容）。"""
+    import zipfile
+    m = re.search(r"-([^-]+)\.docx?$", doc_path.name)
+    if not m:
+        return
+    title = m.group(1)
+    xml = zipfile.ZipFile(out_path).read("word/document.xml").decode("utf-8", "ignore")
+    if title not in re.sub(r"<[^>]+>", "", xml):
+        out_path.unlink()
+        raise RuntimeError(f"轉檔結果內文找不到課名「{title}」，可能存到別份文件，已刪除 {out_path.name}；請關閉 Word 所有文件後重轉。")
 
 
 def main():

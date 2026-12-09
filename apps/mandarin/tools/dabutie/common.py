@@ -116,6 +116,24 @@ def read_doc_via_textutil(path: Path) -> str:
     return out.stdout
 
 
+def read_doc_tables_via_textutil(path: Path) -> list[list[list[str]]]:
+    """舊 .doc 的表格：textutil 轉 html 後逐格取文字（轉 .docx 會丟掉表格）。
+    回傳格式與 read_docx_tables 相同：tables → rows → cells。"""
+    import html as _html
+    out = subprocess.run(
+        ["textutil", "-convert", "html", "-stdout", str(path)],
+        capture_output=True, text=True, check=True,
+    )
+    tables = []
+    for tb in re.findall(r"<table.*?</table>", out.stdout, re.S):
+        rows = []
+        for tr in re.findall(r"<tr.*?</tr>", tb, re.S):
+            cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)
+            rows.append([re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", c))).strip() for c in cells])
+        tables.append(rows)
+    return tables
+
+
 def read_pdf_text(path: Path, layout: bool = True) -> str:
     args = ["pdftotext"]
     if layout:
