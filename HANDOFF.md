@@ -1,15 +1,14 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-09（深夜三）｜家中 Mac｜Claude Code｜狀態：🚧 115BG4K 康軒四下匯入施工中（分支 `feat/volume-115bg4k`）
-<!-- AUTO-RESUME: 115BG4K -->
-- CF 指示：匯入康軒四下（大補帖用 114 下，課名一致）＋課文樂園全部模組草稿＋語詞／成語圖（Codex）＋寵物餵食、朗讀打怪、形似字跑酷；國語教師＋兒童心理嚴格審查後，沒問題的合併推上，有問題的列項等 CF。
-- 施工計畫（私有）：`~/mandarin-work/115BG4K/PLAN.md`（階段 0～5、模組對照、版權紅線）。主對話預設：讀題比照 115B 開放問答；一字多義本次不做；目標語詞合併 05 兩份；第 1～12 課。
-- ✅ 階段 1 完成（commit cbb1194）：康軒抽取器、冊別設定、12 課基礎資料；pytest 100、validate、8 字比對 0 筆。讀音待裁定 7 筆：`~/mandarin-work/115BG4K/pending-readings.md`。
-- ✅ 階段 2 草稿、階段 3 語詞圖 148／成語圖 72（私有 PNG）、階段 4 遊戲 G4B／G4B2（a5f181a）、工具冪等（10b6760）、嚴格審查 147 項（ad7540d）。審查紀錄 `apps/mandarin/docs/review/2026-12-10-115bg4k-L01-06.md`、`-L07-12.md`（各有「待 CF 決定」）。
-- 🚧 進行中（2026-12-10）：L07／L09 短句練習補匯入、語詞圖／成語圖寫回、短語圖產圖、年級頁遊戲入口、朗讀遊戲重產。
-- 接下來（不需等 CF）：上一行做完。之後（對話 session 做，自動接續排程不做核准與合併）：依 CF 授權「沒問題的合併推上」：審查無疑義的內容核准（記錄為 Claude 審查、CF 授權）、「待 CF 決定」的條目維持 draft → 階段 5 全部閘門 → 合併 main 推送（此步自動接續排程不做，留給對話 session）。
-- 等 CF：兩份審查紀錄的「待 CF 決定」、讀音待裁定、一字多義要不要做。
-
+## 2026-12-10｜家中 Mac｜Claude Code｜狀態：✅ 115BG4K 康軒四下第 1～12 課核准上線（`feat/volume-115bg4k` → main）
+<!-- AUTO-RESUME: none -->
+- 範圍：康軒四下 12 課（大補帖用 114 下，課名一致）。生字 180、語詞 153、成語 72；讀懂課文（開放問答＋答案提示）、課文地圖（四年級顯示角色與段號）、句型、照樣造短語 18 組、修辭、聽聽看 36、說說看、我會應用、延伸連結；一字多義本次不做。施工計畫（私有）`~/mandarin-work/115BG4K/PLAN.md`。
+- 工具：新增康軒抽取器 `tools/dabutie/extractors/kangxuan.py`（textutil 直讀 .doc，不需 Word）；重建一鍵 `tools/dabutie/rebuild_115bg4k.sh`（冪等，含圖片重寫回）；`check_source_overlap.py`（公開資料與課文 8 字比對）。
+- 圖：語詞 148（虛詞 5 個不畫）、成語 72、短語 43，Codex 產、逐張審；自慚形穢、家徒四壁等改畫法避免取笑與貧困孩童。私有 PNG 在 `~/mandarin-work/115BG4K/`。
+- 遊戲：寵物餵食、朗讀打怪、形似字跑酷 `G4B`（1～6 課）／`G4B2`（7～12 課），年級頁入口已加。
+- 審查：Claude 以國語教師＋兒童心理角度兩輪嚴格審查修正 147 項（紀錄 `apps/mandarin/docs/review/2026-12-10-115bg4k-L01-06.md`、`-L07-12.md`）。CF 2026-12-10「照建議核准上線」：椎心泣血用颱風毀果園；刪罕用形似字癩、詛、傀、浹；第 2、3 課說說看各留 3 題（其餘 draft）；依樣畫葫蘆取貶義；20 個讀音照現值裁定；多音字遺、勾、藉、養不開放；語詞／成語解釋短版 59 則套用（原文留 meaning_original）。
+- 驗收：validate、全部 test-*.mjs、pytest 104、check-workflow-completeness、sync-review-coverage、audit-listening（115BG4K PASS 36）、build＋check-dist（無草稿）、check-assets、遊戲 --check／check_data／測試 48＋133；瀏覽器手機與平板看過年級頁、課首頁、課文地圖、語詞卡。L0：未帶姓名名單；命中皆為既有誤判（HANDOFF「106支 scripts」等、workflow 389 行）或官方語詞解釋原文 meaning_original（四上同樣公開）與審查紀錄自寫長句。
+- 後續（不急）：115 下官方大補帖拿到後比對生字表與課文；四下棋盤四款與偵探密室未做；一字多義（09 有來源，每課 30～50 義項）待 CF 決定。
 ## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下語詞圖上線（feat/115b-vocab-images → main）
 <!-- AUTO-RESUME: none -->
 - 語詞卡插圖：一下 142／169、二下 174／194（虛詞等 47 個依判斷不畫）。Codex OAuth 產圖（新工具 `tools/gen_vocab_images.py`），國語教師＋兒童心理角度逐張審，重畫 8 張（拉、一樣、錯字、哭、決定、慢慢、橙色、砍倒），「字」改不畫。

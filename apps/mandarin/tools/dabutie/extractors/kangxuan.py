@@ -390,6 +390,11 @@ def parse_zixing_rows(lines: list[str]) -> list[dict]:
     return out
 
 
+# CF 2026-12-10 裁定：這幾個罕用字不進形似字組（四年級幾乎不會遇到）；重匯時也不回來。
+# 刪後該組不足兩個不同的字就整組不出題。只影響形似字，不影響一字多音。
+LOOKALIKE_EXCLUDED_CHARS = frozenset("癩詛傀浹")
+
+
 def build_zixing(rows: list[dict], resolver: Optional[MoeResolver], todos: list[str]) -> tuple[list[dict], list[dict]]:
     """rows → (lookalikes, polyphones)。形似字每組 char 必須出現在自己的例詞裡；
     同字在一列出現兩次以上＝一字多音，讀音用同音提示字／例詞查簡編本，查不到 zhuyin 為 None。"""
@@ -418,9 +423,10 @@ def build_zixing(rows: list[dict], resolver: Optional[MoeResolver], todos: list[
                 rec["readings"].append({"senses": [{"definition": "", "examples": e["examples"]}],
                                         "zhuyin": z, "zhuyin_basis": basis, "hint": e["hint"]})
         # 形似字：同一列至少兩個不同的字
-        if len(by_char) >= 2:
+        look_chars = {ch: es for ch, es in by_char.items() if ch not in LOOKALIKE_EXCLUDED_CHARS}
+        if len(look_chars) >= 2:
             chars = []
-            for ch, es in by_char.items():
+            for ch, es in look_chars.items():
                 first = es[0]
                 z, basis = (resolver.resolve(ch, first["hint"], first["examples"]) if resolver else (None, ""))
                 chars.append({"char": ch, "zhuyin": z, "example": "、".join(first["examples"])})

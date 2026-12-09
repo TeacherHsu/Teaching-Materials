@@ -32,4 +32,8 @@ done
 node scripts/apply-application-tasks.mjs --write
 node scripts/apply-word-meaning-overrides.mjs --write
 node scripts/sync-review-coverage.mjs --write
+# 匯入會洗掉成語圖的 image_origin／image_layout：圖片已存在時只重新寫回，不重畫
+python3 scripts/fill_vocabulary_images.py --source-root "$HOME/mandarin-work" --repo-root . --codes "$VOL" --max-kib 150 --generated-manifest "$WORK/vocab-images/manifest.json"
+idiom_args=(); for n in $LESSONS; do idiom_args+=(--lesson "$VOL$(printf %02d "$n")"); done
+python3 tools/dabutie/gen_idiom_images.py "${idiom_args[@]}"
 echo "重建完成：$VOL（$LESSONS）"

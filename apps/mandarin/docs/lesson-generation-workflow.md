@@ -77,7 +77,7 @@ python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
 | 我會應用 | `tools/application-tasks/115BG4K.json`（四年級短文情境題，L01–12） | `node scripts/apply-application-tasks.mjs --write` |
 | 說說看、照樣造短語、延伸連結 | 課次 JSON 的 `discussion_questions`、`phrase_builders`、`extensions` | 直接寫；匯入器重跑會保留 |
 
-**重建方式**：`tools/dabutie/rebuild_115bg4k.sh`（可用 `LESSONS="4 5"` 只重建部分課次）。匯入器重跑會保留改寫與審核狀態、語詞與生字注音／造詞（`zhuyin_source`、`examples_source`）、主旨誘答、句型解析、說說看、短語、延伸、應用；`modules.listening` 已是 missing 且題目未核准時維持 missing。腳本依序是：匯入 → 套用改寫 → 主旨誘答 → 我會應用 → 語詞解釋短版 → 舊字新詞索引，連跑兩次結果逐位元組相同（2026-12-10 驗證）。圖片（語詞圖、成語圖、短語圖）不在腳本內，另走圖片流程。
+**重建方式**：`tools/dabutie/rebuild_115bg4k.sh`（可用 `LESSONS="4 5"` 只重建部分課次）。匯入器重跑會保留改寫與審核狀態、語詞與生字注音／造詞（`zhuyin_source`、`examples_source`）、主旨誘答、句型解析、說說看、短語、延伸、應用；`modules.listening` 已是 missing 且題目未核准時維持 missing。腳本依序是：匯入 → 套用改寫 → 主旨誘答 → 我會應用 → 語詞解釋短版 → 舊字新詞索引，連跑兩次結果逐位元組相同（2026-12-10 驗證）。圖片（語詞圖、成語圖、短語圖）不在腳本內，另走圖片流程。**注意：重建會洗掉成語的 `image_origin`／`image_layout` 等圖片版面標記**（圖檔與 `image` 路徑還在），重建後要再跑下方「圖片寫回步驟」第 1、2 步（不會重畫），否則 `test-idiom-image-completeness` 會失敗。
 
 **圖片寫回步驟**（內容審完、課次資料穩定後做；都在 `apps/mandarin`，PNG 與 prompt 留在 `~/mandarin-work/115BG4K/`，不進 repo）：
 
