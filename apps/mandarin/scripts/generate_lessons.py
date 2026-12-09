@@ -350,7 +350,9 @@ def load_common_examples_xlsx_xml(workbook_path: Path, grade: int, publisher: st
         }
 
 
-def compress_webp(source: Path, destination: Path) -> int:
+def compress_webp(source: Path, destination: Path, max_bytes: int | None = None) -> int:
+    """壓成 WebP；max_bytes 可比全站上限更嚴（語詞圖用 150 KiB，避免單課超過 4 MiB）。"""
+    limit = max_bytes or MAX_IMAGE_BYTES
     if Image is None:
         raise SystemExit("目前產生圖片需要 Pillow；G6A 準備資料匯入不需 Pillow，但 G1A／G3A 圖片產生需要先安裝。")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -361,7 +363,7 @@ def compress_webp(source: Path, destination: Path) -> int:
         while True:
             buffer = BytesIO()
             image.save(buffer, "WEBP", quality=quality, method=6)
-            if buffer.tell() <= MAX_IMAGE_BYTES:
+            if buffer.tell() <= limit:
                 destination.write_bytes(buffer.getvalue())
                 return destination.stat().st_size
             if quality > 52:

@@ -390,6 +390,13 @@ node scripts/test-lookalike-shape-groups.mjs
 
 ## 語詞解釋卡補圖
 
+下學期（115B）沒有舊教材語詞圖，改走生成圖（2026-12-09）：
+1. 每冊寫私有畫面說明 `~/mandarin-work/<冊別>/vocab-image-prompts.json`（依本課義項一句英文；虛詞等畫不出的 `subject: null` 並寫 `skip_reason`）。
+2. `python3 tools/gen_vocab_images.py --volume <冊別> --jobs 4`：Codex OAuth 產 960×960 PNG 到 `~/mandarin-work/<冊別>/vocab-images/`，並寫 `manifest.json`（不畫的詞標 `skip`）。
+3. 由國語教師＋兒童心理角度逐張審（義項、無文字、無危險恐怖、同課可區分），不合格改說明、刪 PNG 重跑。
+4. `python3 scripts/fill_vocabulary_images.py --source-root ~/mandarin-work --repo-root . --codes <冊別> --max-kib 150 --generated-manifest <manifest>`（`--generated-manifest` 可重複；語詞圖單張上限 150 KiB，實際平均約 35 KiB）。
+這些 PNG 也可直接拿去做 Wordwall 等教材。
+
 檔案：`scripts/fill_vocabulary_images.py`
 
 這支工具只接受兩種來源：私有教材中檔名含有「完整詞名元件」的舊圖，或私有生成圖 manifest。它不會把「鹹味蔚藍回航」這類多詞合成預覽圖誤配給單一語詞；所有輸出會壓縮到 `public/assets/<冊別>/lessonNN/vocabulary/`，並回寫課次 JSON 的 `image` 路徑。G4A 康軒代碼 `115AG4K` 也走同一介面，預設檢查 G3A、G4A、G6A。若生成圖暫存檔以課次／詞序命名，可先用 `scripts/build_vocabulary_image_manifest.mjs` 建立私有 manifest，再交給補圖器；manifest 與原始 PNG 不得進入公開 repo。
