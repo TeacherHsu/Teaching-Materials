@@ -1067,7 +1067,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第3課",
+      "version_note": "115 下・康軒・4年級・第3課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1099,7 +1099,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1148,6 +1149,7 @@
       "label": "照樣造短語"
     }
   },
+  "phrase_builders": [],
   "discussion_questions": [
     {
       "id": "discussion_question:115BG4K03:e83f2c3b",
@@ -1200,5 +1202,64 @@
       "converted_to_choice": false
     }
   ],
-  "phrase_builders": []
+  "application": {
+    "id": "application:115BG4K03",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "海報",
+    "situation": "走廊的牆上貼著一張新海報。",
+    "title": "班級小主持人選拔海報",
+    "passage": "本班要選出一位才藝小主持人！\n想報名的同學，請在星期五前告訴王老師。\n選拔會在下星期二下午舉行，歡迎大家踴躍參加。\n不論有沒有經驗，只要勇敢嘗試，都有機會。",
+    "signature": "才藝股長",
+    "lesson_words": [
+      "選拔",
+      "踴躍"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K03:q1",
+        "question": "選拔會什麼時候舉行？",
+        "options": [
+          "下星期二下午",
+          "這個星期五",
+          "下星期一早上"
+        ],
+        "answer": "下星期二下午",
+        "explanation": "海報上寫：「選拔會在下星期二下午舉行」。",
+        "evidence": [
+          "下星期二下午"
+        ]
+      },
+      {
+        "id": "application:115BG4K03:q2",
+        "question": "想報名的人要怎麼做？",
+        "options": [
+          "星期五前告訴王老師",
+          "星期二當天直接上臺",
+          "在公布欄寫上名字"
+        ],
+        "answer": "星期五前告訴王老師",
+        "explanation": "海報上寫：「想報名的同學，請在星期五前告訴王老師。」",
+        "evidence": [
+          "星期五前告訴王老師"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K03:response",
+      "question": "你想報名，可是有點緊張。你可以對同學說哪一句？",
+      "options": [
+        "我有點緊張，但是我想試試看，你可以陪我去報名嗎？",
+        "我才不要去，反正我一定選不上。",
+        "我不報名了，這種事一點都不重要。"
+      ],
+      "answer": "我有點緊張，但是我想試試看，你可以陪我去報名嗎？",
+      "explanation": "海報說不論有沒有經驗，只要勇敢嘗試都有機會。說出緊張，也請朋友陪伴，是很好的方法。"
+    },
+    "write": {
+      "prompt": "用「拭目以待」寫一句，說說你期待的一件事。",
+      "model": "下個月的校慶表演，我拭目以待。",
+      "pattern_id": "sentence_pattern:115BG4K03:42bd236e"
+    }
+  }
 }

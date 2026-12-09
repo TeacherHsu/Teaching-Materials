@@ -135,6 +135,21 @@ def test_parse_phrases_sections_and_original_lines_kept_apart():
     assert s["句型練習"][0]["head"] == "……便……" and s["句型練習"][0]["analysis"] == "用便。"
 
 
+def test_parse_phrases_extra_section_heading_not_glued_to_previous_field():
+    """07 有些課多一段「二、短句練習」：標題不得黏到上一項最後一個欄位（L04、L11 實例）。"""
+    lines = [
+        "一、短語練習", "⒈甲乙丙", "說明\t描述甲。", "原\t這是課文原句。",
+        "二、短句練習", "⒈乙句子很長", "說明\t說明乙。",
+        "三、造句練習", "⒈某詞—", "說明\t某詞的意思。",
+    ]
+    s = K.parse_phrases(lines)
+    first = s["短語練習"][0]
+    assert first["originals"] == ["這是課文原句。"]
+    assert not any("短句練習" in v for v in (first["description"], first["guide"], first["analysis"], *first["originals"], *first["examples"]))
+    assert [i["head"] for i in s["短語練習"]] == ["甲乙丙", "乙句子很長"]
+    assert [i["head"] for i in s["造句練習"]] == ["某詞"]
+
+
 # ---- 08 句型總表 ----
 
 def test_parse_sentence_patterns_definition_on_next_line_and_lesson_tags():

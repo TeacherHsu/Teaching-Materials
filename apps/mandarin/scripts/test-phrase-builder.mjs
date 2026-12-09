@@ -16,7 +16,13 @@ for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) {
       n += 1;
       const ref = (lesson.sentence_patterns || []).find((p) => p.id === spec.pattern_ref);
       assert.ok(ref, `${spec.id} 要對應到官方短語（sentence_patterns）`);
-      assert.equal(spec.example.chunks.join(''), ref.head, `${spec.id} 示範必須是課本的短語`);
+      if (ref.head.includes('（')) {
+        // 康軒：課本短語不能公開，head 是結構佔位（例：（名詞）（動詞）懶得（動詞））；示範須符合這個結構
+        const shape = new RegExp(`^${ref.head.replace(/[。！？]$/u, '').split(/（[^（）]*）/u).map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('.+')}$`, 'u');
+        assert.ok(shape.test(spec.example.chunks.join('').replace(/[。！？]$/u, '')), `${spec.id} 示範「${spec.example.chunks.join('')}」要符合結構「${ref.head}」`);
+      } else {
+        assert.equal(spec.example.chunks.join(''), ref.head, `${spec.id} 示範必須是課本的短語`);
+      }
       assert.ok(spec.source, `${spec.id} 要標來源`);
       // copy_of 的格子跟著來源格，不是自由選（實際畫面選不出「兩格不一樣」的組合）
       const byRole = spec.slots.map((s) => (s.fixed ? [s.fixed] : s.copy_of !== undefined ? [null] : spec.bank.filter((b) => b.role === s.role).map((b) => b.text)));

@@ -1167,7 +1167,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第6課",
+      "version_note": "115 下・康軒・4年級・第6課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1198,7 +1198,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1246,27 +1247,6 @@
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K06:d98b393b",
-      "stem": "你覺得作者寫這篇文章，想告訴我們什麼？",
-      "answer_hint": "自由回答，例如：想介紹鹿港有趣的地方，也說出自己有多喜歡它，希望大家也認識鹿港。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K06:d98b393b",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K06:own01",
-      "stem": "你的家鄉或社區有什麼特別的地方？介紹給同學聽。",
-      "answer_hint": "自由回答，例如：我家附近有一座古老的廟，廟前有一棵大榕樹，夏天很涼快。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K06:01",
@@ -1485,5 +1465,90 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K06:d98b393b",
+      "stem": "你覺得作者寫這篇文章，想告訴我們什麼？",
+      "answer_hint": "自由回答，例如：想介紹鹿港有趣的地方，也說出自己有多喜歡它，希望大家也認識鹿港。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K06:d98b393b",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K06:own01",
+      "stem": "你的家鄉或社區有什麼特別的地方？介紹給同學聽。",
+      "answer_hint": "自由回答，例如：我家附近有一座古老的廟，廟前有一棵大榕樹，夏天很涼快。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K06",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "導覽說明",
+    "situation": "你和家人走進老街文化館，門口放著一張導覽說明。",
+    "title": "老街文化館導覽",
+    "passage": "歡迎來到老街文化館！\n一樓展出老街的歷史照片，可以看到以前繁榮的樣子。\n二樓有彎彎曲曲的小巷模型，請小朋友小心穿越，不要跑步。\n參觀時請保持安靜，也請不要用手摸展品。",
+    "signature": "文化館服務處",
+    "lesson_words": [
+      "繁榮",
+      "彎彎曲曲",
+      "穿越"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K06:q1",
+        "question": "想看以前老街的樣子，要去哪一層？",
+        "options": [
+          "一樓",
+          "二樓",
+          "三樓"
+        ],
+        "answer": "一樓",
+        "explanation": "導覽說明上寫：「一樓展出老街的歷史照片」。",
+        "evidence": [
+          "一樓"
+        ]
+      },
+      {
+        "id": "application:115BG4K06:q2",
+        "question": "在二樓的小巷模型要注意什麼？",
+        "options": [
+          "小心穿越，不要跑步",
+          "可以用手摸",
+          "要大聲介紹"
+        ],
+        "answer": "小心穿越，不要跑步",
+        "explanation": "導覽說明上寫：「請小朋友小心穿越，不要跑步。」",
+        "evidence": [
+          "小心穿越，不要跑步"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K06:response",
+      "question": "你看到有人想用手摸展品，你可以對他說哪一句？",
+      "options": [
+        "請不要用手摸，我們一起用眼睛看就好。",
+        "喂，你不要亂摸啦！",
+        "不關我的事，不要管他。"
+      ],
+      "answer": "請不要用手摸，我們一起用眼睛看就好。",
+      "explanation": "導覽說明請大家不要用手摸展品。有禮貌的提醒，別人比較願意聽。",
+      "evidence": [
+        "請不要用手摸"
+      ]
+    },
+    "write": {
+      "prompt": "用「不但……也……」寫一句，介紹你的家鄉。",
+      "model": "我的家鄉不但有美麗的海，也有好吃的海產。",
+      "pattern_id": "sentence_pattern:115BG4K06:6315e6d4"
+    }
+  }
 }

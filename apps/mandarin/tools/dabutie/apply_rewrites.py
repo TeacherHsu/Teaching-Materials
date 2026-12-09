@@ -94,6 +94,13 @@ def apply_rewrites(lesson: dict, rewrites: dict) -> int:
     # sentence_patterns：examples 欄位＋獨立的 examples_status（因為 status 本身代表「結構」是否可公開，
     # 恆為 ready；改寫審核狀態記在 examples_status）。
     sp_by_id = {it["id"]: it for it in lesson.get("sentence_patterns") or []}
+    # 句型解析（康軒：原解析引用課文句子不公開，改寫後放 analysis＋獨立的 analysis_status）。
+    # 統一格式：rewrites["sentence_patterns"][].analysis；舊格式 rewrites["sentence_pattern_analysis"]
+    # （[{id, analysis}]）仍讀，已有同 id 的 analysis 時以新格式為準。
+    analysis_by_id = {a["id"]: a.get("analysis") for a in rewrites.get("sentence_pattern_analysis") or []}
+    for rw in rewrites.get("sentence_patterns", []):
+        if rw.get("analysis"):
+            analysis_by_id[rw["id"]] = rw["analysis"]
     for rw in rewrites.get("sentence_patterns", []):
         item = sp_by_id.get(rw["id"])
         if not item:
@@ -103,6 +110,18 @@ def apply_rewrites(lesson: dict, rewrites: dict) -> int:
             continue
         item["examples"] = rw.get("examples", [])
         item["examples_status"] = "draft"
+        applied += 1
+    for sp_id, analysis in analysis_by_id.items():
+        item = sp_by_id.get(sp_id)
+        if not analysis:
+            continue
+        if not item:
+            print(f"警告：sentence_patterns 找不到 id={sp_id}（analysis），略過")
+            continue
+        if item.get("analysis_status") in ("approved", "rejected"):
+            continue
+        item["analysis"] = analysis
+        item["analysis_status"] = "draft"
         applied += 1
 
     # main_idea：單一物件

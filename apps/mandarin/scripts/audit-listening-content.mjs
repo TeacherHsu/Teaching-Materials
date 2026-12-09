@@ -78,8 +78,12 @@ const issues = [];
 
 for (const meta of lessons) {
   const lesson = readJson(meta.relative);
-  const items = (lesson.listening || []).filter((item) => publicStatuses.has(item.status));
-  const bucket = byGrade.get(meta.grade) || { lessons: 0, PASS: 0, REVIEW_REQUIRED: 0, FAIL: 0, LOCKED: 0 };
+  // 模組還是 missing（尚未核准上線）的課次，把草稿題也納入稽核：草稿題的 passage／選項問題要在核准前就抓出來。
+  // （康軒四下 115BG4K 的聽聽看全是草稿，只看公開題會整冊被當成 LOCKED 而稽核不到。）
+  const moduleMissing = lesson.modules?.listening?.status === 'missing';
+  const auditStatuses = moduleMissing ? new Set([...publicStatuses, 'draft']) : publicStatuses;
+  const items = (lesson.listening || []).filter((item) => auditStatuses.has(item.status));
+  const bucket = byGrade.get(meta.volume) || { lessons: 0, PASS: 0, REVIEW_REQUIRED: 0, FAIL: 0, LOCKED: 0 };
   bucket.lessons += 1;
 
   if (items.length === 0) {
@@ -87,7 +91,7 @@ for (const meta of lessons) {
     totals[state] += 1;
     bucket[state] += 1;
     if (state !== 'LOCKED') issues.push(`${meta.lessonId} ${meta.title}: 模組標示可用但沒有可用聽聽看題目`);
-    byGrade.set(meta.grade, bucket);
+    byGrade.set(meta.volume, bucket);
     continue;
   }
 
@@ -99,14 +103,14 @@ for (const meta of lessons) {
       issues.push(`${meta.lessonId} ${meta.title} ${item.id}: ${result.reason}`);
     }
   }
-  byGrade.set(meta.grade, bucket);
+  byGrade.set(meta.volume, bucket);
 }
 
 console.log('聽聽看內容對應稽核');
 console.log(`規則：可用題目必須先播放與問題直接相關的 passage；passage 不得是題目本身、另一個提問或整段課文；選項不得超過 ${MAX_OPTION_LENGTH} 字，且不得帶入解析。`);
-for (const [grade, bucket] of [...byGrade.entries()].sort((a, b) => a[0] - b[0])) {
+for (const [volume, bucket] of [...byGrade.entries()].sort((a, b) => String(a[0]).localeCompare(String(b[0])))) {
   console.log(
-    `G${grade}A：${bucket.lessons} 課；PASS ${bucket.PASS}；REVIEW_REQUIRED ${bucket.REVIEW_REQUIRED}；FAIL ${bucket.FAIL}；LOCKED ${bucket.LOCKED}`,
+    `${volume}：${bucket.lessons} 課；PASS ${bucket.PASS}；REVIEW_REQUIRED ${bucket.REVIEW_REQUIRED}；FAIL ${bucket.FAIL}；LOCKED ${bucket.LOCKED}`,
   );
 }
 console.log(`合計：PASS ${totals.PASS}；REVIEW_REQUIRED ${totals.REVIEW_REQUIRED}；FAIL ${totals.FAIL}；LOCKED ${totals.LOCKED}`);

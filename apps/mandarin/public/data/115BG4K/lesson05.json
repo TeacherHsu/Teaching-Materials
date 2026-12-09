@@ -1328,7 +1328,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第5課",
+      "version_note": "115 下・康軒・4年級・第5課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1359,7 +1359,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1407,38 +1408,6 @@
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K05:66d2567c",
-      "stem": "作者最欣賞奶奶，你的看法和作者一樣嗎？為什麼？",
-      "answer_hint": "自由回答，例如：一樣，因為奶奶想辦法幫小玉解決困難；也可以說不一樣，我更欣賞小玉，因為她肯跟奶奶學。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K05:66d2567c",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K05:87c5582a",
-      "stem": "你有沒有和家裡的長輩一起做過一件事？做的時候感覺怎麼樣？",
-      "answer_hint": "自由回答，例如：我和外婆一起包水餃，雖然包得不好看，但是很開心。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K05:87c5582a",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K05:0e670aff",
-      "stem": "如果要你改寫讀後心得的最後一段，你會怎麼寫？",
-      "answer_hint": "自由回答，例如：讀完這本書，我很想試試藍染，也想推薦給同學一起看。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K05:0e670aff",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K05:01",
@@ -1657,5 +1626,98 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K05:66d2567c",
+      "stem": "作者最欣賞奶奶，你的看法和作者一樣嗎？為什麼？",
+      "answer_hint": "自由回答，例如：一樣，因為奶奶想辦法幫小玉解決困難；也可以說不一樣，我更欣賞小玉，因為她肯跟奶奶學。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K05:66d2567c",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K05:87c5582a",
+      "stem": "你有沒有和家裡的長輩一起做過一件事？做的時候感覺怎麼樣？",
+      "answer_hint": "自由回答，例如：我和外婆一起包水餃，雖然包得不好看，但是很開心。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K05:87c5582a",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K05:0e670aff",
+      "stem": "如果要你改寫讀後心得的最後一段，你會怎麼寫？",
+      "answer_hint": "自由回答，例如：讀完這本書，我很想試試藍染，也想推薦給同學一起看。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K05:0e670aff",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K05",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "須知",
+    "situation": "你走進班級圖書角，看到牆上貼著一張須知。",
+    "title": "班級圖書角借書須知",
+    "passage": "歡迎來到班級圖書角。\n每次可以借兩本書籍，一星期內要歸還。\n借書前，請先看封面和簡介，選一本自己有興趣的書。\n如果書弄髒或弄壞了，請告訴管理的同學，不要自己偷偷處理。",
+    "signature": "圖書股長",
+    "lesson_words": [
+      "書籍",
+      "封面",
+      "簡介"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K05:q1",
+        "question": "每次可以借幾本書？",
+        "options": [
+          "兩本",
+          "一本",
+          "五本"
+        ],
+        "answer": "兩本",
+        "explanation": "須知上寫：「每次可以借兩本書籍」。",
+        "evidence": [
+          "兩本"
+        ]
+      },
+      {
+        "id": "application:115BG4K05:q2",
+        "question": "借書前，可以先看什麼來選書？",
+        "options": [
+          "封面和簡介",
+          "書的價錢",
+          "同學的名字"
+        ],
+        "answer": "封面和簡介",
+        "explanation": "須知上寫：「請先看封面和簡介」。",
+        "evidence": [
+          "封面和簡介"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K05:response",
+      "question": "你不小心把借來的書弄濕了一角，你可以對管理的同學說哪一句？",
+      "options": [
+        "對不起，我不小心把書弄濕了，要怎麼處理才好？",
+        "反正只是一點點，我不說也沒關係。",
+        "這本書本來就舊舊的，不是我的錯。"
+      ],
+      "answer": "對不起，我不小心把書弄濕了，要怎麼處理才好？",
+      "explanation": "須知說弄髒或弄壞了要告訴管理的同學。誠實說明並請教，是負責任的做法。"
+    },
+    "write": {
+      "prompt": "用「……便……」寫一句，說說你借到新書以後做了什麼。",
+      "model": "我一借到新書，便坐在窗邊翻開來看。",
+      "pattern_id": "sentence_pattern:115BG4K05:4995f33c"
+    }
+  }
 }

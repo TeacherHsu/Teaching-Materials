@@ -1336,7 +1336,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第2課",
+      "version_note": "115 下・康軒・4年級・第2課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1367,7 +1367,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1416,68 +1417,6 @@
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K02:45d6a1ce",
-      "stem": "你比較贊成哪一個和尚的做法？為什麼？",
-      "answer_hint": "自由回答，例如：我贊成窮和尚，因為先行動才有機會成功；也可以贊成富和尚，因為準備好比較安全。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:45d6a1ce",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K02:b9bfad92",
-      "stem": "你覺得兩個和尚各是什麼個性？這樣的個性有什麼好處和壞處？",
-      "answer_hint": "自由回答，例如：富和尚很小心，好處是準備充分，壞處是可能錯過機會；窮和尚很敢衝，好處是先把握機會，壞處是準備不夠，容易遇到危險。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:b9bfad92",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K02:9d5ddcdf",
-      "stem": "你有沒有想做一件事，後來真的去做（或一直沒做）的經驗？請說一說。",
-      "answer_hint": "自由回答，例如：我一直想學游泳，卻怕嗆水，所以還沒開始學。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:9d5ddcdf",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K02:006f3b84",
-      "stem": "如果兩位和尚一起去取經，故事可能會怎麼發展？",
-      "answer_hint": "自由回答，例如：富和尚出錢準備東西，窮和尚負責帶路，兩人互相幫忙，很快就能到達。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:006f3b84",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K02:3ea161b7",
-      "stem": "你知道哪些人像窮和尚一樣，遇到困難也不放棄？",
-      "answer_hint": "自由回答，例如：海倫‧凱勒眼睛和耳朵都不方便，仍然努力學習，成為很受人敬重的人。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:3ea161b7",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K02:760e8102",
-      "stem": "為什麼作者讓窮和尚去邀請富和尚，而不是讓富和尚去邀請窮和尚？",
-      "answer_hint": "自由回答，例如：窮和尚沒有什麼東西可失去，比較敢嘗試；富和尚生活舒服，不想吃苦，所以由窮和尚來邀請比較合理。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K02:760e8102",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K02:01",
@@ -1917,5 +1856,131 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K02:45d6a1ce",
+      "stem": "你比較贊成哪一個和尚的做法？為什麼？",
+      "answer_hint": "自由回答，例如：我贊成窮和尚，因為先行動才有機會成功；也可以贊成富和尚，因為準備好比較安全。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:45d6a1ce",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K02:b9bfad92",
+      "stem": "你覺得兩個和尚各是什麼個性？這樣的個性有什麼好處和壞處？",
+      "answer_hint": "自由回答，例如：富和尚很小心，好處是準備充分，壞處是可能錯過機會；窮和尚很敢衝，好處是先把握機會，壞處是準備不夠，容易遇到危險。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:b9bfad92",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K02:9d5ddcdf",
+      "stem": "你有沒有想做一件事，後來真的去做（或一直沒做）的經驗？請說一說。",
+      "answer_hint": "自由回答，例如：我一直想學游泳，卻怕嗆水，所以還沒開始學。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:9d5ddcdf",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K02:006f3b84",
+      "stem": "如果兩位和尚一起去取經，故事可能會怎麼發展？",
+      "answer_hint": "自由回答，例如：富和尚出錢準備東西，窮和尚負責帶路，兩人互相幫忙，很快就能到達。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:006f3b84",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K02:3ea161b7",
+      "stem": "你知道哪些人像窮和尚一樣，遇到困難也不放棄？",
+      "answer_hint": "自由回答，例如：海倫‧凱勒眼睛和耳朵都不方便，仍然努力學習，成為很受人敬重的人。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:3ea161b7",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K02:760e8102",
+      "stem": "為什麼作者讓窮和尚去邀請富和尚，而不是讓富和尚去邀請窮和尚？",
+      "answer_hint": "自由回答，例如：窮和尚沒有什麼東西可失去，比較敢嘗試；富和尚生活舒服，不想吃苦，所以由窮和尚來邀請比較合理。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K02:760e8102",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K02",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "活動通知",
+    "situation": "老師發下一張班級活動通知單。",
+    "title": "健行活動通知",
+    "passage": "星期六要去山上的步道健行，預計早上十一點到達山頂。\n請準備水壺、帽子和簡單的午餐。\n如果身體不舒服，不必有顧慮，請馬上告訴老師，我們會停下來休息。\n早上八點，請在校門口集合。",
+    "signature": "王老師",
+    "lesson_words": [
+      "到達",
+      "準備",
+      "顧慮"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K02:q1",
+        "question": "大家要在什麼時間、什麼地方集合？",
+        "options": [
+          "早上八點，在校門口",
+          "早上十一點，在山頂",
+          "星期六晚上，在操場"
+        ],
+        "answer": "早上八點，在校門口",
+        "explanation": "通知上寫：「早上八點，請在校門口集合。」",
+        "evidence": [
+          "早上八點"
+        ]
+      },
+      {
+        "id": "application:115BG4K02:q2",
+        "question": "要帶哪些東西去？",
+        "options": [
+          "水壺、帽子和簡單的午餐",
+          "雨傘、玩具和零食",
+          "帳篷和睡袋"
+        ],
+        "answer": "水壺、帽子和簡單的午餐",
+        "explanation": "通知上寫：「請準備水壺、帽子和簡單的午餐。」",
+        "evidence": [
+          "水壺、帽子和簡單的午餐"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K02:response",
+      "question": "走到一半，你的腳很痛，你可以對老師說哪一句？",
+      "options": [
+        "老師，我的腳很痛，可以休息一下嗎？",
+        "我的腳很痛，可是我不說，忍一忍就好。",
+        "都是這條路太長了，害我腳痛！"
+      ],
+      "answer": "老師，我的腳很痛，可以休息一下嗎？",
+      "explanation": "通知說身體不舒服要馬上告訴老師。把不舒服說清楚，老師才能幫你。",
+      "evidence": [
+        "老師，我"
+      ]
+    },
+    "write": {
+      "prompt": "用「既……又……」寫一句，說說山上的風景（或你想去的地方）。",
+      "model": "山上的風景既漂亮又涼快。",
+      "pattern_id": "sentence_pattern:115BG4K02:062de911"
+    }
+  }
 }

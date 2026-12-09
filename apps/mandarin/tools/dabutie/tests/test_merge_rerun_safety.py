@@ -163,3 +163,31 @@ def test_import_carries_site_authored_content():
     assert out["application"]["id"] == "application:999AG3H99"
     # 第一次匯入（沒有既有檔）不產生空欄位
     assert "phrase_builders" not in carry_site_authored({"lesson_id": LESSON_ID}, None)
+
+
+def test_kangxuan_rerun_keeps_analysis_zhuyin_examples_distractors():
+    """康軒重跑匯入：句型解析、語詞注音、生字造詞、主旨誘答都不得被洗掉（冪等）。"""
+    phrase_raw = {"sections": {"造句練習": [{"head": "變遷", "analysis": "原文解析", "examples": ["原例"]}]}}
+    first = merge.build_sentence_patterns(phrase_raw, {"items": []}, LESSON_ID, {}, kangxuan=True)
+    assert first[0]["analysis"] == "" and first[0]["analysis_status"] == "todo_rewrite"
+    first[0]["analysis"] = "改寫解析"
+    first[0]["analysis_status"] = "draft"
+    again = merge.build_sentence_patterns(phrase_raw, {"items": []}, LESSON_ID, {first[0]["id"]: first[0]}, kangxuan=True)
+    assert again[0]["analysis"] == "改寫解析" and again[0]["analysis_status"] == "draft"
+
+    vocab_raw = {"words": [{"no": 1, "word": "足跡", "meaning": "行蹤"}]}
+    words, _ = merge.build_words_from_vocab_explanations(vocab_raw, LESSON_ID, {})
+    words[0].update({"zhuyin": "ㄗㄨˊ ㄐㄧˋ", "zhuyin_source": "src"})
+    words2, _ = merge.build_words_from_vocab_explanations(vocab_raw, LESSON_ID, {words[0]["id"]: words[0]})
+    assert words2[0]["zhuyin"] == "ㄗㄨˊ ㄐㄧˋ" and words2[0]["zhuyin_source"] == "src"
+
+    char_raw = {"basic_chars": ["潔"], "extended_chars": []}
+    pedia = {"characters": {"潔": {"zhuyin": "ㄐㄧㄝˊ", "stroke_count": 15, "radical": "水"}}}
+    chars, _ = merge.build_characters(char_raw, pedia, LESSON_ID)
+    chars[0].update({"examples": ["潔白"], "examples_source": "x"})
+    chars2, _ = merge.build_characters(char_raw, pedia, LESSON_ID, chars)
+    assert chars2[0]["examples"] == ["潔白"] and chars2[0]["examples_source"] == "x"
+
+    mi = merge.build_main_idea({}, LESSON_ID)
+    mi.update({"gist": "g", "theme": "t", "status": "draft", "distractors": [{"id": "d"}]})
+    assert merge.build_main_idea({}, LESSON_ID, mi)["distractors"] == [{"id": "d"}]

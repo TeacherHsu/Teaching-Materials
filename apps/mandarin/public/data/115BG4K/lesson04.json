@@ -1297,7 +1297,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第4課",
+      "version_note": "115 下・康軒・4年級・第4課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1328,7 +1328,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1376,27 +1377,6 @@
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K04:450a4c2b",
-      "stem": "你同意「米食是臺灣特有的文化」嗎？請用課文的內容說說你的想法。",
-      "answer_hint": "自由回答，例如：我同意，因為米食和生活、節日關係很密切，還有許多帶著特別意義的點心。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K04:450a4c2b",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K04:own01",
-      "stem": "你家裡過年過節，會吃哪些特別的食物？它們有什麼意思？",
-      "answer_hint": "自由回答，例如：冬至吃湯圓，全家圍在一起吃，覺得很溫暖。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K04:01",
@@ -2491,5 +2471,86 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K04:450a4c2b",
+      "stem": "你同意「米食是臺灣特有的文化」嗎？請用課文的內容說說你的想法。",
+      "answer_hint": "自由回答，例如：我同意，因為米食和生活、節日關係很密切，還有許多帶著特別意義的點心。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K04:450a4c2b",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K04:own01",
+      "stem": "你家裡過年過節，會吃哪些特別的食物？它們有什麼意思？",
+      "answer_hint": "自由回答，例如：冬至吃湯圓，全家圍在一起吃，覺得很溫暖。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K04",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "活動單",
+    "situation": "社區公布欄上貼著一張活動單。",
+    "title": "米食市集活動單",
+    "passage": "星期日上午九點到下午三點，社區廣場有米食市集。\n攤位上有蘿蔔糕、草仔粿、湯圓和各種新口味的米點心，種類五花八門。\n現場還有小朋友的米漿製作體驗，名額三十人，請提早到場。\n請自備環保餐具，一起減少垃圾。",
+    "signature": "社區發展協會",
+    "lesson_words": [
+      "五花八門",
+      "米漿"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K04:q1",
+        "question": "米食市集在星期幾舉行？",
+        "options": [
+          "星期日",
+          "星期六",
+          "星期五"
+        ],
+        "answer": "星期日",
+        "explanation": "活動單上寫：「星期日上午九點到下午三點，社區廣場有米食市集。」",
+        "evidence": [
+          "星期日"
+        ]
+      },
+      {
+        "id": "application:115BG4K04:q2",
+        "question": "小朋友想參加米漿製作體驗，要怎麼做？",
+        "options": [
+          "提早到場，因為名額有三十人",
+          "在家先預約",
+          "自己帶米來"
+        ],
+        "answer": "提早到場，因為名額有三十人",
+        "explanation": "活動單上寫：「名額三十人，請提早到場。」",
+        "evidence": [
+          "提早到場"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K04:response",
+      "question": "你到了現場，發現忘了帶環保餐具，你可以對攤位阿姨說哪一句？",
+      "options": [
+        "對不起，我忘了帶餐具，請問有可以借用的嗎？",
+        "我不管，你們一定要給我一次用的。",
+        "那我不吃了，你們的活動不好。"
+      ],
+      "answer": "對不起，我忘了帶餐具，請問有可以借用的嗎？",
+      "explanation": "活動單請大家自備環保餐具。忘記時，有禮貌的詢問，是負責任的做法。"
+    },
+    "write": {
+      "prompt": "用「無論……都……」寫一句，說說你喜歡的米食。",
+      "model": "無論是白飯還是稀飯，我都很喜歡。",
+      "pattern_id": "sentence_pattern:115BG4K04:04332230"
+    }
+  }
 }

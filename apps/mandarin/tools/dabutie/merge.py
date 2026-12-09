@@ -34,8 +34,11 @@ def index_existing(existing_lesson: dict | None, key: str) -> dict:
     return {it.get("id"): it for it in items if isinstance(it, dict) and it.get("id")}
 
 
-def build_characters(char_raw: dict, pedia: dict, lesson_id: str) -> tuple[list[dict], list[str]]:
+def build_characters(char_raw: dict, pedia: dict, lesson_id: str, existing_chars: list[dict] | None = None) -> tuple[list[dict], list[str]]:
+    """existing_chars：既有生字（重跑冪等）。fill_char_examples.py 填的 examples／examples_source
+    不是 02 來源抽得出來的，重跑匯入時原樣帶過去，不得洗掉。"""
     todos = []
+    existing_by_char = {c.get("char"): c for c in (existing_chars or []) if isinstance(c, dict)}
     pedia_chars = pedia.get("characters", {})
     basic = char_raw.get("basic_chars", [])
     extended = char_raw.get("extended_chars", [])
@@ -68,6 +71,10 @@ def build_characters(char_raw: dict, pedia: dict, lesson_id: str) -> tuple[list[
             "source": char_raw.get("source", "dabutie:02各冊生字"),
             "status": "ready",
         })
+        prev = existing_by_char.get(ch)
+        if prev and "examples_source" in prev:  # fill_char_examples 處理過（含「寧可留空」的字）
+            out[-1]["examples"] = prev.get("examples")
+            out[-1]["examples_source"] = prev["examples_source"]
     return out, todos
 
 
@@ -118,7 +125,15 @@ def build_words_from_vocab_explanations(vocab_raw: dict, lesson_id: str, existin
         example_status = "todo_rewrite"
         example_sentence = None
         status = "ready"
+        zhuyin = None
+        carry = {}
         if existing:
+            # 語詞注音由 fetch-word-zhuyin／apply_word_zhuyin_concised 另行補上，重跑匯入不得洗掉
+            zhuyin = existing.get("zhuyin")
+            if existing.get("zhuyin_source"):
+                carry["zhuyin_source"] = existing["zhuyin_source"]
+            if existing.get("image"):
+                carry["image"] = existing["image"]
             if existing.get("example_status") in PRESERVED_STATUSES:
                 example_status = existing["example_status"]
                 example_sentence = existing.get("example_sentence")
@@ -127,14 +142,15 @@ def build_words_from_vocab_explanations(vocab_raw: dict, lesson_id: str, existin
         out.append({
             "id": item_id,
             "word": w["word"],
-            "zhuyin": None,
+            "zhuyin": zhuyin,
             "meaning": w.get("meaning"),
             "example_sentence": example_sentence,
             "example_status": example_status,
             "level": "basic",
-            "image": None,
+            "image": carry.get("image"),
             "status": status,
             "source": vocab_raw.get("source", "dabutie:05形音輕鬆學（語詞解釋）"),
+            **({"zhuyin_source": carry["zhuyin_source"]} if "zhuyin_source" in carry else {}),
         })
     if out:
         todos.append(f"words: {len(out)} 筆 zhuyin 皆為 null（pedia 參考檔無語詞層級注音，僅有單字），待教師/後續工具補上")
@@ -216,6 +232,10 @@ def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, exis
                 if analysis:
                     extra["analysis_status"] = "todo_rewrite"
                 analysis = ""
+                # 已改寫（draft／approved／rejected）的解析原樣保留，重跑匯入不得洗成 todo_rewrite
+                if existing_entry and existing_entry.get("analysis_status") in PRESERVED_STATUSES:
+                    analysis = existing_entry.get("analysis") or ""
+                    extra["analysis_status"] = existing_entry["analysis_status"]
             out.append({
                 "id": pat_id,
                 "category": section_name,
@@ -347,6 +367,8 @@ def build_main_idea(summary_raw: dict, lesson_id: str, existing_main_idea: dict 
         }
         if existing_main_idea.get("review_note"):
             entry["review_note"] = existing_main_idea["review_note"]
+        if existing_main_idea.get("distractors"):  # apply-main-idea-distractors.mjs 寫入，重跑不得洗掉
+            entry["distractors"] = existing_main_idea["distractors"]
         return entry
     return {
         "id": mid,

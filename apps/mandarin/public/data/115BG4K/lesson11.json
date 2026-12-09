@@ -1102,6 +1102,176 @@
   ],
   "review_words": {
     "by_lesson": {
+      "1": [
+        "潔",
+        "環",
+        "境",
+        "甚",
+        "至",
+        "懶",
+        "梳",
+        "髒",
+        "臭",
+        "雜",
+        "調",
+        "叢",
+        "暢",
+        "格",
+        "言"
+      ],
+      "2": [
+        "川",
+        "缺",
+        "窮",
+        "繼",
+        "研",
+        "既",
+        "租",
+        "備",
+        "缽",
+        "緣",
+        "達",
+        "慚",
+        "愧",
+        "慮",
+        "絆"
+      ],
+      "3": [
+        "啟",
+        "宣",
+        "選",
+        "勤",
+        "健",
+        "厲",
+        "蝸",
+        "寸",
+        "駱",
+        "駝",
+        "皺",
+        "眉",
+        "艘",
+        "艇",
+        "拭"
+      ],
+      "4": [
+        "稻",
+        "米",
+        "粒",
+        "蘿",
+        "蔔",
+        "漿",
+        "蒸",
+        "鹹",
+        "財",
+        "粿",
+        "艾",
+        "康",
+        "粽",
+        "推",
+        "陳"
+      ],
+      "5": [
+        "籍",
+        "繪",
+        "版",
+        "介",
+        "峽",
+        "玉",
+        "泣",
+        "敏",
+        "癢",
+        "麥",
+        "封",
+        "淺",
+        "查",
+        "酵",
+        "讚"
+      ],
+      "6": [
+        "插",
+        "拌",
+        "磚",
+        "昂",
+        "繁",
+        "葫",
+        "蘆",
+        "彎",
+        "狹",
+        "窄",
+        "喻",
+        "曉",
+        "井",
+        "芬",
+        "芳"
+      ],
+      "7": [
+        "跡",
+        "移",
+        "搭",
+        "輸",
+        "鍵",
+        "盤",
+        "饑",
+        "荒",
+        "配",
+        "均",
+        "遷",
+        "致",
+        "惡",
+        "攜",
+        "眨"
+      ],
+      "8": [
+        "眾",
+        "領",
+        "獨",
+        "厚",
+        "蹼",
+        "趾",
+        "膜",
+        "構",
+        "潛",
+        "易",
+        "壁",
+        "舉",
+        "究",
+        "肢",
+        "絕"
+      ],
+      "9": [
+        "僅",
+        "號",
+        "姆",
+        "斯",
+        "仍",
+        "津",
+        "嘗",
+        "試",
+        "測",
+        "署",
+        "億",
+        "翁",
+        "嚮",
+        "引",
+        "催"
+      ],
+      "10": [
+        "豪",
+        "忽",
+        "瞧",
+        "灘",
+        "苔",
+        "滾",
+        "禁",
+        "際",
+        "廣",
+        "丈",
+        "災",
+        "旱",
+        "耗",
+        "遺",
+        "憾"
+      ],
       "11": [
         "皎",
         "瘦",
@@ -1130,7 +1300,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第11課",
+      "version_note": "115 下・康軒・4年級・第11課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1161,7 +1331,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1202,34 +1373,13 @@
     },
     "review": {
       "label": "舊字新詞",
-      "status": "missing",
-      "activity": "review-words",
-      "note": "教材待補：需累積跨課 review_words.by_lesson 後才可用"
+      "status": "available",
+      "activity": "review-words"
     },
     "phrase_builder": {
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K11:x01",
-      "stem": "你心情不好或睡不著的時候，會做什麼事讓自己好一點？",
-      "answer_hint": "自由回答，例如：聽輕輕的音樂、和家人聊天，或抱著玩偶慢慢深呼吸。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K11:x02",
-      "stem": "你看過月亮嗎？它是什麼形狀？讓你想到什麼？",
-      "answer_hint": "自由回答，例如：我看過像香蕉一樣彎彎的月亮，讓我想到一艘小船。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K11:01",
@@ -2865,5 +3015,86 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K11:x01",
+      "stem": "你心情不好或睡不著的時候，會做什麼事讓自己好一點？",
+      "answer_hint": "自由回答，例如：聽輕輕的音樂、和家人聊天，或抱著玩偶慢慢深呼吸。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K11:x02",
+      "stem": "你看過月亮嗎？它是什麼形狀？讓你想到什麼？",
+      "answer_hint": "自由回答，例如：我看過像香蕉一樣彎彎的月亮，讓我想到一艘小船。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K11",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "活動通知",
+    "situation": "放學前，老師發下一張學校的活動通知。",
+    "title": "中秋賞月晚會",
+    "passage": "星期五晚上六點，操場有賞月晚會。\n請帶一張自己畫的月亮，也請爸媽在聯絡簿上回答是否可以來參加。\n如果天氣好，大家一起欣賞皎潔的月亮；如果下雨，活動依舊舉行，改在體育館。",
+    "signature": "學務處",
+    "lesson_words": [
+      "是否",
+      "皎潔",
+      "依舊"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K11:q1",
+        "question": "賞月晚會什麼時候開始？",
+        "options": [
+          "星期五晚上六點",
+          "星期五早上六點",
+          "星期六晚上六點"
+        ],
+        "answer": "星期五晚上六點",
+        "explanation": "通知上寫：「星期五晚上六點，操場有賞月晚會。」",
+        "evidence": [
+          "星期五晚上六點"
+        ]
+      },
+      {
+        "id": "application:115BG4K11:q2",
+        "question": "如果下雨，活動會怎麼辦？",
+        "options": [
+          "改在體育館舉行",
+          "取消活動",
+          "改到下星期"
+        ],
+        "answer": "改在體育館舉行",
+        "explanation": "通知上寫：「如果下雨，活動依舊舉行，改在體育館。」",
+        "evidence": [
+          "改在體育館"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K11:response",
+      "question": "媽媽問你有沒有準備月亮的圖畫，哪一句回答最合適？",
+      "options": [
+        "有，我已經放進書包了，明天會帶去。",
+        "不知道。",
+        "你自己去看。"
+      ],
+      "answer": "有，我已經放進書包了，明天會帶去。",
+      "explanation": "把事情說清楚，家人才知道你準備好了，不用替你擔心。"
+    },
+    "write": {
+      "prompt": "看到圓圓的月亮，你會想到什麼？用「……就像……」寫一句。",
+      "model": "圓圓的月亮就像一個大餅乾。",
+      "pattern_id": "sentence_pattern:115BG4K11:d9b5a309"
+    }
+  }
 }

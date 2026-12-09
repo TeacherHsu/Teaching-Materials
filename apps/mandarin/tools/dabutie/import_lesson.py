@@ -181,6 +181,15 @@ def _sentence_pattern_originals(raw: dict) -> list[list[str]]:
     return out
 
 
+def keep_unapproved_listening(module: dict, existing: dict | None, items: list[dict]) -> dict:
+    """聽聽看題目還有未核准（draft／rejected）的，既有 modules.listening 是 missing 就維持 missing；
+    不得因匯入器重算題數就翻成 available（2026-12-10 康軒四下冪等重建）。"""
+    prev = ((existing or {}).get("modules") or {}).get("listening")
+    if prev and prev.get("status") == "missing" and any(it.get("status") != "approved" for it in items):
+        return prev
+    return module
+
+
 def module_entry(label: str, activity: str, count: int, threshold: int = 3, note: str = "") -> dict:
     if count >= threshold:
         return {"label": label, "status": "available", "activity": activity}
@@ -248,7 +257,7 @@ def main():
     raw = run_extractors(src, lesson_no, work, lesson_title, volume)
 
     # ---- characters ----
-    characters, char_todos = merge.build_characters(raw["characters"], pedia, lesson_id)
+    characters, char_todos = merge.build_characters(raw["characters"], pedia, lesson_id, (existing or {}).get("characters"))
 
     # ---- pedia 生字一致性比對 ----
     pedia_chars = pedia_entry.get("習寫字", []) + pedia_entry.get("認讀字", [])
@@ -362,8 +371,10 @@ def main():
             "polyphones": module_entry("一字多音", "polyphones", len(polyphones), threshold=1),
             "lookalikes": module_entry("形似字", "lookalikes", len(lookalikes), threshold=1),
             "structure_map": module_entry("課文地圖", "structure-map", len(paragraph_summary)),
-            "listening": module_entry("聽聽看", "listening-quiz", len(listening["items"]),
-                                       note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
+            "listening": keep_unapproved_listening(
+                module_entry("聽聽看", "listening-quiz", len(listening["items"]),
+                             note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
+                existing, listening["items"]),
             "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric), threshold=1 if kangxuan else 3),
             "review": module_entry("舊字新詞", "review-words", 0, note="教材待補：需累積跨課 review_words.by_lesson 後才可用"),
             # 照樣造短語：內容（phrase_builders）由網站端另行撰寫，模組狀態由前端依資料判斷

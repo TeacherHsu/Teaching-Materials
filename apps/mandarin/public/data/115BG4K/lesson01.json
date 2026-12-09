@@ -1297,7 +1297,7 @@
       "provider": "雄::gsyan 筆順練習選單",
       "type": "reading",
       "module": "characters",
-      "version_note": "115下・康軒・4年級・第1課",
+      "version_note": "115 下・康軒・4年級・第1課",
       "login_required": false,
       "checked_at": "2026-12-10",
       "note": "已帶入本課15個生字",
@@ -1328,7 +1328,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1377,27 +1378,6 @@
       "label": "照樣造短語"
     }
   },
-  "discussion_questions": [
-    {
-      "id": "discussion_question:115BG4K01:7d2fd842",
-      "stem": "鮮花改變了主角，你覺得他會一直保持下去嗎？請說說你的理由。",
-      "answer_hint": "自由回答，例如：我覺得會，因為他說要用全新的樣子過每一天，也喜歡乾淨舒服的感覺。也可以說不一定，因為他本來很懶，可能過幾天又變回去。",
-      "strategy_tag": "詮釋整合",
-      "status": "draft",
-      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
-      "from_reading_question": "reading_question:115BG4K01:7d2fd842",
-      "converted_to_choice": false
-    },
-    {
-      "id": "discussion_question:115BG4K01:own01",
-      "stem": "如果你的房間或書桌變亂了，你會怎麼讓它變整齊？",
-      "answer_hint": "自由回答，例如：先把書放回書架，再把垃圾丟掉，最後把桌面擦乾淨。",
-      "strategy_tag": "比較評估",
-      "status": "draft",
-      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
-      "converted_to_choice": false
-    }
-  ],
   "phrase_builders": [
     {
       "id": "phrase-builder:115BG4K01:01",
@@ -2180,5 +2160,87 @@
         }
       ]
     }
-  ]
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG4K01:7d2fd842",
+      "stem": "鮮花改變了主角，你覺得他會一直保持下去嗎？請說說你的理由。",
+      "answer_hint": "自由回答，例如：我覺得會，因為他說要用全新的樣子過每一天，也喜歡乾淨舒服的感覺。也可以說不一定，因為他本來很懶，可能過幾天又變回去。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問；官方標「自由作答」的開放題，改寫後移到說說看（2026-12-10 Claude 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG4K01:7d2fd842",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG4K01:own01",
+      "stem": "如果你的房間或書桌變亂了，你會怎麼讓它變整齊？",
+      "answer_hint": "自由回答，例如：先把書放回書架，再把垃圾丟掉，最後把桌面擦乾淨。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG4K01",
+    "status": "draft",
+    "source": "original:draft（2026-12-10 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "通知",
+    "situation": "下課時，你在教室佈告欄前看到一張通知。",
+    "title": "大掃除通知",
+    "passage": "下午第三節課要大掃除，請大家一起把教室環境整理乾淨。\n擦窗戶的人請帶抹布，掃地的人請先把雜亂的東西收好。\n教室變乾淨以後，大家的心情也會很舒暢。\n打掃完，請把工具放回原位。",
+    "signature": "衛生股長",
+    "lesson_words": [
+      "環境",
+      "雜亂",
+      "舒暢"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG4K01:q1",
+        "question": "擦窗戶的人要帶什麼東西？",
+        "options": [
+          "抹布",
+          "掃把",
+          "水桶"
+        ],
+        "answer": "抹布",
+        "explanation": "通知上寫：「擦窗戶的人請帶抹布」。",
+        "evidence": [
+          "抹布"
+        ]
+      },
+      {
+        "id": "application:115BG4K01:q2",
+        "question": "打掃完以後，要怎麼做？",
+        "options": [
+          "把工具放回原位",
+          "把工具帶回家",
+          "把工具放在走廊"
+        ],
+        "answer": "把工具放回原位",
+        "explanation": "通知上寫：「打掃完，請把工具放回原位。」",
+        "evidence": [
+          "把工具放回原位"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG4K01:response",
+      "question": "你看到同學一個人搬很重的桌子，你可以說哪一句？",
+      "options": [
+        "我來幫你抬一邊，我們一起搬吧！",
+        "你自己搬吧，那是你的工作。",
+        "桌子這麼重，算了，不要搬了。"
+      ],
+      "answer": "我來幫你抬一邊，我們一起搬吧！",
+      "explanation": "大掃除是大家一起完成的事。主動說出要幫忙，同學會覺得溫暖。"
+    },
+    "write": {
+      "prompt": "用「……甚至……」寫一句，說說打掃後教室的變化。",
+      "model": "教室變乾淨了，甚至連窗戶都亮晶晶的。",
+      "pattern_id": "sentence_pattern:115BG4K01:07bd82c6"
+    }
+  }
 }

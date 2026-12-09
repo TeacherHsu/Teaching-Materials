@@ -48,6 +48,39 @@ Word 轉檔卡住（相容模式文件會跳「存成 Open XML」確認框，App
 - 說說看：官方答案標「自由回答」的開放題複製成討論題（`from_reading_question` 指回原題）；討論題核准後，`reading.js` 不再讓原題出現在讀題步驟。開放題不足 2 題的課，補自編的生活連結題。`filter-build-data.mjs` 會濾掉未核准的討論題，`test-discussion-questions.mjs` 檢查格式與「不可依賴課本頁碼或插圖」。
 - 延伸連結：比照上學期，一課一個雄老師筆順練習連結（帶入本課生字），新進來一律 `draft`。
 
+### 康軒下學期（115BG4K，四下）
+
+冊別設定在 `tools/dabutie/volumes.py`（`VOLUMES["115BG4K"]`，康軒 format），抽取器是 `tools/dabutie/extractors/kangxuan.py`。來源放 `~/mandarin-work/115BG4K/raw/大補帖/`（.doc 用 `textutil` 就讀得出來，不需 Word 轉檔）；課文全文（03）只在記憶體內比對，所有原文、改寫檔、圖片 prompt 與 PNG 都留在 `~/mandarin-work/115BG4K/`，不進 repo。
+
+**匯入步驟**（第 N 課）：
+
+```bash
+cd apps/mandarin
+python3 tools/dabutie/build_char_reference.py --volume 115BG4K --lessons N
+python3 tools/dabutie/import_lesson.py --volume 115BG4K --src ~/mandarin-work/115BG4K/raw/大補帖 --lesson N --work ~/mandarin-work/115BG4K --out public/data/115BG4K/lessonNN.json
+python3 tools/dabutie/fill_char_examples.py --volume 115BG4K --grade 4 --term 2 --publisher 康軒 --force   # 生字造詞
+node scripts/fetch-word-zhuyin.mjs --volume 115BG4K --delay 1500 && node scripts/apply-word-zhuyin.mjs --volume 115BG4K   # 429 時改 apply_word_zhuyin_concised.py
+node scripts/normalize-zhuyin-light-tone.mjs --write && node scripts/normalize-yi-sandhi.mjs --write
+python3 tools/dabutie/register_course_index.py --volume 115BG4K
+python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
+```
+
+康軒 07 的課本短語與句型解析引用課文，不直接公開：短語標題換成「結構」佔位（含全形括號），解析改寫成自己的話放 `analysis`（狀態另記 `analysis_status`）。07 有些課多一段「二、短句練習」，抽取器把它當標題處理，其下項目沿用上一段（L04、L11）。
+
+**自編模組**（一律 draft，等 CF 在預覽審核頁核准）：
+
+| 模組 | 正本 | 寫進課次的方式 |
+|---|---|---|
+| 語詞例句、成語情境句、句型例句與解析、段落大意、課文大意、主旨、讀題、修辭例句、聽聽看 | `~/mandarin-work/115BG4K/rewrites/lessonNN.json` | `apply_rewrites.py`；句型解析統一寫在 `sentence_patterns[].analysis`（舊格式 `sentence_pattern_analysis` 仍讀得進來） |
+| 主旨誘答 | `~/mandarin-work/main-idea-distractors-115BG4K-L01-06.json`、`-L07-12.json` | `node scripts/apply-main-idea-distractors.mjs --source <檔>` |
+| 課文結構 | `~/mandarin-work/115BG4K/raw/lessonNN/structure_map.json`（`manual: true`） | 匯入器 `build_paragraph_summary` |
+| 我會應用 | `tools/application-tasks/115BG4K.json`（四年級短文情境題，L01–12） | `node scripts/apply-application-tasks.mjs --write` |
+| 說說看、照樣造短語、延伸連結 | 課次 JSON 的 `discussion_questions`、`phrase_builders`、`extensions` | 直接寫；匯入器重跑會保留 |
+
+**重建方式**：`tools/dabutie/rebuild_115bg4k.sh`（可用 `LESSONS="4 5"` 只重建部分課次）。匯入器重跑會保留改寫與審核狀態、語詞與生字注音／造詞（`zhuyin_source`、`examples_source`）、主旨誘答、句型解析、說說看、短語、延伸、應用；`modules.listening` 已是 missing 且題目未核准時維持 missing。腳本依序是：匯入 → 套用改寫 → 主旨誘答 → 我會應用 → 語詞解釋短版 → 舊字新詞索引，連跑兩次結果逐位元組相同（2026-12-10 驗證）。圖片（語詞圖、成語圖、短語圖）不在腳本內，另走圖片流程。
+
+照樣造短語測試：圖片產出前用 `SKIP_PHRASE_IMAGES=1 node scripts/test-phrase-builder.mjs`（康軒的短語 head 是結構佔位，測試改驗示範符合結構）。聽聽看稽核 `node scripts/audit-listening-content.mjs` 會逐冊列出，模組仍 missing 的課次連草稿題一起稽核。
+
 ## 產出架構
 
 ```text
