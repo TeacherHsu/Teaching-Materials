@@ -1,5 +1,14 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-09（深夜二）｜家中 Mac｜Claude Code｜狀態：🟡 一下、二下六個模組草稿完成（分支 `feat/115b-modules`，未合併，等 CF 核准）
+<!-- AUTO-RESUME: none -->
+- 範圍：一下、二下第 1～12 課的聽聽看、課文結構、我會應用、照樣造短語、說說看、延伸連結，全部 `draft`；正式站看不到（dist 已驗證零草稿）。
+- 數量：聽聽看 84 題（一下每課 3、二下每課 4，明碼自編短句）；結構角色 23 課（一下第 2 課結構表無標籤）；應用 24 課（一下看圖 36 張圖、二下短文）；照樣造短語 26 組／52 張圖（二下第 6、12 課課本沒有短語）；說說看 204 題（含 115A）；筆順延伸連結 24 則。
+- 做法與正本位置寫進 `apps/mandarin/docs/lesson-generation-workflow.md`「下學期冊別的六個網站自編模組」。程式改動：說說看核准後原開放題不再出現在讀題（`from_reading_question`）、`filter-build-data` 濾討論題、應用看圖題支援 `image_prompt`（`gen_phrase_images.py` 一起產）、匯入器重跑保留網站自編內容、`test-phrase-builder-flow` 以核准後樣子走草稿並確認正式模式看不到。
+- Claude 已先以國語教師＋兒童心理觀點審過並修正（細節在 `apps/mandarin/docs/review/2026-12-09-115b-modules.md` 開頭）；聽聽看在核准前 `modules.listening.status` 維持 `missing`。
+- 驗收：123 支 test-*、validate、build、check-dist、check-workflow-completeness、pytest 75 項全過；`audit-listening-content --strict` 失敗的都是 115A 舊題（main 同樣失敗），115B 零筆；草稿與官方課文無連續 8 字相同；變動檔 L0 通過（未帶姓名名單；workflow 文件第 328 行為既有誤判）。
+- 待 CF：(1) 一下第 1 課已核准讀題「從圖和課文看…」依賴插圖，改或退回 (2) 其餘草稿是否全部核准 → 核准後把各 `status` 改 `approved`、聽聽看模組改 `available`、應用清單跑 `apply-application-tasks.mjs --write`，再合併。
+
 ## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下第 2～12 課核准上線（已合併 main）
 <!-- AUTO-RESUME: none -->
 - 2026-12-09 晚：CF 裁定 8 項（1B 2B 3A 4A 5B 6A 7A 8B）已改進 rewrites；二下第 10 課新增反思題（`reading_questions_extra`，`apply_rewrites.py` 新支援）；blurb 修 2 則（二下第 12 課玉兔→吳剛）。

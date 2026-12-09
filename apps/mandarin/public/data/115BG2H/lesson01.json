@@ -840,7 +840,7 @@
       "id": "paragraph_summary:115BG2H01:c32a75de",
       "para_no": 1,
       "summary": "好天氣的日子，我們出門散步，種子也出發去旅行。",
-      "structure_role": "",
+      "structure_role": "總說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -848,7 +848,7 @@
       "id": "paragraph_summary:115BG2H01:0dd195dd",
       "para_no": 2,
       "summary": "鬼針草的種子有尖尖的刺，會黏在貓狗身上被帶到別處。",
-      "structure_role": "",
+      "structure_role": "分說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -856,7 +856,7 @@
       "id": "paragraph_summary:115BG2H01:f9579a9e",
       "para_no": 3,
       "summary": "昭和草的種子帶著白白的毛，像撐著小傘，讓風吹著走。",
-      "structure_role": "",
+      "structure_role": "分說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -864,7 +864,7 @@
       "id": "paragraph_summary:115BG2H01:427ae8c9",
       "para_no": 4,
       "summary": "看了種子奇妙的旅行，我們發現世界新鮮又美好。",
-      "structure_role": "",
+      "structure_role": "總說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1258,7 +1258,64 @@
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H01:01",
+      "passage": "天氣很好，我們到公園散步，發現種子也出發去旅行了。",
+      "stem": "天氣很好，我們到公園散步，發現種子也出發去旅行了。",
+      "question": "我們在公園裡做什麼？",
+      "options": [
+        "散步",
+        "打球",
+        "畫畫"
+      ],
+      "answer": "散步",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H01:02",
+      "passage": "鬼針草的種子有尖尖的刺，會黏在小貓小狗身上，被帶到別的地方。",
+      "stem": "鬼針草的種子有尖尖的刺，會黏在小貓小狗身上，被帶到別的地方。",
+      "question": "鬼針草的種子會黏在誰的身上？",
+      "options": [
+        "小貓和小狗",
+        "小鳥和小魚",
+        "小馬和小牛"
+      ],
+      "answer": "小貓和小狗",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H01:03",
+      "passage": "昭和草的種子帶著白白的毛，像一把小傘，讓風吹著它飛走。",
+      "stem": "昭和草的種子帶著白白的毛，像一把小傘，讓風吹著它飛走。",
+      "question": "昭和草的種子靠什麼飛起來？",
+      "options": [
+        "吹來的風",
+        "路過的貓狗",
+        "落下的雨"
+      ],
+      "answer": "吹來的風",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H01:04",
+      "passage": "看了種子的旅行方法，我們覺得很奇妙，也覺得世界很美好。",
+      "stem": "看了種子的旅行方法，我們覺得很奇妙，也覺得世界很美好。",
+      "question": "我們看了種子的旅行，覺得怎麼樣？",
+      "options": [
+        "很奇妙",
+        "很可怕",
+        "很無聊"
+      ],
+      "answer": "很奇妙",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1287,7 +1344,361 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H01:01",
+      "pattern_ref": "sentence_pattern:115BG2H01:59166976",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "車子快快跑",
+        "examples": [
+          "小鳥高高飛",
+          "雲朵慢慢飄",
+          "雨點輕輕落"
+        ],
+        "structure": "名詞（誰）＋疊字副詞（怎麼樣）＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "who",
+          "label": "誰",
+          "ask": "圖裡是誰？"
+        },
+        {
+          "role": "adv",
+          "label": "怎麼樣",
+          "ask": "它的動作是怎麼樣的？"
+        },
+        {
+          "role": "verb",
+          "label": "做什麼動作",
+          "ask": "它做了什麼動作？"
+        }
+      ],
+      "explain": "第一格放「誰」，第二格放動作「怎麼樣」，最後放動作；三格要連起來說得通。",
+      "example": {
+        "chunks": [
+          "車子",
+          "快快",
+          "跑"
+        ]
+      },
+      "bank": [
+        {
+          "text": "車子",
+          "role": "who"
+        },
+        {
+          "text": "小鳥",
+          "role": "who"
+        },
+        {
+          "text": "雲朵",
+          "role": "who"
+        },
+        {
+          "text": "快快",
+          "role": "adv"
+        },
+        {
+          "text": "高高",
+          "role": "adv"
+        },
+        {
+          "text": "慢慢",
+          "role": "adv"
+        },
+        {
+          "text": "跑",
+          "role": "verb"
+        },
+        {
+          "text": "飛",
+          "role": "verb"
+        },
+        {
+          "text": "飄",
+          "role": "verb"
+        }
+      ],
+      "accepted": [
+        [
+          "車子",
+          "快快",
+          "跑"
+        ],
+        [
+          "車子",
+          "慢慢",
+          "跑"
+        ],
+        [
+          "小鳥",
+          "快快",
+          "飛"
+        ],
+        [
+          "小鳥",
+          "高高",
+          "飛"
+        ],
+        [
+          "小鳥",
+          "慢慢",
+          "飛"
+        ],
+        [
+          "雲朵",
+          "高高",
+          "飄"
+        ],
+        [
+          "雲朵",
+          "慢慢",
+          "飄"
+        ],
+        [
+          "雲朵",
+          "快快",
+          "飄"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "車子",
+            "快快",
+            "飛"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飛嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "快快",
+            "飄"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "高高",
+            "跑"
+          ],
+          "feedback": "順序對了。「跑」是在地面上跑，不會「高高」的跑，想一想「高高」適合配什麼動作。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "高高",
+            "飛"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飛嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "高高",
+            "飄"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "慢慢",
+            "飛"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飛嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "車子",
+            "慢慢",
+            "飄"
+          ],
+          "feedback": "順序對了。車子平常是「跑」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "快快",
+            "跑"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "快快",
+            "飄"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "高高",
+            "跑"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "高高",
+            "飄"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "慢慢",
+            "跑"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "小鳥",
+            "慢慢",
+            "飄"
+          ],
+          "feedback": "順序對了。小鳥平常是「飛」，會飄嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "快快",
+            "跑"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "快快",
+            "飛"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會飛嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "高高",
+            "跑"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "高高",
+            "飛"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會飛嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "慢慢",
+            "跑"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會跑嗎？想一想它怎麼動。"
+        },
+        {
+          "chunks": [
+            "雲朵",
+            "慢慢",
+            "飛"
+          ],
+          "feedback": "順序對了。雲朵平常是「飄」，會飛嗎？想一想它怎麼動。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H01-car.webp",
+            "alt": "一輛紅色小汽車在馬路上飛快地跑，後面有速度線",
+            "prompt": "a small red toy-style car speeding along a road with speed lines behind it",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：車子在做什麼？跑得快還是慢？",
+          "answer": [
+            "車子",
+            "快快",
+            "跑"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "車子快快跑",
+                "correct": true,
+                "feedback": "對！小汽車在馬路上，快快的跑。"
+              },
+              {
+                "text": "車子高高跑",
+                "correct": false,
+                "feedback": "車子在地上跑，不會高高跑。"
+              }
+            ]
+          },
+          "scene": "小汽車在馬路上，快快的跑。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H01-bird.webp",
+            "alt": "一隻小鳥張開翅膀，飛得很高",
+            "prompt": "a small bird flying high in a wide blue sky with a few distant clouds",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小鳥在天空中飛，牠飛得高不高？",
+          "answer": [
+            "小鳥",
+            "高高",
+            "飛"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "小鳥高高飛",
+                "correct": true,
+                "feedback": "對！小鳥高高的飛在天空中。"
+              },
+              {
+                "text": "小鳥高高跑",
+                "correct": false,
+                "feedback": "小鳥是用飛的，不是用跑的。"
+              }
+            ]
+          },
+          "scene": "小鳥高高的飛在天空中。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h01",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%97%85%E8%A1%8C%E5%A6%99%E5%85%AC%E5%9C%92%E9%87%9D%E5%B0%96%E7%8B%97%E5%A3%AB%E8%B2%93%E6%8E%A2%E9%9A%AA%E9%BB%91%E5%82%98%E7%94%B1%E5%93%87%E4%B8%96%E7%95%8C%E9%AC%BC%E5%88%BA%E6%98%AD%E9%A3%9B",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第1課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課22個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1312,7 +1723,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1344,7 +1756,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1360,6 +1772,83 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H01:1186461a",
+      "stem": "課文把種子散播寫成「去旅行」，你喜歡這樣的寫法嗎？為什麼？",
+      "answer_hint": "自由回答，例如：很有趣，好像種子也會坐車、乘著風出去玩。",
+      "strategy_tag": "",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H01:1186461a",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H01:7ff04e40",
+      "stem": "你在校園或公園裡看過哪些植物的種子？它們長什麼樣子？",
+      "answer_hint": "自由回答，例如：看過蒲公英的種子，白白的像小傘，一吹就飛走了。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H01",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "通知",
+    "situation": "早上，老師在黑板旁貼了一張通知，要大家去觀察校園裡的種子。",
+    "title": "觀察種子通知",
+    "passage": "明天上午，我們要到學校旁的公園探險，找找看有哪些種子。\n有的種子尖尖的，有的帶著白毛。\n請帶放大鏡和小簿子，也別忘了戴帽子。",
+    "signature": "王老師",
+    "lesson_words": [
+      "探險",
+      "尖",
+      "公園"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H01:q1",
+        "question": "明天要到哪裡找種子？",
+        "options": [
+          "學校旁的公園",
+          "學校的圖書館",
+          "同學的家裡"
+        ],
+        "answer": "學校旁的公園",
+        "explanation": "通知上寫：「我們要到學校旁的公園探險，找找看有哪些種子。」",
+        "evidence": [
+          "學校旁的公園"
+        ]
+      },
+      {
+        "id": "application:115BG2H01:q2",
+        "question": "要帶什麼東西去？",
+        "options": [
+          "放大鏡和小簿子",
+          "雨傘和便當",
+          "球和跳繩"
+        ],
+        "answer": "放大鏡和小簿子",
+        "explanation": "通知上寫：「請帶放大鏡和小簿子，也別忘了戴帽子。」",
+        "evidence": [
+          "放大鏡和小簿子"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H01:response",
+      "question": "出發前，你發現自己忘了帶小簿子，旁邊的同學帶了兩本。你可以說哪一句？",
+      "options": [
+        "請問可以借我一本嗎？謝謝你。",
+        "你的簿子借我，快一點啦！",
+        "不用借了，我不寫就好。"
+      ],
+      "answer": "請問可以借我一本嗎？謝謝你。",
+      "explanation": "向別人借東西時，要把話說清楚，還要有禮貌。「請問」和「嗎」會讓對方覺得舒服。"
     }
   }
 }

@@ -694,7 +694,7 @@
       "id": "paragraph_summary:115BG2H11:afa8299c",
       "para_no": 1,
       "summary": "鴿子媽媽的蛋裂開了一條縫，她著急的四處向大家求助。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -702,7 +702,7 @@
       "id": "paragraph_summary:115BG2H11:927bd494",
       "para_no": 2,
       "summary": "小蜘蛛知道後，記起自己看過的女媧補天故事。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -710,7 +710,7 @@
       "id": "paragraph_summary:115BG2H11:62171ca4",
       "para_no": 3,
       "summary": "小蜘蛛學著女媧補天的做法，吐出細絲，一圈圈把蛋纏好。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -718,7 +718,7 @@
       "id": "paragraph_summary:115BG2H11:b58b3273",
       "para_no": 4,
       "summary": "鴿子媽媽細心照顧，小鴿子平安孵出來，小蜘蛛這才放心離開。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1056,7 +1056,64 @@
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H11:01",
+      "passage": "鴿子媽媽的蛋裂開了一條縫，她很著急，到處請大家幫忙。",
+      "stem": "鴿子媽媽的蛋裂開了一條縫，她很著急，到處請大家幫忙。",
+      "question": "鴿子媽媽遇到什麼事？",
+      "options": [
+        "蛋裂開了一條縫",
+        "蛋被偷走了",
+        "窩被風吹倒了"
+      ],
+      "answer": "蛋裂開了一條縫",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H11:02",
+      "passage": "小蜘蛛聽說以後，想起自己看過的女媧補天故事。",
+      "stem": "小蜘蛛聽說以後，想起自己看過的女媧補天故事。",
+      "question": "小蜘蛛想起了什麼故事？",
+      "options": [
+        "女媧補天",
+        "嫦娥奔月",
+        "龜兔賽跑"
+      ],
+      "answer": "女媧補天",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H11:03",
+      "passage": "小蜘蛛學著女媧補天，吐出細絲，一圈又一圈把蛋纏好。",
+      "stem": "小蜘蛛學著女媧補天，吐出細絲，一圈又一圈把蛋纏好。",
+      "question": "小蜘蛛用什麼補蛋？",
+      "options": [
+        "自己吐的細絲",
+        "一塊大石頭",
+        "一條長繩子"
+      ],
+      "answer": "自己吐的細絲",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H11:04",
+      "passage": "鴿子媽媽用心照顧蛋，小鴿子平安孵出來，小蜘蛛這才放心離開。",
+      "stem": "鴿子媽媽用心照顧蛋，小鴿子平安孵出來，小蜘蛛這才放心離開。",
+      "question": "小蜘蛛什麼時候才放心離開？",
+      "options": [
+        "小鴿子孵出來以後",
+        "蛋被小蜘蛛纏好以後",
+        "鴿子媽媽去找食物以後"
+      ],
+      "answer": "小鴿子孵出來以後",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1300,7 +1357,429 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H11:01",
+      "pattern_ref": "sentence_pattern:115BG2H11:8d16977f",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "一道細長的裂痕",
+        "examples": [
+          "一條彎彎的小路",
+          "一杯熱熱的牛奶"
+        ],
+        "structure": "一＋量詞＋形容詞（怎麼樣）＋的＋名詞（什麼事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "mw",
+          "label": "量詞",
+          "ask": "要用哪個量詞來算？"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣",
+          "ask": "它是什麼樣子？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        }
+      ],
+      "explain": "「一」「的」照抄，量詞、形容詞和事物三格要互相配合。",
+      "example": {
+        "chunks": [
+          "一",
+          "道",
+          "細長",
+          "的",
+          "裂痕"
+        ]
+      },
+      "bank": [
+        {
+          "text": "道",
+          "role": "mw"
+        },
+        {
+          "text": "條",
+          "role": "mw"
+        },
+        {
+          "text": "杯",
+          "role": "mw"
+        },
+        {
+          "text": "細長",
+          "role": "adj"
+        },
+        {
+          "text": "彎彎",
+          "role": "adj"
+        },
+        {
+          "text": "熱熱",
+          "role": "adj"
+        },
+        {
+          "text": "裂痕",
+          "role": "noun"
+        },
+        {
+          "text": "小路",
+          "role": "noun"
+        },
+        {
+          "text": "牛奶",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "道",
+          "細長",
+          "的",
+          "裂痕"
+        ],
+        [
+          "一",
+          "道",
+          "彎彎",
+          "的",
+          "裂痕"
+        ],
+        [
+          "一",
+          "條",
+          "細長",
+          "的",
+          "裂痕"
+        ],
+        [
+          "一",
+          "條",
+          "細長",
+          "的",
+          "小路"
+        ],
+        [
+          "一",
+          "條",
+          "彎彎",
+          "的",
+          "裂痕"
+        ],
+        [
+          "一",
+          "條",
+          "彎彎",
+          "的",
+          "小路"
+        ],
+        [
+          "一",
+          "杯",
+          "熱熱",
+          "的",
+          "牛奶"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一",
+            "道",
+            "細長",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「道」來算的，想一想小路要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "細長",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「道」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "彎彎",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「道」來算的，想一想小路要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "彎彎",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「道」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "熱熱",
+            "的",
+            "裂痕"
+          ],
+          "feedback": "順序對了。「熱熱」可以用來說裂痕嗎？想一想平常怎麼形容裂痕。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "熱熱",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「道」來算的，想一想小路要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "道",
+            "熱熱",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「道」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "條",
+            "細長",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「條」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "條",
+            "彎彎",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「條」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "條",
+            "熱熱",
+            "的",
+            "裂痕"
+          ],
+          "feedback": "順序對了。「熱熱」可以用來說裂痕嗎？想一想平常怎麼形容裂痕。"
+        },
+        {
+          "chunks": [
+            "一",
+            "條",
+            "熱熱",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。「熱熱」可以用來說小路嗎？想一想平常怎麼形容小路。"
+        },
+        {
+          "chunks": [
+            "一",
+            "條",
+            "熱熱",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。牛奶不是用「條」來算的，想一想牛奶要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "細長",
+            "的",
+            "裂痕"
+          ],
+          "feedback": "順序對了。裂痕不是用「杯」來算的，想一想裂痕要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "細長",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「杯」來算的，想一想小路要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "細長",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。「細長」可以用來說牛奶嗎？想一想平常怎麼形容牛奶。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "彎彎",
+            "的",
+            "裂痕"
+          ],
+          "feedback": "順序對了。裂痕不是用「杯」來算的，想一想裂痕要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "彎彎",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「杯」來算的，想一想小路要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "彎彎",
+            "的",
+            "牛奶"
+          ],
+          "feedback": "順序對了。「彎彎」可以用來說牛奶嗎？想一想平常怎麼形容牛奶。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "熱熱",
+            "的",
+            "裂痕"
+          ],
+          "feedback": "順序對了。裂痕不是用「杯」來算的，想一想裂痕要配哪個量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "杯",
+            "熱熱",
+            "的",
+            "小路"
+          ],
+          "feedback": "順序對了。小路不是用「杯」來算的，想一想小路要配哪個量詞。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H11-crack.webp",
+            "alt": "一顆白色的蛋，蛋殼上有一道細細長長的裂縫",
+            "prompt": "a single white egg in a small nest with one thin long crack running down its shell",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：蛋殼上有什麼？它是什麼樣子？",
+          "answer": [
+            "一",
+            "道",
+            "細長",
+            "的",
+            "裂痕"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一道細長的裂痕",
+                "correct": true,
+                "feedback": "對！蛋殼上有一道細長的裂痕。"
+              },
+              {
+                "text": "一杯細長的裂痕",
+                "correct": false,
+                "feedback": "裂痕不是裝在杯子裡的東西，不能用「杯」來算。"
+              }
+            ]
+          },
+          "scene": "蛋殼上有一道細長的裂痕。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H11-milk.webp",
+            "alt": "桌上一杯冒著熱氣的牛奶",
+            "prompt": "a cup of warm milk with gentle steam rising, on a wooden table",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這杯牛奶有什麼樣子？",
+          "answer": [
+            "一",
+            "杯",
+            "熱熱",
+            "的",
+            "牛奶"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一杯熱熱的牛奶",
+                "correct": true,
+                "feedback": "對！桌上有一杯熱熱的牛奶。"
+              },
+              {
+                "text": "一道熱熱的牛奶",
+                "correct": false,
+                "feedback": "牛奶是裝在杯子裡的，要用「杯」來算。"
+              }
+            ]
+          },
+          "scene": "桌上有一杯熱熱的牛奶。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h11",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%9C%98%E8%9B%9B%E9%B4%BF%E8%A3%82%E7%97%95%E6%8B%9C%E8%A8%97%E5%AF%B6%E8%B2%9D%E8%99%95%E8%A3%9C%E5%85%A7%E7%9F%B3%E7%AE%97%E5%90%90%E9%A1%A7%E9%9B%A2",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第11課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1325,7 +1804,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1357,7 +1837,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1372,6 +1852,83 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H11:d029d5c0",
+      "stem": "你覺得小蜘蛛有什麼優點？請從課文找出證明。",
+      "answer_hint": "自由回答，例如：小蜘蛛很聰明，也很熱心。牠想起女媧補天的故事，就用蜘蛛絲補蛋，還主動去幫忙。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H11:d029d5c0",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H11:790d8ead",
+      "stem": "如果你是小蜘蛛，還可以用什麼方法幫鴿子媽媽？",
+      "answer_hint": "自由回答，例如：找其他動物一起想辦法，或陪在鴿子媽媽身邊幫忙看著蛋。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H11",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "尋找啟事",
+    "situation": "走廊的布告欄上，貼了一張尋找啟事。",
+    "title": "兔子小白不見了",
+    "passage": "班上的寶貝兔子小白不見了！\n牠全身白白的，耳朵尖尖的。\n我們到處都找不到牠，拜託看到的人告訴老師。\n謝謝大家。",
+    "signature": "愛心小組",
+    "lesson_words": [
+      "寶貝",
+      "到處",
+      "拜託"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H11:q1",
+        "question": "什麼不見了？",
+        "options": [
+          "班上的兔子小白",
+          "老師的帽子",
+          "同學的書包"
+        ],
+        "answer": "班上的兔子小白",
+        "explanation": "啟事上寫：「班上的寶貝兔子小白不見了！」",
+        "evidence": [
+          "兔子小白"
+        ]
+      },
+      {
+        "id": "application:115BG2H11:q2",
+        "question": "看到小白的人，要怎麼做？",
+        "options": [
+          "告訴老師",
+          "自己帶回家",
+          "在布告欄寫字"
+        ],
+        "answer": "告訴老師",
+        "explanation": "啟事上寫：「拜託看到的人告訴老師。」",
+        "evidence": [
+          "告訴老師"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H11:response",
+      "question": "你在花園的草叢旁看到一隻白兔子，跑去找老師。你可以說哪一句？",
+      "options": [
+        "老師，我在花園草叢旁看到小白了！",
+        "我看到一隻兔子，你自己去找。",
+        "沒事，我隨便說說的。"
+      ],
+      "answer": "老師，我在花園草叢旁看到小白了！",
+      "explanation": "把地點說清楚，老師才能很快找到小白，這也是在幫助別人。"
     }
   }
 }

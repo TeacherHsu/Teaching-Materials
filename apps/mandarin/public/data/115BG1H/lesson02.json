@@ -1147,7 +1147,50 @@
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H02:01",
+      "passage": "小雨最愛唱歌了，每天都唱給大家聽。",
+      "stem": "小雨最愛唱歌了，每天都唱給大家聽。",
+      "question": "小雨愛做什麼？",
+      "options": [
+        "唱歌",
+        "跳舞",
+        "畫畫"
+      ],
+      "answer": "唱歌",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H02:02",
+      "passage": "小雨走到田裡，輕輕的唱歌給稻苗聽。",
+      "stem": "小雨走到田裡，輕輕的唱歌給稻苗聽。",
+      "question": "小雨唱歌給誰聽？",
+      "options": [
+        "稻苗",
+        "小魚",
+        "小朋友"
+      ],
+      "answer": "稻苗",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H02:03",
+      "passage": "小雨走到大街上，大家看見她，都笑著向她招手。",
+      "stem": "小雨走到大街上，大家看見她，都笑著向她招手。",
+      "question": "大家看見小雨，做什麼？",
+      "options": [
+        "向她招手",
+        "轉頭走開",
+        "大聲哭"
+      ],
+      "answer": "向她招手",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1189,7 +1232,398 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H02:01",
+      "pattern_ref": "sentence_pattern:115BG1H02:a5a705a1",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "輕輕的唱",
+        "examples": [
+          "慢慢的走",
+          "大聲的唱"
+        ],
+        "structure": "副詞（形容動作）＋的＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "manner",
+          "label": "怎麼樣",
+          "ask": "這個動作是怎麼做的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "act",
+          "label": "做什麼動作",
+          "ask": "他在做什麼動作？"
+        }
+      ],
+      "explain": "前面說動作是「怎麼樣」做的，「的」不用換，最後放動作。",
+      "example": {
+        "chunks": [
+          "輕輕",
+          "的",
+          "唱"
+        ]
+      },
+      "bank": [
+        {
+          "text": "輕輕",
+          "role": "manner"
+        },
+        {
+          "text": "慢慢",
+          "role": "manner"
+        },
+        {
+          "text": "大聲",
+          "role": "manner"
+        },
+        {
+          "text": "唱",
+          "role": "act"
+        },
+        {
+          "text": "走",
+          "role": "act"
+        },
+        {
+          "text": "跳",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "輕輕",
+          "的",
+          "唱"
+        ],
+        [
+          "輕輕",
+          "的",
+          "走"
+        ],
+        [
+          "輕輕",
+          "的",
+          "跳"
+        ],
+        [
+          "慢慢",
+          "的",
+          "唱"
+        ],
+        [
+          "慢慢",
+          "的",
+          "走"
+        ],
+        [
+          "慢慢",
+          "的",
+          "跳"
+        ],
+        [
+          "大聲",
+          "的",
+          "唱"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "大聲",
+            "的",
+            "走"
+          ],
+          "feedback": "順序對了。走路、跳起來通常不會特別說「大聲」，比較常說「大聲的唱」。想一想可以換成什麼。"
+        },
+        {
+          "chunks": [
+            "大聲",
+            "的",
+            "跳"
+          ],
+          "feedback": "順序對了。跳的時候說「大聲的跳」有點奇怪，想一想怎麼跳比較常見。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H02-lullaby.webp",
+            "alt": "媽媽抱著睡著的寶寶，輕輕哼歌",
+            "prompt": "a mother softly humming a lullaby beside a sleeping baby in a crib, small music notes floating gently",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：寶寶在睡覺，媽媽要怎麼唱？",
+          "answer": [
+            "輕輕",
+            "的",
+            "唱"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "輕輕的唱",
+                "correct": true,
+                "feedback": "對！寶寶睡著了，媽媽輕輕的唱歌。"
+              },
+              {
+                "text": "大聲的唱",
+                "correct": false,
+                "feedback": "寶寶正在睡覺，大聲唱會吵醒他。"
+              }
+            ]
+          },
+          "scene": "寶寶睡著了，媽媽輕輕的唱歌。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H02-turtle.webp",
+            "alt": "一隻烏龜慢慢地往前走",
+            "prompt": "a turtle walking slowly along a path",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：烏龜走路的速度快還是慢？",
+          "answer": [
+            "慢慢",
+            "的",
+            "走"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "慢慢的走",
+                "correct": true,
+                "feedback": "對！烏龜一步一步，慢慢的走。"
+              },
+              {
+                "text": "大聲的走",
+                "correct": false,
+                "feedback": "走路快慢可以說，但烏龜是慢慢走，不是大聲走。"
+              }
+            ]
+          },
+          "scene": "烏龜一步一步，慢慢的走。"
+        }
+      ]
+    },
+    {
+      "id": "phrase-builder:115BG1H02:02",
+      "pattern_ref": "sentence_pattern:115BG1H02:acb0fc58",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "河裡的小魚",
+        "examples": [
+          "樹上的小鳥",
+          "書包裡的鉛筆"
+        ],
+        "structure": "名詞（什麼地方）＋的＋名詞（什麼事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "place",
+          "label": "什麼地方",
+          "ask": "那是在什麼地方？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "那裡有什麼東西？"
+        }
+      ],
+      "explain": "前面說「在什麼地方」，後面說那裡有「什麼東西」，中間「的」不用換。",
+      "example": {
+        "chunks": [
+          "河裡",
+          "的",
+          "小魚"
+        ]
+      },
+      "bank": [
+        {
+          "text": "河裡",
+          "role": "place"
+        },
+        {
+          "text": "樹上",
+          "role": "place"
+        },
+        {
+          "text": "書包裡",
+          "role": "place"
+        },
+        {
+          "text": "小魚",
+          "role": "thing"
+        },
+        {
+          "text": "小鳥",
+          "role": "thing"
+        },
+        {
+          "text": "鉛筆",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "河裡",
+          "的",
+          "小魚"
+        ],
+        [
+          "樹上",
+          "的",
+          "小鳥"
+        ],
+        [
+          "書包裡",
+          "的",
+          "鉛筆"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "河裡",
+            "的",
+            "小鳥"
+          ],
+          "feedback": "順序對了。小鳥平常停在樹上或飛在天空，河裡比較少見，想一想河裡有什麼。"
+        },
+        {
+          "chunks": [
+            "河裡",
+            "的",
+            "鉛筆"
+          ],
+          "feedback": "順序對了。鉛筆會放在河裡嗎？想一想鉛筆平常放在哪裡。"
+        },
+        {
+          "chunks": [
+            "樹上",
+            "的",
+            "小魚"
+          ],
+          "feedback": "順序對了。小魚離開水就不能活，樹上不會有小魚。"
+        },
+        {
+          "chunks": [
+            "樹上",
+            "的",
+            "鉛筆"
+          ],
+          "feedback": "順序對了。鉛筆不會放在樹上，想一想鉛筆平常放在哪裡。"
+        },
+        {
+          "chunks": [
+            "書包裡",
+            "的",
+            "小魚"
+          ],
+          "feedback": "順序對了。小魚要住在水裡，不能放在書包裡。"
+        },
+        {
+          "chunks": [
+            "書包裡",
+            "的",
+            "小鳥"
+          ],
+          "feedback": "順序對了。小鳥不會待在書包裡，想一想書包裡會放什麼。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H02-fish.webp",
+            "alt": "一條小魚在河水裡游",
+            "prompt": "a small fish swimming in a clear river with water plants",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小魚在什麼地方？",
+          "answer": [
+            "河裡",
+            "的",
+            "小魚"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "河裡的小魚",
+                "correct": true,
+                "feedback": "對！河水裡，有一條小魚在游。"
+              },
+              {
+                "text": "樹上的小魚",
+                "correct": false,
+                "feedback": "小魚要住在水裡，不會在樹上。"
+              }
+            ]
+          },
+          "scene": "河水裡，有一條小魚在游。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H02-bird.webp",
+            "alt": "一隻小鳥停在樹枝上",
+            "prompt": "a small bird perched on a leafy tree branch",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小鳥在什麼地方？",
+          "answer": [
+            "樹上",
+            "的",
+            "小鳥"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "樹上的小鳥",
+                "correct": true,
+                "feedback": "對！一隻小鳥停在樹上唱歌。"
+              },
+              {
+                "text": "河裡的小鳥",
+                "correct": false,
+                "feedback": "圖片裡的小鳥停在樹上，不是在河裡。"
+              }
+            ]
+          },
+          "scene": "一隻小鳥停在樹上唱歌。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h02",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%9B%A8%E5%94%B1%E6%AD%8C%E9%81%8E%E6%B2%B3%E8%BC%95%E5%BF%AB%E6%A8%82%E8%A1%97%E8%88%88%E9%AD%9A%E6%9C%8B%E5%8F%8B%E6%8B%9B%E6%89%8B%E6%84%9B%E7%A8%BB%E8%8B%97",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第2課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1214,7 +1648,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1247,7 +1682,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1263,5 +1698,72 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H02:ec419e8e",
+      "stem": "小雨輕輕唱、快樂唱和高興唱，有什麼不一樣？",
+      "answer_hint": "自由回答，例如：越來越高興的時候，雨聲越來越大，聽起來也越熱鬧。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H02:ec419e8e",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H02:0d4d5e05",
+      "stem": "課文把小雨寫得像人一樣在走路，你讀了有什麼感覺？",
+      "answer_hint": "自由回答，例如：覺得小雨很可愛，像在和我們做朋友。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H02:0d4d5e05",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H02",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H02:p1",
+        "word": "唱歌",
+        "image": "/assets/115BG1H/lesson02/application/p1.webp",
+        "options": [
+          "妹妹在河邊唱歌。",
+          "妹妹在河邊畫畫。",
+          "妹妹在家裡睡覺。"
+        ],
+        "answer": "妹妹在河邊唱歌。",
+        "image_prompt": "a girl standing by a small river, singing happily with her mouth open"
+      },
+      {
+        "id": "application:115BG1H02:p2",
+        "word": "小河",
+        "image": "/assets/115BG1H/lesson02/application/p2.webp",
+        "options": [
+          "弟弟在小河邊玩水。",
+          "弟弟在大街上騎車。",
+          "弟弟在教室裡寫字。"
+        ],
+        "answer": "弟弟在小河邊玩水。",
+        "image_prompt": "a boy playing with water at the edge of a small river"
+      },
+      {
+        "id": "application:115BG1H02:p3",
+        "word": "招手",
+        "image": "/assets/115BG1H/lesson02/application/p3.webp",
+        "options": [
+          "小朋友在河邊招手。",
+          "小朋友在河邊釣魚。",
+          "小朋友在田裡跑步。"
+        ],
+        "answer": "小朋友在河邊招手。",
+        "image_prompt": "a few children standing by a river and waving their hands"
+      }
+    ]
   }
 }

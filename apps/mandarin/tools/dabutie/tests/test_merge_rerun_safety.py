@@ -145,3 +145,21 @@ def test_sentence_pattern_examples_preserve_draft_on_rerun():
     second = merge.build_sentence_patterns(phrase_raw, sp_raw, LESSON_ID, existing_by_id)
     assert second[0]["examples_status"] == "draft"
     assert second[0]["examples"] == ["改寫例句一（合成測試用）"]
+
+
+def test_import_carries_site_authored_content():
+    """照樣造短語、討論題、我會應用由網站端另寫，重跑匯入不可洗掉（2026-12-09）。"""
+    from import_lesson import carry_site_authored
+
+    existing = {
+        "phrase_builders": [{"id": "phrase-builder:999AG3H99:01", "status": "approved"}],
+        "discussion_questions": [{"id": "discussion:999AG3H99:01", "status": "draft"}],
+        "application": {"id": "application:999AG3H99", "status": "draft"},
+    }
+    fresh = {"lesson_id": LESSON_ID, "listening": []}
+    out = carry_site_authored(fresh, existing)
+    assert out["phrase_builders"][0]["status"] == "approved"
+    assert out["discussion_questions"][0]["status"] == "draft"
+    assert out["application"]["id"] == "application:999AG3H99"
+    # 第一次匯入（沒有既有檔）不產生空欄位
+    assert "phrase_builders" not in carry_site_authored({"lesson_id": LESSON_ID}, None)

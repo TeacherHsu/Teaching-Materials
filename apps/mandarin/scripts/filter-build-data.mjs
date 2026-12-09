@@ -92,6 +92,10 @@ function filterLesson(lesson) {
   }
 
   l.reading_questions = (l.reading_questions || []).filter((q) => isPublic(q.status));
+  // 說說看（討論題）：一下、二下起有本站改寫的草稿，未核准不帶進正式站（2026-12-09）
+  if (Array.isArray(l.discussion_questions)) {
+    l.discussion_questions = l.discussion_questions.filter((q) => isPublic(q.status));
+  }
   l.rhetoric = (l.rhetoric || []).filter((r) => isPublic(r.status));
   // 照樣造短語：詞塊拆分與語意判定是本站編寫，教師核准前不進正式站（2026-10-05）
   l.phrase_builders = (l.phrase_builders || []).filter((p) => isPublic(p.status));

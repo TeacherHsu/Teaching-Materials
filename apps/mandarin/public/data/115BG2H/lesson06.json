@@ -823,7 +823,7 @@
       "id": "paragraph_summary:115BG2H06:0413b4df",
       "para_no": 1,
       "summary": "語安寫信向好朋友問好。",
-      "structure_role": "",
+      "structure_role": "先說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -831,7 +831,7 @@
       "id": "paragraph_summary:115BG2H06:6afe406c",
       "para_no": 2,
       "summary": "語安告訴好朋友，自己很想念她。",
-      "structure_role": "",
+      "structure_role": "先說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -839,7 +839,7 @@
       "id": "paragraph_summary:115BG2H06:1b6435ed",
       "para_no": 3,
       "summary": "語安說了同學答話不完整，鬧出笑話的事。",
-      "structure_role": "",
+      "structure_role": "再說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -847,15 +847,15 @@
       "id": "paragraph_summary:115BG2H06:5a09b9f1",
       "para_no": 4,
       "summary": "那位同學重新練習，把話說得完整，也更客氣。",
-      "structure_role": "",
+      "structure_role": "再說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
     {
       "id": "paragraph_summary:115BG2H06:a32447f8",
       "para_no": 5,
-      "summary": "語安盼望好朋友回信，把學校發生的好玩事告訴他。",
-      "structure_role": "",
+      "summary": "語安在信裡說了學校的好玩事，也盼望好朋友趕快回信。",
+      "structure_role": "再說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -863,7 +863,7 @@
       "id": "paragraph_summary:115BG2H06:6f0703a0",
       "para_no": 6,
       "summary": "語安在信尾寫上祝福，並簽上自己的名字。",
-      "structure_role": "",
+      "structure_role": "後說",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1227,7 +1227,64 @@
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H06:01",
+      "passage": "語安寫信向好朋友問好，說自己很想念好朋友。",
+      "stem": "語安寫信向好朋友問好，說自己很想念好朋友。",
+      "question": "語安在信裡說了什麼心情？",
+      "options": [
+        "很想念好朋友",
+        "不想再寫信了",
+        "想搬去別的地方"
+      ],
+      "answer": "很想念好朋友",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H06:02",
+      "passage": "有位同學回答問題時，話沒有說完整，讓大家誤會了他的意思。",
+      "stem": "有位同學回答問題時，話沒有說完整，讓大家誤會了他的意思。",
+      "question": "大家為什麼誤會了同學的意思？",
+      "options": [
+        "話沒有說完整",
+        "話說得太大聲",
+        "話說得太慢"
+      ],
+      "answer": "話沒有說完整",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H06:03",
+      "passage": "那位同學重新練習，把話說得完整，也更客氣。",
+      "stem": "那位同學重新練習，把話說得完整，也更客氣。",
+      "question": "同學重新練習以後，話變得怎麼樣？",
+      "options": [
+        "又完整又客氣",
+        "又快又大聲",
+        "又短又難懂"
+      ],
+      "answer": "又完整又客氣",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H06:04",
+      "passage": "語安在信裡說了學校的好玩事，也盼望好朋友趕快回信。",
+      "stem": "語安在信裡說了學校的好玩事，也盼望好朋友趕快回信。",
+      "question": "語安盼望好朋友做什麼？",
+      "options": [
+        "趕快回信",
+        "來學校玩",
+        "打電話來"
+      ],
+      "answer": "趕快回信",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1370,7 +1427,22 @@
       ]
     }
   },
-  "extensions": [],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h06",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%BE%9E%E8%87%BA%E5%A4%A0%E6%98%A8%E7%90%83%E6%8D%A7%E8%85%B9%E5%91%8A%E8%A8%B4%E6%95%B4%E5%BB%81%E6%89%80%E8%B8%A2%E8%B6%B3%E6%AF%94%E6%A0%A1%E4%BF%A1%E7%A5%9D%E6%90%AC%E7%A6%AE%E8%B2%8C",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第6課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課21個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1395,7 +1467,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1427,7 +1500,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1442,6 +1515,82 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H06:e253a98b",
+      "stem": "同學想告訴老師，下課想先去上廁所，再去踢球。這句話可以怎麼說，才完整又有禮貌？",
+      "answer_hint": "自由回答，例如：老師，我下課想先去上廁所，再去操場踢足球。",
+      "strategy_tag": "推論訊息",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H06:e253a98b",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H06:342c0a20",
+      "stem": "你想寫信給誰？你想告訴他什麼事？",
+      "answer_hint": "自由回答，例如：想寫信給住在外地的奶奶，告訴她我學會游泳了。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H06",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "說話小卡",
+    "situation": "班長做了一張說話小卡，貼在黑板旁邊。",
+    "title": "向老師說話的小提醒",
+    "passage": "向老師請假時，要把話說完整。\n先說自己的名字，再說要去哪裡、做什麼。\n最後說「謝謝老師」，這樣最有禮貌。",
+    "signature": "班長",
+    "lesson_words": [
+      "完整",
+      "禮貌"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H06:q1",
+        "question": "向老師請假時，要先說什麼？",
+        "options": [
+          "自己的名字",
+          "今天的天氣",
+          "老師的名字"
+        ],
+        "answer": "自己的名字",
+        "explanation": "小卡上寫：「先說自己的名字，再說要去哪裡、做什麼。」",
+        "evidence": [
+          "自己的名字"
+        ]
+      },
+      {
+        "id": "application:115BG2H06:q2",
+        "question": "最後要說什麼才有禮貌？",
+        "options": [
+          "謝謝老師",
+          "再見老師",
+          "我走了"
+        ],
+        "answer": "謝謝老師",
+        "explanation": "小卡上寫：「最後說『謝謝老師』，這樣最有禮貌。」",
+        "evidence": [
+          "謝謝老師"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H06:response",
+      "question": "你想在下課前去上廁所，老師正在講台上。你可以說哪一句？",
+      "options": [
+        "老師，我想去廁所，可以嗎？",
+        "老師，我現在要出去！",
+        "我要去廁所，讓我過去。"
+      ],
+      "answer": "老師，我想去廁所，可以嗎？",
+      "explanation": "把話說完整，加上「可以嗎」，老師才知道你要做什麼，也覺得被尊重。"
     }
   }
 }

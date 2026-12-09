@@ -725,7 +725,7 @@
       "id": "paragraph_summary:115BG1H09:344a1d87",
       "para_no": 1,
       "summary": "我在下課時不小心受了傷，好朋友一看到就跑過來關心我。",
-      "structure_role": "",
+      "structure_role": "開始",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -733,7 +733,7 @@
       "id": "paragraph_summary:115BG1H09:74e8bd04",
       "para_no": 2,
       "summary": "兩位好朋友一直陪著我，慢慢走到健康中心。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -741,7 +741,7 @@
       "id": "paragraph_summary:115BG1H09:341f9172",
       "para_no": 3,
       "summary": "我心裡覺得好溫暖，也好開心，像有一雙友情的枴杖在幫我。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1163,7 +1163,50 @@
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H09:01",
+      "passage": "下課時我不小心弄傷了腳，好朋友看到就跑過來。",
+      "stem": "下課時我不小心弄傷了腳，好朋友看到就跑過來。",
+      "question": "我什麼時候弄傷腳？",
+      "options": [
+        "下課時",
+        "上課時",
+        "放學後"
+      ],
+      "answer": "下課時",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H09:02",
+      "passage": "兩位好朋友跟在我旁邊，慢慢的走到健康中心。",
+      "stem": "兩位好朋友跟在我旁邊，慢慢的走到健康中心。",
+      "question": "好朋友陪我去哪裡？",
+      "options": [
+        "健康中心",
+        "操場",
+        "校門口"
+      ],
+      "answer": "健康中心",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H09:03",
+      "passage": "我的心裡好溫暖，好像有友情做的枴杖，在扶著我走。",
+      "stem": "我的心裡好溫暖，好像有友情做的枴杖，在扶著我走。",
+      "question": "我的心裡覺得怎麼樣？",
+      "options": [
+        "好溫暖",
+        "好害怕",
+        "好生氣"
+      ],
+      "answer": "好溫暖",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1344,7 +1387,342 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H09:01",
+      "pattern_ref": "sentence_pattern:115BG1H09:e767b0a4",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "蹲了下來",
+        "examples": [
+          "站了起來",
+          "笑了起來"
+        ],
+        "structure": "動詞（動作）＋了＋下／上／起＋來"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "act",
+          "label": "動作",
+          "ask": "他做了什麼動作？"
+        },
+        {
+          "fixed": "了"
+        },
+        {
+          "role": "dir",
+          "label": "往哪個方向",
+          "ask": "動作的方向是什麼？"
+        },
+        {
+          "fixed": "來"
+        }
+      ],
+      "explain": "「了」「來」照抄，動作和方向要搭配得自然。",
+      "example": {
+        "chunks": [
+          "蹲",
+          "了",
+          "下",
+          "來"
+        ]
+      },
+      "bank": [
+        {
+          "text": "蹲",
+          "role": "act"
+        },
+        {
+          "text": "站",
+          "role": "act"
+        },
+        {
+          "text": "笑",
+          "role": "act"
+        },
+        {
+          "text": "下",
+          "role": "dir"
+        },
+        {
+          "text": "起",
+          "role": "dir"
+        }
+      ],
+      "accepted": [
+        [
+          "蹲",
+          "了",
+          "下",
+          "來"
+        ],
+        [
+          "站",
+          "了",
+          "起",
+          "來"
+        ],
+        [
+          "笑",
+          "了",
+          "起",
+          "來"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "蹲",
+            "了",
+            "起",
+            "來"
+          ],
+          "feedback": "順序對了。蹲是往下的動作，比較常說「蹲了下來」，不說「蹲了起來」。"
+        },
+        {
+          "chunks": [
+            "站",
+            "了",
+            "下",
+            "來"
+          ],
+          "feedback": "順序對了。站是往上的動作，比較常說「站了起來」。"
+        },
+        {
+          "chunks": [
+            "笑",
+            "了",
+            "下",
+            "來"
+          ],
+          "feedback": "順序對了。笑的時候不會說「笑了下來」，比較常說「笑了起來」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H09-squat.webp",
+            "alt": "小朋友蹲下來看地上的小蝸牛",
+            "prompt": "a child squatting down low to look at a small snail on the ground",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友的身體往哪裡動？",
+          "answer": [
+            "蹲",
+            "了",
+            "下",
+            "來"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "蹲了下來",
+                "correct": true,
+                "feedback": "對！小朋友蹲了下來，看地上的小蝸牛。"
+              },
+              {
+                "text": "站了起來",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是蹲下去，不是站起來。"
+              }
+            ]
+          },
+          "scene": "小朋友蹲了下來，看地上的小蝸牛。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H09-laugh.webp",
+            "alt": "小朋友們開心地大笑",
+            "prompt": "a group of children laughing happily with their heads tilted back",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：大家開始怎麼樣了？",
+          "answer": [
+            "笑",
+            "了",
+            "起",
+            "來"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "笑了起來",
+                "correct": true,
+                "feedback": "對！大家都笑了起來。"
+              },
+              {
+                "text": "蹲了下來",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是在笑，不是蹲下去。"
+              }
+            ]
+          },
+          "scene": "大家都笑了起來。"
+        }
+      ]
+    },
+    {
+      "id": "phrase-builder:115BG1H09:02",
+      "pattern_ref": "sentence_pattern:115BG1H09:8430ce8d",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "一步一步",
+        "examples": [
+          "一天一天",
+          "一頁一頁"
+        ],
+        "structure": "一＋量詞（事物或動作的單位）＋一＋量詞（事物或動作的"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "mw",
+          "label": "量詞",
+          "ask": "要用哪個量詞來算？"
+        },
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "mw",
+          "label": "同一個量詞",
+          "copy_of": 1
+        }
+      ],
+      "explain": "前後要用同一個量詞，表示一個接著一個慢慢來。",
+      "example": {
+        "chunks": [
+          "一",
+          "步",
+          "一",
+          "步"
+        ]
+      },
+      "bank": [
+        {
+          "text": "步",
+          "role": "mw"
+        },
+        {
+          "text": "天",
+          "role": "mw"
+        },
+        {
+          "text": "頁",
+          "role": "mw"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "步",
+          "一",
+          "步"
+        ],
+        [
+          "一",
+          "天",
+          "一",
+          "天"
+        ],
+        [
+          "一",
+          "頁",
+          "一",
+          "頁"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H09-stairs.webp",
+            "alt": "小兔子一步一步走上樓梯",
+            "prompt": "a little rabbit climbing up stairs one step at a time",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小兔子是怎麼上樓梯的？",
+          "answer": [
+            "一",
+            "步",
+            "一",
+            "步"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一步一步",
+                "correct": true,
+                "feedback": "對！小兔子一步一步走上樓梯。"
+              },
+              {
+                "text": "一頁一頁",
+                "correct": false,
+                "feedback": "圖片裡是在走樓梯，沒有翻書。"
+              }
+            ]
+          },
+          "scene": "小兔子一步一步走上樓梯。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H09-pages.webp",
+            "alt": "小朋友一頁一頁翻書",
+            "prompt": "a child turning the pages of a picture book one page at a time",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小朋友是怎麼看書的？",
+          "answer": [
+            "一",
+            "頁",
+            "一",
+            "頁"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一頁一頁",
+                "correct": true,
+                "feedback": "對！小朋友一頁一頁翻著書。"
+              },
+              {
+                "text": "一步一步",
+                "correct": false,
+                "feedback": "圖片裡的小朋友是在翻書頁，不是在走路。"
+              }
+            ]
+          },
+          "scene": "小朋友一頁一頁翻著書。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h09",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%83%85%E6%9D%96%E6%99%82%E5%8F%97%E5%82%B7%E7%96%BC%E7%9B%B4%E6%AD%A5%E5%81%A5%E5%BA%B7%E8%A6%BA%E5%BE%97%E6%BA%AB%E9%9B%99%E6%9E%B4%E8%B9%B2%E7%9F%AE",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第9課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1369,7 +1747,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1401,7 +1780,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1417,5 +1796,70 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H09:25394328",
+      "stem": "同學受傷或不舒服時，你可以怎麼幫他？",
+      "answer_hint": "自由回答，例如：陪他去健康中心，或幫他告訴老師。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H09:1f70a02b",
+      "stem": "好朋友幫了你，你心裡覺得怎麼樣？你會怎麼謝謝他？",
+      "answer_hint": "自由回答，例如：覺得很溫暖，我會對他說謝謝，下次也幫助他。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H09",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H09:p1",
+        "word": "受傷",
+        "image": "/assets/115BG1H/lesson09/application/p1.webp",
+        "options": [
+          "小貓的腳受傷了。",
+          "小貓在草地上跑。",
+          "小貓趴在桌上睡。"
+        ],
+        "answer": "小貓的腳受傷了。",
+        "image_prompt": "a kitten with a bandage on its front paw, sitting on the ground"
+      },
+      {
+        "id": "application:115BG1H09:p2",
+        "word": "蹲",
+        "image": "/assets/115BG1H/lesson09/application/p2.webp",
+        "options": [
+          "他蹲在地上看螞蟻。",
+          "他站在椅子上唱歌。",
+          "他躺在床上睡覺。"
+        ],
+        "answer": "他蹲在地上看螞蟻。",
+        "image_prompt": "a boy squatting on the ground looking at ants closely"
+      },
+      {
+        "id": "application:115BG1H09:p3",
+        "word": "枴杖",
+        "image": "/assets/115BG1H/lesson09/application/p3.webp",
+        "options": [
+          "爺爺拿著枴杖走路。",
+          "爺爺拿著水桶澆花。",
+          "爺爺坐在椅子看報。"
+        ],
+        "answer": "爺爺拿著枴杖走路。",
+        "image_prompt": "an elderly man walking slowly with a cane in a park"
+      }
+    ]
   }
 }

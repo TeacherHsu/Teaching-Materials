@@ -1,0 +1,393 @@
+{
+ "volume": "115BG1H",
+ "status": "draft",
+ "drafted_on": "2026-12-09",
+ "drafted_by": "Claude 草擬",
+ "note": "一年級：看圖選一句話（比照 115AG1H，CF 2026-11-15）。本冊語詞沒有語詞圖，每題另產一張依正確句畫的圖（image_prompt）。",
+ "tasks": [
+  {
+   "lesson": 1,
+   "items": [
+    {
+     "word": "花園",
+     "q": [
+      "花園裡開滿了花。",
+      "教室裡坐滿了人。",
+      "河裡游著小魚。"
+     ],
+     "image_prompt": "a garden full of blooming flowers, a boy standing among them"
+    },
+    {
+     "word": "坐車",
+     "q": [
+      "我們坐車去海邊。",
+      "我們走路去海邊。",
+      "我們在家裡吃飯。"
+     ],
+     "image_prompt": "a family of four sitting inside a car, driving along a road toward the sea"
+    },
+    {
+     "word": "春天",
+     "q": [
+      "春天到了，花開了。",
+      "冬天到了，下雪了。",
+      "夏天到了，去游泳。"
+     ],
+     "image_prompt": "a spring scene with green grass and blooming flowers, a mother and a boy looking at them"
+    }
+   ]
+  },
+  {
+   "lesson": 2,
+   "items": [
+    {
+     "word": "唱歌",
+     "q": [
+      "妹妹在河邊唱歌。",
+      "妹妹在河邊畫畫。",
+      "妹妹在家裡睡覺。"
+     ],
+     "image_prompt": "a girl standing by a small river, singing happily with her mouth open"
+    },
+    {
+     "word": "小河",
+     "q": [
+      "弟弟在小河邊玩水。",
+      "弟弟在大街上騎車。",
+      "弟弟在教室裡寫字。"
+     ],
+     "image_prompt": "a boy playing with water at the edge of a small river"
+    },
+    {
+     "word": "招手",
+     "q": [
+      "小朋友在河邊招手。",
+      "小朋友在河邊釣魚。",
+      "小朋友在田裡跑步。"
+     ],
+     "image_prompt": "a few children standing by a river and waving their hands"
+    }
+   ]
+  },
+  {
+   "lesson": 3,
+   "items": [
+    {
+     "word": "草地",
+     "q": [
+      "一家人坐在草地上。",
+      "一家人坐在車子裡。",
+      "一家人在海邊游泳。"
+     ],
+     "image_prompt": "a family of four sitting on a green meadow, smiling"
+    },
+    {
+     "word": "拍照",
+     "q": [
+      "爸爸在花旁拍照。",
+      "爸爸在花旁看書。",
+      "爸爸在河邊釣魚。"
+     ],
+     "image_prompt": "a father holding a camera and taking a photo next to flowers on a hillside"
+    },
+    {
+     "word": "小鳥",
+     "q": [
+      "小鳥站在樹枝上唱歌。",
+      "小貓坐在樹下睡覺。",
+      "小狗在草地上跑步。"
+     ],
+     "image_prompt": "a small bird standing on a tree branch, singing"
+    }
+   ]
+  },
+  {
+   "lesson": 4,
+   "items": [
+    {
+     "word": "卡片",
+     "q": [
+      "我在卡片上畫了花。",
+      "我在桌上吃蛋糕。",
+      "我在公園放風箏。"
+     ],
+     "image_prompt": "a child drawing a flower on a card at a table"
+    },
+    {
+     "word": "一束",
+     "q": [
+      "爸爸送媽媽一束花。",
+      "爸爸送媽媽一個蛋糕。",
+      "爸爸送媽媽一本書。"
+     ],
+     "image_prompt": "a father handing a bunch of flowers to a mother"
+    },
+    {
+     "word": "生日",
+     "q": [
+      "媽媽吹熄生日蠟燭。",
+      "媽媽在廚房煮飯。",
+      "媽媽在公園跑步。"
+     ],
+     "image_prompt": "a mother blowing out candles on a birthday cake, with family around the table"
+    }
+   ]
+  },
+  {
+   "lesson": 5,
+   "items": [
+    {
+     "word": "窗外",
+     "q": [
+      "一隻麻雀在窗外跳。",
+      "一隻小貓在床上跳。",
+      "一隻小魚在水裡跳。"
+     ],
+     "image_prompt": "a sparrow hopping on the windowsill outside a window, seen from inside a room"
+    },
+    {
+     "word": "下課",
+     "q": [
+      "下課了，大家在操場玩。",
+      "上課了，大家在教室寫字。",
+      "放學了，大家在路上走。"
+     ],
+     "image_prompt": "children playing together on a school playground during recess"
+    },
+    {
+     "word": "跳",
+     "q": [
+      "我在操場上跳繩。",
+      "我在教室裡寫字。",
+      "我在河裡游泳。"
+     ],
+     "image_prompt": "a girl jumping rope on a school playground"
+    }
+   ]
+  },
+  {
+   "lesson": 6,
+   "items": [
+    {
+     "word": "青蛙",
+     "q": [
+      "青蛙在河邊跳。",
+      "小鳥在樹上唱歌。",
+      "小貓在窗邊睡覺。"
+     ],
+     "image_prompt": "a green frog jumping beside a river"
+    },
+    {
+     "word": "船",
+     "q": [
+      "大家坐船過河。",
+      "大家坐車去學校。",
+      "大家走路上山坡。"
+     ],
+     "image_prompt": "a group of small animals riding on a leaf boat across a river"
+    },
+    {
+     "word": "游",
+     "q": [
+      "小魚在水中游。",
+      "小鳥在天上飛。",
+      "小狗在草地跑。"
+     ],
+     "image_prompt": "a small fish swimming in clear water"
+    }
+   ]
+  },
+  {
+   "lesson": 7,
+   "items": [
+    {
+     "word": "書包",
+     "q": [
+      "他背著書包回家。",
+      "他拿著球去公園。",
+      "他提著水桶澆花。"
+     ],
+     "image_prompt": "a boy carrying a school bag on his back, walking on the road"
+    },
+    {
+     "word": "拿",
+     "q": [
+      "她拿著筆在寫字。",
+      "她在操場上跳繩。",
+      "她在河邊釣魚。"
+     ],
+     "image_prompt": "a girl holding a pencil in her hand and writing at a desk"
+    },
+    {
+     "word": "回家",
+     "q": [
+      "我們一起走路回家。",
+      "我們一起去游泳。",
+      "我們一起坐在教室。"
+     ],
+     "image_prompt": "two children walking side by side on a road toward a house in the afternoon"
+    }
+   ]
+  },
+  {
+   "lesson": 8,
+   "items": [
+    {
+     "word": "教室",
+     "q": [
+      "同學們在教室看書。",
+      "同學們在操場跑步。",
+      "同學們在河邊玩水。"
+     ],
+     "image_prompt": "children sitting at desks reading books in a classroom"
+    },
+    {
+     "word": "桌上",
+     "q": [
+      "桌上放著一張卡片。",
+      "桌上放著一碗熱湯。",
+      "桌上放著一盆小花。"
+     ],
+     "image_prompt": "a table with a single greeting card lying on top"
+    },
+    {
+     "word": "兩",
+     "q": [
+      "兩個人一起畫畫。",
+      "兩個人在河邊釣魚。",
+      "兩個人在草地跑步。"
+     ],
+     "image_prompt": "two children sitting side by side drawing together with colored pens"
+    }
+   ]
+  },
+  {
+   "lesson": 9,
+   "items": [
+    {
+     "word": "受傷",
+     "q": [
+      "小貓的腳受傷了。",
+      "小貓在草地上跑。",
+      "小貓趴在桌上睡。"
+     ],
+     "image_prompt": "a kitten with a bandage on its front paw, sitting on the ground"
+    },
+    {
+     "word": "蹲",
+     "q": [
+      "他蹲在地上看螞蟻。",
+      "他站在椅子上唱歌。",
+      "他躺在床上睡覺。"
+     ],
+     "image_prompt": "a boy squatting on the ground looking at ants closely"
+    },
+    {
+     "word": "枴杖",
+     "q": [
+      "爺爺拿著枴杖走路。",
+      "爺爺拿著水桶澆花。",
+      "爺爺坐在椅子看報。"
+     ],
+     "image_prompt": "an elderly man walking slowly with a cane in a park"
+    }
+   ]
+  },
+  {
+   "lesson": 10,
+   "items": [
+    {
+     "word": "一棵",
+     "q": [
+      "山坡上有一棵大樹。",
+      "山坡上有一隻小羊。",
+      "山坡上有一間小屋。"
+     ],
+     "image_prompt": "a single big tree standing on a grassy hillside"
+    },
+    {
+     "word": "打雷",
+     "q": [
+      "天空打雷，下起大雨。",
+      "天空出太陽，大家玩水。",
+      "天空飛來許多小鳥。"
+     ],
+     "image_prompt": "a dark stormy sky with lightning and heavy rain over a field"
+    },
+    {
+     "word": "吃",
+     "q": [
+      "小羊在草地上吃草。",
+      "小魚在河水裡游泳。",
+      "小鳥在樹枝上唱歌。"
+     ],
+     "image_prompt": "a little lamb eating grass in a meadow"
+    }
+   ]
+  },
+  {
+   "lesson": 11,
+   "items": [
+    {
+     "word": "鉛筆",
+     "q": [
+      "我用鉛筆寫字。",
+      "我用剪刀剪紙。",
+      "我用筷子吃飯。"
+     ],
+     "image_prompt": "a child's hand holding a pencil, writing on paper"
+    },
+    {
+     "word": "橡皮擦",
+     "q": [
+      "他用橡皮擦擦字。",
+      "他用杯子喝牛奶。",
+      "他用掃把掃地。"
+     ],
+     "image_prompt": "a boy using an eraser to rub out writing on a sheet of paper"
+    },
+    {
+     "word": "學",
+     "q": [
+      "弟弟學騎腳踏車。",
+      "弟弟在家看電視。",
+      "弟弟在河邊釣魚。"
+     ],
+     "image_prompt": "a young boy learning to ride a bicycle with a helmet, in a park"
+    }
+   ]
+  },
+  {
+   "lesson": 12,
+   "items": [
+    {
+     "word": "上臺",
+     "q": [
+      "小朋友上臺說故事。",
+      "小朋友在家裡看書。",
+      "小朋友在桌前吃飯。"
+     ],
+     "image_prompt": "a child standing on a stage in front of a classroom, telling a story"
+    },
+    {
+     "word": "狼",
+     "q": [
+      "大野狼躲在樹後面。",
+      "小白兔跳過小河。",
+      "小羊在草地上吃草。"
+     ],
+     "image_prompt": "a big gray wolf hiding behind a tree in a forest"
+    },
+    {
+     "word": "動物",
+     "q": [
+      "動物園裡有大象。",
+      "學校裡有大操場。",
+      "海邊有很多沙子。"
+     ],
+     "image_prompt": "a zoo scene with an elephant and other animals behind a fence"
+    }
+   ]
+  }
+ ]
+}

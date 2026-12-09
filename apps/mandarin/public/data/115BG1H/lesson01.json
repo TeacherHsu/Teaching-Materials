@@ -647,7 +647,7 @@
       "id": "paragraph_summary:115BG1H01:f22ead0d",
       "para_no": 1,
       "summary": "媽媽看見花園裡草變綠、花也開了，說春天來了。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -655,7 +655,7 @@
       "id": "paragraph_summary:115BG1H01:090c88e0",
       "para_no": 2,
       "summary": "弟弟聽了很好奇，問媽媽春天是誰、從哪裡來。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -663,7 +663,7 @@
       "id": "paragraph_summary:115BG1H01:703fbbc0",
       "para_no": 3,
       "summary": "原來花開、草綠、天氣變暖和，就表示春天到了。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1149,7 +1149,50 @@
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H01:01",
+      "passage": "媽媽在花園裡看見草變綠了，花也開了。",
+      "stem": "媽媽在花園裡看見草變綠了，花也開了。",
+      "question": "媽媽在哪裡看見花開了？",
+      "options": [
+        "花園",
+        "教室",
+        "操場"
+      ],
+      "answer": "花園",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H01:02",
+      "passage": "弟弟很好奇，他想知道春天是誰，又是從哪裡來的。",
+      "stem": "弟弟很好奇，他想知道春天是誰，又是從哪裡來的。",
+      "question": "弟弟想知道什麼？",
+      "options": [
+        "春天是誰",
+        "花是誰種的",
+        "草為什麼綠"
+      ],
+      "answer": "春天是誰",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H01:03",
+      "passage": "你看，花開了，草也綠了，天氣暖暖的，就是春天了。",
+      "stem": "你看，花開了，草也綠了，天氣暖暖的，就是春天了。",
+      "question": "天氣變得怎麼樣？",
+      "options": [
+        "變暖和",
+        "變很冷",
+        "變很熱"
+      ],
+      "answer": "變暖和",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1171,7 +1214,22 @@
       ]
     }
   },
-  "extensions": [],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h01",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%98%A5%E8%A3%A1%E7%B6%A0%E7%BE%8E%E5%91%80%E5%AA%BD%E5%BC%9F%E5%9D%90%E9%82%84%E8%B7%AF%E8%91%97%E6%B0%A3%E6%9A%96%E5%B0%B1%E5%9C%92",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第1課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課15個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1197,7 +1255,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1229,7 +1288,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1246,5 +1305,70 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H01:a85e9d54",
+      "stem": "你在哪裡發現過春天？說說你看到、聽到或聞到了什麼。",
+      "answer_hint": "自由回答，例如：在公園看到花開了，還聽到小鳥在唱歌。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H01:31cefa94",
+      "stem": "如果弟弟問你「春天是誰」，你會怎麼回答他？",
+      "answer_hint": "自由回答，例如：春天不是一個人，是天氣變暖、花開的季節。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H01",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H01:p1",
+        "word": "花園",
+        "image": "/assets/115BG1H/lesson01/application/p1.webp",
+        "options": [
+          "花園裡開滿了花。",
+          "教室裡坐滿了人。",
+          "河裡游著小魚。"
+        ],
+        "answer": "花園裡開滿了花。",
+        "image_prompt": "a garden full of blooming flowers, a boy standing among them"
+      },
+      {
+        "id": "application:115BG1H01:p2",
+        "word": "坐車",
+        "image": "/assets/115BG1H/lesson01/application/p2.webp",
+        "options": [
+          "我們坐車去海邊。",
+          "我們走路去海邊。",
+          "我們在家裡吃飯。"
+        ],
+        "answer": "我們坐車去海邊。",
+        "image_prompt": "a family of four sitting inside a car, driving along a road toward the sea"
+      },
+      {
+        "id": "application:115BG1H01:p3",
+        "word": "春天",
+        "image": "/assets/115BG1H/lesson01/application/p3.webp",
+        "options": [
+          "春天到了，花開了。",
+          "冬天到了，下雪了。",
+          "夏天到了，去游泳。"
+        ],
+        "answer": "春天到了，花開了。",
+        "image_prompt": "a spring scene with green grass and blooming flowers, a mother and a boy looking at them"
+      }
+    ]
   }
 }

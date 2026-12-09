@@ -769,7 +769,7 @@
       "id": "paragraph_summary:115BG2H09:ca3fdcb0",
       "para_no": 1,
       "summary": "愛迪生發現油燈既不安全、光線又不足，決定把電燈做得更好用。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -777,7 +777,7 @@
       "id": "paragraph_summary:115BG2H09:c8a8cf39",
       "para_no": 2,
       "summary": "愛迪生試了許多材料，一次次失敗，仍然繼續做實驗，不肯停下來。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -785,7 +785,7 @@
       "id": "paragraph_summary:115BG2H09:9af83f73",
       "para_no": 3,
       "summary": "愛迪生的實驗終於做成了。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -793,7 +793,7 @@
       "id": "paragraph_summary:115BG2H09:5b7602f0",
       "para_no": 4,
       "summary": "愛迪生做出的電燈亮、耐用又不貴，世界因此亮了起來。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1099,7 +1099,64 @@
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H09:01",
+      "passage": "愛迪生發現油燈不安全，光線也不夠亮，決定把電燈做得更好用。",
+      "stem": "愛迪生發現油燈不安全，光線也不夠亮，決定把電燈做得更好用。",
+      "question": "愛迪生覺得油燈有什麼問題？",
+      "options": [
+        "不安全又不夠亮",
+        "太重又太貴",
+        "太大又太吵"
+      ],
+      "answer": "不安全又不夠亮",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H09:02",
+      "passage": "愛迪生試了許多材料，一次又一次失敗，還是繼續做實驗，不肯停下來。",
+      "stem": "愛迪生試了許多材料，一次又一次失敗，還是繼續做實驗，不肯停下來。",
+      "question": "愛迪生失敗了很多次以後怎麼做？",
+      "options": [
+        "繼續做實驗",
+        "決定不做了",
+        "去找別人做"
+      ],
+      "answer": "繼續做實驗",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H09:03",
+      "passage": "愛迪生的實驗終於做成了，大家高興得歡呼起來。",
+      "stem": "愛迪生的實驗終於做成了，大家高興得歡呼起來。",
+      "question": "愛迪生的實驗最後怎麼樣？",
+      "options": [
+        "終於成功了",
+        "又失敗了",
+        "被別人做完了"
+      ],
+      "answer": "終於成功了",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H09:04",
+      "passage": "愛迪生做出的電燈很亮，很耐用，價錢也不貴，世界因此亮了起來。",
+      "stem": "愛迪生做出的電燈很亮，很耐用，價錢也不貴，世界因此亮了起來。",
+      "question": "愛迪生做的電燈有什麼好處？",
+      "options": [
+        "很亮、耐用、不貴",
+        "很亮、耐用、很貴",
+        "很暗、耐用、不貴"
+      ],
+      "answer": "很亮、耐用、不貴",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1302,7 +1359,258 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H09:01",
+      "pattern_ref": "sentence_pattern:115BG2H09:9f4111be",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "一種又一種的材料",
+        "examples": [
+          "一本又一本的故事書",
+          "一朵又一朵的雲"
+        ],
+        "structure": "一＋量詞＋又一＋量詞＋的＋名詞（什麼事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "mw",
+          "label": "量詞",
+          "ask": "要用哪個量詞來算？"
+        },
+        {
+          "fixed": "又一"
+        },
+        {
+          "role": "mw",
+          "label": "同一個量詞",
+          "copy_of": 1
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "什麼事物",
+          "ask": "說的是什麼事物？"
+        }
+      ],
+      "explain": "前後量詞要一樣，表示很多；量詞要適合後面的事物。",
+      "example": {
+        "chunks": [
+          "一",
+          "種",
+          "又一",
+          "種",
+          "的",
+          "材料"
+        ]
+      },
+      "bank": [
+        {
+          "text": "種",
+          "role": "mw"
+        },
+        {
+          "text": "本",
+          "role": "mw"
+        },
+        {
+          "text": "朵",
+          "role": "mw"
+        },
+        {
+          "text": "材料",
+          "role": "noun"
+        },
+        {
+          "text": "故事書",
+          "role": "noun"
+        },
+        {
+          "text": "雲",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "種",
+          "又一",
+          "種",
+          "的",
+          "材料"
+        ],
+        [
+          "一",
+          "種",
+          "又一",
+          "種",
+          "的",
+          "故事書"
+        ],
+        [
+          "一",
+          "種",
+          "又一",
+          "種",
+          "的",
+          "雲"
+        ],
+        [
+          "一",
+          "本",
+          "又一",
+          "本",
+          "的",
+          "故事書"
+        ],
+        [
+          "一",
+          "朵",
+          "又一",
+          "朵",
+          "的",
+          "雲"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一",
+            "本",
+            "又一",
+            "本",
+            "的",
+            "材料"
+          ],
+          "feedback": "順序對了。「本」是算書本用的量詞，材料不是用「本」來算，想一想材料可以用什麼量詞。"
+        },
+        {
+          "chunks": [
+            "一",
+            "本",
+            "又一",
+            "本",
+            "的",
+            "雲"
+          ],
+          "feedback": "順序對了。「本」是算書本用的量詞，雲不是用「本」來算。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "又一",
+            "朵",
+            "的",
+            "材料"
+          ],
+          "feedback": "順序對了。「朵」是算花朵或雲朵用的量詞，材料不是用「朵」來算。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "又一",
+            "朵",
+            "的",
+            "故事書"
+          ],
+          "feedback": "順序對了。「朵」是算花朵或雲朵用的量詞，故事書要用「本」來算。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H09-materials.webp",
+            "alt": "桌上分格擺著各種不同的手工藝材料：色紙、鈕釦、毛線、布塊、羽毛",
+            "prompt": "a craft table with many different art materials in separate small trays: colored paper, buttons, yarn, fabric scraps and feathers",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：桌上有很多不同的什麼？",
+          "answer": [
+            "一",
+            "種",
+            "又一",
+            "種",
+            "的",
+            "材料"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一種又一種的材料",
+                "correct": true,
+                "feedback": "對！桌上擺著一種又一種的材料。"
+              },
+              {
+                "text": "一本又一本的材料",
+                "correct": false,
+                "feedback": "材料不是書，不能用「本」來算。"
+              }
+            ]
+          },
+          "scene": "桌上擺著一種又一種的材料。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H09-clouds.webp",
+            "alt": "藍天裡浮著一朵又一朵白雲",
+            "prompt": "a blue sky with many fluffy white clouds floating one after another",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：天空中有很多什麼？要怎麼算？",
+          "answer": [
+            "一",
+            "朵",
+            "又一",
+            "朵",
+            "的",
+            "雲"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一朵又一朵的雲",
+                "correct": true,
+                "feedback": "對！天空中飄著一朵又一朵的雲。"
+              },
+              {
+                "text": "一本又一本的雲",
+                "correct": false,
+                "feedback": "雲不是書，要用「朵」來算。"
+              }
+            ]
+          },
+          "scene": "天空中飄著一朵又一朵的雲。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h09",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%AD%B2%E7%87%88%E8%B3%A3%E9%9D%9E%E8%B2%B4%E8%B2%B7%E7%87%92%E5%A3%9E%E5%8A%9F%E8%B2%BB%E7%B5%B2%E6%95%97%E5%AF%A6%E9%A9%97%E5%91%BC%E8%89%AF%E6%8C%81%E5%AE%9C",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第9課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1327,7 +1635,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1359,7 +1668,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1374,6 +1683,87 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H09:736d81ae",
+      "stem": "愛迪生改良電燈時，可能遇到哪些挫折？他做了哪些努力？",
+      "answer_hint": "自由回答，例如：燈泡常常燒壞或破掉；他連晚上也在實驗，換了很多種材料做燈絲，還測試燈能亮多久。",
+      "strategy_tag": "推論訊息",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H09:736d81ae",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H09:8cd5a417",
+      "stem": "你覺得愛迪生為什麼能成功？請從第八、九課舉出例子。",
+      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說已經知道一千多種材料不能用，這也是收穫。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H09:8cd5a417",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H09",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "實驗小卡",
+    "situation": "科學課開始前，老師發下一張實驗小卡。",
+    "title": "科學課實驗小卡",
+    "passage": "今天的科學課，我們要做讓燈泡亮起來的實驗。\n這個實驗不一定一次就成功。\n失敗了也沒關係，換個方法再試一試。\n成功的時候，請舉手告訴老師。",
+    "signature": "科學老師",
+    "lesson_words": [
+      "實驗",
+      "成功",
+      "失敗"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H09:q1",
+        "question": "今天的科學課要做什麼？",
+        "options": [
+          "讓燈泡亮起來的實驗",
+          "畫一張燈泡的圖",
+          "去操場量燈泡"
+        ],
+        "answer": "讓燈泡亮起來的實驗",
+        "explanation": "小卡上寫：「我們要做讓燈泡亮起來的實驗。」",
+        "evidence": [
+          "讓燈泡亮起來的實驗"
+        ]
+      },
+      {
+        "id": "application:115BG2H09:q2",
+        "question": "實驗失敗了，要怎麼辦？",
+        "options": [
+          "換個方法再試",
+          "馬上就不做了",
+          "把東西全部丟掉"
+        ],
+        "answer": "換個方法再試",
+        "explanation": "小卡上寫：「失敗了也沒關係，換個方法再試一試。」",
+        "evidence": [
+          "換個方法再試"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H09:response",
+      "question": "旁邊同學的燈泡沒有亮，他看起來有點著急。你可以說哪一句？",
+      "options": [
+        "沒關係，我們換個方法再試。",
+        "你好笨，連這個都不會。",
+        "對啊，不要做了。"
+      ],
+      "answer": "沒關係，我們換個方法再試。",
+      "explanation": "同伴失敗時，給他鼓勵和想辦法，比嘲笑或放棄更有幫助。",
+      "evidence": [
+        "換個方法再試"
+      ]
     }
   }
 }

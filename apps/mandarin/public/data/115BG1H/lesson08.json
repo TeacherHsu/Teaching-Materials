@@ -724,7 +724,7 @@
       "id": "paragraph_summary:115BG1H08:d8d5e56d",
       "para_no": 1,
       "summary": "一位同學走進教室，發現桌上有一張卡片。",
-      "structure_role": "",
+      "structure_role": "開始",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -732,7 +732,7 @@
       "id": "paragraph_summary:115BG1H08:b6fd4262",
       "para_no": 2,
       "summary": "兩位好朋友各自寫了一張卡片，要送給對方，兩個人都笑了。",
-      "structure_role": "",
+      "structure_role": "開始",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -740,7 +740,7 @@
       "id": "paragraph_summary:115BG1H08:573d22ed",
       "para_no": 3,
       "summary": "上畫畫課時，有一位同學沒帶彩色筆，另一位把自己的借他，一起使用。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -748,7 +748,7 @@
       "id": "paragraph_summary:115BG1H08:6d850b3a",
       "para_no": 4,
       "summary": "他們又像以前那樣，開心的玩，也開心的一起回家。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1142,7 +1142,50 @@
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H08:01",
+      "passage": "有一位同學來到教室，發現桌子上放著一張卡片。",
+      "stem": "有一位同學來到教室，發現桌子上放著一張卡片。",
+      "question": "桌上有什麼？",
+      "options": [
+        "一張卡片",
+        "一本書",
+        "一枝筆"
+      ],
+      "answer": "一張卡片",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H08:02",
+      "passage": "兩位好朋友各寫了一張卡片，送給對方，看了以後都笑了。",
+      "stem": "兩位好朋友各寫了一張卡片，送給對方，看了以後都笑了。",
+      "question": "兩個人看了卡片，怎麼樣？",
+      "options": [
+        "都笑了",
+        "都哭了",
+        "都生氣了"
+      ],
+      "answer": "都笑了",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H08:03",
+      "passage": "上畫畫課時，有位同學沒帶彩色筆，他的好朋友就把自己的借給他。",
+      "stem": "上畫畫課時，有位同學沒帶彩色筆，他的好朋友就把自己的借給他。",
+      "question": "沒帶彩色筆，好朋友怎麼做？",
+      "options": [
+        "把自己的借他",
+        "叫他回家拿",
+        "不理他"
+      ],
+      "answer": "把自己的借他",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1304,7 +1347,154 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H08:01",
+      "pattern_ref": "sentence_pattern:115BG1H08:f862b0f3",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "一起用",
+        "examples": [
+          "一起吃",
+          "一起畫",
+          "一起掃地"
+        ],
+        "structure": "一起＋動詞（做什麼事）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一起"
+        },
+        {
+          "role": "act",
+          "label": "做什麼事",
+          "ask": "大家一起做什麼事？"
+        }
+      ],
+      "explain": "「一起」照抄，後面放兩個人以上一起做的事。",
+      "example": {
+        "chunks": [
+          "一起",
+          "用"
+        ]
+      },
+      "bank": [
+        {
+          "text": "用",
+          "role": "act"
+        },
+        {
+          "text": "吃",
+          "role": "act"
+        },
+        {
+          "text": "畫",
+          "role": "act"
+        },
+        {
+          "text": "掃地",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "一起",
+          "用"
+        ],
+        [
+          "一起",
+          "吃"
+        ],
+        [
+          "一起",
+          "畫"
+        ],
+        [
+          "一起",
+          "掃地"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H08-draw.webp",
+            "alt": "兩個小朋友一起在同一張大紙上畫畫",
+            "prompt": "two children drawing together on one big sheet of paper with crayons, sitting side by side",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兩個小朋友一起做什麼事？",
+          "answer": [
+            "一起",
+            "畫"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一起畫",
+                "correct": true,
+                "feedback": "對！兩個小朋友一起畫畫。"
+              },
+              {
+                "text": "一起吃",
+                "correct": false,
+                "feedback": "圖片裡的小朋友在畫畫，沒有在吃東西。"
+              }
+            ]
+          },
+          "scene": "兩個小朋友一起畫畫。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H08-sweep.webp",
+            "alt": "兩個小朋友一起在教室裡掃地",
+            "prompt": "two children sweeping the floor of a classroom together with brooms",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兩個小朋友一起做什麼事？",
+          "answer": [
+            "一起",
+            "掃地"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一起掃地",
+                "correct": true,
+                "feedback": "對！兩個小朋友一起掃地。"
+              },
+              {
+                "text": "一起畫",
+                "correct": false,
+                "feedback": "圖片裡的小朋友拿著掃把，不是在畫畫。"
+              }
+            ]
+          },
+          "scene": "兩個小朋友一起掃地。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h08",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%85%A9%E6%95%99%E5%AE%A4%E8%A6%8B%E6%A1%8C%E7%AD%89%E6%84%8F%E6%80%9D%E5%BF%8D%E4%BD%8F%E5%BF%BD%E7%84%B6%E5%95%8A%E5%BF%98%E7%94%A8%E5%90%A7%E5%B0%8D%E6%A8%A3",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第8課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課18個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1329,7 +1519,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1361,7 +1552,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1377,5 +1568,71 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H08:57710e8b",
+      "stem": "拿筆的同學的卡片上，可能寫了什麼？",
+      "answer_hint": "自由回答，例如：對不起，我不該沒問就拿你的筆，請你原諒我。",
+      "strategy_tag": "推論訊息",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（1下L08閱讀理解提問-兩張卡片.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG1H08:57710e8b",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H08:c6811d80",
+      "stem": "和好朋友吵架以後，你會用什麼方法和好？",
+      "answer_hint": "自由回答，例如：先說對不起，或是寫一張卡片給他。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H08",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H08:p1",
+        "word": "教室",
+        "image": "/assets/115BG1H/lesson08/application/p1.webp",
+        "options": [
+          "同學們在教室看書。",
+          "同學們在操場跑步。",
+          "同學們在河邊玩水。"
+        ],
+        "answer": "同學們在教室看書。",
+        "image_prompt": "children sitting at desks reading books in a classroom"
+      },
+      {
+        "id": "application:115BG1H08:p2",
+        "word": "桌上",
+        "image": "/assets/115BG1H/lesson08/application/p2.webp",
+        "options": [
+          "桌上放著一張卡片。",
+          "桌上放著一碗熱湯。",
+          "桌上放著一盆小花。"
+        ],
+        "answer": "桌上放著一張卡片。",
+        "image_prompt": "a table with a single greeting card lying on top"
+      },
+      {
+        "id": "application:115BG1H08:p3",
+        "word": "兩",
+        "image": "/assets/115BG1H/lesson08/application/p3.webp",
+        "options": [
+          "兩個人一起畫畫。",
+          "兩個人在河邊釣魚。",
+          "兩個人在草地跑步。"
+        ],
+        "answer": "兩個人一起畫畫。",
+        "image_prompt": "two children sitting side by side drawing together with colored pens"
+      }
+    ]
   }
 }

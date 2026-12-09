@@ -6,8 +6,14 @@ const { buildPhraseBuilderActivity } = await import('../src/activities/phraseBui
 const root = new URL('../public/data', import.meta.url).pathname;
 let ok = 0, bad = [];
 for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
-  const lesson = JSON.parse(fs.readFileSync(path.join(root, vol, f)));
-  if (!(lesson.phrase_builders || []).length) continue;
+  const raw = JSON.parse(fs.readFileSync(path.join(root, vol, f)));
+  if (!(raw.phrase_builders || []).length) continue;
+  // 草稿在正式模式看不到（照 test-application 的做法）：先確認全草稿的課在正式模式沒有題目，再以「核准後的樣子」逐題走完
+  if (raw.phrase_builders.every((p) => p.status === 'draft')) {
+    const hidden = buildPhraseBuilderActivity(raw, () => {});
+    if (hidden.findAll((n) => n.tagName === 'button').some((b) => b.textContent.trim().startsWith('我知道了') || b.textContent.trim().startsWith('下一塊'))) bad.push(`${raw.lesson_id} 草稿短語在正式模式出現了`);
+  }
+  const lesson = { ...raw, phrase_builders: raw.phrase_builders.filter((p) => p.status !== 'rejected').map((p) => ({ ...p, status: 'approved' })) };
   let done = false;
   const c = buildPhraseBuilderActivity(lesson, () => { done = true; });
   const btns = () => c.findAll((n) => n.tagName === 'button' && !n.disabled && n.getAttribute('disabled') == null && !n.hidden);

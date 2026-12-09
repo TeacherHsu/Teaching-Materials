@@ -2,6 +2,7 @@
 """照樣造短語的圖片：讀各課 phrase_builders[].rounds[].image（src＋prompt），
 缺檔的用 Codex OAuth（codex-ppt 的 image_gen.py）生圖，轉成 960×960 WebP（單張 ≤300 KiB，依 docs/lesson-generation-workflow.md 圖片規則）放 public/assets/phrases/。
 風格統一在這裡加，資料裡的 prompt 只寫主體。已存在的圖不重畫（要重畫先刪檔）。
+我會應用看圖題（application.items[].image_prompt）也由這支產圖。
 用法：python3 tools/gen_phrase_images.py [--only 115AG2H09] [--jobs 3] [--dry-run]
 """
 import argparse, glob, json, os, subprocess, sys, tempfile
@@ -23,6 +24,9 @@ def jobs(only):
         # 照樣造短語每一輪的圖＋句型「看圖造句」的情境圖（2026-10-06）
         images = [r.get('image') or {} for pb in d.get('phrase_builders', []) for r in pb.get('rounds', [])]
         images += [ps.get('image') or {} for ps in d.get('picture_sentences', [])]
+        # 我會應用「看圖選一句話」：一下起語詞沒有語詞圖，依正確句另產（2026-12-09）
+        images += [{'src': it.get('image'), 'prompt': it.get('image_prompt')}
+                   for it in (d.get('application') or {}).get('items', [])]
         for img in images:
             if img.get('src') and img.get('prompt'):
                 out = os.path.join(ROOT, 'public', img['src'].lstrip('/'))

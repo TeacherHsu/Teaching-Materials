@@ -798,7 +798,7 @@
       "id": "paragraph_summary:115BG1H03:1339f6e1",
       "para_no": 1,
       "summary": "一家人坐在草地上，吹著涼風，聽小鳥唱歌，一邊聊天一邊笑。",
-      "structure_role": "",
+      "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -806,7 +806,7 @@
       "id": "paragraph_summary:115BG1H03:8473523c",
       "para_no": 2,
       "summary": "山坡上到處都是花，妹妹穿著粉紅色的衣服在花旁邊跑，遠遠看像一朵會動的花。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     },
@@ -814,7 +814,7 @@
       "id": "paragraph_summary:115BG1H03:b17624bc",
       "para_no": 3,
       "summary": "我喜歡春天，因為春天讓這一天變得又美好又快樂。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
     }
@@ -1245,7 +1245,50 @@
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG1H03:01",
+      "passage": "一家人坐在草地上，涼風吹過來，小鳥也在唱歌。",
+      "stem": "一家人坐在草地上，涼風吹過來，小鳥也在唱歌。",
+      "question": "一家人坐在哪裡？",
+      "options": [
+        "草地上",
+        "河邊",
+        "車子裡"
+      ],
+      "answer": "草地上",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H03:02",
+      "passage": "山坡上開滿了花，妹妹穿著粉紅色的衣服。",
+      "stem": "山坡上開滿了花，妹妹穿著粉紅色的衣服。",
+      "question": "妹妹穿什麼顏色的衣服？",
+      "options": [
+        "粉紅色",
+        "綠色",
+        "黃色"
+      ],
+      "answer": "粉紅色",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG1H03:03",
+      "passage": "妹妹在花旁邊跑來跑去，從遠處看，就像一朵會動的花。",
+      "stem": "妹妹在花旁邊跑來跑去，從遠處看，就像一朵會動的花。",
+      "question": "妹妹遠遠看像什麼？",
+      "options": [
+        "會動的花",
+        "一隻小鳥",
+        "一片草地"
+      ],
+      "answer": "會動的花",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1309,7 +1352,166 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG1H03:01",
+      "pattern_ref": "sentence_pattern:115BG1H03:5157b7b3",
+      "status": "draft",
+      "source": "115BG1H／翰林一下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "跑來跑去",
+        "examples": [
+          "找來找去",
+          "跳來跳去",
+          "爬來爬去"
+        ],
+        "structure": "動詞（動作）＋來＋動詞（動作）＋去"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "act",
+          "label": "動作",
+          "ask": "牠一直在做什麼動作？"
+        },
+        {
+          "fixed": "來"
+        },
+        {
+          "role": "act",
+          "label": "同一個動作",
+          "copy_of": 0
+        },
+        {
+          "fixed": "去"
+        }
+      ],
+      "explain": "前後要放同一個動作，表示這個動作一直重複。",
+      "example": {
+        "chunks": [
+          "跑",
+          "來",
+          "跑",
+          "去"
+        ]
+      },
+      "bank": [
+        {
+          "text": "跑",
+          "role": "act"
+        },
+        {
+          "text": "跳",
+          "role": "act"
+        },
+        {
+          "text": "爬",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "跑",
+          "來",
+          "跑",
+          "去"
+        ],
+        [
+          "跳",
+          "來",
+          "跳",
+          "去"
+        ],
+        [
+          "爬",
+          "來",
+          "爬",
+          "去"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H03-dog.webp",
+            "alt": "一隻小狗在草地上跑來跑去",
+            "prompt": "a happy puppy running back and forth on a lawn",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小狗一直在做什麼動作？",
+          "answer": [
+            "跑",
+            "來",
+            "跑",
+            "去"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "跑來跑去",
+                "correct": true,
+                "feedback": "對！小狗在草地上一直跑來跑去。"
+              },
+              {
+                "text": "跳來跳去",
+                "correct": false,
+                "feedback": "圖片裡的小狗是在跑，不是在跳。"
+              }
+            ]
+          },
+          "scene": "小狗在草地上一直跑來跑去。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG1H03-rabbit.webp",
+            "alt": "一隻小兔子在草地上跳來跳去",
+            "prompt": "a little rabbit hopping around on a lawn",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兔子是怎麼動的？",
+          "answer": [
+            "跳",
+            "來",
+            "跳",
+            "去"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "跳來跳去",
+                "correct": true,
+                "feedback": "對！小兔子在草地上一直跳來跳去。"
+              },
+              {
+                "text": "爬來爬去",
+                "correct": false,
+                "feedback": "兔子是用跳的，不是用爬的。"
+              }
+            ]
+          },
+          "scene": "小兔子在草地上一直跳來跳去。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg1h03",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%B6%BC%E5%9C%B0%E7%9C%9F%E6%9C%B5%E6%8B%8D%E7%85%A7%E7%B2%89%E7%B4%85%E8%89%B2%E8%A1%A3%E6%9C%8D%E5%A6%B9%E5%83%8F%E6%9C%83%E5%8B%95%E5%B8%B6%E7%B5%A6%E9%B3%A5%E6%BB%BF%E7%A9%BF",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・1年級・第3課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課20個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1334,7 +1536,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1366,7 +1569,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1382,5 +1585,70 @@
     "phrase_builder": {
       "label": "照樣造短語"
     }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG1H03:b6b7f66f",
+      "stem": "你和家人一起出去玩過嗎？哪一天讓你覺得很美好？",
+      "answer_hint": "自由回答，例如：全家去公園野餐，一起吃東西、拍照，很開心。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG1H03:69c0dd72",
+      "stem": "春天出門玩，你最想去哪裡？想做什麼？",
+      "answer_hint": "自由回答，例如：想去山上看花，還想在草地上放風箏。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG1H03",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "看圖選一句話",
+    "variant": "picture",
+    "items": [
+      {
+        "id": "application:115BG1H03:p1",
+        "word": "草地",
+        "image": "/assets/115BG1H/lesson03/application/p1.webp",
+        "options": [
+          "一家人坐在草地上。",
+          "一家人坐在車子裡。",
+          "一家人在海邊游泳。"
+        ],
+        "answer": "一家人坐在草地上。",
+        "image_prompt": "a family of four sitting on a green meadow, smiling"
+      },
+      {
+        "id": "application:115BG1H03:p2",
+        "word": "拍照",
+        "image": "/assets/115BG1H/lesson03/application/p2.webp",
+        "options": [
+          "爸爸在花旁拍照。",
+          "爸爸在花旁看書。",
+          "爸爸在河邊釣魚。"
+        ],
+        "answer": "爸爸在花旁拍照。",
+        "image_prompt": "a father holding a camera and taking a photo next to flowers on a hillside"
+      },
+      {
+        "id": "application:115BG1H03:p3",
+        "word": "小鳥",
+        "image": "/assets/115BG1H/lesson03/application/p3.webp",
+        "options": [
+          "小鳥站在樹枝上唱歌。",
+          "小貓坐在樹下睡覺。",
+          "小狗在草地上跑步。"
+        ],
+        "answer": "小鳥站在樹枝上唱歌。",
+        "image_prompt": "a small bird standing on a tree branch, singing"
+      }
+    ]
   }
 }

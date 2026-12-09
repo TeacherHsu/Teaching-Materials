@@ -770,7 +770,7 @@
       "id": "paragraph_summary:115BG2H08:426c92de",
       "para_no": 1,
       "summary": "屋外傳來吵吵鬧鬧的雞叫聲，媽媽趕去查看，看到小男孩坐在雞窩裡，正想趕走一直啄他的母雞。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -778,7 +778,7 @@
       "id": "paragraph_summary:115BG2H08:777b9c7d",
       "para_no": 2,
       "summary": "小男孩告訴媽媽他正在孵蛋，希望媽媽把母雞趕走，沒想到媽媽不但不幫忙，還要他從雞窩出來。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -786,7 +786,7 @@
       "id": "paragraph_summary:115BG2H08:6cec311a",
       "para_no": 3,
       "summary": "小男孩想不通，母雞坐著就能孵出小雞，為什麼自己做不到。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -794,7 +794,7 @@
       "id": "paragraph_summary:115BG2H08:70e20165",
       "para_no": 4,
       "summary": "這個事事都想問個明白的小男孩，就是後來的大發明家愛迪生，他的發明改變了世界。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1107,7 +1107,64 @@
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H08:01",
+      "passage": "屋外傳來吵吵鬧鬧的雞叫聲，媽媽趕去一看，小男孩竟然坐在雞窩裡。",
+      "stem": "屋外傳來吵吵鬧鬧的雞叫聲，媽媽趕去一看，小男孩竟然坐在雞窩裡。",
+      "question": "媽媽發現小男孩坐在哪裡？",
+      "options": [
+        "雞窩裡",
+        "椅子上",
+        "草地上"
+      ],
+      "answer": "雞窩裡",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H08:02",
+      "passage": "小男孩說他正在孵蛋，希望媽媽把一直啄他的母雞趕走。",
+      "stem": "小男孩說他正在孵蛋，希望媽媽把一直啄他的母雞趕走。",
+      "question": "小男孩請媽媽幫他做什麼？",
+      "options": [
+        "把母雞趕走",
+        "拿新的蛋來",
+        "買小雞回來"
+      ],
+      "answer": "把母雞趕走",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H08:03",
+      "passage": "小男孩想不通，母雞坐著就能孵出小雞，為什麼自己做不到呢？",
+      "stem": "小男孩想不通，母雞坐著就能孵出小雞，為什麼自己做不到呢？",
+      "question": "小男孩想不通什麼？",
+      "options": [
+        "為什麼自己孵不出小雞",
+        "為什麼母雞一直啄他",
+        "為什麼雞蛋長得圓圓的"
+      ],
+      "answer": "為什麼自己孵不出小雞",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H08:04",
+      "passage": "這個什麼事都想問清楚的小男孩，長大後成了大發明家愛迪生。",
+      "stem": "這個什麼事都想問清楚的小男孩，長大後成了大發明家愛迪生。",
+      "question": "小男孩長大後成了什麼人？",
+      "options": [
+        "大發明家",
+        "養雞的農夫",
+        "小學老師"
+      ],
+      "answer": "大發明家",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1290,7 +1347,145 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H08:01",
+      "pattern_ref": "sentence_pattern:115BG2H08:a3a452db",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "誰也沒想到",
+        "examples": [
+          "誰也不知道",
+          "誰也找不到"
+        ],
+        "structure": "誰也＋動詞（做什麼事）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "誰也"
+        },
+        {
+          "role": "act",
+          "label": "做什麼事",
+          "ask": "誰也沒有做到什麼事？"
+        }
+      ],
+      "explain": "「誰也」照抄，後面說大家都沒有想到、不知道或找不到的事。",
+      "example": {
+        "chunks": [
+          "誰也",
+          "沒想到"
+        ]
+      },
+      "bank": [
+        {
+          "text": "沒想到",
+          "role": "act"
+        },
+        {
+          "text": "不知道",
+          "role": "act"
+        },
+        {
+          "text": "找不到",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "誰也",
+          "沒想到"
+        ],
+        [
+          "誰也",
+          "不知道"
+        ],
+        [
+          "誰也",
+          "找不到"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H08-surprise.webp",
+            "alt": "魔術帽裡突然冒出一隻長頸鹿的頭，旁邊的動物都嚇一跳",
+            "prompt": "a magician hat on a table with a giraffe head popping out of it, a few small animals nearby looking astonished",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：帽子裡冒出長頸鹿，大家想得到嗎？",
+          "answer": [
+            "誰也",
+            "沒想到"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "誰也沒想到",
+                "correct": true,
+                "feedback": "對！帽子裡竟然冒出長頸鹿，誰也沒想到。"
+              },
+              {
+                "text": "誰也找不到",
+                "correct": false,
+                "feedback": "圖片裡的長頸鹿已經冒出來了，大家看到了，不是找不到。"
+              }
+            ]
+          },
+          "scene": "帽子裡竟然冒出長頸鹿，誰也沒想到。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H08-hide.webp",
+            "alt": "小狐狸躲在大樹後面，其他動物到處找都看不到",
+            "prompt": "a little fox hiding perfectly behind a thick tree trunk while several small animals look around in the other direction",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：小狐狸躲得很好，大家找得到嗎？",
+          "answer": [
+            "誰也",
+            "找不到"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "誰也找不到",
+                "correct": true,
+                "feedback": "對！小狐狸躲得太好了，誰也找不到。"
+              },
+              {
+                "text": "誰也沒想到",
+                "correct": false,
+                "feedback": "圖片裡重點是大家找不到小狐狸，不是出乎意料的事。"
+              }
+            ]
+          },
+          "scene": "小狐狸躲得太好了，誰也找不到。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h08",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%94%B7%E5%AD%A9%E9%9D%9C%E6%99%A8%E5%82%B3%E9%9B%9E%E5%90%B5%E9%9B%9C%E5%A5%B3%E7%AA%A9%E6%A0%B9%E7%BE%BD%E5%95%84%E6%AF%8D%E6%B1%82%E5%8A%A9%E5%87%A1%E5%AD%B5%E9%9B%A2",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第8課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課19個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1315,7 +1510,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1347,7 +1543,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1362,6 +1558,82 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H08:0ec9b09f",
+      "stem": "小男孩一直問怪問題，把老師問倒了，老師可能會有什麼反應？為什麼？",
+      "answer_hint": "自由回答，例如：老師可能會摸摸頭、覺得不好意思，因為他一時回答不出小男孩的問題。",
+      "strategy_tag": "推論訊息",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L08閱讀理解提問-孵蛋的男孩.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H08:0ec9b09f",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H08:016ed088",
+      "stem": "你對什麼事情最好奇？你會用什麼方法找到答案？",
+      "answer_hint": "自由回答，例如：我好奇月亮為什麼會變形狀，會去圖書館找書，或是問老師。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H08",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "說明牌",
+    "situation": "你到學校的自然角參觀，看到箱子旁邊有一張說明牌。",
+    "title": "孵蛋箱說明",
+    "passage": "這是孵蛋箱。\n母雞孵蛋時，會讓蛋保持暖暖的，這個箱子也一樣。\n小雞大約二十一天會出來。\n請不要打開箱子，看看就好。",
+    "signature": "自然角",
+    "lesson_words": [
+      "孵蛋",
+      "母雞"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H08:q1",
+        "question": "孵蛋箱裡面放的是什麼？",
+        "options": [
+          "暖暖的蛋",
+          "小雞的玩具",
+          "雞吃的飼料"
+        ],
+        "answer": "暖暖的蛋",
+        "explanation": "說明牌上寫：「母雞孵蛋時，會讓蛋保持暖暖的，這個箱子也一樣。」",
+        "evidence": [
+          "暖暖的"
+        ]
+      },
+      {
+        "id": "application:115BG2H08:q2",
+        "question": "參觀孵蛋箱時，要怎麼做？",
+        "options": [
+          "不打開，看看就好",
+          "打開箱子摸蛋",
+          "把蛋拿出來玩"
+        ],
+        "answer": "不打開，看看就好",
+        "explanation": "說明牌上寫：「請不要打開箱子，看看就好。」",
+        "evidence": [
+          "看看就好"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H08:response",
+      "question": "你很好奇，想問老師一個問題。你可以說哪一句？",
+      "options": [
+        "老師，我可以問問題嗎？",
+        "我直接打開看就知道了。",
+        "這個好無聊，我不看了。"
+      ],
+      "answer": "老師，我可以問問題嗎？",
+      "explanation": "好奇是好事，用有禮貌的方式發問，老師就會很樂意回答。"
     }
   }
 }

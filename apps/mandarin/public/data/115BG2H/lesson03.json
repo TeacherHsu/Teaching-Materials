@@ -810,7 +810,7 @@
       "id": "paragraph_summary:115BG2H03:b1645e24",
       "para_no": 1,
       "summary": "春天來了，紫斑蝶準備一起往北飛去。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -818,7 +818,7 @@
       "id": "paragraph_summary:115BG2H03:9fdc1005",
       "para_no": 2,
       "summary": "蝶姐姐告訴緊張的小紫斑蝶：大家會一起出發，不必煩惱。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -826,7 +826,7 @@
       "id": "paragraph_summary:115BG2H03:100690dd",
       "para_no": 3,
       "summary": "一路上雖然有不少難關，但是同伴都在身邊，小紫斑蝶沒有被嚇到。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -834,7 +834,7 @@
       "id": "paragraph_summary:115BG2H03:de319012",
       "para_no": 4,
       "summary": "小紫斑蝶累得快飛不動時，終於抵達北方，他期待認識新朋友。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1028,7 +1028,64 @@
     }
   ],
   "lookalikes": [],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H03:01",
+      "passage": "春天來了，紫斑蝶準備一起往北飛去。",
+      "stem": "春天來了，紫斑蝶準備一起往北飛去。",
+      "question": "紫斑蝶要往哪個方向飛？",
+      "options": [
+        "往北飛",
+        "往南飛",
+        "往下飛"
+      ],
+      "answer": "往北飛",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H03:02",
+      "passage": "小紫斑蝶很緊張，蝶姐姐說大家會一起出發，不必煩惱。",
+      "stem": "小紫斑蝶很緊張，蝶姐姐說大家會一起出發，不必煩惱。",
+      "question": "蝶姐姐怎麼安慰小紫斑蝶？",
+      "options": [
+        "說大家會一起出發",
+        "說自己先飛去看看",
+        "說可以明年再去"
+      ],
+      "answer": "說大家會一起出發",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H03:03",
+      "passage": "一路上雖然有不少難關，但是同伴都在身邊，小紫斑蝶沒有被嚇到。",
+      "stem": "一路上雖然有不少難關，但是同伴都在身邊，小紫斑蝶沒有被嚇到。",
+      "question": "小紫斑蝶為什麼沒有被嚇到？",
+      "options": [
+        "同伴都在他身邊",
+        "路上都沒有難關",
+        "他飛得比別人快"
+      ],
+      "answer": "同伴都在他身邊",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H03:04",
+      "passage": "小紫斑蝶累得快飛不動時，終於到了北方，他期待認識新朋友。",
+      "stem": "小紫斑蝶累得快飛不動時，終於到了北方，他期待認識新朋友。",
+      "question": "到了北方，小紫斑蝶期待什麼？",
+      "options": [
+        "認識新朋友",
+        "回到老家",
+        "再飛回南方"
+      ],
+      "answer": "認識新朋友",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1102,7 +1159,393 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H03:01",
+      "pattern_ref": "sentence_pattern:115BG2H03:126e8675",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "一隻隻飛上天空",
+        "examples": [
+          "一顆顆掉進水桶",
+          "一片片飄進池塘"
+        ],
+        "structure": "一＋疊字量詞＋動詞（動作）＋名詞（地方）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "mw",
+          "label": "疊字量詞",
+          "ask": "要用哪一個疊字量詞來算？"
+        },
+        {
+          "role": "act",
+          "label": "做什麼動作",
+          "ask": "它們做了什麼動作？"
+        },
+        {
+          "role": "place",
+          "label": "什麼地方",
+          "ask": "往哪裡去？"
+        }
+      ],
+      "explain": "疊字量詞表示很多個，後面的動作和地方要互相配合。",
+      "example": {
+        "chunks": [
+          "一",
+          "隻隻",
+          "飛上",
+          "天空"
+        ]
+      },
+      "bank": [
+        {
+          "text": "隻隻",
+          "role": "mw"
+        },
+        {
+          "text": "顆顆",
+          "role": "mw"
+        },
+        {
+          "text": "片片",
+          "role": "mw"
+        },
+        {
+          "text": "飛上",
+          "role": "act"
+        },
+        {
+          "text": "掉進",
+          "role": "act"
+        },
+        {
+          "text": "飄進",
+          "role": "act"
+        },
+        {
+          "text": "天空",
+          "role": "place"
+        },
+        {
+          "text": "水桶",
+          "role": "place"
+        },
+        {
+          "text": "池塘",
+          "role": "place"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "隻隻",
+          "飛上",
+          "天空"
+        ],
+        [
+          "一",
+          "顆顆",
+          "掉進",
+          "水桶"
+        ],
+        [
+          "一",
+          "顆顆",
+          "掉進",
+          "池塘"
+        ],
+        [
+          "一",
+          "片片",
+          "掉進",
+          "水桶"
+        ],
+        [
+          "一",
+          "片片",
+          "掉進",
+          "池塘"
+        ],
+        [
+          "一",
+          "片片",
+          "飄進",
+          "水桶"
+        ],
+        [
+          "一",
+          "片片",
+          "飄進",
+          "池塘"
+        ],
+        [
+          "一",
+          "顆顆",
+          "飛上",
+          "天空"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "飛上",
+            "水桶"
+          ],
+          "feedback": "順序對了。「飛上」的後面要放可以接得上的地方，「水桶」可以嗎？想一想可以飛上、掉進或飄進哪裡。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "飛上",
+            "池塘"
+          ],
+          "feedback": "順序對了。「飛上」的後面要放可以接得上的地方，「池塘」可以嗎？想一想可以飛上、掉進或飄進哪裡。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "掉進",
+            "天空"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「掉進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "掉進",
+            "水桶"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「掉進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "掉進",
+            "池塘"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「掉進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "飄進",
+            "天空"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "飄進",
+            "水桶"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻隻",
+            "飄進",
+            "池塘"
+          ],
+          "feedback": "順序對了。「隻隻」是說小動物（像小鳥），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "飛上",
+            "水桶"
+          ],
+          "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "飛上",
+            "池塘"
+          ],
+          "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "掉進",
+            "天空"
+          ],
+          "feedback": "順序對了。「掉進」的後面要放可以接得上的地方，「天空」可以嗎？想一想可以飛上、掉進或飄進哪裡。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "飄進",
+            "天空"
+          ],
+          "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "飄進",
+            "水桶"
+          ],
+          "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆顆",
+            "飄進",
+            "池塘"
+          ],
+          "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "片片",
+            "飛上",
+            "天空"
+          ],
+          "feedback": "順序對了。「片片」是說薄薄的東西（像葉子），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "片片",
+            "飛上",
+            "水桶"
+          ],
+          "feedback": "順序對了。「片片」是說薄薄的東西（像葉子），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "片片",
+            "飛上",
+            "池塘"
+          ],
+          "feedback": "順序對了。「片片」是說薄薄的東西（像葉子），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
+        },
+        {
+          "chunks": [
+            "一",
+            "片片",
+            "掉進",
+            "天空"
+          ],
+          "feedback": "順序對了。「掉進」的後面要放可以接得上的地方，「天空」可以嗎？想一想可以飛上、掉進或飄進哪裡。"
+        },
+        {
+          "chunks": [
+            "一",
+            "片片",
+            "飄進",
+            "天空"
+          ],
+          "feedback": "順序對了。「飄進」的後面要放可以接得上的地方，「天空」可以嗎？想一想可以飛上、掉進或飄進哪裡。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H03-birds.webp",
+            "alt": "一群小鳥一隻接著一隻從樹上飛向天空",
+            "prompt": "a flock of small birds taking off one after another from a tree into the sky",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這些是什麼？牠們往哪裡去？",
+          "answer": [
+            "一",
+            "隻隻",
+            "飛上",
+            "天空"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一隻隻飛上天空",
+                "correct": true,
+                "feedback": "對！小鳥一隻隻飛上天空。"
+              },
+              {
+                "text": "一顆顆飛上天空",
+                "correct": false,
+                "feedback": "圖片裡是小鳥，要用「隻」來算，不是「顆」。"
+              }
+            ]
+          },
+          "scene": "小鳥一隻隻飛上天空。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H03-leaves.webp",
+            "alt": "很多片葉子一片接著一片飄落進池塘",
+            "prompt": "many autumn leaves drifting down one after another and floating onto a calm pond",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：這些葉子是怎麼動的？落在哪裡？",
+          "answer": [
+            "一",
+            "片片",
+            "飄進",
+            "池塘"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一片片飄進池塘",
+                "correct": true,
+                "feedback": "對！葉子一片片飄進池塘。"
+              },
+              {
+                "text": "一隻隻飄進池塘",
+                "correct": false,
+                "feedback": "圖片裡是葉子，要用「片」來算，不是「隻」。"
+              }
+            ]
+          },
+          "scene": "葉子一片片飄進池塘。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h03",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%B4%AB%E5%8C%97%E6%82%84%E6%93%94%E7%BF%85%E8%86%80%E8%AE%93%E6%BA%9C%E6%BB%91%E6%A2%AF%E7%A2%B0%E9%81%87%E9%B3%A5%E7%B5%82%E6%96%BC%E6%9C%A8%E4%BA%9B%E4%BC%B4%E6%96%91%E8%9D%B6%E7%9B%AA",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第3課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課21個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1127,7 +1570,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1160,7 +1604,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1175,6 +1619,83 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H03:822f7f64",
+      "stem": "紫斑蝶一路上碰到不少困難，都一一撐過去了。你遇到困難時會怎麼做？",
+      "answer_hint": "自由回答，例如：我會先請家人幫忙，再多練習幾次，不輕易放棄。",
+      "strategy_tag": "詮釋整合",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H03:822f7f64",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H03:b9079a0f",
+      "stem": "和同伴一起完成一件事，比一個人做好在哪裡？",
+      "answer_hint": "自由回答，例如：有人陪著比較不會害怕，累的時候大家還能互相打氣。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H03",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "遠足提醒單",
+    "situation": "遠足的前一天，老師發下一張提醒單。",
+    "title": "遠足提醒單",
+    "passage": "星期五是班級遠足的日子。\n請和同伴一起走，不要一個人跑到前面。\n如果遇到不懂的事，請告訴老師，不用擔心。",
+    "signature": "王老師",
+    "lesson_words": [
+      "同伴",
+      "遇",
+      "擔心"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H03:q1",
+        "question": "走路的時候，要怎麼做？",
+        "options": [
+          "和同伴一起走",
+          "自己跑到前面",
+          "走在隊伍最後"
+        ],
+        "answer": "和同伴一起走",
+        "explanation": "提醒單上寫：「請和同伴一起走，不要一個人跑到前面。」",
+        "evidence": [
+          "和同伴一起走"
+        ]
+      },
+      {
+        "id": "application:115BG2H03:q2",
+        "question": "遇到不懂的事，要怎麼辦？",
+        "options": [
+          "告訴老師",
+          "自己偷偷走開",
+          "問路過的陌生人"
+        ],
+        "answer": "告訴老師",
+        "explanation": "提醒單上寫：「如果遇到不懂的事，請告訴老師，不用擔心。」",
+        "evidence": [
+          "告訴老師"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H03:response",
+      "question": "遠足時，同伴的鞋帶鬆了，他請你等一下。你可以說哪一句？",
+      "options": [
+        "好，我等你，你慢慢綁。",
+        "你太慢了，我先走了。",
+        "綁鞋帶好麻煩，快一點啦！"
+      ],
+      "answer": "好，我等你，你慢慢綁。",
+      "explanation": "同伴需要幫忙時，耐心等他，大家才能一起走到終點。"
     }
   }
 }

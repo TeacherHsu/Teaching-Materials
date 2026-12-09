@@ -717,7 +717,7 @@
       "id": "paragraph_summary:115BG2H07:7c4a6708",
       "para_no": 1,
       "summary": "姐姐調顏色的樣子好像施了魔法，妹妹看了也躍躍欲試。",
-      "structure_role": "",
+      "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -725,7 +725,7 @@
       "id": "paragraph_summary:115BG2H07:bb0b29f7",
       "para_no": 2,
       "summary": "雨後出現彩虹，妹妹想畫下來，打開顏料盒卻有好幾種顏色不夠用。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -733,7 +733,7 @@
       "id": "paragraph_summary:115BG2H07:fcb87b80",
       "para_no": 3,
       "summary": "姐姐教她調色，兩人把顏料混在一起，變出了彩虹的七種顏色。",
-      "structure_role": "",
+      "structure_role": "經過",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     },
@@ -741,7 +741,7 @@
       "id": "paragraph_summary:115BG2H07:5de410ce",
       "para_no": 4,
       "summary": "妹妹第一次自己調色，好開心，打算畫好以後給媽媽看。",
-      "structure_role": "",
+      "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
     }
@@ -1369,7 +1369,64 @@
       "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
     }
   ],
-  "listening": [],
+  "listening": [
+    {
+      "id": "listening:115BG2H07:01",
+      "passage": "姐姐調顏色的樣子，好像在施魔法，妹妹看了也想試一試。",
+      "stem": "姐姐調顏色的樣子，好像在施魔法，妹妹看了也想試一試。",
+      "question": "妹妹看姐姐調顏色，覺得像什麼？",
+      "options": [
+        "在變魔法",
+        "在煮東西",
+        "在打掃"
+      ],
+      "answer": "在變魔法",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H07:02",
+      "passage": "雨後出現彩虹，妹妹想把它畫下來，打開顏料盒卻有幾種顏色不夠用。",
+      "stem": "雨後出現彩虹，妹妹想把它畫下來，打開顏料盒卻有幾種顏色不夠用。",
+      "question": "妹妹打開顏料盒，發現什麼？",
+      "options": [
+        "有幾種顏色不夠用",
+        "顏料盒裡有蟲",
+        "多了一枝新畫筆"
+      ],
+      "answer": "有幾種顏色不夠用",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H07:03",
+      "passage": "姐姐教妹妹調色，兩人把顏料混在一起，變出了彩虹的七種顏色。",
+      "stem": "姐姐教妹妹調色，兩人把顏料混在一起，變出了彩虹的七種顏色。",
+      "question": "姐姐和妹妹怎麼變出彩虹的顏色？",
+      "options": [
+        "把顏料混在一起",
+        "把顏料分開放好",
+        "去買新的顏料"
+      ],
+      "answer": "把顏料混在一起",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    },
+    {
+      "id": "listening:115BG2H07:04",
+      "passage": "妹妹第一次自己調色，好開心，打算畫好以後拿給媽媽看。",
+      "stem": "妹妹第一次自己調色，好開心，打算畫好以後拿給媽媽看。",
+      "question": "妹妹打算畫好後給誰看？",
+      "options": [
+        "媽媽",
+        "姐姐",
+        "老師"
+      ],
+      "answer": "媽媽",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 依本課已核准段落大意草擬，待 CF 審核；passage 為自編短句，非課文）"
+    }
+  ],
   "review_words": {
     "by_lesson": {
       "1": [
@@ -1531,7 +1588,217 @@
       ]
     }
   },
-  "extensions": [],
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG2H07:01",
+      "pattern_ref": "sentence_pattern:115BG2H07:cce8b726",
+      "status": "draft",
+      "source": "115BG2H／翰林二下官方教材（06各課短語句型練習）",
+      "official": {
+        "head": "將紅色和黃色混合在一起",
+        "examples": [
+          "將牛奶倒進杯子裡",
+          "將積木排成一列"
+        ],
+        "structure": "將＋名詞（什麼事物）＋動詞（做什麼）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "將"
+        },
+        {
+          "role": "thing",
+          "label": "什麼事物",
+          "ask": "對什麼事物做事？"
+        },
+        {
+          "role": "act",
+          "label": "做什麼",
+          "ask": "對它做了什麼事？"
+        }
+      ],
+      "explain": "「將」照抄，先說什麼事物，再說對它做了什麼事。",
+      "example": {
+        "chunks": [
+          "將",
+          "紅色和黃色",
+          "混合在一起"
+        ]
+      },
+      "bank": [
+        {
+          "text": "紅色和黃色",
+          "role": "thing"
+        },
+        {
+          "text": "牛奶",
+          "role": "thing"
+        },
+        {
+          "text": "積木",
+          "role": "thing"
+        },
+        {
+          "text": "混合在一起",
+          "role": "act"
+        },
+        {
+          "text": "倒進杯子裡",
+          "role": "act"
+        },
+        {
+          "text": "排成一列",
+          "role": "act"
+        }
+      ],
+      "accepted": [
+        [
+          "將",
+          "紅色和黃色",
+          "混合在一起"
+        ],
+        [
+          "將",
+          "牛奶",
+          "倒進杯子裡"
+        ],
+        [
+          "將",
+          "積木",
+          "排成一列"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "將",
+            "紅色和黃色",
+            "倒進杯子裡"
+          ],
+          "feedback": "順序對了。紅色和黃色是兩種顏色，顏色不能直接倒進杯子，想一想顏色可以怎麼樣。"
+        },
+        {
+          "chunks": [
+            "將",
+            "紅色和黃色",
+            "排成一列"
+          ],
+          "feedback": "順序對了。顏色不能直接排成一列，想一想兩種顏色放在一起會怎麼樣。"
+        },
+        {
+          "chunks": [
+            "將",
+            "牛奶",
+            "混合在一起"
+          ],
+          "feedback": "順序對了。牛奶只有一樣東西，要和別的東西才能混合，想一想牛奶可以怎麼做。"
+        },
+        {
+          "chunks": [
+            "將",
+            "牛奶",
+            "排成一列"
+          ],
+          "feedback": "順序對了。牛奶是液體，不能一個一個排成一列。"
+        },
+        {
+          "chunks": [
+            "將",
+            "積木",
+            "倒進杯子裡"
+          ],
+          "feedback": "順序對了。積木一塊一塊硬硬的，不能倒進杯子裡。"
+        },
+        {
+          "chunks": [
+            "將",
+            "積木",
+            "混合在一起"
+          ],
+          "feedback": "順序對了。積木一塊一塊的，比較常說「排成一列」或「堆起來」，想一想積木可以怎麼放。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H07-paint.webp",
+            "alt": "調色盤上，紅色和黃色顏料混在一起變成橘色",
+            "prompt": "a paint palette where a red blob and a yellow blob are being mixed together into orange, with a brush",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：兩種顏色在調色盤上怎麼了？",
+          "answer": [
+            "將",
+            "紅色和黃色",
+            "混合在一起"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "將紅色和黃色混合在一起",
+                "correct": true,
+                "feedback": "對！調色盤上，紅色和黃色混合在一起，變成橘色。"
+              },
+              {
+                "text": "將紅色和黃色排成一列",
+                "correct": false,
+                "feedback": "顏色不能排成一列，圖片裡的兩種顏料是混在一起。"
+              }
+            ]
+          },
+          "scene": "調色盤上，紅色和黃色混合在一起，變成橘色。"
+        },
+        {
+          "image": {
+            "src": "/assets/phrases/115BG2H07-pour.webp",
+            "alt": "把牛奶從牛奶瓶倒進杯子裡",
+            "prompt": "milk being poured from a small bottle into a glass cup",
+            "layout": "square-native"
+          },
+          "image_hint": "看圖：牛奶從哪裡到哪裡？",
+          "answer": [
+            "將",
+            "牛奶",
+            "倒進杯子裡"
+          ],
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "將牛奶倒進杯子裡",
+                "correct": true,
+                "feedback": "對！將牛奶倒進杯子裡。"
+              },
+              {
+                "text": "將牛奶排成一列",
+                "correct": false,
+                "feedback": "牛奶是液體，圖片裡是倒進杯子裡。"
+              }
+            ]
+          },
+          "scene": "將牛奶倒進杯子裡。"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "id": "ext:stroke-115bg2h07",
+      "status": "draft",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%AA%BF%E7%9B%A4%E9%85%8D%E8%97%8D%E9%A1%8F%E9%AD%94%E6%96%99%E5%B9%BE%E5%B7%B2%E7%B6%93%E8%B6%A3%E5%91%B5%E5%B0%87%E6%B7%B7%E6%A9%99%E6%A3%92%E7%A5%9E",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "compact": true,
+      "version_note": "115下・翰林・2年級・第7課",
+      "login_required": false,
+      "checked_at": "2026-12-09",
+      "note": "已帶入本課17個生字"
+    }
+  ],
   "modules": {
     "characters": {
       "label": "認識生字",
@@ -1556,7 +1823,8 @@
     "application": {
       "label": "我會應用",
       "status": "missing",
-      "note": "教材待補：應用任務設計中"
+      "activity": "application",
+      "note": "生活任務已草擬，待 CF 審核。"
     },
     "idiom_builder": {
       "label": "生字變成語",
@@ -1588,7 +1856,7 @@
       "label": "聽聽看",
       "status": "missing",
       "activity": "listening-quiz",
-      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+      "note": "教材審核中：依已核准段落大意自編關鍵短句（passage 明碼、非課文），草稿待 CF 審核。"
     },
     "rhetoric": {
       "label": "修辭小偵探",
@@ -1603,6 +1871,87 @@
     },
     "phrase_builder": {
       "label": "照樣造短語"
+    }
+  },
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG2H07:f822fea2",
+      "stem": "你覺得妹妹是怎麼樣的人？請從課文找兩個證據。",
+      "answer_hint": "自由回答，例如：妹妹很有好奇心，因為她看到姐姐調顏色，就也想自己試試看。",
+      "strategy_tag": "",
+      "status": "draft",
+      "source": "dabutie:15閱讀理解提問（2下L07閱讀理解提問-色彩變變變.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
+      "from_reading_question": "reading_question:115BG2H07:f822fea2",
+      "converted_to_choice": false
+    },
+    {
+      "id": "discussion_question:115BG2H07:336ad992",
+      "stem": "如果給你紅色、黃色和藍色的顏料，你最想調出什麼顏色？想用它畫什麼？",
+      "answer_hint": "自由回答，例如：用黃色加藍色調出綠色，畫一片大草地。",
+      "strategy_tag": "比較評估",
+      "status": "draft",
+      "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
+      "converted_to_choice": false
+    }
+  ],
+  "application": {
+    "id": "application:115BG2H07",
+    "status": "draft",
+    "source": "original:draft（2026-12-09 Claude 草擬，待 CF 審核；自編內容，非課文）",
+    "kind": "邀請卡",
+    "situation": "同學交給你一張邀請卡。",
+    "title": "彩虹畫展邀請卡",
+    "passage": "我們班的彩虹畫展要開始了！\n星期五下午，歡迎你來教室看看。\n每幅畫的顏色，都是用顏料混合調出來的。\n看了一定會覺得很神奇。",
+    "signature": "二年一班",
+    "lesson_words": [
+      "顏料",
+      "混合",
+      "神奇",
+      "顏色"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG2H07:q1",
+        "question": "畫展在什麼時候？",
+        "options": [
+          "星期五下午",
+          "星期一早上",
+          "星期六晚上"
+        ],
+        "answer": "星期五下午",
+        "explanation": "邀請卡上寫：「星期五下午，歡迎你來教室看看。」",
+        "evidence": [
+          "星期五下午"
+        ]
+      },
+      {
+        "id": "application:115BG2H07:q2",
+        "question": "畫的顏色是怎麼來的？",
+        "options": [
+          "用顏料混合調出來",
+          "用彩色筆畫的",
+          "去店裡買現成的"
+        ],
+        "answer": "用顏料混合調出來",
+        "explanation": "邀請卡上寫：「每幅畫的顏色，都是用顏料混合調出來的。」",
+        "evidence": [
+          "用顏料混合調出來"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG2H07:response",
+      "question": "你想邀請爸爸去看畫展。你可以說哪一句？",
+      "options": [
+        "爸爸，星期五下午有畫展，可以來嗎？",
+        "爸爸，我們班要辦一個畫展喔。",
+        "星期五你一定要來，不來就算了！"
+      ],
+      "answer": "爸爸，星期五下午有畫展，可以來嗎？",
+      "explanation": "邀請別人要說清楚時間和地點，再用「可以來嗎」詢問，對方比較容易答應。",
+      "evidence": [
+        "星期五下午"
+      ]
     }
   }
 }
