@@ -380,7 +380,7 @@
       "word": "麻煩",
       "zhuyin": "ㄇㄚˊ ㄈㄢˊ",
       "meaning": "令人煩心困擾的事",
-      "example_sentence": "我把東西亂放，害媽媽找不到，真是給大家添麻煩。",
+      "example_sentence": "下雨天衣服晾不乾，真是一件麻煩事。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -471,7 +471,7 @@
       "word": "眼淚",
       "zhuyin": "ㄧㄢˇ ㄌㄟˋ",
       "meaning": "眼睛流出的淚水",
-      "example_sentence": "看到小狗被車撞傷，她難過得流下眼淚。",
+      "example_sentence": "電影演到好朋友要分開，她難過得流下眼淚。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -719,7 +719,7 @@
     {
       "id": "paragraph_summary:115BG2H10:acc486a1",
       "para_no": 1,
-      "summary": "鴨媽媽帶著一群小鴨，其中有一隻特別大，大家都叫他醜小鴨。",
+      "summary": "鴨媽媽的孩子裡，有一隻身體比較大，被大家叫作醜小鴨。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -727,7 +727,7 @@
     {
       "id": "paragraph_summary:115BG2H10:dd63a380",
       "para_no": 2,
-      "summary": "大狼狗、母雞和黑貓都不喜歡醜小鴨。",
+      "summary": "大狼狗、母雞和黑貓都不接納醜小鴨，不想跟他做朋友。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -735,7 +735,7 @@
     {
       "id": "paragraph_summary:115BG2H10:1bdc444c",
       "para_no": 3,
-      "summary": "醜小鴨沒有朋友，只能一個人難過的掉眼淚。",
+      "summary": "沒有誰陪他，醜小鴨獨自望著天空，難過得流淚。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -743,7 +743,7 @@
     {
       "id": "paragraph_summary:115BG2H10:5916af28",
       "para_no": 4,
-      "summary": "春天到了，醜小鴨和天鵝同伴們一起飛向遠方。",
+      "summary": "春天來臨，醜小鴨發現自己變成了天鵝，和同伴們一起飛回家。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -765,7 +765,7 @@
       {
         "id": "main_idea_distractor:115BG2H10:offtopic",
         "type": "offtopic",
-        "text": "課文告訴我們要愛護小動物，不可以隨便欺負牠們。",
+        "text": "課文教我們怎麼照顧小鴨，還有鴨子愛吃什麼食物。",
         "status": "draft"
       }
     ]
@@ -773,7 +773,7 @@
   "reading_questions": [
     {
       "id": "reading_question:115BG2H10:f9bbed04",
-      "stem": "請看課文和插圖，大家為什麼叫他醜小鴨？",
+      "stem": "大家為什麼叫他醜小鴨？",
       "strategy_tag": "提取訊息",
       "answer_hint": "因為他長得特別大，羽毛灰灰的，和其他小鴨不一樣。",
       "status": "draft",
@@ -781,7 +781,7 @@
     },
     {
       "id": "reading_question:115BG2H10:f5cf6c8d",
-      "stem": "請看課本第106頁，醜小鴨為什麼要自己去找朋友？",
+      "stem": "醜小鴨為什麼要自己去找朋友？",
       "strategy_tag": "提取訊息",
       "answer_hint": "因為他又灰又大，和毛茸茸的黃色小鴨不一樣，沒有人想理他，他只好自己去找朋友。",
       "status": "draft",
@@ -799,7 +799,7 @@
       "id": "reading_question:115BG2H10:ab456ae3",
       "stem": "醜小鴨被農夫收留後，為什麼又離開農舍？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "因為母雞取笑他不會下蛋，黑貓又說他打破碗盤，只會惹麻煩。",
+      "answer_hint": "因為母雞嫌他不會下蛋，黑貓又責怪他弄破碗盤、惹來麻煩。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
     },
@@ -807,15 +807,15 @@
       "id": "reading_question:115BG2H10:8f97d3c7",
       "stem": "醜小鴨為什麼孤單的看著天空掉眼淚？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "因為沒有人喜歡他，也沒有人願意接納他，他覺得很孤單。",
+      "answer_hint": "因為大家都不喜歡他，沒有人願意接納他，他覺得好孤單。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
     },
     {
       "id": "reading_question:115BG2H10:aece40b5",
-      "stem": "請看第106～109頁的四張圖，用自己的話說說醜小鴨的故事。",
+      "stem": "請用自己的話，把醜小鴨的故事說一遍。",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "自由回答，例如：鴨媽媽的孩子裡有一隻又大又灰，被大家看不起，他自己去找朋友，卻被母雞和黑貓嫌棄，只好離開。冬天他躲在蘆葦裡，看見天鵝又羨慕又難過。春天來了，他變成美麗的天鵝，和天鵝一起飛走了。",
+      "answer_hint": "自由回答，例如：鴨媽媽的孩子裡有一隻又大又灰，沒有人想理他，他自己去找朋友，卻被母雞和黑貓嫌棄，只好離開。冬天他躲在蘆葦裡，看到天鵝，心裡又羨慕又難過。春天來了，他變成美麗的天鵝，和同伴一起飛回家。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
     },

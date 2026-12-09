@@ -286,7 +286,7 @@
       "word": "裂痕",
       "zhuyin": "ㄌㄧㄝˋ ㄏㄣˊ",
       "meaning": "裂縫",
-      "example_sentence": "地震後，牆壁上出現了一道長長的裂痕。",
+      "example_sentence": "舊杯子的邊緣有一道細細的裂痕，不能再用了。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -535,21 +535,21 @@
     {
       "id": "idiom_sentence:115BG2H11:亡羊補牢:b0150abf",
       "idiom_id": "idiom:115BG2H11:109d0c1b",
-      "rewritten": "玩具壞了，趕快修好還來得及，這叫亡羊補牢。",
+      "rewritten": "牧場主人發現羊圈破了個洞，趕快補好，免得其他羊再跑掉，這就是亡羊補牢。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L11生字延伸成語-蜘蛛救蛋.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG2H11:揚眉吐氣:79664e02",
       "idiom_id": "idiom:115BG2H11:ac516234",
-      "rewritten": "我練習了好久，終於拿到第一名，覺得揚眉吐氣。",
+      "rewritten": "弟弟之前總是學不會跳繩，努力練習後，今天終於連跳了一百下，覺得揚眉吐氣。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L11生字延伸成語-蜘蛛救蛋.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG2H11:顧此失彼:8c58a2ec",
       "idiom_id": "idiom:115BG2H11:cde3e17b",
-      "rewritten": "他一邊看電視一邊寫功課，結果顧此失彼，兩件事都沒做好。",
+      "rewritten": "媽媽又要煮菜又要接電話，一不小心就顧此失彼，把菜煮焦了。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L11生字延伸成語-蜘蛛救蛋.doc，WORD）"
     }
@@ -609,7 +609,7 @@
     {
       "id": "paragraph_summary:115BG2H11:afa8299c",
       "para_no": 1,
-      "summary": "鴿子媽媽發現蛋上有一道細細的裂痕，趕緊請大家救救她的寶貝蛋。",
+      "summary": "鴿子媽媽的蛋裂開了一條縫，她著急的四處向大家求助。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -617,7 +617,7 @@
     {
       "id": "paragraph_summary:115BG2H11:927bd494",
       "para_no": 2,
-      "summary": "小蜘蛛聽了，想起了女媧補天的故事。",
+      "summary": "小蜘蛛知道後，記起自己看過的女媧補天故事。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -625,7 +625,7 @@
     {
       "id": "paragraph_summary:115BG2H11:62171ca4",
       "para_no": 3,
-      "summary": "小蜘蛛決定學女媧補天，用自己吐的絲把蛋補好。",
+      "summary": "小蜘蛛學著女媧補天的做法，吐出細絲，一圈圈把蛋纏好。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -633,7 +633,7 @@
     {
       "id": "paragraph_summary:115BG2H11:b58b3273",
       "para_no": 4,
-      "summary": "在鴿子媽媽細心照顧下，小鴿子平安出生，小蜘蛛也放心的離開了。",
+      "summary": "鴿子媽媽細心照顧，小鴿子平安孵出來，小蜘蛛這才放心離開。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -641,7 +641,7 @@
   ],
   "main_idea": {
     "id": "main_idea:115BG2H11:0631ca6e",
-    "gist": "鴿子媽媽發現蛋裂開了，急得向大家求救。小蜘蛛想到女媧補天的故事，就用自己吐出的絲把蛋包好。鴿子媽媽細心照顧，小鴿子順利出生了。",
+    "gist": "鴿子媽媽的蛋出現了裂痕，她急著請大家幫忙。小蜘蛛想起女媧補天的故事，吐出絲把蛋一圈圈纏好。後來在鴿子媽媽的用心照顧下，小鴿子平安出生了。",
     "theme": "想想看過的故事或學過的事，可以幫我們找到解決問題的好方法。",
     "status": "draft",
     "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
@@ -649,13 +649,13 @@
       {
         "id": "main_idea_distractor:115BG2H11:vague",
         "type": "vague",
-        "text": "課文有許多小動物，大家一起度過快樂的一天。",
+        "text": "課文講了一個和小動物有關的故事，讀起來很有意思。",
         "status": "draft"
       },
       {
         "id": "main_idea_distractor:115BG2H11:offtopic",
         "type": "offtopic",
-        "text": "課文教我們要保護鳥蛋，不可以隨便去破壞鳥巢。",
+        "text": "課文教我們怎麼分辨不同的鳥，還有牠們愛吃什麼食物。",
         "status": "draft"
       }
     ]
@@ -665,7 +665,7 @@
       "id": "reading_question:115BG2H11:1e7ee9c6",
       "stem": "鴿子媽媽遇到了什麼問題？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "她的蛋上出現了一道細細的裂痕。",
+      "answer_hint": "她的蛋裂開了一道縫。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
@@ -673,31 +673,31 @@
       "id": "reading_question:115BG2H11:af70fbe5",
       "stem": "鴿子蛋有裂痕，可能會有什麼危險？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "蛋裡的小鴿子可能沒辦法平安出生。",
+      "answer_hint": "蛋裡的小鴿子可能孵不出來，沒辦法平安長大。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
     {
       "id": "reading_question:115BG2H11:35d7fe4f",
-      "stem": "請看課文插圖，故事的主角有誰？你怎麼知道？",
+      "stem": "這個故事裡有哪些主要角色？",
       "strategy_tag": "",
-      "answer_hint": "主角是鴿子、鴿子蛋和蜘蛛，因為他們幾乎每一頁都出現，而且畫在很明顯的位置。",
+      "answer_hint": "鴿子媽媽、鴿子蛋（小鴿子）和小蜘蛛。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
     {
       "id": "reading_question:115BG2H11:b4149136",
-      "stem": "請看課本第114頁，鴿子媽媽身旁的光芒，還有她飛下樹時的白色閃電，各表示什麼意思？",
+      "stem": "鴿子媽媽發現蛋有裂痕時，心情會怎麼樣？你從哪裡看得出來？",
       "strategy_tag": "比較評估",
-      "answer_hint": "上面的光芒表示鴿子媽媽發現裂痕時嚇了一跳；下面的白色閃電表示她很緊張、事情很緊急。",
+      "answer_hint": "她會很吃驚、很緊張，因為她心急的到處向大家求救。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
     {
       "id": "reading_question:115BG2H11:de92ddc7",
-      "stem": "請看插圖，鴿子蛋裂開的問題最後是誰解決的？用什麼方法？",
+      "stem": "鴿子蛋裂開的問題最後是誰解決的？用了什麼方法？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "是小蜘蛛，牠吐出蜘蛛絲，一圈一圈纏住蛋，把裂痕補好。",
+      "answer_hint": "是小蜘蛛。牠把自己吐的絲繞在蛋外面，一圈又一圈，把裂縫補起來。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
@@ -705,7 +705,7 @@
       "id": "reading_question:115BG2H11:ab746472",
       "stem": "小鴿子為什麼最後能平安出生？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "因為小蜘蛛的辦法成功了，鴿子媽媽也很細心的照顧。",
+      "answer_hint": "因為小蜘蛛補蛋的辦法有用，鴿子媽媽又照顧得很用心。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     },
@@ -713,7 +713,7 @@
       "id": "reading_question:115BG2H11:d029d5c0",
       "stem": "你覺得小蜘蛛有什麼優點？請從課文找出證明。",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "例如：牠很聰明又熱心。牠想到女媧補天的故事，用蜘蛛絲來補蛋，還主動幫忙。",
+      "answer_hint": "自由回答，例如：小蜘蛛很聰明，也很熱心。牠想起女媧補天的故事，就用蜘蛛絲補蛋，還主動去幫忙。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
     }

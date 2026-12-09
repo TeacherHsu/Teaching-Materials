@@ -325,7 +325,7 @@
       "word": "減重",
       "zhuyin": "ㄐㄧㄢˇ ㄓㄨㄥˋ",
       "meaning": "減輕體重",
-      "example_sentence": "他最近想減重，所以不再喝含糖的飲料。",
+      "example_sentence": "叔叔想要減重，每天吃完晚餐都出門散步。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -534,7 +534,7 @@
     {
       "id": "idiom_sentence:115BG2H12:狡兔三窟:10fa5d89",
       "idiom_id": "idiom:115BG2H12:ef3dc3e2",
-      "rewritten": "小狐狸準備了三個洞穴躲獵人，真是狡兔三窟。",
+      "rewritten": "小兔子在草地下挖了好幾個洞，隨時可以躲進去，真是狡兔三窟。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
     },
@@ -548,7 +548,7 @@
     {
       "id": "idiom_sentence:115BG2H12:無理取鬧:f4604b73",
       "idiom_id": "idiom:115BG2H12:308ac45c",
-      "rewritten": "弟弟沒有道理的躺在地上哭，真是無理取鬧。",
+      "rewritten": "小象想要的玩具賣完了，就躺在地上大哭，這是無理取鬧的行為。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
     },
@@ -593,7 +593,7 @@
       "guide": "",
       "analysis": "",
       "examples": [
-        "媽媽天天煮晚餐。",
+        "爸爸天天煮早餐。",
         "弟弟夜夜聽故事。"
       ],
       "examples_status": "draft",
@@ -606,7 +606,7 @@
     {
       "id": "paragraph_summary:115BG2H12:f6133960",
       "para_no": 1,
-      "summary": "月亮上住著一位姑娘和玉兔，玉兔每天都在搗仙藥。",
+      "summary": "月亮上有一位姑娘，還有一隻天天搗藥的玉兔。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -614,7 +614,7 @@
     {
       "id": "paragraph_summary:115BG2H12:cda4bea8",
       "para_no": 2,
-      "summary": "胖胖的吳剛到月亮上想要仙藥減重，姑娘要他先把桂樹砍倒。",
+      "summary": "想減重的吳剛來到月亮上找仙藥，姑娘要他先把桂樹砍倒。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -622,7 +622,7 @@
     {
       "id": "paragraph_summary:115BG2H12:ea70f83b",
       "para_no": 3,
-      "summary": "吳剛不停砍樹，桂樹沒倒，他的身體卻瘦了下來。",
+      "summary": "吳剛砍了又砍，桂樹一直沒倒，他的肚子卻漸漸變小了。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -630,7 +630,7 @@
     {
       "id": "paragraph_summary:115BG2H12:47a8ca80",
       "para_no": 4,
-      "summary": "吳剛才明白，是運動讓他變瘦了。",
+      "summary": "他這才發現，多活動身體就是減重的好辦法。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -638,8 +638,8 @@
   ],
   "main_idea": {
     "id": "main_idea:115BG2H12:db8ee584",
-    "gist": "吳剛為了求仙藥來到月亮上，姑娘要他每天去砍桂樹。吳剛砍了又砍，肚子慢慢變小，才知道玉兔搗藥其實是在做體操，每天運動才是最好的減重辦法。",
-    "theme": "每天運動，才能讓身體健康、體重變輕。",
+    "gist": "吳剛想減重，到月亮上找仙藥，姑娘卻要他去砍一棵砍不倒的桂樹。他天天砍，肚子越來越小，才明白玉兔搗藥其實是在做體操，常運動才是減重的好方法。",
+    "theme": "天天運動，身體會更健康，比找仙藥更有用。",
     "status": "draft",
     "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
     "distractors": [
@@ -668,33 +668,33 @@
     },
     {
       "id": "reading_question:115BG2H12:f1e76667",
-      "stem": "吳剛為什麼要到月亮上？",
+      "stem": "吳剛去月亮上是為了做什麼？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "因為他想找能讓自己變瘦的仙藥。",
+      "answer_hint": "他是去找能幫他減重的仙藥。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
     {
       "id": "reading_question:115BG2H12:0cb3537f",
-      "stem": "吳剛為什麼躺在地上又哭又鬧？",
+      "stem": "吳剛為什麼在地上又哭又鬧？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "因為他找不到仙藥，覺得很失望。",
+      "answer_hint": "因為他找不到仙藥，心裡很失望。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
     {
       "id": "reading_question:115BG2H12:1005bd24",
-      "stem": "請看插圖，玉兔搗仙藥的「搗」是什麼意思？",
+      "stem": "玉兔搗仙藥的「搗」是什麼意思？請猜猜看。",
       "strategy_tag": "",
-      "answer_hint": "可以回答：玉兔拿著棒子在大容器裡敲打，所以「搗」是把東西放在容器裡，用棒子用力敲碎。",
+      "answer_hint": "自由回答，例如：「搗」是把藥放在容器裡，用棒子用力敲碎。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
     {
       "id": "reading_question:115BG2H12:431b2dfc",
-      "stem": "請看課本第123頁，吳剛躺在地上哭鬧，你有什麼感覺？他可以用什麼方法拿到仙藥？",
+      "stem": "吳剛躺在地上又哭又鬧，讓人有什麼感覺？他可以用什麼方法拿到仙藥？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "他像在鬧脾氣的小孩，讓人覺得好笑。他可以客氣的請教姑娘，也許姑娘會願意幫忙。",
+      "answer_hint": "自由回答，例如：他像在鬧脾氣的小孩，讓人覺得好笑；他可以客氣的向姑娘請教，也許姑娘會願意幫忙。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
@@ -702,7 +702,7 @@
       "id": "reading_question:115BG2H12:e502d484",
       "stem": "姑娘是用什麼方法幫吳剛變瘦的？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "她請吳剛每天去砍一棵怎麼也砍不倒的桂樹，讓他天天運動。",
+      "answer_hint": "她叫吳剛每天去砍那棵怎麼也砍不倒的桂樹，讓他一直活動身體。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
@@ -710,7 +710,7 @@
       "id": "reading_question:115BG2H12:622c45bb",
       "stem": "這一課的玉兔搗藥，和大家聽過的傳說有什麼不一樣？為什麼？",
       "strategy_tag": "比較評估",
-      "answer_hint": "傳說裡，月亮上的姑娘是嫦娥，吳剛是被罰去砍桂樹；這一課把吳剛寫成想減重的人，故事變得更有趣，也更有創意。",
+      "answer_hint": "傳說裡的姑娘是嫦娥，吳剛是因為受罰才不停砍桂樹；這一課作者換了新情節，把吳剛變成想減重的人，讓故事更好玩。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     },
@@ -718,7 +718,7 @@
       "id": "reading_question:115BG2H12:b13192e6",
       "stem": "你覺得作者想告訴我們什麼道理？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "運動才是最好的減重方法，比仙藥還有效。",
+      "answer_hint": "要靠天天運動，才能減重又健康，不是靠仙藥。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L12閱讀理解提問-玉兔搗藥.doc）"
     }

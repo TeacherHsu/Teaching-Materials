@@ -629,7 +629,7 @@
     {
       "id": "idiom_sentence:115BG2H06:口蜜腹劍:def22aba",
       "idiom_id": "idiom:115BG2H06:2358b99d",
-      "rewritten": "那個人嘴上說得很好聽，心裡卻想害人，真是口蜜腹劍。",
+      "rewritten": "故事裡的壞狐狸嘴上說得很好聽，心裡卻想騙走小雞，真是口蜜腹劍。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L06生字延伸成語-好好的說話.doc，WORD）"
     },
@@ -650,14 +650,14 @@
     {
       "id": "idiom_sentence:115BG2H06:壽比南山:d3606ad6",
       "idiom_id": "idiom:115BG2H06:263d9f8e",
-      "rewritten": "在爺爺八十大壽那天，我祝他壽比南山，天天開心。",
+      "rewritten": "鄰居王爺爺八十歲生日，大家都祝他壽比南山。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L06生字延伸成語-好好的說話.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG2H06:信口開河:1280a0c7",
       "idiom_id": "idiom:115BG2H06:2a31c1fb",
-      "rewritten": "他說話常常信口開河，所以大家不太相信他。",
+      "rewritten": "小猴子沒想清楚就信口開河，說自己一跳就能跳上月亮。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L06生字延伸成語-好好的說話.doc，WORD）"
     }
@@ -741,7 +741,7 @@
     {
       "id": "paragraph_summary:115BG2H06:5a09b9f1",
       "para_no": 4,
-      "summary": "那位同學後來學會把話說完整，也說得更有禮貌。",
+      "summary": "那位同學重新練習，把話說得完整，也更客氣。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -749,7 +749,7 @@
     {
       "id": "paragraph_summary:115BG2H06:a32447f8",
       "para_no": 5,
-      "summary": "語安希望好朋友也寫信，說說學校的有趣事情。",
+      "summary": "語安盼望好朋友回信，把學校發生的好玩事告訴他。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -765,8 +765,8 @@
   ],
   "main_idea": {
     "id": "main_idea:115BG2H06:8389f419",
-    "gist": "語安寫信給搬家的好朋友，說了班上有位同學回答問題時話沒說完整而鬧出笑話的事，也希望朋友回信分享學校裡的趣事。從故事可以知道，把話說完整、說得有禮貌，別人才聽得清楚。",
-    "theme": "說話時用字有禮貌、句子說完整，別人才能聽得更明白。",
+    "gist": "搬家的好朋友不在身邊，語安很想念她，就寫信說起班上的一件笑話：有位同學回答問題時沒把話說完整。語安也盼望朋友回信，說說那裡的趣事。",
+    "theme": "說話要客氣，把意思說完整，別人才容易聽懂。",
     "status": "draft",
     "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
     "distractors": [
@@ -779,7 +779,7 @@
       {
         "id": "main_idea_distractor:115BG2H06:offtopic",
         "type": "offtopic",
-        "text": "課文介紹怎麼寫一封信，還有信封上要寫什麼。",
+        "text": "課文告訴我們搬家時要準備哪些東西，怎麼整理行李。",
         "status": "draft"
       }
     ]
@@ -787,9 +787,9 @@
   "reading_questions": [
     {
       "id": "reading_question:115BG2H06:d98585fc",
-      "stem": "請看課文插圖，語安正在做什麼？",
+      "stem": "這篇課文裡，語安在做什麼事？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "他正在寫信。",
+      "answer_hint": "他正在寫信給好朋友。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）"
     },
@@ -803,7 +803,7 @@
     },
     {
       "id": "reading_question:115BG2H06:5bd1bd67",
-      "stem": "上生活課時，老師請大家說什麼事？",
+      "stem": "生活課上，老師請同學們分享什麼事？",
       "strategy_tag": "提取訊息",
       "answer_hint": "說下課時會做的事。",
       "status": "draft",
@@ -813,7 +813,7 @@
       "id": "reading_question:115BG2H06:97f69a64",
       "stem": "大家聽到那位同學的回答，為什麼會哈哈大笑？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "因為他說得太直接，又沒說完整，大家聽了覺得很好笑。",
+      "answer_hint": "因為他直接說出「小便」這個詞，聽起來不夠文雅，大家忍不住笑了。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）"
     },
@@ -821,15 +821,15 @@
       "id": "reading_question:115BG2H06:7718b072",
       "stem": "老師希望大家回答問題時，要怎麼說比較好？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "要把意思說完整。",
+      "answer_hint": "要把話說得意思完整。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）"
     },
     {
       "id": "reading_question:115BG2H06:e253a98b",
-      "stem": "請看課本第56頁的插圖，說說你看到什麼？這張圖想表達什麼？",
+      "stem": "同學想告訴老師，下課想先去上廁所，再去踢球。這句話可以怎麼說，才完整又有禮貌？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "可以回答：圖裡有兩朵想法雲，一朵是上廁所，一朵是踢球，旁邊有「先」和「再」，表示他想先上廁所，再去踢球。",
+      "answer_hint": "自由回答，例如：老師，我下課想先去上廁所，再去操場踢足球。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）"
     },
@@ -837,7 +837,7 @@
       "id": "reading_question:115BG2H06:b0f65f64",
       "stem": "這一課想告訴我們，好好的說話要注意哪些事？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "聽完問題先想一想，用有禮貌的話，把句子說完整，語氣也要好。",
+      "answer_hint": "要先想清楚再回答，用客氣的詞語，句子要說完整，語氣也要親切。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L06閱讀理解提問-好好的說話.doc）"
     },

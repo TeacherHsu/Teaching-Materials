@@ -392,7 +392,7 @@
       "word": "扭",
       "zhuyin": "ㄋㄧㄡˇ",
       "meaning": "身體左右搖擺",
-      "example_sentence": "弟弟在鏡子前扭一扭屁股，大家都被他逗笑了。",
+      "example_sentence": "音樂一響，小朋友就跟著節奏扭一扭身體。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -457,7 +457,7 @@
       "word": "努力",
       "zhuyin": "ㄋㄨˇ ㄌㄧˋ",
       "meaning": "把力量盡量使出來",
-      "example_sentence": "為了考好成績，我每天很努力的複習功課。",
+      "example_sentence": "為了把字寫得更漂亮，我每天很努力的練習。",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -470,7 +470,7 @@
       "word": "老天爺",
       "zhuyin": "ㄌㄠˇ ㄊㄧㄢ ㄧㄝˊ",
       "meaning": "天上可以主宰人命運的神",
-      "example_sentence": "奶奶抬頭對老天爺說：「謝謝祢讓天氣變好。」",
+      "example_sentence": "很久沒下雨，農夫抬頭看看天，對老天爺說：「請下一場雨吧。」",
       "example_status": "draft",
       "level": "basic",
       "image": null,
@@ -595,7 +595,7 @@
     {
       "id": "idiom_sentence:115BG2H04:一貧如洗:eb3505ac",
       "idiom_id": "idiom:115BG2H04:a4e9c490",
-      "rewritten": "大火過後，他們家什麼東西都沒剩下，變得一貧如洗。",
+      "rewritten": "故事裡的老爺爺小時候一貧如洗，連一件新衣服都買不起。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L04生字延伸成語-一場雨.doc，WORD）"
     },
@@ -609,14 +609,14 @@
     {
       "id": "idiom_sentence:115BG2H04:虎頭蛇尾:d1a3d6c4",
       "idiom_id": "idiom:115BG2H04:36175900",
-      "rewritten": "寫字寫到一半就不寫了，這樣虎頭蛇尾，是不行的。",
+      "rewritten": "小狐狸一開始畫得很認真，後來越畫越隨便，最後只畫了幾筆，真是虎頭蛇尾。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L04生字延伸成語-一場雨.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG2H04:拖泥帶水:2f9f6b46",
       "idiom_id": "idiom:115BG2H04:40e91e7c",
-      "rewritten": "收拾書包時一下找這個，一下找那個，這樣拖泥帶水會來不及。",
+      "rewritten": "小熊做事拖泥帶水，穿一隻鞋子就穿了半天，還沒出門。",
       "status": "draft",
       "source": "dabutie:生字延伸成語（2下L04生字延伸成語-一場雨.doc，WORD）"
     }
@@ -631,8 +631,8 @@
       "guide": "",
       "analysis": "",
       "examples": [
-        "不高也不矮",
-        "不胖也不瘦"
+        "不大也不小",
+        "不早也不晚"
       ],
       "examples_status": "draft",
       "status": "ready",
@@ -692,7 +692,7 @@
     {
       "id": "paragraph_summary:115BG2H04:2197775a",
       "para_no": 1,
-      "summary": "下了一場雨，農夫覺得雨量剛剛好，不多也不少。",
+      "summary": "天上落下一場雨，農夫覺得雨水剛剛好，正好夠稻子用。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -700,7 +700,7 @@
     {
       "id": "paragraph_summary:115BG2H04:9b31c78b",
       "para_no": 2,
-      "summary": "小草覺得這場雨下得太多了。",
+      "summary": "小草覺得雨水太多，因為蚯蚓的家被淹了。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -708,7 +708,7 @@
     {
       "id": "paragraph_summary:115BG2H04:30a2066e",
       "para_no": 3,
-      "summary": "小河卻覺得這場雨下得太少了。",
+      "summary": "小河覺得雨水不夠，小蝌蚪游不到池塘。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -716,7 +716,7 @@
     {
       "id": "paragraph_summary:115BG2H04:98ff9a84",
       "para_no": 4,
-      "summary": "老天爺聽了大家的話，不知道這場雨到底算多還是少。",
+      "summary": "老天爺聽了各種說法，想不出這場雨到底是多還是少。",
       "structure_role": "",
       "status": "draft",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -724,7 +724,7 @@
   ],
   "main_idea": {
     "id": "main_idea:115BG2H04:f1f54f40",
-    "gist": "天上下了一場雨，農夫覺得雨量剛剛好，小草卻說雨太多，小河又說雨太少。大家的想法都不一樣，連老天爺也搞不清楚這場雨到底是多還是少。",
+    "gist": "一場雨落下來，每個人的感受都不同：農夫覺得剛好，小草覺得太多，小河覺得太少。老天爺聽了，也不知道這場雨到底算多還是少。",
     "theme": "每個人需要的不一樣，看事情要多觀察、多了解，也要尊重別人的想法。",
     "status": "draft",
     "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
@@ -762,9 +762,9 @@
     },
     {
       "id": "reading_question:115BG2H04:a64a3b83",
-      "stem": "請看課本第38、39頁，說說看，雨帶來了什麼樣的變化？",
+      "stem": "這場雨讓稻田和蚯蚓的家有什麼不一樣的變化？",
       "strategy_tag": "",
-      "answer_hint": "稻子和蘿蔔變得更青翠，稻草人也像在笑；可是蚯蚓的家淹了水，牠們只好愁眉苦臉的爬出來。",
+      "answer_hint": "稻子和蘿蔔喝飽了水，變得更青翠；蚯蚓的家淹了水，牠們只好爬出來。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L04閱讀理解提問-一場雨.doc）"
     },
@@ -778,9 +778,9 @@
     },
     {
       "id": "reading_question:115BG2H04:053127f6",
-      "stem": "請看課本第40、41頁，說說看，這場雨影響了誰？你從哪裡看出來？",
+      "stem": "如果水太少，小蝌蚪會遇到什麼困難？心情可能怎麼樣？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "影響了小蝌蚪，因為水太少，牠們游不到池塘，畫面中有隻蝌蚪看起來很難過。",
+      "answer_hint": "牠們游不到池塘，心情可能會很難過、很著急。",
       "status": "draft",
       "source": "dabutie:15閱讀理解提問（2下L04閱讀理解提問-一場雨.doc）"
     },
