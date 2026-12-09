@@ -1,11 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下第 2～12 課匯入完成，等 CF 審核草稿（分支 `feat/volumes-115b`，審核前不合併）
+## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下第 2～12 課核准上線（已合併 main）
 <!-- AUTO-RESUME: none -->
 - 2026-12-09 晚：CF 裁定 8 項（1B 2B 3A 4A 5B 6A 7A 8B）已改進 rewrites；二下第 10 課新增反思題（`reading_questions_extra`，`apply_rewrites.py` 新支援）；blurb 修 2 則（二下第 12 課玉兔→吳剛）。
 - 生字造詞：新工具 `fill_char_examples.py` 補齊一下 208／213、二下 232／234 字（常用度≥5、讀音相符、排除清單）。
 - 綜合複習遊戲：寵物餵食、朗讀打怪、形似字跑酷 `G1B`／`G1B2`／`G2B`／`G2B2` 上架（年級頁 reviews）；跑酷錯字逐題看過，剔除 17 個真詞／異體。棋盤四款與偵探密室未做。
-- 接下來（等 CF）：在審核頁 `?preview=1#/review/<課次>` 核准 22 課草稿 → `test-idiom-sentence-contexts` 全綠才合併。
+- 2026-12-09 深夜：CF「全部核准並合併」→ 821 項改寫＋44 筆誘答核准（審核決定存 `~/mandarin-work/<冊別>/reviews/`），6 個破音字造詞教師指定（著、呢、都、吧、喝、呵）；全部閘門綠燈，`feat/volumes-115b` 合併到 main。
+- 未做（之後再排）：一下、二下的聆聽、課文結構表、我會應用、照樣造短語、討論題、延伸連結；棋盤四款與偵探密室。
 - 22 課匯入；成語圖 134 張（Codex OAuth，`gen_idiom_images.py`，總覽已給 CF 看）；改寫草稿由兩個子代理寫、Claude 抽查修 3 句並補 12 條成語句；誘答草稿 `~/mandarin-work/main-idea-distractors-115B-L02-12.json`；單元名稱與首頁簡介直接寫入 JSON。
 - 讀音：多音字依大補帖語詞解釋對簡編本義項判定；語詞注音因教育百科 HTTP 429 改用簡編本離線詞庫（新工具 `apply_word_zhuyin_concised.py`，覆寫檔 `~/mandarin-work/<冊別>/word-zhuyin-overrides.json`）。CF 已確認全部 86 筆（謝謝＝ㄒㄧㄝˋ ˙ㄒㄧㄝ、一步一步＝ㄧˊ ㄅㄨˋ ㄧˊ ㄅㄨˋ、兒＝ㄦˊ），已改為教師裁定字串。
 - 修匯入器：略過 Word 鎖定檔 `~$*`（一下第 9 課抓錯檔）；段落大意課界 regex 只收數字（「下課」被當課界）；低年級成語例句同行與行首「⎢」；Word EQ 專名號欄位碼殘留（二下第 10、11 課語詞解釋）；直書括號「︵︶」→「（）」。`fetch-word-zhuyin.mjs` 加 `--delay`；`test-main-idea.mjs` 課數改讀 course-index。pytest 74 項。
