@@ -1,6 +1,6 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-09（晚上）｜家中 Mac｜Claude Code｜狀態：✅ 第 1 課補齊，等 CF 審核草稿（分支 `feat/volumes-115b`，審核前不合併）
+## 2026-12-09（晚上）｜家中 Mac｜Claude Code｜狀態：✅ 第 1 課補齊且 CF 已審核（分支 `feat/volumes-115b`，可合併）
 <!-- AUTO-RESUME: none -->
 - CF 指示：(1) 生圖呼叫 Codex (2) 呀＝˙ㄧㄚ、著＝˙ㄓㄜ、哇＝˙ㄨㄚ 已確認，override 改為教師裁定 (3) 補齊第 1 課。
 - 成語：低年級 05 PDF 是雙欄，兩條成語的解釋會交錯；改讀 05 WORD 版（`extractors/idioms.py` 支援 .doc、「例：」開頭例句）。11 張成語理解圖用 `tools/dabutie/gen_idiom_images.py`（Codex OAuth，畫面描述在 `idiom_image_prompts.json`，960×960 WebP、square-contain），已逐張目視抽查。
@@ -8,7 +8,8 @@
 - 改寫草稿（status=draft，原文在 `~/mandarin-work/<冊別>/rewrite-queue/`，改寫正本 `~/mandarin-work/<冊別>/rewrites/lesson01.json`）：語詞例句（15＋17）、成語情境句（5＋6）、句型範例、段落大意、主旨、閱讀提問與答案提示；主旨誘答 `~/mandarin-work/main-idea-distractors-115B-L01.json`。單元名稱與首頁簡介（blurb）直接寫在 JSON（不經審核流程），請 CF 一併看。
 - 驗收：只剩 `test-idiom-sentence-contexts` 失敗（要求成語情境句 approved，等 CF 審核）；其餘 test-*、validate、build、check-dist、check-workflow-completeness、pytest 70 項全過；變動檔 L0 通過（未帶名單）。
 - 未做：聆聽（低年級依統整活動分檔，需人工對應）、課文結構表、應用任務、照樣造短語、討論題、延伸連結、一字多義（本冊無字義辨正來源）。
-- 下一步：CF 在待審頁 `#/review/115BG1H01`、`#/review/115BG2H01` 核准 → `apply_review.py` 寫回 → 再跑 `approve-main-idea-distractors.mjs --by CF` → 全套測試綠燈後才可合併。`~/mandarin-work/OWNER.txt` 保留到合併為止。
+- 審核（2026-12-09）：CF 核准兩課全部條目；二下「世外桃源」改用 CF 備註句，二下語詞例句第 10（探險）、12（黑）依建議改寫後核准；誘答核准者 CF。審核紀錄累積在 `~/mandarin-work/<冊別>/reviews/lesson01.json`。全套測試、build、check-dist 全過。
+- （已完成）原下一步：CF 在待審頁 `#/review/115BG1H01`、`#/review/115BG2H01` 核准 → `apply_review.py` 寫回 → 再跑 `approve-main-idea-distractors.mjs --by CF` → 全套測試綠燈後才可合併。`~/mandarin-work/OWNER.txt` 保留到合併為止。
 
 ## 2026-12-09（下午）｜家中 Mac｜Claude Code｜狀態：➡️ 已接續於晚上一則（分支 `feat/volumes-115b`）
 <!-- AUTO-RESUME: none -->
