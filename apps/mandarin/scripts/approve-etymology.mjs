@@ -14,7 +14,7 @@ if (!by || !on) { console.error('需要 --by 與 --on'); process.exit(1); }
 
 const root = fileURLToPath(new URL('../public/data/', import.meta.url));
 let approved = 0;
-for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   if (only && volume.name !== only) continue;
   for (const filename of readdirSync(join(root, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const path = join(root, volume.name, filename);

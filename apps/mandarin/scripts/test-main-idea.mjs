@@ -9,7 +9,7 @@ let lessons = 0;
 let drafts = 0;
 let approved = 0;
 
-for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   for (const filename of readdirSync(join(root, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(readFileSync(join(root, volume.name, filename), 'utf8'));
     const mainIdea = lesson.main_idea;
@@ -40,5 +40,7 @@ for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.
   }
 }
 
-assert.equal(lessons, 55, 'every published lesson carries a main idea');
+const courseIndex = JSON.parse(readFileSync(join(root, 'course-index.json'), 'utf8'));
+const published = courseIndex.grades.flatMap((g) => g.volumes).flatMap((v) => v.units).flatMap((u) => u.lessons).length;
+assert.equal(lessons, published, 'every published lesson carries a main idea');
 console.log(`PASS: ${lessons} lessons — ${approved} approved distractors, ${drafts} awaiting review.`);

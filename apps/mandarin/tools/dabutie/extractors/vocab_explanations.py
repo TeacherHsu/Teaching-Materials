@@ -19,7 +19,7 @@ from pathlib import Path
 
 from lxml import etree
 
-from common import read_docx_paragraphs
+from common import read_docx_paragraphs, strip_word_field_codes
 
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 NS = {"w": W_NS}
@@ -227,6 +227,53 @@ def _parse_lookalikes(path: Path, todos: list[str]) -> list[dict]:
     return groups
 
 
+def _grid_row(tr) -> list[tuple[int, int, str]]:
+    """一列表格展開成 (起始欄, 跨欄數, 文字)；跨欄依 w:gridSpan。"""
+    out, col = [], 0
+    for tc in tr.findall("w:tc", NS):
+        gs = tc.find("w:tcPr/w:gridSpan", NS)
+        span = int(gs.get(f"{{{W_NS}}}val")) if gs is not None else 1
+        out.append((col, span, "".join(tc.itertext()).strip()))
+        col += span
+    return out
+
+
+def _parse_low_grade_word_tables(path: Path) -> list[dict]:
+    """低年級版（一下、二下）「■生字語詞解釋」是直書表格：由右到左一欄一個生字，
+    最右欄是列名（生字／本課語詞／語詞解釋／例句），第一列是序號「N.」。
+    兩字語詞會橫跨兩個生字欄（例：「旅行」跨「旅」「行」），序號取所跨欄中最小者，
+    char 依序號串起所跨生字。同一課分成多張表，依序號合併排序。"""
+    root = etree.fromstring(zipfile.ZipFile(path).read("word/document.xml"))
+    words: dict[int, dict] = {}
+    for tbl in root.findall(".//w:tbl", NS):
+        rows = [_grid_row(tr) for tr in tbl.findall("w:tr", NS)]
+        if len(rows) < 4 or not rows[0] or rows[0][-1][2] != "生字":
+            continue
+        label_row = {row[-1][2]: row for row in rows if row}
+        if not {"本課語詞", "語詞解釋"} <= set(label_row):
+            continue
+        nos = {c: int(m.group(1)) for c, _, txt in rows[0] if (m := re.match(r"^(\d+)[.．]$", txt))}
+        chars = {c: txt for c, _, txt in rows[1]}
+        def at(label: str, start: int) -> str:
+            for c, _, txt in label_row.get(label, []):
+                if c == start:
+                    return txt
+            return ""
+        for start, span, word in label_row["本課語詞"][:-1]:
+            covered = sorted((nos[c], c) for c in range(start, start + span) if c in nos)
+            if not word or not covered:
+                continue
+            no = covered[0][0]
+            words[no] = {
+                "no": no,
+                "word": word,
+                "meaning": at("語詞解釋", start).strip("。").strip(),
+                "example_sentence": at("例句", start) or None,
+                "char": "".join(chars.get(c, "") for _, c in covered),
+            }
+    return [words[k] for k in sorted(words)]
+
+
 def extract(work: Path, lesson_no: int) -> dict:
     path = find_converted_docx(work, lesson_no)
     if path is None:
@@ -243,6 +290,12 @@ def extract(work: Path, lesson_no: int) -> dict:
     source = f"dabutie:05形音輕鬆學（{path.name}，語詞解釋）"
 
     words = _parse_words(sections.get("語詞解釋", []))
+    if not words and "生字語詞解釋" in sections:
+        words = _parse_low_grade_word_tables(path)
+    for w in words:
+        for k in ("word", "meaning", "example"):
+            if isinstance(w.get(k), str):
+                w[k] = strip_word_field_codes(w[k])
     if not words:
         todos.append("05形音輕鬆學：■語詞解釋段落抽到 0 筆，請確認段落標題文字是否一致")
 

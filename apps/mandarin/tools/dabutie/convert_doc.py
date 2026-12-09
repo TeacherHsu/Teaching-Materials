@@ -7,6 +7,7 @@
       --src ~/mandarin-work/115AG3H/raw/大補帖 \\
       --work ~/mandarin-work/115AG3H \\
       --all
+  一下、二下等其他冊別加 --volume 115BG1H（預設 115AG3H）。
   python3 tools/dabutie/convert_doc.py --src ... --work ... --lesson 5
 
 沒有 Microsoft Word 時明確報錯（非 0 exit），不靜默略過。
@@ -23,9 +24,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-from common import SourceNotFoundError, resolve_path  # noqa: E402
-
-SECTION_NAME = "05形音輕鬆學(含語詞解釋)"
+from common import SourceNotFoundError  # noqa: E402
+from volumes import DEFAULT_VOLUME, get_volume, source_folder  # noqa: E402
 
 
 def _word_is_available() -> bool:
@@ -36,8 +36,9 @@ def _word_is_available() -> bool:
     return check.returncode == 0
 
 
-def find_doc_files(src: Path) -> list[Path]:
-    folder = resolve_path(src, "1.備課資料", SECTION_NAME, "WORD")
+def find_doc_files(src: Path, layout: dict | None = None) -> list[Path]:
+    """形音輕鬆學 WORD 資料夾裡的 .doc；資料夾位置依冊別 layout（三上 05、一下二下 04）。"""
+    folder = source_folder(src, layout, "vocab_explanations")
     docs = sorted(
         p for p in folder.iterdir()
         if p.is_file() and p.suffix.lower() == ".doc" and not p.name.startswith("~$") and not p.name.startswith("~WRL")
@@ -91,6 +92,21 @@ def convert_one(doc_path: Path, out_path: Path) -> None:
         tmp.unlink()
     if not out_path.exists():
         raise RuntimeError(f"轉檔後找不到輸出檔：{out_path}（AppleScript 回報成功但檔案未產生）")
+    verify_title(doc_path, out_path)
+
+
+def verify_title(doc_path: Path, out_path: Path) -> None:
+    """確認轉出的 docx 真的是這一課：檔名「…-課名.doc」的課名必須出現在內文。
+    2026-12-09 曾發生 Word 卡住時把前一份文件存成下一課的輸出（二下第 1 課變成一下內容）。"""
+    import zipfile
+    m = re.search(r"-([^-]+)\.docx?$", doc_path.name)
+    if not m:
+        return
+    title = m.group(1)
+    xml = zipfile.ZipFile(out_path).read("word/document.xml").decode("utf-8", "ignore")
+    if title not in re.sub(r"<[^>]+>", "", xml):
+        out_path.unlink()
+        raise RuntimeError(f"轉檔結果內文找不到課名「{title}」，可能存到別份文件，已刪除 {out_path.name}；請關閉 Word 所有文件後重轉。")
 
 
 def main():
@@ -100,6 +116,7 @@ def main():
     ap.add_argument("--lesson", type=int, help="只轉單一課")
     ap.add_argument("--all", action="store_true", help="轉全部找得到的課")
     ap.add_argument("--force", action="store_true", help="已存在也重轉")
+    ap.add_argument("--volume", default=DEFAULT_VOLUME, help=f"冊別代碼（預設 {DEFAULT_VOLUME}），見 volumes.py")
     args = ap.parse_args()
 
     src = Path(args.src).expanduser()
@@ -120,7 +137,7 @@ def main():
         sys.exit(2)
 
     try:
-        docs = find_doc_files(src)
+        docs = find_doc_files(src, get_volume(args.volume)["layout"])
     except SourceNotFoundError as e:
         print(f"[轉檔失敗] {e}", file=sys.stderr)
         sys.exit(2)

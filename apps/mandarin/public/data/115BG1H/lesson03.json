@@ -1,0 +1,1386 @@
+{
+  "lesson_id": "115BG1H03",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 3,
+  "title": "美好的一天",
+  "author": "",
+  "blurb": "找找看：美好的一天有哪些開心的事？",
+  "characters": [
+    {
+      "char": "涼",
+      "zhuyin": "ㄌㄧㄤˊ",
+      "stroke_count": 11,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "涼爽",
+        "清涼",
+        "涼風"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=涼",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "地",
+      "zhuyin": "ㄉㄧˋ",
+      "stroke_count": 6,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "地方",
+        "當地",
+        "地球"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=地",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "真",
+      "zhuyin": "ㄓㄣ",
+      "stroke_count": 10,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "真是",
+        "認真",
+        "真正"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=真",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "朵",
+      "zhuyin": "ㄉㄨㄛˇ",
+      "stroke_count": 6,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "花朵",
+        "耳朵",
+        "雲朵"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=朵",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "拍",
+      "zhuyin": "ㄆㄞ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拍攝",
+        "拍拍",
+        "拍照"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拍",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "照",
+      "zhuyin": "ㄓㄠˋ",
+      "stroke_count": 13,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "照顧",
+        "依照",
+        "照片"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=照",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "粉",
+      "zhuyin": "ㄈㄣˇ",
+      "stroke_count": 10,
+      "radical": "米",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "麵粉",
+        "粉紅",
+        "澱粉"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=粉",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "紅",
+      "zhuyin": "ㄏㄨㄥˊ",
+      "stroke_count": 9,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "紅色",
+        "粉紅",
+        "紅包"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=紅",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "色",
+      "zhuyin": "ㄙㄜˋ",
+      "stroke_count": 6,
+      "radical": "色",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "色彩",
+        "特色",
+        "角色"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=色",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "衣",
+      "zhuyin": "ㄧ",
+      "stroke_count": 6,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "衣服",
+        "衣物",
+        "上衣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=衣",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "服",
+      "zhuyin": "ㄈㄨˊ",
+      "stroke_count": 8,
+      "radical": "月",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "服務",
+        "衣服",
+        "服裝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=服",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "妹",
+      "zhuyin": "ㄇㄟˋ",
+      "stroke_count": 8,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "姐妹",
+        "兄妹",
+        "表妹"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=妹",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "像",
+      "zhuyin": "ㄒㄧㄤˋ",
+      "stroke_count": 14,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "像是",
+        "好像",
+        "想像"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=像",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "會",
+      "zhuyin": "ㄏㄨㄟˋ",
+      "stroke_count": 13,
+      "radical": "曰",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "會議",
+        "不會",
+        "社會"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=會",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "動",
+      "zhuyin": "ㄉㄨㄥˋ",
+      "stroke_count": 11,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "動物",
+        "活動",
+        "動作"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=動",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "帶",
+      "zhuyin": "ㄉㄞˋ",
+      "stroke_count": 11,
+      "radical": "巾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "帶來",
+        "攜帶",
+        "帶領"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=帶",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "給",
+      "zhuyin": "ㄍㄟˇ",
+      "stroke_count": 12,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "帶給"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=給",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "鳥",
+      "zhuyin": "ㄋㄧㄠˇ",
+      "stroke_count": 11,
+      "radical": "鳥",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "鳥類",
+        "候鳥",
+        "鳥巢"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鳥",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "滿",
+      "zhuyin": "ㄇㄢˇ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "滿足",
+        "充滿",
+        "滿滿"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滿",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "穿",
+      "zhuyin": "ㄔㄨㄢ",
+      "stroke_count": 9,
+      "radical": "穴",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "穿著",
+        "貫穿",
+        "穿越"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=穿",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H03:3c2fc891",
+      "word": "涼",
+      "zhuyin": "ㄌㄧㄤˊ",
+      "meaning": "微寒",
+      "example_sentence": "夏天吹來涼涼的風，坐在樹下好舒服。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:31b4b73b",
+      "word": "小鳥",
+      "zhuyin": "ㄒㄧㄠˇ ㄋㄧㄠˇ",
+      "meaning": "長尾飛禽的總稱。全身有羽毛，能飛行",
+      "example_sentence": "小鳥站在窗邊的樹枝上唱歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H03:cfd57739",
+      "word": "草地",
+      "zhuyin": "ㄘㄠˇ ㄉㄧˋ",
+      "meaning": "長滿青草的地方",
+      "example_sentence": "我們在草地上放風箏，玩得好開心。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H03:d5a4f4f5",
+      "word": "真",
+      "zhuyin": "ㄓㄣ",
+      "meaning": "的確、實在",
+      "example_sentence": "這道菜真好吃，我吃了兩碗飯。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:46905077",
+      "word": "滿",
+      "zhuyin": "ㄇㄢˇ",
+      "meaning": "全、遍、整個",
+      "example_sentence": "一下雨，操場上滿是小水坑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:55a24cba",
+      "word": "花朵",
+      "zhuyin": "ㄏㄨㄚ ㄉㄨㄛˇ",
+      "meaning": "花",
+      "example_sentence": "院子裡開了好多紅色的花朵。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H03:3afea33c",
+      "word": "拍照",
+      "zhuyin": "ㄆㄞ ㄓㄠˋ",
+      "meaning": "照相、攝影",
+      "example_sentence": "全家人站在大樹前拍照。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H03:ea442fa5",
+      "word": "穿",
+      "zhuyin": "ㄔㄨㄢ",
+      "meaning": "把衣物套妥在身上",
+      "example_sentence": "天冷了，我要穿上厚外套再出門。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:8ed55737",
+      "word": "粉紅色",
+      "zhuyin": "ㄈㄣˇ ㄏㄨㄥˊ ㄙㄜˋ",
+      "meaning": "由紅色和白色調出的顏色",
+      "example_sentence": "她的粉紅色書包上有一隻小兔子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H03:c7c55384",
+      "word": "衣服",
+      "zhuyin": "ㄧ ㄈㄨˊ",
+      "meaning": "泛指可以穿著的各種衣裳、服裝",
+      "example_sentence": "這件衣服太髒了，媽媽要拿去洗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H03:6934079d",
+      "word": "妹妹",
+      "zhuyin": "ㄇㄟˋ ˙ㄇㄟ",
+      "meaning": "年齡比自己年幼的女性",
+      "example_sentence": "妹妹比我小三歲，她很愛跟著我。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H03:0ef7dc21",
+      "word": "好像",
+      "zhuyin": "ㄏㄠˇ ㄒㄧㄤˋ",
+      "meaning": "如同、相似",
+      "example_sentence": "那朵雲好像一隻大白象。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H03:9abe3eba",
+      "word": "會",
+      "zhuyin": "ㄏㄨㄟˋ",
+      "meaning": "能、可以",
+      "example_sentence": "我的弟弟會自己穿鞋子了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:195e3cff",
+      "word": "動",
+      "zhuyin": "ㄉㄨㄥˋ",
+      "meaning": "事物改變原來的位置或脫離靜止狀態",
+      "example_sentence": "風一吹，樹葉就動了起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H03:da598c69",
+      "word": "帶給",
+      "zhuyin": "ㄉㄞˋ ㄍㄟˇ",
+      "meaning": "攜帶某樣事物交付他人",
+      "example_sentence": "奶奶帶給我一盒好吃的餅乾。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H03:3556c5fa",
+      "idiom": "設身處地",
+      "definition": "指假想自己處在他人地位或情況中。",
+      "related_char": "地",
+      "image": "idioms/設身處地.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:be5503d3",
+      "idiom": "心滿意足",
+      "definition": "指心理滿足如意。",
+      "related_char": "滿",
+      "image": "idioms/心滿意足.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:8609745d",
+      "idiom": "拍案叫絕",
+      "definition": "形容非常讚賞。",
+      "related_char": "拍",
+      "image": "idioms/拍案叫絕.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:e7f6d689",
+      "idiom": "面紅耳赤",
+      "definition": "形容人因緊張、焦急、害羞等而滿臉發紅的樣子。",
+      "related_char": "紅",
+      "image": "idioms/面紅耳赤.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:0ac71edc",
+      "idiom": "天衣無縫",
+      "definition": "比喻事物或計畫周密完美，沒有一絲破綻或缺點。",
+      "related_char": "衣",
+      "image": "idioms/天衣無縫.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:5f18592f",
+      "idiom": "聚精會神",
+      "definition": "形容專心致志，精神集中。",
+      "related_char": "會",
+      "image": "idioms/聚精會神.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H03:366619f8",
+      "idiom": "拖泥帶水",
+      "definition": "比喻言辭或行為不乾脆。",
+      "related_char": "帶",
+      "image": "idioms/拖泥帶水.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H03:設身處地:39b283fe",
+      "idiom_id": "idiom:115BG1H03:3556c5fa",
+      "rewritten": "小美看到弟弟找不到玩具很著急，她設身處地想一想，就陪他一起找。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:心滿意足:88d5dd98",
+      "idiom_id": "idiom:115BG1H03:be5503d3",
+      "rewritten": "吃完熱呼呼的晚餐，爸爸露出心滿意足的笑容。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:拍案叫絕:56623782",
+      "idiom_id": "idiom:115BG1H03:8609745d",
+      "rewritten": "哥哥在比賽中投進最後一球，大家都看得拍案叫絕。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:面紅耳赤:bdca92f5",
+      "idiom_id": "idiom:115BG1H03:e7f6d689",
+      "rewritten": "妹妹被誇獎了，不好意思得面紅耳赤。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:天衣無縫:dcd600a0",
+      "idiom_id": "idiom:115BG1H03:0ac71edc",
+      "rewritten": "他們兩人合作跳舞，動作一模一樣，真是天衣無縫。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:聚精會神:35add663",
+      "idiom_id": "idiom:115BG1H03:5f18592f",
+      "rewritten": "弟弟聚精會神的看著螞蟻搬餅乾，連媽媽叫他都沒聽到。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H03:拖泥帶水:1da0aa05",
+      "idiom_id": "idiom:115BG1H03:366619f8",
+      "rewritten": "小熊說要出門，卻一下找帽子，一下找鞋子，拖泥帶水的，半天還沒走。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H03:5157b7b3",
+      "category": "短語練習",
+      "head": "跑來跑去",
+      "structure": "動詞（動作）＋來＋動詞（動作）＋去",
+      "description": "描述一個動作不停的重複進行。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "找來找去",
+        "跳來跳去",
+        "爬來爬去"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L03短語句型造句-美好的一天.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H03:8d0b676b",
+      "category": "造句練習",
+      "head": "穿著粉紅色衣服的妹妹，在草地上跑來跑去，好像一朵會動的花。",
+      "structure": "穿著粉紅色衣服的妹妹，在草地上跑來跑去，好像一朵會動的花。",
+      "description": "透過「好像」來指某樣事物的特質與另一件事物很相近。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小貓躺在沙發上，好像一團軟軟的毛線。",
+        "彎彎的橋好像一條長長的彩帶。",
+        "黑黑的烏雲好像一床大棉被。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L03短語句型造句-美好的一天.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H03:c10a7eb3",
+      "category": "短句練習",
+      "head": "我們不停的拍照。",
+      "structure": "名詞（誰）＋不停的＋動詞（做什麼事）。",
+      "description": "用「不停的」來表示某個動作持續進行著。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "哥哥不停的打球。",
+        "小狗不停的搖尾巴。",
+        "媽媽不停的切菜。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L03短語句型造句-美好的一天.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H03:1339f6e1",
+      "para_no": 1,
+      "summary": "一家人坐在草地上，吹著涼風，聽小鳥唱歌，一邊聊天一邊笑。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H03:8473523c",
+      "para_no": 2,
+      "summary": "山坡上到處都是花，妹妹穿著粉紅色的衣服在花旁邊跑，遠遠看像一朵會動的花。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H03:b17624bc",
+      "para_no": 3,
+      "summary": "我喜歡春天，因為春天讓這一天變得又美好又快樂。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H03:706be996",
+    "gist": "一家人春天到山上玩，在草地上聊天、看花，妹妹像一朵會動的花。這一天過得很開心。",
+    "theme": "春天的風景和家人相聚的時光，讓人覺得很幸福。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H03:vague",
+        "type": "vague",
+        "text": "課文寫了春天的一些事，讀起來很舒服。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H03:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼照相，還有怎麼挑選漂亮的衣服。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H03:4aaf8cbf",
+      "stem": "課文裡的一家人，到哪裡過美好的一天？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "到山上。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:82b38467",
+      "stem": "這家人在山上做些什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "去山上看花，還在樹下吃東西。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:7d9fbf55",
+      "stem": "「啾啾啾」是在形容什麼聲音？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "是小鳥的叫聲。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:4ab0a72d",
+      "stem": "課文為什麼說妹妹是「一朵會動的花」？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為山上的花是粉紅色，妹妹也穿著粉紅色的衣服，在花旁邊跑，遠遠看就像一朵會動的花。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:37619b13",
+      "stem": "說話的人為什麼說春天讓他過了美好的一天？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為全家人一起賞花，拍了好看的照片，又有說有笑，他覺得很難忘。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:85ce84f7",
+      "stem": "課文裡的「我」和妹妹是什麼關係？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "是一家人，「我」是妹妹的哥哥或姊姊。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:a22c46d0",
+      "stem": "課文用了哪些感覺，寫出春天很舒服？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "用皮膚感覺到涼涼的風，用耳朵聽到鳥叫聲，用眼睛看到滿山的花。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H03:0844d571",
+      "stem": "讀完這一課，作者想告訴我們什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "他很喜歡春天，也很感謝春天帶來的快樂時光。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H03:953e686c",
+      "char": "會",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "能、能夠",
+              "examples": [
+                "一定會實現"
+              ]
+            },
+            {
+              "definition": "集合、相見",
+              "examples": [
+                "會合",
+                "會面"
+              ]
+            },
+            {
+              "definition": "團體組織",
+              "examples": [
+                "教會",
+                "農會"
+              ]
+            },
+            {
+              "definition": "瞭解、領悟",
+              "examples": [
+                "體會"
+              ]
+            },
+            {
+              "definition": "時機",
+              "examples": [
+                "機會",
+                "適逢其會"
+              ]
+            },
+            {
+              "definition": "⑥\t多數人的聚會",
+              "examples": [
+                "宴會",
+                "晚會"
+              ]
+            },
+            {
+              "definition": "會—\t片刻，短暫的時間",
+              "examples": [
+                "一會"
+              ]
+            },
+            {
+              "definition": "會—\t管理財務帳目的人",
+              "examples": [
+                "會計"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H03:176dbb9d",
+      "char": "給",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "交付、授與",
+              "examples": [
+                "給錢"
+              ]
+            },
+            {
+              "definition": "替、為",
+              "examples": [
+                "請給我拿些吃的"
+              ]
+            },
+            {
+              "definition": "向",
+              "examples": [
+                "快給他道謝"
+              ]
+            },
+            {
+              "definition": "被、受",
+              "examples": [
+                "我給他騙了"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "供應",
+              "examples": [
+                "供給",
+                "自給自足"
+              ]
+            },
+            {
+              "definition": "授與、賜予",
+              "examples": [
+                "給與"
+              ]
+            },
+            {
+              "definition": "公職人員的薪俸",
+              "examples": [
+                "俸給"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H03:83fdf584",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "絡",
+          "zhuyin": null,
+          "example": "聯絡、熱絡"
+        },
+        {
+          "char": "紹",
+          "zhuyin": null,
+          "example": "介紹"
+        },
+        {
+          "char": "給",
+          "zhuyin": "ㄍㄟˇ",
+          "example": "給錢、付給"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:4d204dd5",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "象",
+          "zhuyin": null,
+          "example": "大象、現象"
+        },
+        {
+          "char": "橡",
+          "zhuyin": "ㄒㄧㄤˋ",
+          "example": "橡皮擦、橡皮筋"
+        },
+        {
+          "char": "像",
+          "zhuyin": "ㄒㄧㄤˋ",
+          "example": "相像、好像"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:01fb8ca4",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "報",
+          "zhuyin": null,
+          "example": "報紙、海報"
+        },
+        {
+          "char": "服",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "衣服、服務"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:7dc68067",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "包",
+          "zhuyin": "ㄅㄠ",
+          "example": "書包、包裝"
+        },
+        {
+          "char": "色",
+          "zhuyin": "ㄙㄜˋ",
+          "example": "顏色、色彩"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:0006d157",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "江",
+          "zhuyin": null,
+          "example": "江水、江流"
+        },
+        {
+          "char": "紅",
+          "zhuyin": "ㄏㄨㄥˊ",
+          "example": "紅色、臉紅"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:63287299",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "伯",
+          "zhuyin": null,
+          "example": "伯父、伯樂"
+        },
+        {
+          "char": "怕",
+          "zhuyin": "ㄆㄚˋ",
+          "example": "害怕、怕冷"
+        },
+        {
+          "char": "拍",
+          "zhuyin": "ㄆㄞ",
+          "example": "拍手、球拍"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:fddc78d9",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "直",
+          "zhuyin": "ㄓˊ",
+          "example": "直接、筆直"
+        },
+        {
+          "char": "真",
+          "zhuyin": "ㄓㄣ",
+          "example": "認真、真正"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:55c1a667",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "池",
+          "zhuyin": null,
+          "example": "池塘、水池"
+        },
+        {
+          "char": "他",
+          "zhuyin": null,
+          "example": "他們、他日"
+        },
+        {
+          "char": "地",
+          "zhuyin": "ㄉㄧˋ",
+          "example": "地方、場地"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:b6f89959",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "烏",
+          "zhuyin": null,
+          "example": "烏鴉、烏黑"
+        },
+        {
+          "char": "鳥",
+          "zhuyin": "ㄋㄧㄠˇ",
+          "example": "鳥窩、飛鳥"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H03:e7fd99b8",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "諒",
+          "zhuyin": null,
+          "example": "原諒、諒解"
+        },
+        {
+          "char": "涼",
+          "zhuyin": "ㄌㄧㄤˊ",
+          "example": "清涼、涼亭"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

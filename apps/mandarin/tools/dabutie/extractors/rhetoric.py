@@ -5,7 +5,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from common import cn_to_int, read_docx_paragraphs, resolve_path
+from common import cn_to_int, read_docx_paragraphs
+from volumes import not_in_volume, source_folder
 from extractors.sentence_patterns import LESSON_TAG_RE, NUM_PREFIX_RE
 
 
@@ -39,8 +40,10 @@ def parse_paragraphs(paragraphs: list[str]) -> list[dict]:
     return results
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "11修辭總表")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "rhetoric")
+    if folder is None:
+        return not_in_volume("rhetoric", items=[])
     cands = list(folder.glob("*.docx"))
     if not cands:
         return {"status": "missing", "source": str(folder), "items": []}

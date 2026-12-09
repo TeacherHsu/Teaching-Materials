@@ -54,6 +54,8 @@ const requiredTests = [
   ['跨年級閱讀選擇題對錯回饋', 'scripts/test-reading-question-feedback.mjs'],
   ['跨課複習', 'scripts/test-review-coverage.mjs'],
   ['圖片路徑接回 BASE_URL', 'scripts/test-image-src-base-resolution.mjs'],
+  ['年級頁上下學期分段', 'scripts/test-grade-page-volumes.mjs'],
+  ['課次代碼取年級（上／下學期）', 'scripts/test-lesson-grade.mjs'],
 ];
 
 const errors = [];

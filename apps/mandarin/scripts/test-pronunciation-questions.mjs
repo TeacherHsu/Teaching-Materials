@@ -11,7 +11,7 @@ const root = fileURLToPath(new URL('../public/data/', import.meta.url));
 
 let items = 0;
 const perVolume = {};
-for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   perVolume[volume.name] = 0;
   for (const filename of readdirSync(join(root, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(readFileSync(join(root, volume.name, filename), 'utf8'));

@@ -1,0 +1,1417 @@
+{
+  "lesson_id": "115BG1H07",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 7,
+  "title": "借筆",
+  "author": "",
+  "blurb": "想想看：借東西時要先做什麼？",
+  "characters": [
+    {
+      "char": "借",
+      "zhuyin": "ㄐㄧㄝˋ",
+      "stroke_count": 10,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "借用",
+        "租借",
+        "借助"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=借",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "筆",
+      "zhuyin": "ㄅㄧˇ",
+      "stroke_count": 12,
+      "radical": "竹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "筆記",
+        "鉛筆",
+        "蠟筆"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=筆",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "跟",
+      "zhuyin": "ㄍㄣ",
+      "stroke_count": 13,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "跟著",
+        "緊跟",
+        "跟隨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=跟",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "她",
+      "zhuyin": "ㄊㄚ",
+      "stroke_count": 6,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "她們"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=她",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "把",
+      "zhuyin": "ㄅㄚˇ",
+      "stroke_count": 7,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "把握",
+        "掃把",
+        "火把"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=把",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "拿",
+      "zhuyin": "ㄋㄚˊ",
+      "stroke_count": 10,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拿下",
+        "拿手",
+        "推拿"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拿",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "很",
+      "zhuyin": "ㄏㄣˇ",
+      "stroke_count": 9,
+      "radical": "彳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "很多",
+        "很少"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=很",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "都",
+      "zhuyin": "ㄉㄡ",
+      "stroke_count": 11,
+      "radical": "邑",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "都是"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=都",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "教師指定（CF 2026-12-09）"
+    },
+    {
+      "char": "每",
+      "zhuyin": "ㄇㄟˇ",
+      "stroke_count": 7,
+      "radical": "毋",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "每當",
+        "每隔",
+        "每天"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=每",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "家",
+      "zhuyin": "ㄐㄧㄚ",
+      "stroke_count": 10,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "家長",
+        "家庭",
+        "國家"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=家",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "今",
+      "zhuyin": "ㄐㄧㄣ",
+      "stroke_count": 4,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "今年",
+        "至今",
+        "今天"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=今",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "自",
+      "zhuyin": "ㄗˋ",
+      "stroke_count": 6,
+      "radical": "自",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "自己",
+        "來自",
+        "自然"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=自",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "己",
+      "zhuyin": "ㄐㄧˇ",
+      "stroke_count": 3,
+      "radical": "己",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "自己",
+        "知己"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=己",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "背",
+      "zhuyin": "ㄅㄟ",
+      "stroke_count": 9,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "背包",
+        "背負"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=背",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "書",
+      "zhuyin": "ㄕㄨ",
+      "stroke_count": 10,
+      "radical": "曰",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "書寫",
+        "讀書",
+        "書籍"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=書",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "包",
+      "zhuyin": "ㄅㄠ",
+      "stroke_count": 5,
+      "radical": "勹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "包括",
+        "麵包",
+        "包含"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=包",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "剛",
+      "zhuyin": "ㄍㄤ",
+      "stroke_count": 10,
+      "radical": "刀",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "剛剛",
+        "剛好",
+        "剛才"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=剛",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "整",
+      "zhuyin": "ㄓㄥˇ",
+      "stroke_count": 16,
+      "radical": "攴",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "整理",
+        "調整",
+        "整體"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=整",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H07:4a28520a",
+      "word": "借筆",
+      "zhuyin": "ㄐㄧㄝˋ ㄅㄧˇ",
+      "meaning": "暫時使用他人的筆",
+      "example_sentence": "小華想向同學借筆，因為他的筆沒有水了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H07:2abb250f",
+      "word": "跟",
+      "zhuyin": "ㄍㄣ",
+      "meaning": "對、向",
+      "example_sentence": "我跟老師說，我肚子有點痛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:49c9f35f",
+      "word": "她",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "女性第三人稱",
+      "example_sentence": "她是我們班的新同學。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:61c67a56",
+      "word": "把",
+      "zhuyin": "ㄅㄚˇ",
+      "meaning": "將",
+      "example_sentence": "小明把書放進書包裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:6c4489b7",
+      "word": "拿",
+      "zhuyin": "ㄋㄚˊ",
+      "meaning": "用手拿東西",
+      "example_sentence": "我伸手拿起桌上的蘋果。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:bcaeeafe",
+      "word": "很",
+      "zhuyin": "ㄏㄣˇ",
+      "meaning": "非常",
+      "example_sentence": "這朵花很香，我很喜歡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:48e17aff",
+      "word": "剛才",
+      "zhuyin": "ㄍㄤ ㄘㄞˊ",
+      "meaning": "方才、剛剛",
+      "example_sentence": "剛才還有太陽，現在卻下雨了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:2f4d3e97",
+      "word": "一整天",
+      "zhuyin": "ㄧˋ ㄓㄥˇ ㄊㄧㄢ",
+      "meaning": "全天",
+      "example_sentence": "小狗在家裡跑來跑去，玩了一整天。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:5b52db2f",
+      "word": "都",
+      "zhuyin": "ㄉㄡ",
+      "meaning": "甚至、也",
+      "example_sentence": "弟弟累得連話都不想說。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:89cc3a6b",
+      "word": "每天",
+      "zhuyin": "ㄇㄟˇ ㄊㄧㄢ",
+      "meaning": "天天、每一天",
+      "example_sentence": "哥哥每天騎腳踏車上學。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:bbc4f6c9",
+      "word": "回家",
+      "zhuyin": "ㄏㄨㄟˊ ㄐㄧㄚ",
+      "meaning": "返家",
+      "example_sentence": "下午放學後，我就回家寫功課。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:ec0a7f8c",
+      "word": "今天",
+      "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ",
+      "meaning": "現在的這一天",
+      "example_sentence": "今天的天氣很涼快。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:d7e28c2b",
+      "word": "自己",
+      "zhuyin": "ㄗˋ ㄐㄧˇ",
+      "meaning": "本身",
+      "example_sentence": "弟弟已經會自己穿衣服了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H07:9a175266",
+      "word": "背",
+      "zhuyin": "ㄅㄟ",
+      "meaning": "用背、肩膀來負荷、承擔",
+      "example_sentence": "媽媽背著大包包去買菜。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H07:c39a2f89",
+      "word": "書包",
+      "zhuyin": "ㄕㄨ ㄅㄠ",
+      "meaning": "學生裝書用的包",
+      "example_sentence": "我的書包裡有課本和水壺。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H07:849b5da5",
+      "idiom": "借花獻佛",
+      "definition": "比喻借用他人的東西來作人情。",
+      "related_char": "借",
+      "image": "idioms/借花獻佛.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:224d21d7",
+      "idiom": "生花妙筆",
+      "definition": "比喻文筆美妙，寫作能力佳。",
+      "related_char": "筆",
+      "image": "idioms/生花妙筆.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:71e005cd",
+      "idiom": "十拿九穩",
+      "definition": "比喻很有把握。",
+      "related_char": "拿",
+      "image": "idioms/十拿九穩.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:f671c262",
+      "idiom": "家喻戶曉",
+      "definition": "家家戶戶都知道，比喻事情、名聲傳播極廣。",
+      "related_char": "家",
+      "image": "idioms/家喻戶曉.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:e3f2b537",
+      "idiom": "自以為是",
+      "definition": "自認觀點與做法皆正確，不肯虛心接受別人意見。",
+      "related_char": "自",
+      "image": "idioms/自以為是.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:d68f479b",
+      "idiom": "知己知彼",
+      "definition": "了解自己以及對手的實力。",
+      "related_char": "己",
+      "image": "idioms/知己知彼.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H07:08df6079",
+      "idiom": "包羅萬象",
+      "definition": "形容內容豐富，應有盡有。",
+      "related_char": "包",
+      "image": "idioms/包羅萬象.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H07:借花獻佛:2e87d29d",
+      "idiom_id": "idiom:115BG1H07:849b5da5",
+      "rewritten": "奶奶給我一盒糖，我借花獻佛，請同學吃。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:生花妙筆:6445cc82",
+      "idiom_id": "idiom:115BG1H07:224d21d7",
+      "rewritten": "他寫的故事好精彩，真有一支生花妙筆。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:十拿九穩:2c08b7a9",
+      "idiom_id": "idiom:115BG1H07:71e005cd",
+      "rewritten": "這道數學題我很熟，十拿九穩可以考一百分。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:家喻戶曉:7aae4808",
+      "idiom_id": "idiom:115BG1H07:f671c262",
+      "rewritten": "這首兒歌家喻戶曉，每個小朋友都會唱。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:自以為是:b2da3155",
+      "idiom_id": "idiom:115BG1H07:e3f2b537",
+      "rewritten": "小公雞總是自以為是，不聽朋友的勸，結果走錯了路。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:知己知彼:596f2b5e",
+      "idiom_id": "idiom:115BG1H07:d68f479b",
+      "rewritten": "比賽前，哥哥先想想自己會什麼，也看看對手會什麼，這就是知己知彼。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H07:包羅萬象:6f6ba4ee",
+      "idiom_id": "idiom:115BG1H07:08df6079",
+      "rewritten": "這座圖書館的書包羅萬象，有故事、有科學，什麼都有。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H07:fb8cb2f4",
+      "category": "短語練習",
+      "head": "把筆拿走了",
+      "structure": "把＋名詞（什麼事物）＋動詞（動作）＋了",
+      "description": "描述對什麼事物做出什麼樣的動作。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "把玩具收好了",
+        "把牛奶喝完了"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L07短語句型造句-借筆.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H07:d4cee07d",
+      "category": "造句練習",
+      "head": "剛才你不在，我就拿了你的筆。",
+      "structure": "剛才你不在，我就拿了你的筆。",
+      "description": "此處的「剛才」，用來表示事情發生不久，描述時間的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "剛才下課鐘響了，我們都跑出教室。",
+        "剛才媽媽打電話來，說她快到家了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L07短語句型造句-借筆.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H07:d23426c5",
+      "category": "造句練習",
+      "head": "大光都不跟小可說話，也不跟她玩。",
+      "structure": "大光都不跟小可說話，也不跟她玩。",
+      "description": "同一個主詞，使用「也」字，可以把兩件事合併起來。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟愛吃蘋果，也愛吃香蕉。",
+        "小花要寫功課，也要掃地。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L07短語句型造句-借筆.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H07:bd89be42",
+      "category": "短句練習",
+      "head": "大光看起來很不高興。",
+      "structure": "名詞（人或物）＋看起來＋形容詞（怎麼樣）。",
+      "description": "描述什麼人或物的外表或狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "妹妹看起來很累。",
+        "小貓看起來好舒服。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L07短語句型造句-借筆.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H07:18f327fe",
+      "para_no": 1,
+      "summary": "一位同學想借另一位同學的筆，那位同學不在座位上，她就直接拿走了筆。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H07:b91133f7",
+      "para_no": 2,
+      "summary": "筆的主人回來後找不到筆，等到筆還回來，他很不高興。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H07:75c6e96c",
+      "para_no": 3,
+      "summary": "他一整天都不理那位同學。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H07:011aba07",
+      "para_no": 4,
+      "summary": "放學時，他自己背起書包，先走了。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H07:a346bcba",
+    "gist": "有同學沒說一聲，就拿走別人的筆，讓筆的主人很生氣。他一整天都不理她，放學也不和她一起走。",
+    "theme": "沒有得到同意，就拿別人的東西，會讓人不開心。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H07:vague",
+        "type": "vague",
+        "text": "課文寫了同學之間的一些事，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H07:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹各種文具怎麼使用，還有怎麼整理書包。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H07:24b73e5d",
+      "stem": "筆的主人發現筆被拿走了，他的心情怎麼樣？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他很不高興，所以一整天都不理那位同學。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:84213de8",
+      "stem": "拿筆的同學為什麼沒問過同意就拿筆？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為她忘了帶筆，剛好筆的主人又不在座位上，就先拿來用。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:6e70dbed",
+      "stem": "筆的主人為什麼生氣？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為她沒問過就拿走筆，也沒有說一聲，更沒有說對不起。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:38cf43ab",
+      "stem": "筆的主人怎麼表示他不高興？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "不和她說話，放學時自己先走。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:656126c8",
+      "stem": "你覺得拿筆的同學哪裡做錯了？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "沒問過就拿別人的東西，拿了以後也沒說，會讓朋友覺得不舒服。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:4a635a32",
+      "stem": "兩位同學原來的感情怎麼樣？你怎麼知道？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：原來是好朋友，因為他們以前都一起回家。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:83832875",
+      "stem": "借筆這件事前後，兩位同學的關係有什麼變化？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "以前會一起說話、一起回家，後來不再說話，放學也各走各的。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H07:b890a339",
+      "stem": "這一課還可以取什麼名字？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：「不問就拿」、「好朋友生氣了」。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H07:c8526db3",
+      "char": "都",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "甚至、也",
+              "examples": [
+                "一動都不動"
+              ]
+            },
+            {
+              "definition": "概括全部",
+              "examples": [
+                "我們都是學生"
+              ]
+            },
+            {
+              "definition": "已經",
+              "examples": [
+                "天都亮了"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H07:692a070f",
+      "char": "督",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "城市",
+              "examples": []
+            },
+            {
+              "definition": "中央政府及地方政府的所在地",
+              "examples": []
+            },
+            {
+              "definition": "背—負荷、擔負",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H07:5c9681ac",
+      "char": "背",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "胸部的後面，從後腰以上到脖子以下的部位",
+              "examples": [
+                "背痛"
+              ]
+            },
+            {
+              "definition": "泛指物體的反面或後面",
+              "examples": [
+                "刀背",
+                "背面"
+              ]
+            },
+            {
+              "definition": "用背部對著",
+              "examples": [
+                "背著太陽"
+              ]
+            },
+            {
+              "definition": "離開、拋棄",
+              "examples": [
+                "背棄",
+                "離鄉背井"
+              ]
+            },
+            {
+              "definition": "違反",
+              "examples": [
+                "背叛",
+                "違背"
+              ]
+            },
+            {
+              "definition": "⑥\t躲避、瞞著",
+              "examples": [
+                "背地裡"
+              ]
+            },
+            {
+              "definition": "⑦\t默念、記憶",
+              "examples": [
+                "背臺詞"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H07:e790b023",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "抱",
+          "zhuyin": null,
+          "example": "擁抱、抱歉"
+        },
+        {
+          "char": "泡",
+          "zhuyin": null,
+          "example": "泡沫、泡茶"
+        },
+        {
+          "char": "跑",
+          "zhuyin": null,
+          "example": "跑步、跑道"
+        },
+        {
+          "char": "包",
+          "zhuyin": "ㄅㄠ",
+          "example": "包裝、打包"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:71bd6cb4",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "已",
+          "zhuyin": null,
+          "example": "已經、而已"
+        },
+        {
+          "char": "己",
+          "zhuyin": "ㄐㄧˇ",
+          "example": "自己、知己"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:83b3c52e",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "令",
+          "zhuyin": null,
+          "example": "命令、口令"
+        },
+        {
+          "char": "今",
+          "zhuyin": "ㄐㄧㄣ",
+          "example": "今日、今天"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:a44ccba3",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "母",
+          "zhuyin": null,
+          "example": "母親、保母"
+        },
+        {
+          "char": "每",
+          "zhuyin": "ㄇㄟˇ",
+          "example": "每次、每天"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:600532b0",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "綱",
+          "zhuyin": null,
+          "example": "大綱、綱要"
+        },
+        {
+          "char": "鋼",
+          "zhuyin": null,
+          "example": "鋼鐵、鋼筆"
+        },
+        {
+          "char": "剛",
+          "zhuyin": "ㄍㄤ",
+          "example": "剛好、剛才"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:a5164a12",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "根",
+          "zhuyin": null,
+          "example": "樹根、根本"
+        },
+        {
+          "char": "跟",
+          "zhuyin": "ㄍㄣ",
+          "example": "跟隨、鞋跟"
+        },
+        {
+          "char": "很",
+          "zhuyin": "ㄏㄣˇ",
+          "example": "很好、很快"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:11442974",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "盒",
+          "zhuyin": null,
+          "example": "盒子、紙盒"
+        },
+        {
+          "char": "拿",
+          "zhuyin": "ㄋㄚˊ",
+          "example": "拿走、拿手"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:d8cdf398",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "它",
+          "zhuyin": null,
+          "example": "它們"
+        },
+        {
+          "char": "他",
+          "zhuyin": null,
+          "example": "他的"
+        },
+        {
+          "char": "她",
+          "zhuyin": "ㄊㄚ",
+          "example": "她們"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H07:d6bc95f8",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "錯",
+          "zhuyin": "ㄘㄨㄛˋ",
+          "example": "錯誤、對錯"
+        },
+        {
+          "char": "借",
+          "zhuyin": "ㄐㄧㄝˋ",
+          "example": "借過、借用"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ],
+      "4": [
+        "送",
+        "什",
+        "呢",
+        "生",
+        "日",
+        "要",
+        "爸",
+        "姐",
+        "束",
+        "做",
+        "張",
+        "卡",
+        "片",
+        "畫",
+        "寫",
+        "話",
+        "麼"
+      ],
+      "5": [
+        "窗",
+        "外",
+        "麻",
+        "雀",
+        "找",
+        "字",
+        "但",
+        "課",
+        "才",
+        "可",
+        "以",
+        "急",
+        "跳",
+        "先",
+        "再",
+        "遊",
+        "戲"
+      ],
+      "6": [
+        "毛",
+        "陽",
+        "光",
+        "兒",
+        "站",
+        "中",
+        "游",
+        "青",
+        "幫",
+        "忙",
+        "面",
+        "葉",
+        "船",
+        "拉",
+        "推",
+        "蟲",
+        "邊",
+        "蛙"
+      ],
+      "7": [
+        "借",
+        "筆",
+        "跟",
+        "她",
+        "把",
+        "拿",
+        "很",
+        "都",
+        "每",
+        "家",
+        "今",
+        "自",
+        "己",
+        "背",
+        "書",
+        "包",
+        "剛",
+        "整"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

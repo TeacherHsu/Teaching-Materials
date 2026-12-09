@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = path.join(root, 'public', 'data');
 let bad = 0; let ok = 0;
-for (const vol of fs.readdirSync(data).filter((n) => /^115AG\d/.test(n))) {
+for (const vol of fs.readdirSync(data).filter((n) => /^115[AB]G\d/.test(n))) {
   for (const f of fs.readdirSync(path.join(data, vol)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(data, vol, f), 'utf8'));
     const has = (lesson.reading_questions || []).some((q) => q.evidence?.length)

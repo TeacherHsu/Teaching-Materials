@@ -9,7 +9,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_docx_tables, resolve_path
+from common import find_lesson_file, read_docx_tables
+from volumes import not_in_volume, source_folder
 
 # 開頭的「數字.」是選擇性的：只有一個義項的字，原文常常不編號
 # （例如「蝸」只有一義，儲存格直接寫「動物名……。例蝸牛」沒有「1.」）。
@@ -75,8 +76,10 @@ def parse_table(table: list[list[str]]) -> list[dict]:
     return records
 
 
-def extract(src_dir: Path, lesson_no: int) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "06字義分析", "WORD")
+def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "word_meanings")
+    if folder is None:
+        return not_in_volume("word_meanings", records=[])
     path = find_lesson_file(folder, lesson_no, exts=(".docx",))
     if path is None:
         return {"status": "missing", "source": str(folder), "records": []}

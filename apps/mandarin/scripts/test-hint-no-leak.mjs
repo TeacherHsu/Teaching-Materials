@@ -10,7 +10,7 @@ import { pronunciationHints } from '../src/activities/pronunciationQuestions.js'
 
 const dataRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
 let n = 0;
-for (const vol of fs.readdirSync(dataRoot).filter((x) => /^115AG\d/.test(x))) {
+for (const vol of fs.readdirSync(dataRoot).filter((x) => /^115[AB]G\d/.test(x))) {
   for (const f of fs.readdirSync(path.join(dataRoot, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(dataRoot, vol, f), 'utf8'));
     for (const r of lesson.rhetoric || []) {
@@ -25,7 +25,7 @@ const lh = lookalikeHints({ chars: [{ char: '社', example: '社會' }, { char: 
 assert.ok(!lh[0].text.includes('社') && !lh[1].text.includes('社會'), '形似字前兩層不能露出正確字');
 // 第二版審查：提示不只看文字，念出來的內容（speak）也不能等於給答案
 let checkedSpeak = 0;
-for (const vol of fs.readdirSync(dataRoot).filter((x) => /^115AG\d/.test(x))) {
+for (const vol of fs.readdirSync(dataRoot).filter((x) => /^115[AB]G\d/.test(x))) {
   for (const f of fs.readdirSync(path.join(dataRoot, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(dataRoot, vol, f), 'utf8'));
     for (const c of lesson.characters || []) {

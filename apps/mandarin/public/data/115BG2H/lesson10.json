@@ -1,0 +1,1384 @@
+{
+  "lesson_id": "115BG2H10",
+  "volume": {
+    "code": "115BG2H",
+    "publisher": "翰林",
+    "grade": 2,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "二年級下學期國語課程"
+  },
+  "lesson_no": 10,
+  "title": "醜小鴨",
+  "author": "",
+  "blurb": "想想看：醜小鴨後來變成什麼？",
+  "characters": [
+    {
+      "char": "醜",
+      "zhuyin": "ㄔㄡˇ",
+      "stroke_count": 17,
+      "radical": "酉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "醜陋",
+        "美醜",
+        "醜化"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=醜",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "鴨",
+      "zhuyin": "ㄧㄚ",
+      "stroke_count": 16,
+      "radical": "鳥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鴨子",
+        "鴨蛋",
+        "水鴨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鴨",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "其",
+      "zhuyin": "ㄑㄧˊ",
+      "stroke_count": 8,
+      "radical": "八",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "其他",
+        "尤其",
+        "與其"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=其",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "特",
+      "zhuyin": "ㄊㄜˋ",
+      "stroke_count": 10,
+      "radical": "牛",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "特別",
+        "獨特",
+        "特色"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=特",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "抱",
+      "zhuyin": "ㄅㄠˋ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "抱怨",
+        "擁抱",
+        "抱歉"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=抱",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "破",
+      "zhuyin": "ㄆㄛˋ",
+      "stroke_count": 10,
+      "radical": "石",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "破壞",
+        "突破",
+        "破解"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=破",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "碗",
+      "zhuyin": "ㄨㄢˇ",
+      "stroke_count": 13,
+      "radical": "石",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "碗盤",
+        "碗筷",
+        "碗粿"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=碗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "煩",
+      "zhuyin": "ㄈㄢˊ",
+      "stroke_count": 13,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "煩惱",
+        "麻煩",
+        "煩躁"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=煩",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "雪",
+      "zhuyin": "ㄒㄩㄝˇ",
+      "stroke_count": 11,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "雪花",
+        "下雪",
+        "雪山"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=雪",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "餓",
+      "zhuyin": "ㄜˋ",
+      "stroke_count": 15,
+      "radical": "食",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "飢餓",
+        "挨餓",
+        "餓壞"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=餓",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "縮",
+      "zhuyin": "ㄙㄨㄛ",
+      "stroke_count": 17,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "縮短",
+        "退縮",
+        "縮小"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=縮",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "孤",
+      "zhuyin": "ㄍㄨ",
+      "stroke_count": 8,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "孤獨",
+        "孤單",
+        "孤立"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=孤",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "單",
+      "zhuyin": "ㄉㄢ",
+      "stroke_count": 12,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "單位",
+        "簡單",
+        "單字"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=單",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "掉",
+      "zhuyin": "ㄉㄧㄠˋ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "掉落",
+        "丟掉",
+        "掉下"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=掉",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "淚",
+      "zhuyin": "ㄌㄟˋ",
+      "stroke_count": 11,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "淚水",
+        "眼淚",
+        "淚珠"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=淚",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "鵝",
+      "zhuyin": "ㄜˊ",
+      "stroke_count": 18,
+      "radical": "鳥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "企鵝",
+        "天鵝",
+        "白鵝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鵝",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "飛",
+      "zhuyin": "ㄈㄟ",
+      "stroke_count": 9,
+      "radical": "飛",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "飛機",
+        "起飛",
+        "飛行"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=飛",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "迎",
+      "zhuyin": "ㄧㄥˊ",
+      "stroke_count": 8,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "迎接",
+        "歡迎",
+        "迎向"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=迎",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "蘆",
+      "zhuyin": "ㄌㄨˊ",
+      "stroke_count": 20,
+      "radical": "艸",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "葫蘆",
+        "蘆筍",
+        "蘆葦"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蘆",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "葦",
+      "zhuyin": "ㄨㄟˇ",
+      "stroke_count": 13,
+      "radical": "艸",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "蘆葦"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=葦",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG2H10:19f906f5",
+      "word": "醜小鴨",
+      "zhuyin": "ㄔㄡˇ ㄒㄧㄠˇ ㄧㄚ",
+      "meaning": "安徒生所寫的一篇童話故事主角",
+      "example_sentence": "睡前，媽媽常說醜小鴨的故事給我聽。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H10:cc708391",
+      "word": "其中",
+      "zhuyin": "ㄑㄧˊ ㄓㄨㄥ",
+      "meaning": "當中，在這中間",
+      "example_sentence": "書包裡有三本書，其中一本是故事書。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H10:17c479fa",
+      "word": "特別",
+      "zhuyin": "ㄊㄜˋ ㄅㄧㄝˊ",
+      "meaning": "與眾不同",
+      "example_sentence": "今天是我的生日，媽媽煮了特別的晚餐。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:709a1ec4",
+      "word": "抱",
+      "zhuyin": "ㄅㄠˋ",
+      "meaning": "用手臂與身體其他部位圍持住",
+      "example_sentence": "爸爸把迷路的小貓輕輕抱起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H10:1da39803",
+      "word": "打破",
+      "zhuyin": "ㄉㄚˇ ㄆㄛˋ",
+      "meaning": "破壞、擊碎",
+      "example_sentence": "他不小心把花瓶打破了，趕緊去拿掃把。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:a9b411a7",
+      "word": "碗盤",
+      "zhuyin": "ㄨㄢˇ ㄆㄢˊ",
+      "meaning": "飯碗和盤子",
+      "example_sentence": "吃完飯，我幫忙把碗盤拿到廚房洗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:d2ee2466",
+      "word": "麻煩",
+      "zhuyin": "ㄇㄚˊ ㄈㄢˊ",
+      "meaning": "令人煩心困擾的事",
+      "example_sentence": "下雨天衣服晾不乾，真是一件麻煩事。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:d73f72ae",
+      "word": "雪花",
+      "zhuyin": "ㄒㄩㄝˇ ㄏㄨㄚ",
+      "meaning": "從空中飄落的雪片。因雪片多呈六角形，如花一般，故稱「雪花」",
+      "example_sentence": "冬天的山上，雪花一片片落在樹枝上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:9160a8d7",
+      "word": "餓",
+      "zhuyin": "ㄜˋ",
+      "meaning": "肚子空，想吃東西的感覺",
+      "example_sentence": "午餐還沒吃，我餓得肚子咕咕叫。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H10:f484e6c0",
+      "word": "縮",
+      "zhuyin": "ㄙㄨㄛ",
+      "meaning": "由伸展狀態收了回來",
+      "example_sentence": "小烏龜一碰到東西，就把頭縮進殼裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H10:ab4eae64",
+      "word": "蘆葦",
+      "zhuyin": "ㄌㄨˊ ㄨㄟˇ",
+      "meaning": "植物名。果實下有白毛，可編織蘆蓆",
+      "example_sentence": "河邊長著高高的蘆葦，風一吹就沙沙響。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:f7718a14",
+      "word": "孤單",
+      "zhuyin": "ㄍㄨ ㄉㄢ",
+      "meaning": "單獨無依",
+      "example_sentence": "朋友都搬走了，他一個人在家覺得很孤單。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:6fa57b6b",
+      "word": "掉",
+      "zhuyin": "ㄉㄧㄠˋ",
+      "meaning": "落下",
+      "example_sentence": "樹上的蘋果掉下來，剛好落在我的籃子裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H10:63157ca4",
+      "word": "眼淚",
+      "zhuyin": "ㄧㄢˇ ㄌㄟˋ",
+      "meaning": "眼睛流出的淚水",
+      "example_sentence": "電影演到好朋友要分開，她難過得流下眼淚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:b9aec59c",
+      "word": "天鵝",
+      "zhuyin": "ㄊㄧㄢ ㄜˊ",
+      "meaning": "動物名。形似鵝，體大頸長，全身純白或黑",
+      "example_sentence": "天鵝有細長的脖子，在湖上游得很優雅。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H10:f6b008dc",
+      "word": "飛",
+      "zhuyin": "ㄈㄟ",
+      "meaning": "鳥類、昆蟲類或航空器騰行於空中",
+      "example_sentence": "一群大雁排成人字形，往南方飛去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H10:4f75df89",
+      "word": "迎接",
+      "zhuyin": "ㄧㄥˊ ㄐㄧㄝ",
+      "meaning": "向前接待",
+      "example_sentence": "全班站在門口，高興的迎接新同學。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG2H10:d26759a5",
+      "idiom": "出其不意",
+      "definition": "指趁人不備，出乎對方意料之外。",
+      "related_char": "其",
+      "image": "idioms/出其不意.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H10:0de12e22",
+      "idiom": "特立獨行",
+      "definition": "行為獨特，與一般人不同。",
+      "related_char": "特",
+      "image": "idioms/特立獨行.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H10:99bedbd1",
+      "idiom": "一語道破",
+      "definition": "一句話就把事理的真相說穿。",
+      "related_char": "破",
+      "image": "idioms/一語道破.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H10:b27a1bf0",
+      "idiom": "孤掌難鳴",
+      "definition": "比喻人孤立無助，難以成事。",
+      "related_char": "孤",
+      "image": "idioms/孤掌難鳴.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H10:6fa61f1c",
+      "idiom": "禍不單行",
+      "definition": "比喻不幸的事接二連三的發生。",
+      "related_char": "單",
+      "image": "idioms/禍不單行.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H10:38267d77",
+      "idiom": "迎刃而解",
+      "definition": "比喻事情很容易解決。",
+      "related_char": "迎",
+      "image": "idioms/迎刃而解.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG2H10:出其不意:b5542aad",
+      "idiom_id": "idiom:115BG2H10:d26759a5",
+      "rewritten": "我們趁他不注意，出其不意的送他一個生日驚喜。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H10:特立獨行:58eaf6ba",
+      "idiom_id": "idiom:115BG2H10:0de12e22",
+      "rewritten": "別人都愛玩電動，他卻喜歡種花，行事特立獨行。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H10:一語道破:72f30907",
+      "idiom_id": "idiom:115BG2H10:99bedbd1",
+      "rewritten": "魔術師的把戲，被小朋友一語道破，說出了祕密。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H10:孤掌難鳴:1de75e19",
+      "idiom_id": "idiom:115BG2H10:b27a1bf0",
+      "rewritten": "一個人要搬動大桌子太難了，孤掌難鳴，需要大家幫忙。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H10:禍不單行:c64833af",
+      "idiom_id": "idiom:115BG2H10:6fa61f1c",
+      "rewritten": "他先把雨傘弄丟，回家路上又跌了一跤，真是禍不單行。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H10:迎刃而解:d259f64c",
+      "idiom_id": "idiom:115BG2H10:38267d77",
+      "rewritten": "老師教了我們好方法，難題很快就迎刃而解了。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L10生字延伸成語-醜小鴨.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG2H10:1ea8aeaf",
+      "category": "短語練習",
+      "head": "雪花一片片落下",
+      "structure": "名詞（什麼事物）＋一＋疊字量詞＋動詞（動作）",
+      "description": "利用疊字量詞，描述事物的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "星星一顆顆亮起",
+        "汽車一輛輛駛過"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L10短語句型練習-醜小鴨.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H10:d2e3ddea",
+      "category": "短語練習",
+      "head": "又冷又餓的醜小鴨",
+      "structure": "又＋形容詞（怎麼樣）＋又＋形容詞（怎麼樣）＋的＋名詞（什麼事物）",
+      "description": "用「又」連接兩個形容詞，說明事物的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "又香又甜的蛋糕",
+        "又高又大的樹"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L10短語句型練習-醜小鴨.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H10:0f4c900e",
+      "category": "句型練習",
+      "head": "沒人跟他一起走，小鴨只好自己去找朋友。",
+      "structure": "沒人跟他一起走，小鴨只好自己去找朋友。",
+      "description": "「事件①，只好＋事件②」，發生事件①之後，沒有更好的辦法，只能選擇事件②。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "下大雨了，我們只好待在家裡看書。",
+        "公車開走了，爸爸只好牽著我走路回家。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L10短語句型練習-醜小鴨.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H10:d174bf78",
+      "category": "短句練習",
+      "head": "春天悄悄的到來。",
+      "structure": "名詞（人或事物）＋疊字副詞（怎麼樣）＋的＋動詞（動作）。",
+      "description": "運用疊字副詞形容動作。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "風輕輕的吹過來。",
+        "小貓靜靜的趴在窗邊。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L10短語句型練習-醜小鴨.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG2H10:acc486a1",
+      "para_no": 1,
+      "summary": "鴨媽媽的孩子裡，有一隻身體比較大，被大家叫作醜小鴨。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H10:dd63a380",
+      "para_no": 2,
+      "summary": "大狼狗、母雞和黑貓都不接納醜小鴨，不想跟他做朋友。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H10:1bdc444c",
+      "para_no": 3,
+      "summary": "沒有誰陪他，醜小鴨獨自望著天空，難過得流淚。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H10:5916af28",
+      "para_no": 4,
+      "summary": "春天來臨，醜小鴨發現自己變成了天鵝，和同伴們一起飛回家。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG2H10:fdf3d071",
+    "gist": "醜小鴨長得和別的小鴨不一樣，沒有人願意跟他做朋友，他又孤單又傷心。春天來了，他發現自己變成美麗的天鵝，和天鵝們一起飛回家。",
+    "theme": "遇到困難不要放棄，相信自己，耐心等待，就會有美好的一天。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG2H10:vague",
+        "type": "vague",
+        "text": "課文裡有許多動物角色，讀起來很有趣。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG2H10:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼照顧小鴨，還有鴨子愛吃什麼食物。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG2H10:f9bbed04",
+      "stem": "大家為什麼叫他醜小鴨？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他長得特別大，羽毛灰灰的，和其他小鴨不一樣。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:f5cf6c8d",
+      "stem": "醜小鴨為什麼要自己去找朋友？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他又灰又大，和毛茸茸的黃色小鴨不一樣，沒有人想理他，他只好自己去找朋友。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:6127c094",
+      "stem": "大狼狗為什麼聞了聞醜小鴨就走開？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如：因為醜小鴨看起來很奇怪，不是狼狗想找的東西。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:ab456ae3",
+      "stem": "醜小鴨被農夫收留後，為什麼又離開農舍？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為母雞嫌他不會下蛋，黑貓又責怪他弄破碗盤、惹來麻煩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:8f97d3c7",
+      "stem": "醜小鴨為什麼孤單的看著天空掉眼淚？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為大家都不喜歡他，沒有人願意接納他，他覺得好孤單。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:aece40b5",
+      "stem": "請用自己的話，把醜小鴨的故事說一遍。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：鴨媽媽的孩子裡有一隻又大又灰，沒有人想理他，他自己去找朋友，卻被母雞和黑貓嫌棄，只好離開。冬天他躲在蘆葦裡，看到天鵝，心裡又羨慕又難過。春天來了，他變成美麗的天鵝，和同伴一起飛回家。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:6e6e1898",
+      "stem": "醜小鴨的故事想告訴我們什麼道理？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "就算被別人看不起，也要相信自己有優點，耐心等待，總有一天會有好結果。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L10閱讀理解提問-醜小鴨.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H10:a0e1b2c3",
+      "stem": "如果班上來了一位新同學，你想怎麼認識他？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：先和他說說話、問他喜歡什麼，再看看他做了什麼事，不要只看外表就決定喜不喜歡他。",
+      "status": "approved",
+      "source": "original:draft（教師自撰，無對應大補帖來源）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG2H10:f9007799",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "坡",
+          "zhuyin": null,
+          "example": "山坡、坡地"
+        },
+        {
+          "char": "波",
+          "zhuyin": null,
+          "example": "波動、波浪"
+        },
+        {
+          "char": "破",
+          "zhuyin": "ㄆㄛˋ",
+          "example": "破裂、破壞"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:df56c4a0",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "飽",
+          "zhuyin": "ㄅㄠˇ",
+          "example": "飽滿、飽足"
+        },
+        {
+          "char": "泡",
+          "zhuyin": null,
+          "example": "泡沫、泡茶"
+        },
+        {
+          "char": "抱",
+          "zhuyin": "ㄅㄠˋ",
+          "example": "抱怨、擁抱"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:694c035b",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "待",
+          "zhuyin": null,
+          "example": "等待、期待"
+        },
+        {
+          "char": "持",
+          "zhuyin": "ㄔˊ",
+          "example": "保持、持續"
+        },
+        {
+          "char": "特",
+          "zhuyin": "ㄊㄜˋ",
+          "example": "奇特、特殊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:c54e781a",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "鴉",
+          "zhuyin": null,
+          "example": "烏鴉、塗鴉"
+        },
+        {
+          "char": "鴨",
+          "zhuyin": "ㄧㄚ",
+          "example": "鴨蛋、烤鴨"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:01dfce90",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "弧",
+          "zhuyin": null,
+          "example": "弧線、弧度"
+        },
+        {
+          "char": "狐",
+          "zhuyin": null,
+          "example": "狐狸、狐疑"
+        },
+        {
+          "char": "孤",
+          "zhuyin": "ㄍㄨ",
+          "example": "孤單、孤兒"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:544cf641",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "電",
+          "zhuyin": null,
+          "example": "閃電、電話"
+        },
+        {
+          "char": "雷",
+          "zhuyin": null,
+          "example": "打雷、雷聲"
+        },
+        {
+          "char": "雲",
+          "zhuyin": null,
+          "example": "白雲、雲層"
+        },
+        {
+          "char": "雪",
+          "zhuyin": "ㄒㄩㄝˇ",
+          "example": "下雪、雪人"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "旅",
+        "行",
+        "妙",
+        "公",
+        "園",
+        "針",
+        "尖",
+        "狗",
+        "士",
+        "貓",
+        "探",
+        "險",
+        "黑",
+        "傘",
+        "由",
+        "哇",
+        "世",
+        "界",
+        "鬼",
+        "刺",
+        "昭",
+        "飛"
+      ],
+      "2": [
+        "滴",
+        "躺",
+        "次",
+        "落",
+        "荷",
+        "珍",
+        "珠",
+        "第",
+        "被",
+        "轉",
+        "甩",
+        "浪",
+        "救",
+        "植",
+        "提",
+        "漠",
+        "令",
+        "及",
+        "滾",
+        "圈"
+      ],
+      "3": [
+        "紫",
+        "北",
+        "悄",
+        "擔",
+        "翅",
+        "膀",
+        "讓",
+        "溜",
+        "滑",
+        "梯",
+        "碰",
+        "遇",
+        "鳥",
+        "終",
+        "於",
+        "木",
+        "些",
+        "伴",
+        "斑",
+        "蝶",
+        "盪"
+      ],
+      "4": [
+        "場",
+        "農",
+        "夫",
+        "渴",
+        "稻",
+        "喝",
+        "飽",
+        "洗",
+        "蚯",
+        "蚓",
+        "扭",
+        "尾",
+        "泥",
+        "蝌",
+        "蚪",
+        "努",
+        "爺",
+        "剛",
+        "淹"
+      ],
+      "5": [
+        "容",
+        "丟",
+        "負",
+        "責",
+        "收",
+        "漸",
+        "臉",
+        "雖",
+        "換",
+        "工",
+        "總",
+        "親",
+        "切",
+        "慢",
+        "利",
+        "合",
+        "式",
+        "露",
+        "亂",
+        "資",
+        "源",
+        "謝",
+        "微"
+      ],
+      "6": [
+        "從",
+        "臺",
+        "夠",
+        "昨",
+        "球",
+        "捧",
+        "腹",
+        "告",
+        "訴",
+        "整",
+        "廁",
+        "所",
+        "踢",
+        "足",
+        "比",
+        "校",
+        "信",
+        "祝",
+        "搬",
+        "禮",
+        "貌"
+      ],
+      "7": [
+        "調",
+        "盤",
+        "配",
+        "藍",
+        "顏",
+        "魔",
+        "料",
+        "幾",
+        "已",
+        "經",
+        "趣",
+        "呵",
+        "將",
+        "混",
+        "橙",
+        "棒",
+        "神"
+      ],
+      "8": [
+        "男",
+        "孩",
+        "靜",
+        "晨",
+        "傳",
+        "雞",
+        "吵",
+        "雜",
+        "女",
+        "窩",
+        "根",
+        "羽",
+        "啄",
+        "母",
+        "求",
+        "助",
+        "凡",
+        "孵",
+        "離"
+      ],
+      "9": [
+        "歲",
+        "燈",
+        "賣",
+        "非",
+        "貴",
+        "買",
+        "燒",
+        "壞",
+        "功",
+        "費",
+        "絲",
+        "敗",
+        "實",
+        "驗",
+        "呼",
+        "良",
+        "持",
+        "宜"
+      ],
+      "10": [
+        "醜",
+        "鴨",
+        "其",
+        "特",
+        "抱",
+        "破",
+        "碗",
+        "煩",
+        "雪",
+        "餓",
+        "縮",
+        "孤",
+        "單",
+        "掉",
+        "淚",
+        "鵝",
+        "飛",
+        "迎",
+        "蘆",
+        "葦"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

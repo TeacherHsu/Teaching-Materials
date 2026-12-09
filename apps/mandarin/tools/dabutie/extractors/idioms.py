@@ -8,12 +8,14 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_pdf_text, split_two_columns, resolve_path
+from common import find_lesson_file, read_doc_via_textutil, read_pdf_text, split_two_columns
+from volumes import not_in_volume, source_folder
 
 ITEM_RE = re.compile(r"^(\d+)[.．]\s*(.+)$")
 
 
-def parse_lines(lines: list[str], related_chars: list[str] | None = None) -> list[dict]:
+def parse_lines(lines: list[str], related_chars: list[str] | None = None, low_grade: bool = False) -> list[dict]:
+    """low_grade：一下二下 WORD 版，例句以「例：」開頭（三上 PDF 版用 ★）。"""
     related_chars = related_chars or []
     items = []
     cur = None
@@ -28,12 +30,21 @@ def parse_lines(lines: list[str], related_chars: list[str] | None = None) -> lis
             else:
                 idiom, definition = rest, ""
             cur = {"no": int(no), "idiom": idiom.strip(), "definition": definition.strip(), "sentences": [], "related": ""}
+            # 一下第 2、6、9 課等 WORD 檔把「例：」接在解釋同一行（中間只隔空白）
+            if low_grade and "例：" in cur["definition"]:
+                definition, example = cur["definition"].split("例：", 1)
+                cur["definition"] = definition.strip()
+                cur["sentences"].append(example.strip())
             continue
         if line.startswith("近義"):
             continue  # 近義詞非本規格欄位，暫不落地
-        if line.startswith("★"):
+        if low_grade:
+            line = re.sub(r"^[^\w]+", "", line)  # 一下第 9 課例句行首有「⎢」等符號
+        if line.startswith("★") or (low_grade and line.strip().startswith("例：")):
             if cur:
-                cur["sentences"].append(line.lstrip("★").strip())
+                cur["sentences"].append(line.strip().lstrip("★").removeprefix("例：").strip())
+            continue
+        if low_grade and line.strip().startswith("PAGE"):
             continue
         # 續行：續接上一筆定義或例句
         if cur is None:
@@ -53,16 +64,24 @@ def parse_lines(lines: list[str], related_chars: list[str] | None = None) -> lis
     return items
 
 
-def extract(src_dir: Path, lesson_no: int, related_chars: list[str] | None = None) -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "07生字延伸成語", "PDF")
-    path = find_lesson_file(folder, lesson_no, exts=(".pdf",))
+def extract(src_dir: Path, lesson_no: int, related_chars: list[str] | None = None, layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "idioms")
+    if folder is None:
+        return not_in_volume("idioms", items=[])
+    path = find_lesson_file(folder, lesson_no, exts=(".pdf", ".doc"))
     if path is None:
         return {"status": "missing", "source": str(folder), "items": []}
-    text = read_pdf_text(path, layout=True)
-    lines = split_two_columns(text)
-    items = parse_lines(lines, related_chars)
+    if path.suffix.lower() == ".doc":
+        # 一下二下：PDF 是雙欄且兩條成語交錯，改讀 WORD 版（單欄）
+        lines = [ln for ln in read_doc_via_textutil(path).split("\n") if ln.strip()]
+        items = parse_lines(lines[1:], related_chars, low_grade=True)  # 第一行是課名
+        how = "WORD"
+    else:
+        lines = split_two_columns(read_pdf_text(path, layout=True))
+        items = parse_lines(lines, related_chars)
+        how = "PDF雙欄解析"
     return {
         "status": "ready" if items else "todo",
-        "source": f"dabutie:07生字延伸成語（{path.name}，PDF雙欄解析）",
+        "source": f"dabutie:生字延伸成語（{path.name}，{how}）",
         "items": items,
     }

@@ -9,7 +9,7 @@ import { hasPlayableAnswer } from '../src/utils/answerGate.js';
 const dataRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
 const bad = [];
 let checked = 0;
-for (const vol of fs.readdirSync(dataRoot).filter((n) => /^115AG\d/.test(n))) {
+for (const vol of fs.readdirSync(dataRoot).filter((n) => /^115[AB]G\d/.test(n))) {
   for (const f of fs.readdirSync(path.join(dataRoot, vol)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(dataRoot, vol, f), 'utf8'));
     for (const field of ['reading_questions', 'listening']) {

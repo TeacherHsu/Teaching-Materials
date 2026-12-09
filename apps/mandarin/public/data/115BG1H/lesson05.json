@@ -1,0 +1,1252 @@
+{
+  "lesson_id": "115BG1H05",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 5,
+  "title": "窗外的小麻雀",
+  "author": "",
+  "blurb": "想想看：想玩又要寫字，該先做哪一件？",
+  "characters": [
+    {
+      "char": "窗",
+      "zhuyin": "ㄔㄨㄤ",
+      "stroke_count": 12,
+      "radical": "穴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "窗戶",
+        "櫥窗",
+        "窗口"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=窗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "外",
+      "zhuyin": "ㄨㄞˋ",
+      "stroke_count": 5,
+      "radical": "夕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "外婆",
+        "另外",
+        "外公"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=外",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "麻",
+      "zhuyin": "ㄇㄚˊ",
+      "stroke_count": 11,
+      "radical": "麻",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "麻煩",
+        "芝麻",
+        "麻雀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=麻",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "雀",
+      "zhuyin": "ㄑㄩㄝˋ",
+      "stroke_count": 11,
+      "radical": "隹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "雀躍",
+        "麻雀",
+        "孔雀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=雀",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "找",
+      "zhuyin": "ㄓㄠˇ",
+      "stroke_count": 7,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "找到",
+        "尋找",
+        "找尋"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=找",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "字",
+      "zhuyin": "ㄗˋ",
+      "stroke_count": 6,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "文字",
+        "字母",
+        "字數"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=字",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "但",
+      "zhuyin": "ㄉㄢˋ",
+      "stroke_count": 7,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "但是",
+        "不但",
+        "但願"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=但",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "課",
+      "zhuyin": "ㄎㄜˋ",
+      "stroke_count": 15,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "課程",
+        "上課",
+        "課堂"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=課",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "才",
+      "zhuyin": "ㄘㄞˊ",
+      "stroke_count": 3,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "才藝",
+        "人才",
+        "才能"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=才",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "可",
+      "zhuyin": "ㄎㄜˇ",
+      "stroke_count": 5,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "可以",
+        "不可",
+        "可能"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=可",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "以",
+      "zhuyin": "ㄧˇ",
+      "stroke_count": 5,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "以及",
+        "可以",
+        "以上"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=以",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "急",
+      "zhuyin": "ㄐㄧˊ",
+      "stroke_count": 9,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "急忙",
+        "緊急",
+        "急診"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=急",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "跳",
+      "zhuyin": "ㄊㄧㄠˋ",
+      "stroke_count": 13,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "跳舞",
+        "心跳",
+        "跳繩"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=跳",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "先",
+      "zhuyin": "ㄒㄧㄢ",
+      "stroke_count": 6,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "先生",
+        "首先",
+        "先前"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=先",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "再",
+      "zhuyin": "ㄗㄞˋ",
+      "stroke_count": 6,
+      "radical": "冂",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "再度",
+        "不再",
+        "再次"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=再",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "遊",
+      "zhuyin": "ㄧㄡˊ",
+      "stroke_count": 13,
+      "radical": "辵",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "遊戲",
+        "旅遊",
+        "遊客"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遊",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "戲",
+      "zhuyin": "ㄒㄧˋ",
+      "stroke_count": 17,
+      "radical": "戈",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "戲劇",
+        "遊戲",
+        "戲曲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=戲",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H05:33d65dda",
+      "word": "窗外",
+      "zhuyin": "ㄔㄨㄤ ㄨㄞˋ",
+      "meaning": "窗戶外面",
+      "example_sentence": "媽媽站在窗邊，看著窗外的小鳥。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H05:20da82e9",
+      "word": "麻雀",
+      "zhuyin": "ㄇㄚˊ ㄑㄩㄝˋ",
+      "meaning": "鳥類。身上有黑褐色斑點，翅膀短小，善於跳躍",
+      "example_sentence": "一隻麻雀停在電線上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:0157f471",
+      "word": "找",
+      "zhuyin": "ㄓㄠˇ",
+      "meaning": "尋覓、探求",
+      "example_sentence": "我找不到我的鉛筆盒，它到底在哪裡？",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H05:e3f0c51c",
+      "word": "遊戲",
+      "zhuyin": "ㄧㄡˊ ㄒㄧˋ",
+      "meaning": "娛樂活動",
+      "example_sentence": "我們下課後在操場玩遊戲。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:196c2868",
+      "word": "字",
+      "zhuyin": "ㄗˋ",
+      "meaning": "文字，記錄語言的符號",
+      "example_sentence": "老師在黑板上寫了一個大大的字。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H05:44cf5c9a",
+      "word": "但是",
+      "zhuyin": "ㄉㄢˋ ㄕˋ",
+      "meaning": "不過、可是",
+      "example_sentence": "我很想去玩，但是功課還沒寫完。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:f0f7ee0e",
+      "word": "下課",
+      "zhuyin": "ㄒㄧㄚˋ ㄎㄜˋ",
+      "meaning": "教學活動結束",
+      "example_sentence": "下課鐘一響，同學們就跑出教室。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:62742eef",
+      "word": "才",
+      "zhuyin": "ㄘㄞˊ",
+      "meaning": "方、始",
+      "example_sentence": "等紅燈變綠燈，我們才可以過馬路。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H05:84210b78",
+      "word": "可以",
+      "zhuyin": "ㄎㄜˇ ㄧˇ",
+      "meaning": "能夠",
+      "example_sentence": "你可以借我一支筆嗎？",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:a9ea511b",
+      "word": "心急",
+      "zhuyin": "ㄒㄧㄣ ㄐㄧˊ",
+      "meaning": "心中急躁",
+      "example_sentence": "火車快開了，爸爸心急的往車站跑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H05:b0efbdf3",
+      "word": "跳",
+      "zhuyin": "ㄊㄧㄠˋ",
+      "meaning": "以腳蹬地，使身體往上或向前的動作",
+      "example_sentence": "小兔子一跳一跳的跑過來了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H05:7277126a",
+      "word": "先",
+      "zhuyin": "ㄒㄧㄢ",
+      "meaning": "時間或次序在前的。與「後」相對",
+      "example_sentence": "吃飯前，我要先洗手。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H05:1db5d19d",
+      "word": "再",
+      "zhuyin": "ㄗㄞˋ",
+      "meaning": "表示兩個動作的接續",
+      "example_sentence": "種子放進土裡以後，再澆一點水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H05:bdc09c53",
+      "idiom": "喜出望外",
+      "definition": "因意想不到的事而感到欣喜。",
+      "related_char": "外",
+      "image": "idioms/喜出望外.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H05:0dc28ac6",
+      "idiom": "才高八斗",
+      "definition": "比喻人才學極高。",
+      "related_char": "才",
+      "image": "idioms/才高八斗.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H05:ad08e54b",
+      "idiom": "笑容可掬",
+      "definition": "笑容滿溢，似乎可用雙手捧取。形容笑容滿面的樣子。",
+      "related_char": "可",
+      "image": "idioms/笑容可掬.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H05:978a865e",
+      "idiom": "以身作則",
+      "definition": "以自身行為作為他人的榜樣。",
+      "related_char": "以",
+      "image": "idioms/以身作則.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H05:162b94cb",
+      "idiom": "未卜先知",
+      "definition": "形容有預知未來的能力。",
+      "related_char": "先",
+      "image": "idioms/未卜先知.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H05:33dbb392",
+      "idiom": "再接再厲",
+      "definition": "比喻勇往直前，不因挫折而懈怠。",
+      "related_char": "再",
+      "image": "idioms/再接再厲.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H05:喜出望外:788bfd83",
+      "idiom_id": "idiom:115BG1H05:bdc09c53",
+      "rewritten": "放學回家，看見外婆來訪，我喜出望外。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H05:才高八斗:7cd1032c",
+      "idiom_id": "idiom:115BG1H05:0dc28ac6",
+      "rewritten": "他寫的詩很美，大家都誇他才高八斗。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H05:笑容可掬:c1d98f60",
+      "idiom_id": "idiom:115BG1H05:ad08e54b",
+      "rewritten": "賣水果的阿姨笑容可掬，讓人覺得很親切。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H05:以身作則:5bf2455d",
+      "idiom_id": "idiom:115BG1H05:978a865e",
+      "rewritten": "爸爸每天自己整理房間，以身作則給我們看。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H05:未卜先知:4cb1ee6a",
+      "idiom_id": "idiom:115BG1H05:162b94cb",
+      "rewritten": "比賽還沒開始，他就猜中誰會贏，好像未卜先知。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H05:再接再厲:0a7cc72e",
+      "idiom_id": "idiom:115BG1H05:33dbb392",
+      "rewritten": "比賽沒有得獎，我不放棄，要再接再厲。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L05生字延伸成語-窗外的小麻雀.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H05:a2554538",
+      "category": "短語練習",
+      "head": "又叫又跳",
+      "structure": "又＋動詞（動作）＋又＋動詞（動作）",
+      "description": "用「又」來描述兩個同時並行的動作。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "又吃又喝",
+        "又說又笑",
+        "又唱又跳"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L05短語句型造句-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H05:c0e111f0",
+      "category": "句型練習",
+      "head": "我想寫好字，也想玩遊戲，但是下課才可以。",
+      "structure": "我想寫好字，也想玩遊戲，但是下課才可以。",
+      "description": "句子中加入「但是」後，會讓事情產生轉折變化的效果。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我想吃冰淇淋，但是肚子有點痛。",
+        "弟弟想出去玩，但是外面正在下雨。",
+        "小美想買新鞋子，但是錢還不夠。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L05短語句型造句-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H05:2ab7164e",
+      "category": "句型練習",
+      "head": "我先寫好字，再和你玩遊戲。",
+      "structure": "我先寫好字，再和你玩遊戲。",
+      "description": "用「先……再……」可以把事情的順序說清楚。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我先寫功課，再看電視。",
+        "妹妹先洗澡，再去睡覺。",
+        "小明先換衣服，再去球場。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L05短語句型造句-窗外的小麻雀.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H05:372c2eed",
+      "para_no": 1,
+      "summary": "窗外的小麻雀，想找我一起玩。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H05:3721f4c0",
+      "para_no": 2,
+      "summary": "我想寫好字，也想去玩。小麻雀在窗外又叫又跳，一直問我好了沒。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H05:66bb3bef",
+      "para_no": 3,
+      "summary": "我答應先寫好字，等下課後，就一起去玩。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H05:9944bc80",
+    "gist": "小麻雀在窗外等著找我玩，我想先寫好字，所以請牠等一等，下課後就一起玩。",
+    "theme": "想做的事情有很多時，要想辦法安排好先後順序。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H05:vague",
+        "type": "vague",
+        "text": "課文寫了窗外的一些事，讀起來很輕鬆。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H05:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹麻雀吃什麼、住在哪裡，還有怎麼飼養。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H05:e22a2bf0",
+      "stem": "這一課的故事發生在哪裡？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "在學校。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:0ae1aeba",
+      "stem": "課文裡的主角正在做什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "在教室裡上課、寫字。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:efb87ce0",
+      "stem": "小麻雀在哪裡？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "在教室窗外的樹枝上。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:c734085d",
+      "stem": "小麻雀「啾啾喳喳」的叫，是想說什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "是想請主角和牠一起去玩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:0de4c723",
+      "stem": "主角遇到了什麼困難？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他想早一點玩，可是也想把字寫好。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:3af53dfe",
+      "stem": "主角最後想出什麼辦法？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "先把字寫完，等到下課再去和小麻雀玩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:de2ef085",
+      "stem": "主角和小麻雀的心情，有什麼一樣和不一樣？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一樣的是，兩個都想玩；不一樣的是，主角還想把字寫好，小麻雀只想著玩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:69052b7d",
+      "stem": "小麻雀真的在叫主角去玩嗎？為什麼這樣寫？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "不是真的。這是主角自己想玩的心情，他對心裡的小麻雀說要等一等。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H05:92e47206",
+      "stem": "讀完這一課，作者想告訴我們什麼道理？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "做事要分先後，要先把該做的事做好，再去玩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H05:b88a6726",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "季",
+          "zhuyin": null,
+          "example": "季節、四季"
+        },
+        {
+          "char": "字",
+          "zhuyin": "ㄗˋ",
+          "example": "國字、字典"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:d6330c30",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "游",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "游泳、游牧"
+        },
+        {
+          "char": "遊",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "遊戲、遊玩"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:8ee98596",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "省",
+          "zhuyin": null,
+          "example": "省錢、省力"
+        },
+        {
+          "char": "雀",
+          "zhuyin": "ㄑㄩㄝˋ",
+          "example": "孔雀、雀躍"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:6bc32081",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "麼",
+          "zhuyin": "˙ㄇㄜ",
+          "example": "什麼、為什麼"
+        },
+        {
+          "char": "麻",
+          "zhuyin": "ㄇㄚˊ",
+          "example": "麻煩、芝麻"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:10e12fa1",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "囪",
+          "zhuyin": null,
+          "example": "煙囪"
+        },
+        {
+          "char": "窗",
+          "zhuyin": "ㄔㄨㄤ",
+          "example": "窗戶、天窗"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:d1c1c15e",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "荷",
+          "zhuyin": null,
+          "example": "荷花、荷葉"
+        },
+        {
+          "char": "河",
+          "zhuyin": "ㄏㄜˊ",
+          "example": "河流、河水"
+        },
+        {
+          "char": "可",
+          "zhuyin": "ㄎㄜˇ",
+          "example": "可能、可愛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:9855fead",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "禾",
+          "zhuyin": null,
+          "example": "稻禾"
+        },
+        {
+          "char": "木",
+          "zhuyin": null,
+          "example": "木瓜、樹木"
+        },
+        {
+          "char": "才",
+          "zhuyin": "ㄘㄞˊ",
+          "example": "才能、剛才"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:656145fc",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "顆",
+          "zhuyin": null,
+          "example": "兩顆糖"
+        },
+        {
+          "char": "棵",
+          "zhuyin": "ㄎㄜ",
+          "example": "一棵樹"
+        },
+        {
+          "char": "課",
+          "zhuyin": "ㄎㄜˋ",
+          "example": "上課、課本"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:d547575b",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "坦",
+          "zhuyin": null,
+          "example": "坦白、平坦"
+        },
+        {
+          "char": "但",
+          "zhuyin": "ㄉㄢˋ",
+          "example": "但是、不但"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:53185ace",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "忍",
+          "zhuyin": "ㄖㄣˇ",
+          "example": "忍耐、容忍"
+        },
+        {
+          "char": "急",
+          "zhuyin": "ㄐㄧˊ",
+          "example": "急診、著急"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:8cf9340c",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "似",
+          "zhuyin": null,
+          "example": "似乎、相似"
+        },
+        {
+          "char": "以",
+          "zhuyin": "ㄧˇ",
+          "example": "以為、以後"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:bcd5c608",
+      "group_no": "13",
+      "chars": [
+        {
+          "char": "充",
+          "zhuyin": null,
+          "example": "充電、補充"
+        },
+        {
+          "char": "先",
+          "zhuyin": "ㄒㄧㄢ",
+          "example": "搶先、先後"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:237e64ef",
+      "group_no": "12",
+      "chars": [
+        {
+          "char": "挑",
+          "zhuyin": null,
+          "example": "挑選、挑食"
+        },
+        {
+          "char": "跳",
+          "zhuyin": "ㄊㄧㄠˋ",
+          "example": "跳舞、跳高"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ],
+      "4": [
+        "送",
+        "什",
+        "呢",
+        "生",
+        "日",
+        "要",
+        "爸",
+        "姐",
+        "束",
+        "做",
+        "張",
+        "卡",
+        "片",
+        "畫",
+        "寫",
+        "話",
+        "麼"
+      ],
+      "5": [
+        "窗",
+        "外",
+        "麻",
+        "雀",
+        "找",
+        "字",
+        "但",
+        "課",
+        "才",
+        "可",
+        "以",
+        "急",
+        "跳",
+        "先",
+        "再",
+        "遊",
+        "戲"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

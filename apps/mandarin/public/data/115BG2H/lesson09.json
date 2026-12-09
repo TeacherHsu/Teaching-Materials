@@ -1,0 +1,1379 @@
+{
+  "lesson_id": "115BG2H09",
+  "volume": {
+    "code": "115BG2H",
+    "publisher": "翰林",
+    "grade": 2,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "二年級下學期國語課程"
+  },
+  "lesson_no": 9,
+  "title": "點亮世界的人",
+  "author": "",
+  "blurb": "找找看：愛迪生怎麼點亮世界？",
+  "characters": [
+    {
+      "char": "歲",
+      "zhuyin": "ㄙㄨㄟˋ",
+      "stroke_count": 13,
+      "radical": "止",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "歲月",
+        "萬歲",
+        "歲末"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=歲",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "燈",
+      "zhuyin": "ㄉㄥ",
+      "stroke_count": 16,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "燈光",
+        "花燈",
+        "燈塔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=燈",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "賣",
+      "zhuyin": "ㄇㄞˋ",
+      "stroke_count": 15,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "賣場",
+        "義賣",
+        "賣力"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=賣",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "非",
+      "zhuyin": "ㄈㄟ",
+      "stroke_count": 8,
+      "radical": "非",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "非常",
+        "並非",
+        "非洲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=非",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "貴",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "stroke_count": 12,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "珍貴",
+        "貴賓",
+        "可貴"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=貴",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "買",
+      "zhuyin": "ㄇㄞˇ",
+      "stroke_count": 12,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "買賣",
+        "購買",
+        "買單"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=買",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "燒",
+      "zhuyin": "ㄕㄠ",
+      "stroke_count": 16,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "燒毀",
+        "燃燒",
+        "燒焦"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=燒",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "壞",
+      "zhuyin": "ㄏㄨㄞˋ",
+      "stroke_count": 19,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "壞人",
+        "破壞",
+        "壞事"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=壞",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "功",
+      "zhuyin": "ㄍㄨㄥ",
+      "stroke_count": 5,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "功能",
+        "成功",
+        "功課"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=功",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "費",
+      "zhuyin": "ㄈㄟˋ",
+      "stroke_count": 12,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "費用",
+        "經費",
+        "費力"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=費",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "絲",
+      "zhuyin": "ㄙ",
+      "stroke_count": 12,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "絲毫",
+        "絲瓜",
+        "螺絲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=絲",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "敗",
+      "zhuyin": "ㄅㄞˋ",
+      "stroke_count": 11,
+      "radical": "攴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "失敗",
+        "擊敗",
+        "打敗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=敗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "實",
+      "zhuyin": "ㄕˊ",
+      "stroke_count": 14,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "實驗",
+        "其實",
+        "實施"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=實",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "驗",
+      "zhuyin": "ㄧㄢˋ",
+      "stroke_count": 23,
+      "radical": "馬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "經驗",
+        "驗收",
+        "體驗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=驗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "呼",
+      "zhuyin": "ㄏㄨ",
+      "stroke_count": 8,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "歡呼",
+        "呼吸",
+        "稱呼"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=呼",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "良",
+      "zhuyin": "ㄌㄧㄤˊ",
+      "stroke_count": 7,
+      "radical": "艮",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "良好",
+        "不良",
+        "良善"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=良",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "持",
+      "zhuyin": "ㄔˊ",
+      "stroke_count": 9,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "持續",
+        "支持",
+        "持久"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=持",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "宜",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 8,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "宜人",
+        "便宜",
+        "不宜"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=宜",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG2H09:8d69f144",
+      "word": "歲",
+      "zhuyin": "ㄙㄨㄟˋ",
+      "meaning": "量詞。計算年齡的單位",
+      "example_sentence": "我的表哥今年十二歲，已經是國中生了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H09:eb08cf70",
+      "word": "油燈",
+      "zhuyin": "ㄧㄡˊ ㄉㄥ",
+      "meaning": "用香油、菜油等作燃料的小燈",
+      "example_sentence": "停電的晚上，奶奶點起一盞油燈，屋子裡暖暖亮亮的。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:33bcc672",
+      "word": "賣",
+      "zhuyin": "ㄇㄞˋ",
+      "meaning": "販售貨物來換取金錢",
+      "example_sentence": "菜市場裡有人賣魚，有人賣水果，好熱鬧。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H09:94091bbb",
+      "word": "非常",
+      "zhuyin": "ㄈㄟ ㄔㄤˊ",
+      "meaning": "特別的、不尋常的",
+      "example_sentence": "今晚的月亮非常圓，像一個大銀盤。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:87c2c133",
+      "word": "貴",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "meaning": "價錢高。與「賤」相對",
+      "example_sentence": "這輛玩具車太貴了，我存的零用錢不夠。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H09:db2f36c6",
+      "word": "買",
+      "zhuyin": "ㄇㄞˇ",
+      "meaning": "以金錢購進東西",
+      "example_sentence": "我拿零用錢到文具店買了一枝新鉛筆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H09:195f3583",
+      "word": "燒壞",
+      "zhuyin": "ㄕㄠ ㄏㄨㄞˋ",
+      "meaning": "以火焚燒導致東西毀壞",
+      "example_sentence": "吹風機用了太久，終於燒壞了，不能再用了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H09:50cfc1ba",
+      "word": "成功",
+      "zhuyin": "ㄔㄥˊ ㄍㄨㄥ",
+      "meaning": "達成目標、成就功業",
+      "example_sentence": "我練了很多次，最後成功把積木堆高了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:91a1106b",
+      "word": "白費",
+      "zhuyin": "ㄅㄞˊ ㄈㄟˋ",
+      "meaning": "付出心力而沒有得到效果",
+      "example_sentence": "弟弟剛堆好的沙堡被海浪沖垮了，他覺得一早的辛苦都白費了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:53313b8f",
+      "word": "燈絲",
+      "zhuyin": "ㄉㄥ ㄙ",
+      "meaning": "真空管中的金屬絲",
+      "example_sentence": "燈絲斷掉了，所以這顆燈泡不會亮。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:f8156a9e",
+      "word": "失敗",
+      "zhuyin": "ㄕ ㄅㄞˋ",
+      "meaning": "不成功、遭受挫折",
+      "example_sentence": "比賽輸了不要難過，失敗以後再試一次就好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:dcb96bc5",
+      "word": "實驗",
+      "zhuyin": "ㄕˊ ㄧㄢˋ",
+      "meaning": "為了了解某種現象或理論，用各種方法反覆試驗的過程",
+      "example_sentence": "在科學課，老師讓我們做一個有趣的實驗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:61624696",
+      "word": "歡呼",
+      "zhuyin": "ㄏㄨㄢ ㄏㄨ",
+      "meaning": "快樂的呼叫",
+      "example_sentence": "聽到可以去校外教學，同學們都高興的歡呼起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:fa929a25",
+      "word": "改良",
+      "zhuyin": "ㄍㄞˇ ㄌㄧㄤˊ",
+      "meaning": "除去事物的缺點使其更加優良",
+      "example_sentence": "媽媽改良了蛋糕的作法，新的蛋糕又鬆軟又不會太甜。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:86b06fb5",
+      "word": "持久",
+      "zhuyin": "ㄔˊ ㄐㄧㄡˇ",
+      "meaning": "維持長久，長久堅持",
+      "example_sentence": "這顆電池很持久，用了三個月還有電。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H09:325af20b",
+      "word": "便宜",
+      "zhuyin": "ㄆㄧㄢˊ ㄧˊ",
+      "meaning": "物價低廉",
+      "example_sentence": "夜市的玩具很便宜，我只花了五十元就買到。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG2H09:82f4f4d1",
+      "idiom": "長命百歲",
+      "definition": "健康長壽，活到一百歲。多用作祝福的話。",
+      "related_char": "歲",
+      "image": "idioms/長命百歲.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H09:f6a1e1a6",
+      "idiom": "高抬貴手",
+      "definition": "請求寬容饒恕的客套話。",
+      "related_char": "貴",
+      "image": "idioms/高抬貴手.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H09:9126b682",
+      "idiom": "招兵買馬",
+      "definition": "指招攬人員，以籌組事業或進行某種活動。",
+      "related_char": "買",
+      "image": "idioms/招兵買馬.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H09:2af9a7a6",
+      "idiom": "良藥苦口",
+      "definition": "比喻諫言多不順耳，但卻有益於人。",
+      "related_char": "良",
+      "image": "idioms/良藥苦口.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H09:5a9a2d10",
+      "idiom": "老成持重",
+      "definition": "形容人成熟老練，處事沉著穩重。",
+      "related_char": "持",
+      "image": "idioms/老成持重.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H09:1384fee4",
+      "idiom": "不合時宜",
+      "definition": "不符合時勢趨尚。",
+      "related_char": "宜",
+      "image": "idioms/不合時宜.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG2H09:長命百歲:af2f4125",
+      "idiom_id": "idiom:115BG2H09:82f4f4d1",
+      "rewritten": "曾祖母過九十歲生日時，我送上卡片，祝她長命百歲。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H09:高抬貴手:439a9ab4",
+      "idiom_id": "idiom:115BG2H09:f6a1e1a6",
+      "rewritten": "我不小心弄壞了鄰居的花，請他高抬貴手，原諒我這一次。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H09:招兵買馬:87f72fc4",
+      "idiom_id": "idiom:115BG2H09:9126b682",
+      "rewritten": "籃球社人太少，隊長正在招兵買馬，歡迎大家來加入。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H09:良藥苦口:d0828a35",
+      "idiom_id": "idiom:115BG2H09:2af9a7a6",
+      "rewritten": "媽媽的提醒有時不太好聽，但都是為了我好，真是良藥苦口。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H09:老成持重:73428cd5",
+      "idiom_id": "idiom:115BG2H09:5a9a2d10",
+      "rewritten": "表弟遇到事情不慌不忙，先想一想再決定，看起來老成持重。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H09:不合時宜:9f330055",
+      "idiom_id": "idiom:115BG2H09:1384fee4",
+      "rewritten": "現在到處都有電燈，還只靠油燈照明，就顯得不合時宜了。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L09生字延伸成語-點亮世界的人.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG2H09:9f4111be",
+      "category": "短語練習",
+      "head": "一種又一種的材料",
+      "structure": "一＋量詞＋又一＋量詞＋的＋名詞（什麼事物）",
+      "description": "用「又」連接重複的量詞，強調數量很多。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一本又一本的故事書",
+        "一朵又一朵的雲"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L09短語句型練習-點亮世界的人.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H09:58354b86",
+      "category": "造句練習",
+      "head": "雖然當時已經有了電燈，卻賣得非常貴，很多人買不起。",
+      "structure": "雖然當時已經有了電燈，卻賣得非常貴，很多人買不起。",
+      "description": "用「非常」形容某個事物很特別、不尋常。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "這座遊樂園非常好玩，我們玩了一整天。",
+        "今天的月亮非常亮，連路都看得清楚。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L09短語句型練習-點亮世界的人.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H09:75539dcb",
+      "category": "句型練習",
+      "head": "他做出來的電燈，有的不夠亮，有的很快就燒壞，都不成功。",
+      "structure": "他做出來的電燈，有的不夠亮，有的很快就燒壞，都不成功。",
+      "description": "用「有的……有的……」描述同一群事物有不同的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "書架上的書，有的很厚，有的很薄。",
+        "班上的同學，有的喜歡畫畫，有的喜歡唱歌。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L09短語句型練習-點亮世界的人.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H09:a0fa1506",
+      "category": "句型練習",
+      "head": "經過一次又一次的失敗，愛迪生終於改良出明亮、持久又便宜的電燈。",
+      "structure": "經過一次又一次的失敗，愛迪生終於改良出明亮、持久又便宜的電燈。",
+      "description": "「經過」一段過程之後，「終於」得到好的結果。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "經過一天又一天的照顧，小種子終於長出了嫩芽。",
+        "經過許多天的練習，妹妹終於把這首歌唱得很好聽。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L09短語句型練習-點亮世界的人.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG2H09:ca3fdcb0",
+      "para_no": 1,
+      "summary": "愛迪生發現油燈既不安全、光線又不足，決定把電燈做得更好用。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H09:c8a8cf39",
+      "para_no": 2,
+      "summary": "愛迪生試了許多材料，一次次失敗，仍然繼續做實驗，不肯停下來。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H09:9af83f73",
+      "para_no": 3,
+      "summary": "愛迪生的實驗終於做成了。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H09:5b7602f0",
+      "para_no": 4,
+      "summary": "愛迪生做出的電燈亮、耐用又不貴，世界因此亮了起來。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG2H09:8fae52ec",
+    "gist": "愛迪生認為油燈不安全，光也不夠亮，就想做出更好的電燈。他試過許多材料，失敗了好多次，還是不肯放棄，最後做出了明亮、耐用又便宜的電燈，讓世界亮了起來。",
+    "theme": "學習愛迪生遇到失敗也不放棄，堅持做實驗的精神。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG2H09:vague",
+        "type": "vague",
+        "text": "課文講了愛迪生的故事，讓我們知道一些有趣的事。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG2H09:offtopic",
+        "type": "offtopic",
+        "text": "課文告訴我們用電要小心，不可以亂摸插座。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG2H09:f8b4913c",
+      "stem": "什麼是油燈？它用起來有什麼不好？",
+      "strategy_tag": "",
+      "answer_hint": "油燈是點著油來發光的燈，外面罩著玻璃，避免風吹滅火；缺點是容易打翻，可能引起火災。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:2909dea9",
+      "stem": "愛迪生為什麼想要改良電燈？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他認為油燈有危險、光線不夠亮，而且電燈太貴，很多人買不起，他希望大家都用得起。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:736d81ae",
+      "stem": "愛迪生改良電燈時，可能遇到哪些挫折？他做了哪些努力？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如：燈泡常常燒壞或破掉；他連晚上也在實驗，換了很多種材料做燈絲，還測試燈能亮多久。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:bebe84c4",
+      "stem": "愛迪生說：「這沒有白費力氣！我已經知道有一千多種材料不能做燈絲。」這句話看得出他是怎樣的態度？",
+      "strategy_tag": "",
+      "answer_hint": "他很樂觀積極，把失敗當成學到東西的機會。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:4ccf045e",
+      "stem": "為什麼這一課的題目叫「點亮世界的人」？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為愛迪生不怕失敗，改良出明亮、耐用又便宜的電燈，讓大家的生活變得更亮。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:c0e7fe35",
+      "stem": "小時候坐在雞窩裡的愛迪生，和長大後研究電燈的愛迪生，有什麼相同和不同？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "相同的是都很好奇，愛動手找答案；不同的是，小時候他被大人阻止，長大後更專心，就算失敗、被人勸，也繼續做下去。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H09:8cd5a417",
+      "stem": "你覺得愛迪生為什麼能成功？請從第八、九課舉出例子。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說已經知道一千多種材料不能用，這也是收穫。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG2H09:ae05b6c5",
+      "char": "便",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "不貴、價格不高",
+              "examples": [
+                "便宜"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H09:28a1985a",
+      "char": "變",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "順利、方便、無阻礙的",
+              "examples": []
+            },
+            {
+              "definition": "輕鬆的、簡單的",
+              "examples": []
+            },
+            {
+              "definition": "適當的時機",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG2H09:23a267ba",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "詩",
+          "zhuyin": null,
+          "example": "詩歌、詩人"
+        },
+        {
+          "char": "時",
+          "zhuyin": null,
+          "example": "時間、平時"
+        },
+        {
+          "char": "持",
+          "zhuyin": "ㄔˊ",
+          "example": "保持、堅持"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:38aab9da",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "檢",
+          "zhuyin": null,
+          "example": "檢查、檢驗"
+        },
+        {
+          "char": "臉",
+          "zhuyin": "ㄌㄧㄢˇ",
+          "example": "臉蛋、臉型"
+        },
+        {
+          "char": "驗",
+          "zhuyin": "ㄧㄢˋ",
+          "example": "經驗、實驗"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:821d55b3",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "巧",
+          "zhuyin": null,
+          "example": "乖巧、巧妙"
+        },
+        {
+          "char": "攻",
+          "zhuyin": null,
+          "example": "攻擊、攻打"
+        },
+        {
+          "char": "功",
+          "zhuyin": "ㄍㄨㄥ",
+          "example": "功課、功能"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:e88b3778",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "懷",
+          "zhuyin": null,
+          "example": "懷念、懷抱"
+        },
+        {
+          "char": "壞",
+          "zhuyin": "ㄏㄨㄞˋ",
+          "example": "壞話、損壞"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:7ce89584",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "繞",
+          "zhuyin": null,
+          "example": "環繞、繞道"
+        },
+        {
+          "char": "饒",
+          "zhuyin": null,
+          "example": "豐饒、求饒"
+        },
+        {
+          "char": "澆",
+          "zhuyin": null,
+          "example": "澆水、澆灌"
+        },
+        {
+          "char": "燒",
+          "zhuyin": "ㄕㄠ",
+          "example": "燃燒、紅燒"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:cd4975af",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "責",
+          "zhuyin": "ㄗㄜˊ",
+          "example": "責任、負責"
+        },
+        {
+          "char": "貴",
+          "zhuyin": "ㄍㄨㄟˋ",
+          "example": "貴重、昂貴"
+        },
+        {
+          "char": "買",
+          "zhuyin": "ㄇㄞˇ",
+          "example": "買單、買回"
+        },
+        {
+          "char": "賣",
+          "zhuyin": "ㄇㄞˋ",
+          "example": "賣出、販賣"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:1d74c079",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "橙",
+          "zhuyin": "ㄔㄥˊ",
+          "example": "柳橙、橙色"
+        },
+        {
+          "char": "瞪",
+          "zhuyin": null,
+          "example": "瞪眼、目瞪口呆"
+        },
+        {
+          "char": "燈",
+          "zhuyin": "ㄉㄥ",
+          "example": "燈塔、燈泡"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "旅",
+        "行",
+        "妙",
+        "公",
+        "園",
+        "針",
+        "尖",
+        "狗",
+        "士",
+        "貓",
+        "探",
+        "險",
+        "黑",
+        "傘",
+        "由",
+        "哇",
+        "世",
+        "界",
+        "鬼",
+        "刺",
+        "昭",
+        "飛"
+      ],
+      "2": [
+        "滴",
+        "躺",
+        "次",
+        "落",
+        "荷",
+        "珍",
+        "珠",
+        "第",
+        "被",
+        "轉",
+        "甩",
+        "浪",
+        "救",
+        "植",
+        "提",
+        "漠",
+        "令",
+        "及",
+        "滾",
+        "圈"
+      ],
+      "3": [
+        "紫",
+        "北",
+        "悄",
+        "擔",
+        "翅",
+        "膀",
+        "讓",
+        "溜",
+        "滑",
+        "梯",
+        "碰",
+        "遇",
+        "鳥",
+        "終",
+        "於",
+        "木",
+        "些",
+        "伴",
+        "斑",
+        "蝶",
+        "盪"
+      ],
+      "4": [
+        "場",
+        "農",
+        "夫",
+        "渴",
+        "稻",
+        "喝",
+        "飽",
+        "洗",
+        "蚯",
+        "蚓",
+        "扭",
+        "尾",
+        "泥",
+        "蝌",
+        "蚪",
+        "努",
+        "爺",
+        "剛",
+        "淹"
+      ],
+      "5": [
+        "容",
+        "丟",
+        "負",
+        "責",
+        "收",
+        "漸",
+        "臉",
+        "雖",
+        "換",
+        "工",
+        "總",
+        "親",
+        "切",
+        "慢",
+        "利",
+        "合",
+        "式",
+        "露",
+        "亂",
+        "資",
+        "源",
+        "謝",
+        "微"
+      ],
+      "6": [
+        "從",
+        "臺",
+        "夠",
+        "昨",
+        "球",
+        "捧",
+        "腹",
+        "告",
+        "訴",
+        "整",
+        "廁",
+        "所",
+        "踢",
+        "足",
+        "比",
+        "校",
+        "信",
+        "祝",
+        "搬",
+        "禮",
+        "貌"
+      ],
+      "7": [
+        "調",
+        "盤",
+        "配",
+        "藍",
+        "顏",
+        "魔",
+        "料",
+        "幾",
+        "已",
+        "經",
+        "趣",
+        "呵",
+        "將",
+        "混",
+        "橙",
+        "棒",
+        "神"
+      ],
+      "8": [
+        "男",
+        "孩",
+        "靜",
+        "晨",
+        "傳",
+        "雞",
+        "吵",
+        "雜",
+        "女",
+        "窩",
+        "根",
+        "羽",
+        "啄",
+        "母",
+        "求",
+        "助",
+        "凡",
+        "孵",
+        "離"
+      ],
+      "9": [
+        "歲",
+        "燈",
+        "賣",
+        "非",
+        "貴",
+        "買",
+        "燒",
+        "壞",
+        "功",
+        "費",
+        "絲",
+        "敗",
+        "實",
+        "驗",
+        "呼",
+        "良",
+        "持",
+        "宜"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

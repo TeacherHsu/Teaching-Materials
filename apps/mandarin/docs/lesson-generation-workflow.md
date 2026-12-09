@@ -2,6 +2,33 @@
 
 本文件把 G1A、G2A、G3A、G4A、G6A 的教材網站產出流程固定下來，並說明目前可重跑的 Python 產生器與各版本準備資料器。公開 repo 只保存衍生後的課程 JSON、壓縮圖片與索引；官方教材、完整課文、Excel 與審核用工作檔仍留在私有工作區。
 
+下學期冊別（115BG1H 翰林一下、115BG2H 翰林二下）走 `tools/dabutie` 匯入器，加 `--volume <冊別>`；各冊大補帖資料夾對照與「本冊沒有的來源」登記在 `tools/dabutie/volumes.py`。來源放在 `~/mandarin-work/<冊別>/raw/大補帖/`（01～15 直接在根目錄，沒有「1.備課資料」外層）。115 下學期沿用 114 下學期教材（CF 2026-12-09 確認內容一致），檔名帶 114 屬正常。
+
+### 下學期冊別（115BG1H、115BG2H）匯入步驟
+
+在家中 Mac 執行（要有 `~/mandarin-work/` 與 Microsoft Word）。以一下第 N 課為例，二下把冊別換成 115BG2H：
+
+```bash
+cd apps/mandarin
+# 1. 形音輕鬆學 .doc 轉 .docx（Word；轉完會比對課名，存錯檔會自動刪除並報錯）
+python3 tools/dabutie/convert_doc.py --volume 115BG1H --src ~/mandarin-work/115BG1H/raw/大補帖 --work ~/mandarin-work/115BG1H --lesson N
+# 2. 生字注音／部首／筆畫：查《國語辭典簡編本》開放資料；多音字依本課語詞消歧，判斷不了的列出待 CF 裁定
+python3 tools/dabutie/build_char_reference.py --volume 115BG1H --lessons N
+# 3. 匯入課次
+python3 tools/dabutie/import_lesson.py --volume 115BG1H --src ~/mandarin-work/115BG1H/raw/大補帖 --lesson N --work ~/mandarin-work/115BG1H --out public/data/115BG1H/lessonNN.json
+# 4. 語詞注音：教育百科（--delay 加大間隔；回 HTTP 429 時改用下一行簡編本離線詞庫）→ 輕聲位置 →「一」變調 → 登記索引 → 字形資料
+node scripts/fetch-word-zhuyin.mjs --volume 115BG1H --delay 1500 && node scripts/apply-word-zhuyin.mjs --volume 115BG1H
+python3 tools/dabutie/apply_word_zhuyin_concised.py --volume 115BG1H --lessons N   # 只補仍空白的語詞；判讀寫 word-zhuyin-overrides.json
+node scripts/normalize-zhuyin-light-tone.mjs --write && node scripts/normalize-yi-sandhi.mjs --write
+python3 tools/dabutie/register_course_index.py --volume 115BG1H
+python3 tools/build_hanzi_parts.py && node scripts/build-char-index.mjs
+```
+
+Word 轉檔卡住（相容模式文件會跳「存成 Open XML」確認框，AppleScript 會報 `active document 無法詮釋 save as`）：先 `osascript -e 'tell application "Microsoft Word" to close every document saving no'`，再把 .doc 複製成英文檔名，在 Word 手動另存 .docx（位置選「在我的 Mac 上」，不要選 OneDrive 雲端），放回 `converted/LNN-形音輕鬆學.docx`。2026-12-09 一下第 10 課、二下第 7 課都是這樣處理。
+
+多音字裁定寫在 `~/mandarin-work/<冊別>/char-reference-overrides.json`：字串＝CF 裁定；`{"zhuyin", "basis"}`＝有出處的比對、待 CF 確認。
+匯入後還要補齊成語圖、成語情境句、主旨、大項設定，並經 CF 核准，才會通過公開課次的完整性測試（`test-idiom-image-completeness` 等）。
+
 ## 產出架構
 
 ```text
@@ -27,6 +54,10 @@ public/data/course-index.json
 1. 建立課次清單，確認課名、生字與官方來源版本。
 2. 讀取生字表，使用已核對的字音、部首與筆畫資料。
 3. 從私有生字 Excel 依常用度取前三個造詞；若不足，才用本課官方語詞補足，不自行創詞。
+   低年級大補帖匯入（`import_lesson.py`）不產生造詞，匯入後執行
+   `python3 tools/dabutie/fill_char_examples.py --volume <冊別> --grade <年級> --term <1上／2下> --force`：
+   只取常見程度 5 以上、辭典有收的詞優先、造詞中該字讀音須與本課相同；不適合國小的詞加進工具內 `EXCLUDE`
+   （2026-12-09 一下、二下逐詞看過）。找不到讀音相符的破音字（著、呢、都、吧……）寧可留空。
 4. 讀取官方語詞解釋。G3A 第 7 課採用 `low-g3-v2` 已審核 manifest；第 8–12 課逐課核對 05 形音輕鬆學官方詞表並完整匯入，官方詞目排在前面，既有非重複補充詞卡留在後面。所有圖片都要有逐詞完全相符的來源對應；既有課次補圖時，使用 `fill_vocabulary_images.py`，舊教材明確對應圖優先，沒有可核對舊圖的詞才接入私有生成圖 manifest。G3A 第 8–12 課執行 `npm run materialize:g3a-vocabulary`；來源台帳與原圖留在私有教材工作區。
 5. 將圖片轉成 WebP，單張不得超過 300 KiB，單課不得超過 4 MiB。所有新產圖片（語詞、成語、短語等）一律 960×960 正方形、完整容納不裁切（CF 2026-10-06，見 AGENTS.md「產圖規格」）。
 6. 產生固定網站資料結構：生字卡、語詞解釋卡、隨機選項、筆順外部連結與模組可用狀態。

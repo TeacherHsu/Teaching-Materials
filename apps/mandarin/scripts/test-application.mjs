@@ -17,7 +17,7 @@ const entry = MODULE_REGISTRY.find((m) => m.key === 'application');
 assert.ok(entry, '註冊表要有 application');
 
 let tasks = 0;
-for (const volume of readdirSync(dataRoot).filter((v) => /^115A/.test(v))) {
+for (const volume of readdirSync(dataRoot).filter((v) => /^115[AB]G\d/.test(v))) {
   for (const name of readdirSync(`${dataRoot}${volume}`).filter((f) => /^lesson\d+\.json$/.test(f))) {
     const lesson = JSON.parse(readFileSync(`${dataRoot}${volume}/${name}`, 'utf8'));
     const task = lesson.application;

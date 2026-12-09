@@ -29,7 +29,7 @@ assert.match(
 const gradeQuestionCounts = new Map();
 let gradedQuestionCount = 0;
 
-for (const volumeCode of fs.readdirSync(dataRoot).filter((name) => /^115AG[1-6][HK]$/u.test(name))) {
+for (const volumeCode of fs.readdirSync(dataRoot).filter((name) => /^115[AB]G[1-6][HK]$/u.test(name))) {
   const lessonFiles = fs.readdirSync(path.join(dataRoot, volumeCode)).filter((name) => /^lesson\d+\.json$/u.test(name));
   let optioned = 0;
   for (const lessonFile of lessonFiles) {

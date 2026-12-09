@@ -43,7 +43,7 @@ assert.equal(parseStructure('').length, 0);
 const dataRoot = fileURLToPath(new URL('../public/data/', import.meta.url));
 const bare = (t) => t.replace(/[，。！？、；：\s]/gu, '');
 let total = 0;
-for (const volume of readdirSync(dataRoot).filter((v) => /^115A/.test(v))) {
+for (const volume of readdirSync(dataRoot).filter((v) => /^115[AB]G\d/.test(v))) {
   for (const name of readdirSync(`${dataRoot}${volume}`).filter((f) => /^lesson\d+\.json$/.test(f))) {
     const lesson = JSON.parse(readFileSync(`${dataRoot}${volume}/${name}`, 'utf8'));
     for (const pattern of lesson.sentence_patterns || []) {

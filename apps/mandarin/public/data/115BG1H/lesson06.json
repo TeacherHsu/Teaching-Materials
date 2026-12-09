@@ -1,0 +1,1329 @@
+{
+  "lesson_id": "115BG1H06",
+  "volume": {
+    "code": "115BG1H",
+    "publisher": "翰林",
+    "grade": 1,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "一年級下學期國語課程"
+  },
+  "lesson_no": 6,
+  "title": "毛毛蟲過河",
+  "author": "",
+  "blurb": "找找看：毛毛蟲怎麼過河？",
+  "characters": [
+    {
+      "char": "毛",
+      "zhuyin": "ㄇㄠˊ",
+      "stroke_count": 4,
+      "radical": "毛",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "毛巾",
+        "羽毛",
+        "毛筆"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=毛",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "陽",
+      "zhuyin": "ㄧㄤˊ",
+      "stroke_count": 12,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "陽光",
+        "太陽",
+        "陽臺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=陽",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "光",
+      "zhuyin": "ㄍㄨㄤ",
+      "stroke_count": 6,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "光線",
+        "陽光",
+        "光芒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=光",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "兒",
+      "zhuyin": "ㄦˊ",
+      "stroke_count": 8,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "兒童",
+        "女兒",
+        "兒子"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=兒",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "站",
+      "zhuyin": "ㄓㄢˋ",
+      "stroke_count": 10,
+      "radical": "立",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "站立",
+        "網站",
+        "站長"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=站",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "中",
+      "zhuyin": "ㄓㄨㄥ",
+      "stroke_count": 4,
+      "radical": "丨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "國中",
+        "中心",
+        "中央"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=中",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "游",
+      "zhuyin": "ㄧㄡˊ",
+      "stroke_count": 12,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "游泳",
+        "上游",
+        "下游"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=游",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "青",
+      "zhuyin": "ㄑㄧㄥ",
+      "stroke_count": 8,
+      "radical": "青",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "青年",
+        "踏青",
+        "青春"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=青",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "幫",
+      "zhuyin": "ㄅㄤ",
+      "stroke_count": 17,
+      "radical": "巾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "幫助",
+        "幫忙",
+        "幫手"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=幫",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "忙",
+      "zhuyin": "ㄇㄤˊ",
+      "stroke_count": 6,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "忙碌",
+        "幫忙",
+        "急忙"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=忙",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "面",
+      "zhuyin": "ㄇㄧㄢˋ",
+      "stroke_count": 9,
+      "radical": "面",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "面對",
+        "畫面",
+        "面臨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=面",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "葉",
+      "zhuyin": "ㄧㄝˋ",
+      "stroke_count": 13,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "葉子",
+        "樹葉",
+        "葉片"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=葉",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "船",
+      "zhuyin": "ㄔㄨㄢˊ",
+      "stroke_count": 11,
+      "radical": "舟",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "船隻",
+        "漁船",
+        "船長"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=船",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "拉",
+      "zhuyin": "ㄌㄚ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拉開",
+        "沙拉",
+        "拉近"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拉",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "推",
+      "zhuyin": "ㄊㄨㄟ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "推動",
+        "推出",
+        "推廣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=推",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "蟲",
+      "zhuyin": "ㄔㄨㄥˊ",
+      "stroke_count": 18,
+      "radical": "虫",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "蟲子",
+        "昆蟲",
+        "蟲蟲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蟲",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "邊",
+      "zhuyin": "ㄅㄧㄢ",
+      "stroke_count": 19,
+      "radical": "辵",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "邊緣",
+        "一邊",
+        "邊界"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=邊",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "蛙",
+      "zhuyin": "ㄨㄚ",
+      "stroke_count": 12,
+      "radical": "虫",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "青蛙",
+        "樹蛙",
+        "蛙式"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蛙",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG1H06:c9123ff7",
+      "word": "毛毛蟲",
+      "zhuyin": "ㄇㄠˊ ㄇㄠˊ ㄔㄨㄥˊ",
+      "meaning": "通常指蝴蝶或蛾的幼蟲",
+      "example_sentence": "一隻小毛毛蟲慢慢爬上了樹枝。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H06:05247a2b",
+      "word": "陽光",
+      "zhuyin": "ㄧㄤˊ ㄍㄨㄤ",
+      "meaning": "太陽的光線",
+      "example_sentence": "早上的陽光照進房間，好溫暖。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H06:d678b595",
+      "word": "風",
+      "zhuyin": "ㄈㄥ",
+      "meaning": "空氣流動所造成的現象",
+      "example_sentence": "風一吹，風箏飛得又高又遠。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H06:9e99c26c",
+      "word": "站",
+      "zhuyin": "ㄓㄢˋ",
+      "meaning": "兩腳挺直而立",
+      "example_sentence": "升旗的時候，大家都要站好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H06:4cbac022",
+      "word": "河邊",
+      "zhuyin": "ㄏㄜˊ ㄅㄧㄢ",
+      "meaning": "緊鄰河水兩側的陸地",
+      "example_sentence": "我們沿著河邊散步，看見很多小花。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H06:4725b7a2",
+      "word": "水中",
+      "zhuyin": "ㄕㄨㄟˇ ㄓㄨㄥ",
+      "meaning": "水裡",
+      "example_sentence": "一條小魚在水中游來游去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H06:7f3fdeed",
+      "word": "游",
+      "zhuyin": "ㄧㄡˊ",
+      "meaning": "在水面浮行",
+      "example_sentence": "小鴨在池塘裡游得很快。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H06:ee06c2f5",
+      "word": "青蛙",
+      "zhuyin": "ㄑㄧㄥ ㄨㄚ",
+      "meaning": "兩棲類動物。表皮光滑溼潤，足有蹼，善跳躍、游泳",
+      "example_sentence": "青蛙躲在荷葉下，呱呱的叫。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H06:1ce6fd9e",
+      "word": "幫忙",
+      "zhuyin": "ㄅㄤ ㄇㄤˊ",
+      "meaning": "從旁協助",
+      "example_sentence": "弟弟主動幫忙擦桌子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H06:24c4710d",
+      "word": "河面",
+      "zhuyin": "ㄏㄜˊ ㄇㄧㄢˋ",
+      "meaning": "河水的表面",
+      "example_sentence": "河面上漂著一片落葉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG1H06:f7794e65",
+      "word": "葉子",
+      "zhuyin": "ㄧㄝˋ ˙ㄗ",
+      "meaning": "植物行光合作用的器官",
+      "example_sentence": "秋天到了，樹上的葉子變黃了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG1H06:e9bfbace",
+      "word": "船",
+      "zhuyin": "ㄔㄨㄢˊ",
+      "meaning": "在水上航行的交通工具",
+      "example_sentence": "小朋友坐在小船上，開心的划著槳。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H06:9ce6a080",
+      "word": "拉",
+      "zhuyin": "ㄌㄚ",
+      "meaning": "牽引",
+      "example_sentence": "小明用力拉開門，走了出去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG1H06:bd05f6d0",
+      "word": "推",
+      "zhuyin": "ㄊㄨㄟ",
+      "meaning": "用力往前或往外移動物體",
+      "example_sentence": "大家一起推車，車子慢慢動了起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG1H06:e539bcdf",
+      "idiom": "一毛不拔",
+      "definition": "用以譏諷人極端吝嗇、自私。",
+      "related_char": "毛",
+      "image": "idioms/一毛不拔.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H06:0f97413d",
+      "idiom": "雕蟲小技",
+      "definition": "比喻微不足道的技能。",
+      "related_char": "蟲",
+      "image": "idioms/雕蟲小技.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H06:ea17cad3",
+      "idiom": "五光十色",
+      "definition": "形容景色鮮麗，光彩奪目。",
+      "related_char": "光",
+      "image": "idioms/五光十色.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H06:420b9beb",
+      "idiom": "美中不足",
+      "definition": "事物雖美，但仍有缺陷。",
+      "related_char": "中",
+      "image": "idioms/美中不足.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H06:211fee10",
+      "idiom": "游刃有餘",
+      "definition": "比喻做事技巧純熟，勝任愉快。",
+      "related_char": "游",
+      "image": "idioms/游刃有餘.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG1H06:21d4416b",
+      "idiom": "井底之蛙",
+      "definition": "井底下的青蛙只能看到井口大的天空。比喻見識淺薄的人。",
+      "related_char": "蛙",
+      "image": "idioms/井底之蛙.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG1H06:一毛不拔:071ce45e",
+      "idiom_id": "idiom:115BG1H06:e539bcdf",
+      "rewritten": "小狐狸有一大盒餅乾，一塊也不肯分給別人，大家都說牠一毛不拔。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H06:雕蟲小技:6a8da62f",
+      "idiom_id": "idiom:115BG1H06:0f97413d",
+      "rewritten": "姐姐會做很多手工，摺一隻紙鶴對她來說只是雕蟲小技。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H06:五光十色:c1984b46",
+      "idiom_id": "idiom:115BG1H06:ea17cad3",
+      "rewritten": "晚上的夜市點亮了燈，五光十色，好熱鬧。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H06:美中不足:015ab587",
+      "idiom_id": "idiom:115BG1H06:420b9beb",
+      "rewritten": "這次遠足玩得很開心，美中不足的是下了一點雨。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H06:游刃有餘:e3f0845e",
+      "idiom_id": "idiom:115BG1H06:211fee10",
+      "rewritten": "爸爸每天煮飯，一次做三道菜也游刃有餘。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG1H06:井底之蛙:cffbac42",
+      "idiom_id": "idiom:115BG1H06:21d4416b",
+      "rewritten": "小青蛙在井裡長大，以為天空只有井口那麼大，真像井底之蛙。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG1H06:010c3b0c",
+      "category": "短語練習",
+      "head": "站在河邊真著急",
+      "structure": "動詞（動作）＋名詞（什麼地方）＋真＋形容詞（怎麼樣）",
+      "description": "用「真」來描述某個動作的狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "回到家裡真安心",
+        "坐在車上真舒服"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L06短語句型造句-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H06:dfbf49ca",
+      "category": "短語練習",
+      "head": "招招手",
+      "structure": "疊字動詞（動作）＋名詞（什麼東西）",
+      "description": "用疊字動詞說明動作。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "拍拍手",
+        "眨眨眼"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L06短語句型造句-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H06:c579a9f0",
+      "category": "造句練習",
+      "head": "毛毛蟲，要過河，站在河邊真著急。",
+      "structure": "毛毛蟲，要過河，站在河邊真著急。",
+      "description": "用「著急」來描述焦慮、急躁的情況或狀態。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟弄丟了小球，著急的四處看。",
+        "姐姐趕不上校車，著急的跑起來。",
+        "哥哥趕著出門，卻找不到鞋子，著急的喊媽媽。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L06短語句型造句-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG1H06:6abb8c0b",
+      "category": "短句練習",
+      "head": "河面有片大葉子。",
+      "structure": "名詞（地點）＋邊／面／裡＋有＋量詞＋名詞（什麼事物）。",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "書包裡有本故事書。",
+        "池塘裡有隻小鴨。",
+        "天邊有朵白雲。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（1下L06短語句型造句-毛毛蟲過河.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG1H06:0732ac42",
+      "para_no": 1,
+      "summary": "毛毛蟲想到河的另一邊去，可是過不去，只能在岸邊乾著急。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H06:ef79e045",
+      "para_no": 2,
+      "summary": "青蛙知道了就來幫忙，還找來小魚一起幫。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG1H06:ad12d716",
+      "para_no": 3,
+      "summary": "大家用河面上的大葉子當船，青蛙拉，小魚推，再加上風的幫忙，毛毛蟲就開心的到了河的另一邊。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG1H06:9ef78cd2",
+    "gist": "毛毛蟲想過河卻過不去，青蛙和小魚用河面上的大葉子當船，一起幫忙，毛毛蟲就平安過河了。",
+    "theme": "遇到自己做不到的事，可以請別人來幫忙。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG1H06:vague",
+        "type": "vague",
+        "text": "課文寫了河邊的一些事，讀起來很可愛。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG1H06:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹毛毛蟲會變成什麼，還有牠愛吃什麼葉子。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG1H06:46540bcf",
+      "stem": "毛毛蟲一開始在哪裡？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "在河邊。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:52d3d0c7",
+      "stem": "毛毛蟲想過河，卻過不去，只能在岸邊乾著急。他的心情是什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他很著急。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:ce3eb569",
+      "stem": "毛毛蟲遇到了什麼問題？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他想過河，可是自己沒有辦法過去。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:5840c8df",
+      "stem": "課文說「毛毛蟲，坐上船」，這艘船是用什麼做的？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "是用河面上的大葉子做的。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:e1d859ae",
+      "stem": "毛毛蟲的問題是怎麼解決的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "青蛙先來幫忙，又找小魚一起，用大葉子當船，風也幫忙吹，毛毛蟲就過河了。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:1a7e07f1",
+      "stem": "毛毛蟲的心情有什麼變化？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一開始很著急，後來有人來幫忙，過了河就很開心。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:bd338880",
+      "stem": "讀完這一課，作者想告訴我們什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "遇到困難時，找別人幫忙，問題就能解決。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    },
+    {
+      "id": "reading_question:115BG1H06:07c70a82",
+      "stem": "第五課的小主角和這一課的毛毛蟲，解決問題的方法有什麼不同？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "第五課的主角是自己想辦法；這一課的毛毛蟲是請別人幫忙。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（1下L06閱讀理解提問-毛毛蟲過河.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG1H06:3c6aa720",
+      "char": "忠",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "指在某一範圍裡",
+              "examples": []
+            },
+            {
+              "definition": "距離四方或兩端相等的部位",
+              "examples": []
+            },
+            {
+              "definition": "泛指某一時間內",
+              "examples": []
+            },
+            {
+              "definition": "某個動作正在進行",
+              "examples": []
+            },
+            {
+              "definition": "居於高低、大小、好壞之間的",
+              "examples": []
+            },
+            {
+              "definition": "⑥\t半",
+              "examples": []
+            },
+            {
+              "definition": "⑦\t中國的簡稱",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG1H06:4bb6dae1",
+      "char": "重",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "進入其中、達到要點",
+              "examples": []
+            },
+            {
+              "definition": "切合、符合",
+              "examples": []
+            },
+            {
+              "definition": "遭受、感染",
+              "examples": []
+            },
+            {
+              "definition": "獲得、得到",
+              "examples": []
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG1H06:ac4aa5db",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "遊",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "遊玩、郊遊"
+        },
+        {
+          "char": "游",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "游動、游泳池"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:fbecde5b",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "申",
+          "zhuyin": null,
+          "example": "申請、引申"
+        },
+        {
+          "char": "中",
+          "zhuyin": "ㄓㄨㄥ",
+          "example": "中間、集中"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:4d7aeb09",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "占",
+          "zhuyin": null,
+          "example": "占有、占領"
+        },
+        {
+          "char": "站",
+          "zhuyin": "ㄓㄢˋ",
+          "example": "站立、車站"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:0e7dac79",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "元",
+          "zhuyin": null,
+          "example": "多元、元旦"
+        },
+        {
+          "char": "光",
+          "zhuyin": "ㄍㄨㄤ",
+          "example": "燈光、光線"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:78b900f6",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "揚",
+          "zhuyin": null,
+          "example": "飛揚、表揚"
+        },
+        {
+          "char": "陽",
+          "zhuyin": "ㄧㄤˊ",
+          "example": "太陽、陽臺"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:f23372ca",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "手",
+          "zhuyin": "ㄕㄡˇ",
+          "example": "牽手、幫手"
+        },
+        {
+          "char": "毛",
+          "zhuyin": "ㄇㄠˊ",
+          "example": "毛衣、眉毛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:69373379",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "進",
+          "zhuyin": "ㄐㄧㄣˋ",
+          "example": "進行、改進"
+        },
+        {
+          "char": "堆",
+          "zhuyin": null,
+          "example": "堆積、堆疊"
+        },
+        {
+          "char": "推",
+          "zhuyin": "ㄊㄨㄟ",
+          "example": "推動、推理"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:bc979af8",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "航",
+          "zhuyin": null,
+          "example": "航行、飛航"
+        },
+        {
+          "char": "般",
+          "zhuyin": null,
+          "example": "一般"
+        },
+        {
+          "char": "船",
+          "zhuyin": "ㄔㄨㄢˊ",
+          "example": "船長、帆船"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:b63c9c1d",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "蝶",
+          "zhuyin": null,
+          "example": "蝴蝶、蝶式"
+        },
+        {
+          "char": "葉",
+          "zhuyin": "ㄧㄝˋ",
+          "example": "葉片、樹葉"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:854fc9b3",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "娃",
+          "zhuyin": null,
+          "example": "洋娃"
+        },
+        {
+          "char": "哇",
+          "zhuyin": null,
+          "example": "跳哇跳"
+        },
+        {
+          "char": "蛙",
+          "zhuyin": "ㄨㄚ",
+          "example": "蛙式、蛙鞋"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "春",
+        "裡",
+        "綠",
+        "美",
+        "呀",
+        "媽",
+        "弟",
+        "坐",
+        "還",
+        "路",
+        "著",
+        "氣",
+        "暖",
+        "就",
+        "園"
+      ],
+      "2": [
+        "雨",
+        "唱",
+        "歌",
+        "過",
+        "河",
+        "輕",
+        "快",
+        "樂",
+        "街",
+        "興",
+        "魚",
+        "朋",
+        "友",
+        "招",
+        "手",
+        "愛",
+        "稻",
+        "苗"
+      ],
+      "3": [
+        "涼",
+        "地",
+        "真",
+        "朵",
+        "拍",
+        "照",
+        "粉",
+        "紅",
+        "色",
+        "衣",
+        "服",
+        "妹",
+        "像",
+        "會",
+        "動",
+        "帶",
+        "給",
+        "鳥",
+        "滿",
+        "穿"
+      ],
+      "4": [
+        "送",
+        "什",
+        "呢",
+        "生",
+        "日",
+        "要",
+        "爸",
+        "姐",
+        "束",
+        "做",
+        "張",
+        "卡",
+        "片",
+        "畫",
+        "寫",
+        "話",
+        "麼"
+      ],
+      "5": [
+        "窗",
+        "外",
+        "麻",
+        "雀",
+        "找",
+        "字",
+        "但",
+        "課",
+        "才",
+        "可",
+        "以",
+        "急",
+        "跳",
+        "先",
+        "再",
+        "遊",
+        "戲"
+      ],
+      "6": [
+        "毛",
+        "陽",
+        "光",
+        "兒",
+        "站",
+        "中",
+        "游",
+        "青",
+        "幫",
+        "忙",
+        "面",
+        "葉",
+        "船",
+        "拉",
+        "推",
+        "蟲",
+        "邊",
+        "蛙"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

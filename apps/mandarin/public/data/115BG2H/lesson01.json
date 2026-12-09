@@ -1,0 +1,1365 @@
+{
+  "lesson_id": "115BG2H01",
+  "volume": {
+    "code": "115BG2H",
+    "publisher": "翰林",
+    "grade": 2,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "二年級下學期國語課程"
+  },
+  "lesson_no": 1,
+  "title": "種子旅行真奇妙",
+  "author": "",
+  "blurb": "想想看：種子怎麼去旅行？",
+  "characters": [
+    {
+      "char": "旅",
+      "zhuyin": "ㄌㄩˇ",
+      "stroke_count": 10,
+      "radical": "方",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "旅行",
+        "旅遊",
+        "旅程"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=旅",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "行",
+      "zhuyin": "ㄒㄧㄥˊ",
+      "stroke_count": 6,
+      "radical": "行",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "行為",
+        "進行",
+        "行動"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=行",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "妙",
+      "zhuyin": "ㄇㄧㄠˋ",
+      "stroke_count": 7,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "妙事",
+        "巧妙",
+        "妙招"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=妙",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "公",
+      "zhuyin": "ㄍㄨㄥ",
+      "stroke_count": 4,
+      "radical": "八",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "公司",
+        "阿公",
+        "公尺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=公",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "園",
+      "zhuyin": "ㄩㄢˊ",
+      "stroke_count": 13,
+      "radical": "囗",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "園區",
+        "校園",
+        "園地"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=園",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "針",
+      "zhuyin": "ㄓㄣ",
+      "stroke_count": 10,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "針對",
+        "打針",
+        "針線"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=針",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "尖",
+      "zhuyin": "ㄐㄧㄢ",
+      "stroke_count": 6,
+      "radical": "小",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "尖叫",
+        "頂尖",
+        "指尖"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=尖",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "狗",
+      "zhuyin": "ㄍㄡˇ",
+      "stroke_count": 8,
+      "radical": "犬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "狗兒",
+        "熱狗",
+        "土狗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=狗",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "士",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 3,
+      "radical": "士",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "士兵",
+        "博士",
+        "士氣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=士",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "貓",
+      "zhuyin": "ㄇㄠ",
+      "stroke_count": 16,
+      "radical": "豸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "貓咪",
+        "野貓",
+        "貓熊"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=貓",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "探",
+      "zhuyin": "ㄊㄢˋ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "探索",
+        "偵探",
+        "探討"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=探",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "險",
+      "zhuyin": "ㄒㄧㄢˇ",
+      "stroke_count": 16,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "險境",
+        "危險",
+        "險惡"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=險",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "黑",
+      "zhuyin": "ㄏㄟ",
+      "stroke_count": 12,
+      "radical": "黑",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "黑色",
+        "漆黑",
+        "黑暗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=黑",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "傘",
+      "zhuyin": "ㄙㄢˇ",
+      "stroke_count": 12,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "雨傘",
+        "撐傘",
+        "陽傘"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=傘",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "由",
+      "zhuyin": "ㄧㄡˊ",
+      "stroke_count": 5,
+      "radical": "田",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "由於",
+        "自由",
+        "由來"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=由",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "哇",
+      "zhuyin": "˙ㄨㄚ",
+      "stroke_count": 9,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "哇哇",
+        "哇哇叫"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=哇",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "世",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 5,
+      "radical": "一",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "世界",
+        "過世",
+        "世代"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=世",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "界",
+      "zhuyin": "ㄐㄧㄝˋ",
+      "stroke_count": 9,
+      "radical": "田",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "界線",
+        "世界",
+        "界限"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=界",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "鬼",
+      "zhuyin": "ㄍㄨㄟˇ",
+      "stroke_count": 10,
+      "radical": "鬼",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "鬼魂",
+        "魔鬼",
+        "鬼怪"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鬼",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "刺",
+      "zhuyin": "ㄘˋ",
+      "stroke_count": 8,
+      "radical": "刀",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "刺激",
+        "刺蝟",
+        "衝刺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=刺",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "昭",
+      "zhuyin": "ㄓㄠ",
+      "stroke_count": 9,
+      "radical": "日",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "昭告"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=昭",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "飛",
+      "zhuyin": "ㄈㄟ",
+      "stroke_count": 9,
+      "radical": "飛",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "飛機",
+        "起飛",
+        "飛行"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=飛",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG2H01:095f7dfa",
+      "word": "旅行",
+      "zhuyin": "ㄌㄩˇ ㄒㄧㄥˊ",
+      "meaning": "出外遊玩",
+      "example_sentence": "暑假時，我們全家去花蓮旅行。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%97%85%E8%A1%8C"
+    },
+    {
+      "id": "word:115BG2H01:0e44874a",
+      "word": "奇妙",
+      "zhuyin": "ㄑㄧˊ ㄇㄧㄠˋ",
+      "meaning": "神奇奧妙",
+      "example_sentence": "小小的種子會長成大樹，真奇妙。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A5%87%E5%A6%99"
+    },
+    {
+      "id": "word:115BG2H01:9b08b9d4",
+      "word": "公園",
+      "zhuyin": "ㄍㄨㄥ ㄩㄢˊ",
+      "meaning": "經過造園處理或保留其自然狀態，以作為公眾戶外遊憩及享受大自然的特定場所",
+      "example_sentence": "放學後，我和同學在公園玩溜滑梯。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%85%AC%E5%9C%92"
+    },
+    {
+      "id": "word:115BG2H01:25a298a7",
+      "word": "鬼針草",
+      "zhuyin": "ㄍㄨㄟˇ ㄓㄣ ㄘㄠˇ",
+      "meaning": "植物名。常附著於人的衣服上或動物的身體上，藉以散布、繁殖",
+      "example_sentence": "小狗跑過草地，身上黏了好幾顆鬼針草的種子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%AC%BC%E9%87%9D%E8%8D%89"
+    },
+    {
+      "id": "word:115BG2H01:7189ed4b",
+      "word": "刺",
+      "zhuyin": "ㄘˋ",
+      "meaning": "細而尖銳如針的東西",
+      "example_sentence": "玫瑰花的莖上有刺，摸的時候要小心。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%88%BA"
+    },
+    {
+      "id": "word:115BG2H01:a6e0880d",
+      "word": "尖",
+      "zhuyin": "ㄐㄧㄢ",
+      "meaning": "形狀銳利的",
+      "example_sentence": "小鳥的嘴巴又尖又長。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%B0%96"
+    },
+    {
+      "id": "word:115BG2H01:c626bf0a",
+      "word": "狗",
+      "zhuyin": "ㄍㄡˇ",
+      "meaning": "一種哺乳類動物，生性忠誠。嗅覺和聽覺都很靈敏，可經訓練後用來追蹤、守衛、導盲、救生或當寵物來飼養",
+      "example_sentence": "鄰居家的狗看到我就搖尾巴。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%8B%97"
+    },
+    {
+      "id": "word:115BG2H01:398ce3c2",
+      "word": "巴士",
+      "zhuyin": "ㄅㄚ ㄕˋ",
+      "meaning": "可供人搭乘的大型汽車",
+      "example_sentence": "我們搭巴士去動物園。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%B7%B4%E5%A3%AB"
+    },
+    {
+      "id": "word:115BG2H01:f7211440",
+      "word": "貓",
+      "zhuyin": "ㄇㄠ",
+      "meaning": "動物名，瞳孔會因光線改變大小，善於捕鼠",
+      "example_sentence": "小貓喜歡趴在窗邊晒太陽。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%B2%93"
+    },
+    {
+      "id": "word:115BG2H01:34c312af",
+      "word": "探險",
+      "zhuyin": "ㄊㄢˋ ㄒㄧㄢˇ",
+      "meaning": "冒險探索",
+      "example_sentence": "哥哥喜歡看森林探險的故事書。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%8E%A2%E9%9A%AA"
+    },
+    {
+      "id": "word:115BG2H01:2432e6d8",
+      "word": "昭和草",
+      "zhuyin": "ㄓㄠ ㄏㄜˊ ㄘㄠˇ",
+      "meaning": "菊科植物，瘦果被絨毛，藉風力傳播",
+      "example_sentence": "路邊的昭和草開出了小小的花。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%AD%E5%92%8C%E8%8D%89"
+    },
+    {
+      "id": "word:115BG2H01:25e0d341",
+      "word": "黑",
+      "zhuyin": "ㄏㄟ",
+      "meaning": "完全吸收光線，像煤或墨般深暗的顏色。與「白」相對",
+      "example_sentence": "小黑狗的毛又黑又亮。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BB%91"
+    },
+    {
+      "id": "word:115BG2H01:fb025c25",
+      "word": "傘",
+      "zhuyin": "ㄙㄢˇ",
+      "meaning": "遮蔽雨水或陽光的用具。可以任意張合",
+      "example_sentence": "出門前，媽媽要我帶一把傘。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%82%98"
+    },
+    {
+      "id": "word:115BG2H01:228bc18f",
+      "word": "自由",
+      "zhuyin": "ㄗˋ ㄧㄡˊ",
+      "meaning": "依照自己的意志行事，不受外力拘束或限制",
+      "example_sentence": "魚兒在水裡自由的游來游去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%87%AA%E7%94%B1"
+    },
+    {
+      "id": "word:115BG2H01:eb1ff5ea",
+      "word": "飛",
+      "zhuyin": "ㄈㄟ",
+      "meaning": "鳥類、昆蟲類或航空器騰行於空中",
+      "example_sentence": "風一吹，風箏就飛上天了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%A3%9B"
+    },
+    {
+      "id": "word:115BG2H01:61f9328f",
+      "word": "哇",
+      "zhuyin": "˙ㄨㄚ",
+      "meaning": "助詞。置於句尾",
+      "example_sentence": "你做的模型好漂亮哇！",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%93%87"
+    },
+    {
+      "id": "word:115BG2H01:1f3d0ea9",
+      "word": "世界",
+      "zhuyin": "ㄕˋ ㄐㄧㄝˋ",
+      "meaning": "地球上所有的國家、地方",
+      "example_sentence": "我想坐飛機去看看這個世界。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E4%B8%96%E7%95%8C"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG2H01:35433390",
+      "idiom": "三思而行",
+      "definition": "比喻謹慎行事。",
+      "related_char": "行",
+      "image": "idioms/三思而行.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H01:dc8c94a9",
+      "idiom": "妙手回春",
+      "definition": "比喻醫師的醫術高明，能治好重病。",
+      "related_char": "妙",
+      "image": "idioms/妙手回春.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H01:c42b6de4",
+      "idiom": "愚公移山",
+      "definition": "比喻不斷努力，終能達成目標。",
+      "related_char": "公",
+      "image": "idioms/愚公移山.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H01:f5f8279b",
+      "idiom": "磨杵成針",
+      "definition": "把鐵棒磨成針。比喻只要有恆心，努力去做，無論多麼困難的事，都可以成功。",
+      "related_char": "針",
+      "image": "idioms/磨杵成針.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H01:63d884ab",
+      "idiom": "世外桃源",
+      "definition": "比喻風景優美而人跡罕至的地方，或心中的理想世界。",
+      "related_char": "世",
+      "image": "idioms/世外桃源.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H01:3d5c0b80",
+      "idiom": "大開眼界",
+      "definition": "大大的增長見識。",
+      "related_char": "界",
+      "image": "idioms/大開眼界.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG2H01:三思而行:4f8acb67",
+      "idiom_id": "idiom:115BG2H01:35433390",
+      "rewritten": "遇到沒把握的事，要三思而行，不要急著決定。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H01:妙手回春:9a96d231",
+      "idiom_id": "idiom:115BG2H01:dc8c94a9",
+      "rewritten": "小狗生病了，獸醫妙手回春，讓牠又能開心的跑跳。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H01:愚公移山:67c2e403",
+      "idiom_id": "idiom:115BG2H01:c42b6de4",
+      "rewritten": "他每天練習寫字，靠著愚公移山的精神，字越寫越好看。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H01:磨杵成針:a495a630",
+      "idiom_id": "idiom:115BG2H01:f5f8279b",
+      "rewritten": "弟弟每天練琴，相信磨杵成針，總有一天能彈得很好。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H01:世外桃源:981ac9ad",
+      "idiom_id": "idiom:115BG2H01:63d884ab",
+      "rewritten": "山谷裡開滿了花，蝴蝶四處飛舞，好像世外桃源。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H01:大開眼界:3767cf92",
+      "idiom_id": "idiom:115BG2H01:3d5c0b80",
+      "rewritten": "第一次去海生館，看到好多奇特的魚，讓我大開眼界。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L01生字延伸成語-種子旅行真奇妙.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG2H01:59166976",
+      "category": "短語練習",
+      "head": "車子快快跑",
+      "structure": "名詞（誰）＋疊字副詞（怎麼樣）＋動詞（動作）",
+      "description": "利用疊字副詞來強調動作。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小鳥高高飛",
+        "雲朵慢慢飄",
+        "雨點輕輕落"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L01短語句型練習-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H01:b18a9a4e",
+      "category": "句型練習",
+      "head": "如果風兒輕輕吹，種子就能飛呀飛。",
+      "structure": "如果風兒輕輕吹，種子就能飛呀飛。",
+      "description": "「如果＋事件①，就＋事件②」，事件①是假設，事件②是事件①發生時會產生的結果。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "如果明天放晴，我們就去爬山。",
+        "如果你肚子餓了，就先吃一點麵包。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L01短語句型練習-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H01:65ffbdd4",
+      "category": "短句練習",
+      "head": "鬼針草的種子刺又尖。",
+      "structure": "名詞（誰的什麼）＋形容詞（怎麼樣）＋又＋形容詞（怎麼樣）。",
+      "description": "用「又」連接兩個形容詞，說明事物的兩種特徵。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小貓的毛軟又白。",
+        "爸爸的手大又暖。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L01短語句型練習-種子旅行真奇妙.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG2H01:c32a75de",
+      "para_no": 1,
+      "summary": "好天氣的日子，我們出門散步，種子也出發去旅行。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H01:0dd195dd",
+      "para_no": 2,
+      "summary": "鬼針草的種子有尖尖的刺，會黏在貓狗身上被帶到別處。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H01:f9579a9e",
+      "para_no": 3,
+      "summary": "昭和草的種子帶著白白的毛，像撐著小傘，讓風吹著走。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H01:427ae8c9",
+      "para_no": 4,
+      "summary": "看了種子奇妙的旅行，我們發現世界新鮮又美好。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG2H01:12f7d306",
+    "gist": "好天氣時，我們出門散步，種子也在旅行：鬼針草靠尖刺黏在貓狗身上，昭和草靠白毛讓風吹走。多出去走走看看，會發現世界很有趣。",
+    "theme": "認識種子用不同方法到處旅行的奇妙。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG2H01:vague",
+        "type": "vague",
+        "text": "課文寫出種子的一些事情，讓我們覺得很有趣。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG2H01:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹怎麼種花，還有種子要多久才會發芽。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG2H01:c58ad0ce",
+      "stem": "哪一種植物的種子是跟著貓和狗去旅行的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "鬼針草的種子。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H01:8b37a1b6",
+      "stem": "課文為什麼把小狗、小貓說成巴士和公車？",
+      "strategy_tag": "",
+      "answer_hint": "因為鬼針草的種子會鉤在貓狗的毛上被帶著走，就像人坐車到別的地方。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H01:0dc10f43",
+      "stem": "哪一種植物的種子是靠風去旅行的？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "昭和草的種子。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H01:466d6883",
+      "stem": "課文說昭和草的種子像撐著小白傘，小白傘指的是什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "指昭和草種子上那些白色的毛。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H01:f96a2050",
+      "stem": "鬼針草和昭和草的種子有什麼不一樣？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "樣子不同：鬼針草種子有尖刺，昭和草種子帶著白毛。旅行方法不同：鬼針草靠動物帶，昭和草靠風吹。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H01:1186461a",
+      "stem": "課文把種子散播寫成「去旅行」，你喜歡這樣的寫法嗎？為什麼？",
+      "strategy_tag": "",
+      "answer_hint": "自由回答，例如：很有趣，好像種子也會坐車、乘著風出去玩。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L01閱讀理解提問-種子旅行真奇妙.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG2H01:faee4b2e",
+      "char": "行",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "走、走路",
+              "examples": [
+                "直行",
+                "前行"
+              ]
+            },
+            {
+              "definition": "前往",
+              "examples": [
+                "南行"
+              ]
+            },
+            {
+              "definition": "流動、流通",
+              "examples": [
+                "發行",
+                "運行"
+              ]
+            },
+            {
+              "definition": "做、從事、實施",
+              "examples": [
+                "行善"
+              ]
+            },
+            {
+              "definition": "舉止、作為",
+              "examples": [
+                "言行",
+                "行為"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "排列的隊伍中，直列者為行",
+              "examples": [
+                "行列"
+              ]
+            },
+            {
+              "definition": "依長幼秩序排列",
+              "examples": [
+                "排行"
+              ]
+            },
+            {
+              "definition": "營業交易的機構",
+              "examples": [
+                "銀行"
+              ]
+            },
+            {
+              "definition": "職業的類別",
+              "examples": [
+                "各行各業"
+              ]
+            },
+            {
+              "definition": "量詞。計算成排東西的單位",
+              "examples": [
+                "一目十行"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "品德、操守",
+              "examples": [
+                "品行",
+                "操行"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H01:f747acb9",
+      "char": "哇",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "助詞。置於句尾",
+              "examples": [
+                "快走哇！"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "狀聲詞。形容哭聲",
+              "examples": [
+                "哇哇大哭"
+              ]
+            },
+            {
+              "definition": "嘆詞。表示驚嘆的語氣",
+              "examples": [
+                "哇！好漂亮的圖畫"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG2H01:4007e116",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "什",
+          "zhuyin": null,
+          "example": "什麼"
+        },
+        {
+          "char": "計",
+          "zhuyin": null,
+          "example": "計算、計時"
+        },
+        {
+          "char": "汁",
+          "zhuyin": null,
+          "example": "果汁、墨汁"
+        },
+        {
+          "char": "針",
+          "zhuyin": "ㄓㄣ",
+          "example": "打針、別針"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:02e84385",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "遠",
+          "zhuyin": null,
+          "example": "遠行、遠方"
+        },
+        {
+          "char": "園",
+          "zhuyin": "ㄩㄢˊ",
+          "example": "花園、動物園"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:8d0cf64b",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "分",
+          "zhuyin": null,
+          "example": "分享、分開"
+        },
+        {
+          "char": "公",
+          "zhuyin": "ㄍㄨㄥ",
+          "example": "公平、公物"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:4e383b7e",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "沙",
+          "zhuyin": null,
+          "example": "沙灘、沙發"
+        },
+        {
+          "char": "炒",
+          "zhuyin": null,
+          "example": "炒菜、熱炒"
+        },
+        {
+          "char": "吵",
+          "zhuyin": null,
+          "example": "吵鬧、吵架"
+        },
+        {
+          "char": "妙",
+          "zhuyin": "ㄇㄧㄠˋ",
+          "example": "美妙、巧妙"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:4d6ac4e9",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "墨",
+          "zhuyin": null,
+          "example": "墨水、墨寶"
+        },
+        {
+          "char": "黑",
+          "zhuyin": "ㄏㄟ",
+          "example": "黑色、黑板"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:8812345b",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "簽",
+          "zhuyin": null,
+          "example": "簽名、簽收"
+        },
+        {
+          "char": "臉",
+          "zhuyin": null,
+          "example": "笑臉、臉盆"
+        },
+        {
+          "char": "檢",
+          "zhuyin": null,
+          "example": "檢查、檢驗"
+        },
+        {
+          "char": "險",
+          "zhuyin": "ㄒㄧㄢˇ",
+          "example": "危險、冒險"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:0d09fc3f",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "深",
+          "zhuyin": null,
+          "example": "深淺、深入"
+        },
+        {
+          "char": "探",
+          "zhuyin": "ㄊㄢˋ",
+          "example": "探索、偵探"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:a11c59aa",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "土",
+          "zhuyin": null,
+          "example": "泥土、土地"
+        },
+        {
+          "char": "士",
+          "zhuyin": "ㄕˋ",
+          "example": "士兵、博士"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "旅",
+        "行",
+        "妙",
+        "公",
+        "園",
+        "針",
+        "尖",
+        "狗",
+        "士",
+        "貓",
+        "探",
+        "險",
+        "黑",
+        "傘",
+        "由",
+        "哇",
+        "世",
+        "界",
+        "鬼",
+        "刺",
+        "昭",
+        "飛"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "missing",
+      "activity": "review-words",
+      "note": "第 1 課沒有前課資料。"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

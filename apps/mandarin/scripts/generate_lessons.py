@@ -73,6 +73,22 @@ PROFILES = {
 
 PREPARED_PROFILES = {"g2a", "g4a", "g6a"}
 
+TERM_ORDER = {"上": 0, "下": 1}
+
+
+def term_letter(profile: "Profile") -> str:
+    """Volume-code term letter: A = 上學期, B = 下學期 (same rule as the code in ``profile.code``)."""
+    return "B" if profile.term == "下" else "A"
+
+
+GRADE_CN = {1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六"}
+
+
+def grade_label(grade_no: int, volumes: list[dict]) -> str:
+    """年級卡片標題：各冊「出版社＋年級＋學期」以頓號相連，例：翰林一上、翰林一下。"""
+    cn = GRADE_CN.get(int(grade_no), str(grade_no))
+    return "、".join(f"{v.get('publisher', '')}{cn}{v.get('term', '')}" for v in volumes)
+
 
 def load_json(path: Path) -> object:
     return json.loads(path.read_text(encoding="utf-8"))
@@ -376,7 +392,7 @@ def extension(profile: Profile, lesson_no: int, chars: str) -> dict:
         "type": "reading",
         "module": "characters",
         "compact": True,
-        "version_note": f"115上・{profile.publisher}・{profile.grade}年級・第{lesson_no}課",
+        "version_note": f"115{profile.term}・{profile.publisher}・{profile.grade}年級・第{lesson_no}課",
         "login_required": False,
         "checked_at": TODAY,
         "note": f"已帶入本課{len(chars)}個生字",
@@ -416,7 +432,7 @@ def character_items(profile: Profile, lesson_no: int, chars: str, readings: dict
             "image": None,
             "audio_override": None,
             "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=" + quote(char),
-            "source": f"115G{profile.grade}A／翰林官方教材與教育百科字庫",
+            "source": f"115G{profile.grade}{term_letter(profile)}／翰林官方教材與教育百科字庫",
             "status": "ready",
         })
     return output
@@ -609,7 +625,7 @@ def build_words(profile: Profile, lesson_no: int, lesson_id: str, items: list[di
             "level": "basic" if len(word) <= 2 else "challenge",
             "image": image,
             "status": "ready",
-            "source": f"115G{profile.grade}A／{profile.publisher}官方教材（形音輕鬆學：語詞解釋）",
+            "source": f"115G{profile.grade}{term_letter(profile)}／{profile.publisher}官方教材（形音輕鬆學：語詞解釋）",
         })
     return result
 
@@ -627,7 +643,7 @@ def simple_paragraphs(profile: Profile, lesson_no: int, paragraph_data: dict) ->
             "summary": text,
             "structure_role": f"第{index}段重點",
             "status": "approved",
-            "source": f"115G{profile.grade}A／翰林官方教材（段落大意）",
+            "source": f"115G{profile.grade}{term_letter(profile)}／翰林官方教材（段落大意）",
         })
     gist = paragraphs[0]["summary"] if paragraphs else "本課重點整理待補。"
     return paragraphs, {"gist": gist, "theme": "閱讀理解", "status": "approved", "source": "derived:official-paragraph-summary"}
@@ -925,7 +941,7 @@ def update_course_index(repo_root: Path, profile: Profile, lessons: list[dict]) 
         "code": profile.code,
         "publisher": profile.publisher,
         "term": profile.term,
-        "label": "115 學年上學期",
+        "label": f"115 學年{profile.term}學期",
         "units": [{
             "no": 1,
             "title": profile.unit_title,
@@ -940,9 +956,15 @@ def update_course_index(repo_root: Path, profile: Profile, lessons: list[dict]) 
         if existing is None:
             volumes.append(volume)
         else:
+            reviews = existing.get("reviews")  # 綜合複習是人工維護的欄位，重寫時要保留
             existing.clear()
             existing.update(volume)
-        grade["label"] = profile.label
+            if reviews is not None:
+                existing["reviews"] = reviews
+        # 上學期在前、下學期在後（同年級兩個冊別並存）。
+        volumes.sort(key=lambda item: TERM_ORDER.get(item.get("term"), 9))
+        # 年級標題：單冊用該冊名稱；上下冊並存時寫「翰林一上、翰林一下」（CF 2026-12-09）。
+        grade["label"] = grade_label(grade["grade"], volumes) if len(volumes) > 1 else profile.label
     grades.sort(key=lambda item: int(item.get("grade", 10**9)))
     save_json(path, index)
 

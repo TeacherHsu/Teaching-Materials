@@ -287,6 +287,10 @@
 .course-group[open] > .card-grid,
 .lesson-challenge-group[open] > .module-grid { margin-top: var(--space-2); }
 
+.course-volume { margin-top: var(--space-5); }
+.course-volume__title { margin: 0; font-size: var(--font-size-section); }
+.course-volume__head { margin-bottom: var(--space-2); }
+
 .course-review {
   margin-top: var(--space-4);
   padding-top: var(--space-3);

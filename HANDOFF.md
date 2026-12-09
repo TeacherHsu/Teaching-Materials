@@ -1,7 +1,49 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-09｜家中 Mac｜Claude Code｜狀態：🚧 施工中
-- 分支 `feat/volumes-115b`：新增 115BG1H（翰林一下）、115BG2H（翰林二下）冊別設定。會動 `apps/mandarin/tools/dabutie/`、`apps/mandarin/scripts/`、`apps/mandarin/src/`（年級頁、閱讀、冊別篩選）。這些檔案請先不要碰。
+## 2026-12-09（深夜）｜家中 Mac｜Claude Code｜狀態：✅ 一下、二下第 2～12 課核准上線（已合併 main）
+<!-- AUTO-RESUME: none -->
+- 2026-12-09 晚：CF 裁定 8 項（1B 2B 3A 4A 5B 6A 7A 8B）已改進 rewrites；二下第 10 課新增反思題（`reading_questions_extra`，`apply_rewrites.py` 新支援）；blurb 修 2 則（二下第 12 課玉兔→吳剛）。
+- 生字造詞：新工具 `fill_char_examples.py` 補齊一下 208／213、二下 232／234 字（常用度≥5、讀音相符、排除清單）。
+- 綜合複習遊戲：寵物餵食、朗讀打怪、形似字跑酷 `G1B`／`G1B2`／`G2B`／`G2B2` 上架（年級頁 reviews）；跑酷錯字逐題看過，剔除 17 個真詞／異體。棋盤四款與偵探密室未做。
+- 2026-12-09 深夜：CF「全部核准並合併」→ 821 項改寫＋44 筆誘答核准（審核決定存 `~/mandarin-work/<冊別>/reviews/`），6 個破音字造詞教師指定（著、呢、都、吧、喝、呵）；全部閘門綠燈，`feat/volumes-115b` 合併到 main。
+- 未做（之後再排）：一下、二下的聆聽、課文結構表、我會應用、照樣造短語、討論題、延伸連結；棋盤四款與偵探密室。
+- 22 課匯入；成語圖 134 張（Codex OAuth，`gen_idiom_images.py`，總覽已給 CF 看）；改寫草稿由兩個子代理寫、Claude 抽查修 3 句並補 12 條成語句；誘答草稿 `~/mandarin-work/main-idea-distractors-115B-L02-12.json`；單元名稱與首頁簡介直接寫入 JSON。
+- 讀音：多音字依大補帖語詞解釋對簡編本義項判定；語詞注音因教育百科 HTTP 429 改用簡編本離線詞庫（新工具 `apply_word_zhuyin_concised.py`，覆寫檔 `~/mandarin-work/<冊別>/word-zhuyin-overrides.json`）。CF 已確認全部 86 筆（謝謝＝ㄒㄧㄝˋ ˙ㄒㄧㄝ、一步一步＝ㄧˊ ㄅㄨˋ ㄧˊ ㄅㄨˋ、兒＝ㄦˊ），已改為教師裁定字串。
+- 修匯入器：略過 Word 鎖定檔 `~$*`（一下第 9 課抓錯檔）；段落大意課界 regex 只收數字（「下課」被當課界）；低年級成語例句同行與行首「⎢」；Word EQ 專名號欄位碼殘留（二下第 10、11 課語詞解釋）；直書括號「︵︶」→「（）」。`fetch-word-zhuyin.mjs` 加 `--delay`；`test-main-idea.mjs` 課數改讀 course-index。pytest 74 項。
+- Word 轉檔卡相容模式（一下第 10 課、二下第 7 課）：手動另存，作法寫進 `docs/lesson-generation-workflow.md`。
+- 驗收：只剩 `test-idiom-sentence-contexts`（等 CF 核准）；其餘 test-*、validate、build、check-dist、pytest 全過；變動檔 L0 通過（兩筆既有誤判：test_extractors.py:28、workflow 文件第 324 行）。
+- 下一步：CF 審核 `?preview=1#/review/<課次>`（22 課）→ `apply_review.py --work`；語詞例句與誘答另列清單核准 → 全綠才合併。未做：聆聽、課文結構表、應用任務、照樣造短語、討論題、延伸連結。
+
+## 2026-12-09（晚上）｜家中 Mac｜Claude Code｜狀態：✅ 第 1 課補齊且 CF 已審核（分支 `feat/volumes-115b`，可合併）
+<!-- AUTO-RESUME: none -->
+- CF 指示：(1) 生圖呼叫 Codex (2) 呀＝˙ㄧㄚ、著＝˙ㄓㄜ、哇＝˙ㄨㄚ 已確認，override 改為教師裁定 (3) 補齊第 1 課。
+- 成語：低年級 05 PDF 是雙欄，兩條成語的解釋會交錯；改讀 05 WORD 版（`extractors/idioms.py` 支援 .doc、「例：」開頭例句）。11 張成語理解圖用 `tools/dabutie/gen_idiom_images.py`（Codex OAuth，畫面描述在 `idiom_image_prompts.json`，960×960 WebP、square-contain），已逐張目視抽查。
+- 匯入器：模組狀態為 missing 時也保留 activity（句型共用入口測試）；新增 polyphones、lookalikes、phrase_builder 大項。`sync-review-coverage.mjs --write` 已跑。`test-main-idea.mjs` 課數 55→57。
+- 改寫草稿（status=draft，原文在 `~/mandarin-work/<冊別>/rewrite-queue/`，改寫正本 `~/mandarin-work/<冊別>/rewrites/lesson01.json`）：語詞例句（15＋17）、成語情境句（5＋6）、句型範例、段落大意、主旨、閱讀提問與答案提示；主旨誘答 `~/mandarin-work/main-idea-distractors-115B-L01.json`。單元名稱與首頁簡介（blurb）直接寫在 JSON（不經審核流程），請 CF 一併看。
+- 驗收：只剩 `test-idiom-sentence-contexts` 失敗（要求成語情境句 approved，等 CF 審核）；其餘 test-*、validate、build、check-dist、check-workflow-completeness、pytest 70 項全過；變動檔 L0 通過（未帶名單）。
+- 未做：聆聽（低年級依統整活動分檔，需人工對應）、課文結構表、應用任務、照樣造短語、討論題、延伸連結、一字多義（本冊無字義辨正來源）。
+- 審核（2026-12-09）：CF 核准兩課全部條目；二下「世外桃源」改用 CF 備註句，二下語詞例句第 10（探險）、12（黑）依建議改寫後核准；誘答核准者 CF。審核紀錄累積在 `~/mandarin-work/<冊別>/reviews/lesson01.json`。全套測試、build、check-dist 全過。
+- （已完成）原下一步：CF 在待審頁 `#/review/115BG1H01`、`#/review/115BG2H01` 核准 → `apply_review.py` 寫回 → 再跑 `approve-main-idea-distractors.mjs --by CF` → 全套測試綠燈後才可合併。`~/mandarin-work/OWNER.txt` 保留到合併為止。
+
+## 2026-12-09（下午）｜家中 Mac｜Claude Code｜狀態：➡️ 已接續於晚上一則（分支 `feat/volumes-115b`）
+<!-- AUTO-RESUME: none -->
+- CF 指示：(1) 冊別顯示「翰林一上」「翰林一下」→ 年級頁分段標題改為出版社＋年級＋學期，首頁卡片在兩冊並存時寫「翰林一上、翰林一下」（`register_course_index.py`、`generate_lessons.py` 同規則）。(2) 刪掉 10/01 遺留的 `~/mandarin-work/OWNER.txt`，已改成本次紀錄，**收工要刪**。(3) 先匯入第 1 課。
+- 匯入器補低年級格式：生字表（.doc、上下冊並排、一二年級同表）、形音輕鬆學直書表格（兩字語詞跨欄）、閱讀提問（全形題號、標籤不在行尾）、短語句型（.doc、「短句練習」）。三上第 1、7、12 課新舊輸出仍逐位元相同。轉檔器加課名比對：曾發生 Word 卡住把一下的文件存成二下第 1 課，已自動擋下。
+- 新增 `build_char_reference.py`：生字注音／部首／筆畫查《國語辭典簡編本》開放資料（`~/mandarin-work/moe-dict`）。多音字依本課語詞消歧（弟、還、暖、行）；「呀、著、哇」本課語詞是單字，依大補帖語詞解釋對簡編本義項定為 ˙ㄧㄚ、˙ㄓㄜ、˙ㄨㄚ，寫在 `char-reference-overrides.json` 並標「待 CF 確認」。
+- 兩課資料（`public/data/115BG1H|115BG2H/lesson01.json`、course-index、hanzi 與 char-index）**未 commit**，備份在本機。原因：公開課次的完整性測試要求成語圖、核准的成語情境句、主旨、新版大項設定（形似字、一字多音、照樣造短語、句型共用入口），第 1 課都還沒做，放進來 5 支測試與 check-dist 會失敗。工具部分（不含 115B 資料）全套驗收通過。
+- 待補（下一步）：成語圖 11 張、成語情境句、主旨、例句改寫（todo_rewrite）、大項設定對齊網站現況、聆聽（低年級依統整活動分檔，需另行對應）、課文結構表（低年級是原因／經過／結果，沒有段落編號）。
+
+## 2026-12-09｜家中 Mac｜Claude Code｜狀態：✅ 完成（分支 `feat/volumes-115b`，待 CF 確認後合併）
+<!-- AUTO-RESUME: none -->
+- 目的：新增 115BG1H（翰林一下）、115BG2H（翰林二下）冊別設定。CF 確認 115 下與 114 下教材完全一致，大補帖放在 `~/mandarin-work/115BG1H|115BG2H/raw/大補帖/`。**本次只做設定，還沒有產出任何 115B 課次**，`public/data`、課文加密（`readings.enc.json`、`encrypt_readings.py`）都沒動。
+- 匯入器（`tools/dabutie/`）：新增 `volumes.py`，登記每冊的年級、學期、生字檔名與大補帖各項來源的資料夾。一下二下的編號跟三上不同（形音輕鬆學在 04、成語在 05、短語句型在 06…），而且沒有外層「1.備課資料」。字義分析、句型總表、修辭總表這三項本冊沒有，標 `None`，抽取器回 `status: not_in_volume`，不當成缺檔。`import_lesson.py`、`convert_doc.py`、`rebuild_check.sh` 加 `--volume`（預設 115AG3H，舊指令不受影響）。
+- 修了 main 上原本就壞掉的匯入器：ee42aab 移除 quiz 時漏刪 `"challenge": module_entry(... len(quiz))`，任何冊別重跑都會 NameError。
+- 三上回歸：原版（只修 quiz）與新版匯入器對第 1、7、12 課同輸入重跑，lesson JSON 與 raw 抽取結果逐位元相同。
+- 一下、二下第 1 課試跑（輸出在暫存區）：成語、段落大意抽得到；生字（02 只有 .doc）、短語句型（06 只有 .doc，抽取器讀 PDF）、形音輕鬆學語詞（要先 `convert_doc.py --volume` 轉檔）、閱讀提問、結構表、聆聽（依統整活動分檔）還沒抽到。**這些是下一步的匯入器適配**，不是設定問題。
+- 網站與腳本：25 處 `/^115A…/` 篩選改成接受 A、B；`reading.js` 年級判斷支援 B；年級頁同年級有兩冊時分「一上／一下」兩段（單冊畫面不變）；版權頁依實際學期組字；`generate_lessons.py` 學期字樣不再寫死，`update_course_index` 同年級上下冊並存，並保留人工維護的 `reviews`（原本重寫會清掉）。新增測試 `test-grade-page-volumes.mjs`、`test-lesson-grade.mjs`、`tools/dabutie/tests/test_volumes.py`。
+- 已驗：`npm run validate`、build＋check-dist、全部 `scripts/test-*.mjs`、`check-text-leak`、check-workflow-completeness、dabutie pytest 66 項全過。年級頁雙冊分段只有 fake-dom 測試，等有 115B 課次後要開瀏覽器看（含 375px）。
+- 待 CF 決定：同年級有上下兩冊時，首頁卡片／年級頁大標要叫什麼（目前維持「翰林一上」，建議改「翰林一年級」）。`partdle.js` 的試算表欄位沒有 115B，入口暫時隱藏。
+- `~/mandarin-work/OWNER.txt` 還留著 2026-10-01 家中 Mac 的紀錄（課文加密那次），看起來是忘了刪，本次沒動。
 
 ## 2026-11-15｜家中 Mac｜Claude｜「我會應用」五冊 55 課生活任務（2026-11-15 CF 全部核准，已合併 main 並上線）
 <!-- AUTO-RESUME: none -->

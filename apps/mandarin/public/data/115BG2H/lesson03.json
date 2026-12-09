@@ -1,0 +1,1180 @@
+{
+  "lesson_id": "115BG2H03",
+  "volume": {
+    "code": "115BG2H",
+    "publisher": "翰林",
+    "grade": 2,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "二年級下學期國語課程"
+  },
+  "lesson_no": 3,
+  "title": "紫斑蝶向北飛",
+  "author": "",
+  "blurb": "想想看：紫斑蝶為什麼一起往北飛？",
+  "characters": [
+    {
+      "char": "紫",
+      "zhuyin": "ㄗˇ",
+      "stroke_count": 12,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "紫色",
+        "紫菜",
+        "紫蘇"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=紫",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "北",
+      "zhuyin": "ㄅㄟˇ",
+      "stroke_count": 5,
+      "radical": "匕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "東北",
+        "北部",
+        "南北"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=北",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "悄",
+      "zhuyin": "ㄑㄧㄠˇ",
+      "stroke_count": 10,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "悄悄",
+        "悄悄話",
+        "靜悄悄"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=悄",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "擔",
+      "zhuyin": "ㄉㄢ",
+      "stroke_count": 16,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "擔心",
+        "負擔",
+        "擔任"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=擔",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "翅",
+      "zhuyin": "ㄔˋ",
+      "stroke_count": 10,
+      "radical": "羽",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "翅膀",
+        "展翅",
+        "振翅"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=翅",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "膀",
+      "zhuyin": "ㄅㄤˇ",
+      "stroke_count": 14,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "翅膀",
+        "肩膀",
+        "臂膀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=膀",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "讓",
+      "zhuyin": "ㄖㄤˋ",
+      "stroke_count": 24,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "讓座",
+        "禮讓",
+        "讓步"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=讓",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "溜",
+      "zhuyin": "ㄌㄧㄡ",
+      "stroke_count": 13,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "溜冰",
+        "溜走",
+        "滑溜"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=溜",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "滑",
+      "zhuyin": "ㄏㄨㄚˊ",
+      "stroke_count": 13,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "滑梯",
+        "下滑",
+        "滑板"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滑",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "梯",
+      "zhuyin": "ㄊㄧ",
+      "stroke_count": 11,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "梯次",
+        "樓梯",
+        "梯子"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=梯",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "碰",
+      "zhuyin": "ㄆㄥˋ",
+      "stroke_count": 13,
+      "radical": "石",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "碰到",
+        "碰撞",
+        "碰觸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=碰",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "遇",
+      "zhuyin": "ㄩˋ",
+      "stroke_count": 13,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "遇到",
+        "遭遇",
+        "遇見"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遇",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "鳥",
+      "zhuyin": "ㄋㄧㄠˇ",
+      "stroke_count": 11,
+      "radical": "鳥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鳥類",
+        "候鳥",
+        "鳥巢"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鳥",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "終",
+      "zhuyin": "ㄓㄨㄥ",
+      "stroke_count": 11,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "終於",
+        "最終",
+        "終身"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=終",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "於",
+      "zhuyin": "ㄩˊ",
+      "stroke_count": 8,
+      "radical": "方",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "於是",
+        "對於",
+        "終於"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=於",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "木",
+      "zhuyin": "ㄇㄨˋ",
+      "stroke_count": 4,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "木頭",
+        "樹木",
+        "木板"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=木",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "些",
+      "zhuyin": "ㄒㄧㄝ",
+      "stroke_count": 8,
+      "radical": "二",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "些許",
+        "這些",
+        "些微"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=些",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "伴",
+      "zhuyin": "ㄅㄢˋ",
+      "stroke_count": 7,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "伴隨",
+        "陪伴",
+        "夥伴"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=伴",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "斑",
+      "zhuyin": "ㄅㄢ",
+      "stroke_count": 12,
+      "radical": "文",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "斑馬",
+        "斑點",
+        "斑紋"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=斑",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "蝶",
+      "zhuyin": "ㄉㄧㄝˊ",
+      "stroke_count": 15,
+      "radical": "虫",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "蝶式",
+        "蝴蝶",
+        "鳳蝶"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蝶",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "盪",
+      "zhuyin": "ㄉㄤˋ",
+      "stroke_count": 17,
+      "radical": "皿",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "擺盪",
+        "迴盪",
+        "盪到"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=盪",
+      "source": "dabutie:02各冊生字（114 上下翰林版生字.doc）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG2H03:e5be300b",
+      "word": "紫斑蝶",
+      "zhuyin": "ㄗˇ ㄅㄢ ㄉㄧㄝˊ",
+      "meaning": "一種中大型蝴蝶，喜熱帶氣候，前翅背面為紫色，並帶有物理光澤",
+      "example_sentence": "秋天一到，成群的紫斑蝶會飛到溫暖的地方。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教師裁定"
+    },
+    {
+      "id": "word:115BG2H03:a752cb87",
+      "word": "北",
+      "zhuyin": "ㄅㄟˇ",
+      "meaning": "北極所在的方向。與「南」相對",
+      "example_sentence": "指南針的紅色針頭，總是指著北的方向。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:77dbae0f",
+      "word": "悄悄",
+      "zhuyin": "ㄑㄧㄠˇ ㄑㄧㄠˇ",
+      "meaning": "寂靜、沒有聲響的樣子",
+      "example_sentence": "我踮著腳尖，悄悄走過去，不想吵醒睡覺的妹妹。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:370160ec",
+      "word": "擔心",
+      "zhuyin": "ㄉㄢ ㄒㄧㄣ",
+      "meaning": "掛念、不放心",
+      "example_sentence": "下大雨了，媽媽擔心我沒帶傘，就到校門口等我。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:e88356a7",
+      "word": "翅膀",
+      "zhuyin": "ㄔˋ ㄅㄤˇ",
+      "meaning": "鳥類及昆蟲的翼",
+      "example_sentence": "蝴蝶一搧動翅膀，就輕輕飛上了花朵。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:084102dd",
+      "word": "讓",
+      "zhuyin": "ㄖㄤˋ",
+      "meaning": "使、令",
+      "example_sentence": "老師的笑話讓全班同學都哈哈大笑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:b9a93cda",
+      "word": "溜",
+      "zhuyin": "ㄌㄧㄡ",
+      "meaning": "滑動、滑落",
+      "example_sentence": "冬天的時候，哥哥穿著溜冰鞋在冰上滑來滑去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:f6fac758",
+      "word": "滑梯",
+      "zhuyin": "ㄏㄨㄚˊ ㄊㄧ",
+      "meaning": "一邊是梯子，一邊是斜的滑板，人從梯子上去，順著斜板滑下的遊戲器具",
+      "example_sentence": "排隊玩滑梯時，我們要一個接一個，不要推人。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:e5ccb7dc",
+      "word": "盪",
+      "zhuyin": "ㄉㄤˋ",
+      "meaning": "擺動、搖動",
+      "example_sentence": "鞦韆盪得好高，風呼呼的吹過我的臉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:304651c1",
+      "word": "碰",
+      "zhuyin": "ㄆㄥˋ",
+      "meaning": "遇到",
+      "example_sentence": "放學路上，我碰到了好久不見的老朋友。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:f5d68e10",
+      "word": "遇",
+      "zhuyin": "ㄩˋ",
+      "meaning": "相逢",
+      "example_sentence": "出門時遇見隔壁的阿姨，我開心的跟她打招呼。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:0c96bf7a",
+      "word": "鳥",
+      "zhuyin": "ㄋㄧㄠˇ",
+      "meaning": "長尾飛禽的總稱。卵生，全身被羽毛。前肢變化為翅膀，能飛行，後肢為腳，用以行走或站立",
+      "example_sentence": "樹上有一隻小鳥正在唱歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG2H03:f3c0f7c4",
+      "word": "終於",
+      "zhuyin": "ㄓㄨㄥ ㄩˊ",
+      "meaning": "最後、總算。表示所預料或期望的情況到最後還是發生了",
+      "example_sentence": "排了好久的隊，我終於買到熱呼呼的蔥油餅。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:f6df02e3",
+      "word": "樹木",
+      "zhuyin": "ㄕㄨˋ ㄇㄨˋ",
+      "meaning": "木本植物的通稱",
+      "example_sentence": "山坡上種了很多樹木，夏天走在下面好涼快。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:6fe23a50",
+      "word": "這些",
+      "zhuyin": "ㄓㄜˋ ㄒㄧㄝ",
+      "meaning": "這部分",
+      "example_sentence": "桌上這些橘子又大又甜，請你吃一個。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG2H03:ae937ef0",
+      "word": "同伴",
+      "zhuyin": "ㄊㄨㄥˊ ㄅㄢˋ",
+      "meaning": "伙伴，共同行動的人",
+      "example_sentence": "我和同伴手牽手，一起走過馬路。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG2H03:96d1ef58",
+      "idiom": "萬紫千紅",
+      "definition": "形容百花盛開，色彩絢麗的景象。",
+      "related_char": "紫",
+      "image": "idioms/萬紫千紅.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H03:b44473b2",
+      "idiom": "當仁不讓",
+      "definition": "遇到應該做的事，主動承擔起來而不推辭。",
+      "related_char": "讓",
+      "image": "idioms/當仁不讓.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H03:a32b2e62",
+      "idiom": "隨遇而安",
+      "definition": "比喻能安於所處的環境。",
+      "related_char": "遇",
+      "image": "idioms/隨遇而安.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H03:c2244a36",
+      "idiom": "鳥語花香",
+      "definition": "鳥兒唱歌、花朵飄香。形容景色美好。",
+      "related_char": "鳥",
+      "image": "idioms/鳥語花香.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H03:00516739",
+      "idiom": "疲於奔命",
+      "definition": "形容事情繁多，奔波勞累。",
+      "related_char": "於",
+      "image": "idioms/疲於奔命.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    },
+    {
+      "id": "idiom:115BG2H03:e63e6666",
+      "idiom": "入木三分",
+      "definition": "指墨跡深透木板三分，形容筆力遒勁。",
+      "related_char": "木",
+      "image": "idioms/入木三分.webp",
+      "status": "ready",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）",
+      "image_origin": "generated:codex-oauth-idiom-meaning",
+      "image_layout": "square-contain",
+      "image_layout_origin": "workflow:960x960-contain"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG2H03:萬紫千紅:f1bbf0b5",
+      "idiom_id": "idiom:115BG2H03:96d1ef58",
+      "rewritten": "春天的花園裡，紅花黃花開滿一地，真是萬紫千紅。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H03:當仁不讓:563947e6",
+      "idiom_id": "idiom:115BG2H03:b44473b2",
+      "rewritten": "班上要找人幫忙搬書，小安當仁不讓，馬上舉手說「我來」。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H03:隨遇而安:a289e0f3",
+      "idiom_id": "idiom:115BG2H03:a32b2e62",
+      "rewritten": "出去露營，沒有柔軟的床，他也能隨遇而安，睡得很香。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H03:鳥語花香:7d2ca6ae",
+      "idiom_id": "idiom:115BG2H03:c2244a36",
+      "rewritten": "公園裡鳥語花香，大家都在樹下散步聊天。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H03:疲於奔命:020ffffc",
+      "idiom_id": "idiom:115BG2H03:00516739",
+      "rewritten": "假日要整理房間又要寫功課，姐姐忙得疲於奔命。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    },
+    {
+      "id": "idiom_sentence:115BG2H03:入木三分:7d647490",
+      "idiom_id": "idiom:115BG2H03:e63e6666",
+      "rewritten": "爺爺寫的毛筆字力道十足，真是入木三分。",
+      "status": "approved",
+      "source": "dabutie:生字延伸成語（2下L03生字延伸成語-紫斑蝶向北飛.doc，WORD）"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG2H03:126e8675",
+      "category": "短語練習",
+      "head": "一隻隻飛上天空",
+      "structure": "一＋疊字量詞＋動詞（動作）＋名詞（地方）",
+      "description": "利用疊字量詞表示數量很多。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一顆顆掉進水桶",
+        "一片片飄進池塘"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L03短語句型練習-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H03:abddd605",
+      "category": "句型練習",
+      "head": "當我快要飛不動的時候，終於到北方了。",
+      "structure": "當我快要飛不動的時候，終於到北方了。",
+      "description": "「當＋事件①＋的時候，事件②」，表達事件①和②同時發生。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "當我打開窗戶的時候，看見外面下起雨來。",
+        "當媽媽叫我吃飯的時候，我剛好寫完功課。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L03短語句型練習-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "sentence_pattern:115BG2H03:0f7c108c",
+      "category": "短句練習",
+      "head": "這些都是我的新同伴。",
+      "structure": "這些都是＋名詞（誰）＋的＋名詞（什麼事物）。",
+      "description": "說明事物的共同特徵。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "這些都是弟弟的圖畫書。",
+        "這些都是姊姊的畫筆。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "dabutie:08各課短語句型練習（2下L03短語句型練習-紫斑蝶向北飛.doc）"
+    }
+  ],
+  "rhetoric": [],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG2H03:b1645e24",
+      "para_no": 1,
+      "summary": "春天來了，紫斑蝶準備一起往北飛去。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H03:9fdc1005",
+      "para_no": 2,
+      "summary": "蝶姐姐告訴緊張的小紫斑蝶：大家會一起出發，不必煩惱。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H03:100690dd",
+      "para_no": 3,
+      "summary": "一路上雖然有不少難關，但是同伴都在身邊，小紫斑蝶沒有被嚇到。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    },
+    {
+      "id": "paragraph_summary:115BG2H03:de319012",
+      "para_no": 4,
+      "summary": "小紫斑蝶累得快飛不動時，終於抵達北方，他期待認識新朋友。",
+      "structure_role": "",
+      "status": "approved",
+      "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG2H03:b27426b3",
+    "gist": "紫斑蝶在春天結伴飛向北方。小紫斑蝶出發前很緊張，但姐姐和大家都陪著他，一路上的難關也就不可怕了。當他累得飛不動時，終於抵達目的地，盼望著認識新朋友。",
+    "theme": "有夥伴一起，就更有勇氣去面對困難。",
+    "status": "approved",
+    "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG2H03:vague",
+        "type": "vague",
+        "text": "課文講了一個很特別的故事，大家都可以看一看。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      },
+      {
+        "id": "main_idea_distractor:115BG2H03:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹毛毛蟲如何變成蝴蝶，還有牠愛吃的葉子。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-09"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG2H03:8fba1a79",
+      "stem": "這篇課文裡的主角是誰？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "紫斑蝶。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:2b42f9a6",
+      "stem": "紫斑蝶在哪個季節往北飛？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "春天。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:7c62cec7",
+      "stem": "紫斑蝶為什麼要往北方飛？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為那裡的花多，有更多花蜜可以喝。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:ed07fdc8",
+      "stem": "小紫斑蝶出發前為什麼覺得緊張？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為要飛很遠的路，他怕自己飛不到。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:b2adc760",
+      "stem": "小紫斑蝶後來為什麼不再擔心？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為姐姐安慰他，說大家會一起飛，所以不用擔心。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:408ad8ac",
+      "stem": "作者為什麼把一群紫斑蝶說成一陣紫色的風？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為蝴蝶輕輕的飛，又是一大群一起飛，看起來就像一陣紫色的風。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:bbb87a12",
+      "stem": "課文裡風出現了三次，每一次有什麼不一樣？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "第一次風來是提醒大家該出發了；第二次風幫忙他們飛得更快；第三次風可能是很強的風，讓他們搖搖晃晃。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    },
+    {
+      "id": "reading_question:115BG2H03:822f7f64",
+      "stem": "紫斑蝶一路上碰到不少困難，都一一撐過去了。你遇到困難時會怎麼做？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：我會先請家人幫忙，再多練習幾次，不輕易放棄。",
+      "status": "approved",
+      "source": "dabutie:15閱讀理解提問（2下L03閱讀理解提問-紫斑蝶向北飛.doc）"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG2H03:b8adddd5",
+      "char": "擔",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "憂慮、操心",
+              "examples": [
+                "擔心",
+                "擔憂"
+              ]
+            },
+            {
+              "definition": "用肩膀挑東西",
+              "examples": [
+                "擔水",
+                "擔柴"
+              ]
+            },
+            {
+              "definition": "負責、承當",
+              "examples": [
+                "擔當",
+                "擔任"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "肩負的責任",
+              "examples": [
+                "重擔"
+              ]
+            },
+            {
+              "definition": "量詞。計算成挑物品的單位",
+              "examples": [
+                "一擔米",
+                "兩擔柴"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "polyphone:115BG2H03:85f1f392",
+      "char": "膀",
+      "readings": [
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "鳥禽類的兩翼",
+              "examples": [
+                "翅膀"
+              ]
+            },
+            {
+              "definition": "頸部以下、手肘以上的部位。有時偏指肩或臂的部分",
+              "examples": [
+                "肩膀",
+                "臂膀"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": null,
+          "dabutie_zhuyin": null,
+          "senses": [
+            {
+              "definition": "泌尿系統中儲尿的器官",
+              "examples": [
+                "膀胱"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+    }
+  ],
+  "lookalikes": [],
+  "listening": [],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "旅",
+        "行",
+        "妙",
+        "公",
+        "園",
+        "針",
+        "尖",
+        "狗",
+        "士",
+        "貓",
+        "探",
+        "險",
+        "黑",
+        "傘",
+        "由",
+        "哇",
+        "世",
+        "界",
+        "鬼",
+        "刺",
+        "昭",
+        "飛"
+      ],
+      "2": [
+        "滴",
+        "躺",
+        "次",
+        "落",
+        "荷",
+        "珍",
+        "珠",
+        "第",
+        "被",
+        "轉",
+        "甩",
+        "浪",
+        "救",
+        "植",
+        "提",
+        "漠",
+        "令",
+        "及",
+        "滾",
+        "圈"
+      ],
+      "3": [
+        "紫",
+        "北",
+        "悄",
+        "擔",
+        "翅",
+        "膀",
+        "讓",
+        "溜",
+        "滑",
+        "梯",
+        "碰",
+        "遇",
+        "鳥",
+        "終",
+        "於",
+        "木",
+        "些",
+        "伴",
+        "斑",
+        "蝶",
+        "盪"
+      ]
+    }
+  },
+  "extensions": [],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "missing",
+      "note": "教材待補：應用任務設計中"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "missing",
+      "activity": "lookalikes",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "missing",
+      "activity": "listening-quiz",
+      "note": "教材審核中：16聆聽練習無此課對應檔案（規格 §6 風險3）"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  }
+}

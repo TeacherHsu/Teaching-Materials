@@ -17,7 +17,7 @@ const dataRoot = path.join(appRoot, 'public', 'data');
 const MIN_WORDS = 2;
 
 let checked = 0;
-for (const volume of fs.readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115AG\d/.test(e.name))) {
+for (const volume of fs.readdirSync(dataRoot, { withFileTypes: true }).filter((e) => e.isDirectory() && /^115[AB]G\d/.test(e.name))) {
   for (const filename of fs.readdirSync(path.join(dataRoot, volume.name)).filter((n) => /^lesson\d+\.json$/.test(n))) {
     const lesson = JSON.parse(fs.readFileSync(path.join(dataRoot, volume.name, filename), 'utf8'));
     const summaries = (lesson.paragraph_summary || []).map((p) => p.summary || '').join('');

@@ -3,6 +3,14 @@ import { h } from '../utils/dom.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { getLastLesson } from '../utils/deviceSettings.js';
 
+const CN_NUM = ['', '一', '二', '三', '四', '五', '六'];
+const TERM_ORDER = { 上: 0, 下: 1 };
+
+// 分段標題：「翰林一上」「翰林一下」（CF 2026-12-09 指定，出版社名一律寫出）。
+export function volumeSectionTitle(volume, gradeNo) {
+  return `${volume.publisher || ''}${CN_NUM[Number(gradeNo)] || gradeNo}${volume.term || ''}`;
+}
+
 export function GradePage(courseIndex, gradeNo) {
   const grade = courseIndex.grades.find((g) => String(g.grade) === String(gradeNo));
   const root = h('div', { class: 'container' });
@@ -53,7 +61,7 @@ export function GradePage(courseIndex, gradeNo) {
             unitLabel ? h('div', { class: 'nav-card__meta' }, unitLabel) : null,
           ].filter(Boolean)),
         ]);
-        lessons.push({ lesson, titleText, link });
+        lessons.push({ lesson, titleText, link, volume });
       }
     }
   }
@@ -71,8 +79,8 @@ export function GradePage(courseIndex, gradeNo) {
 
   // 跨課統整複習（course-index 的 volume.reviews）：放在對應課次區塊的最後，
   // 之後同範圍的統整教材只要在資料裡加一筆，不必改程式。
-  const makeReview = (start, end) => {
-    const items = grade.volumes.flatMap((v) => (v.reviews || [])
+  const makeReview = (volumes, start, end) => {
+    const items = volumes.flatMap((v) => (v.reviews || [])
       .filter((r) => r.from === start && r.to === end)
       .flatMap((r) => r.items));
     if (!items.length) return null;
@@ -104,28 +112,54 @@ export function GradePage(courseIndex, gradeNo) {
     ]);
   };
 
-  if (Number(grade.grade) >= 2 && Number(grade.grade) <= 6) {
-    for (const [start, end] of [[1, 6], [7, 12]]) {
-      const group = lessons.filter(({ lesson }) => lesson.lesson_no >= start && lesson.lesson_no <= end);
-      if (!group.length) continue;
-      const details = h('details', { class: 'course-group' });
-      details.appendChild(h('summary', { class: 'course-group__summary' }, [
-        h('span', {}, `第 ${start}～${end} 課`),
-        h('span', { class: 'course-group__count' }, `${group.length} 課`),
-      ]));
-      details.appendChild(makeGrid(group));
-      const review = makeReview(start, end);
-      if (review) details.appendChild(review);
-      root.appendChild(details);
+  // 一個冊別的課次區塊（原本整頁的排法：二～六年級依課號 1-6／7-12 分組，一年級不分組）。
+  const renderVolumeBody = (container, items, volumes) => {
+    if (Number(grade.grade) >= 2 && Number(grade.grade) <= 6) {
+      for (const [start, end] of [[1, 6], [7, 12]]) {
+        const group = items.filter(({ lesson }) => lesson.lesson_no >= start && lesson.lesson_no <= end);
+        if (!group.length) continue;
+        const details = h('details', { class: 'course-group' });
+        details.appendChild(h('summary', { class: 'course-group__summary' }, [
+          h('span', {}, `第 ${start}～${end} 課`),
+          h('span', { class: 'course-group__count' }, `${group.length} 課`),
+        ]));
+        details.appendChild(makeGrid(group));
+        const review = makeReview(volumes, start, end);
+        if (review) details.appendChild(review);
+        container.appendChild(details);
+      }
+      const otherLessons = items.filter(({ lesson }) => lesson.lesson_no < 1 || lesson.lesson_no > 12);
+      if (otherLessons.length) container.appendChild(makeGrid(otherLessons));
+    } else {
+      container.appendChild(makeGrid(items));
+      // 一年級不分組：綜合複習接在課次後面
+      for (const r of volumes.flatMap((v) => v.reviews || [])) {
+        const review = makeReview(volumes, r.from, r.to);
+        if (review) container.appendChild(review);
+      }
     }
-    const otherLessons = lessons.filter(({ lesson }) => lesson.lesson_no < 1 || lesson.lesson_no > 12);
-    if (otherLessons.length) root.appendChild(makeGrid(otherLessons));
+  };
+
+  if (grade.volumes.length <= 1) {
+    // 只有一個冊別：畫面與加入下學期之前完全相同
+    renderVolumeBody(root, lessons, grade.volumes);
   } else {
-    root.appendChild(makeGrid(lessons));
-    // 一年級不分組：綜合複習接在課次後面
-    for (const r of grade.volumes.flatMap((v) => v.reviews || [])) {
-      const review = makeReview(r.from, r.to);
-      if (review) root.appendChild(review);
+    // 同年級有上、下學期：依冊別分段，各段有標題，上學期在前，課次不混在一起
+    const termRank = (v) => (TERM_ORDER[v.term] ?? 9);
+    const ordered = [...grade.volumes].sort((a, b) => termRank(a) - termRank(b));
+    for (const volume of ordered) {
+      const items = lessons.filter((item) => item.volume === volume);
+      if (!items.length) continue;
+      const title = volumeSectionTitle(volume, grade.grade);
+      const body = h('div', { class: 'course-volume__body' });
+      renderVolumeBody(body, items, [volume]);
+      root.appendChild(h('section', { class: 'course-volume', 'aria-label': title }, [
+        h('div', { class: 'quiz-option-row course-volume__head' }, [
+          h('h2', { class: 'course-volume__title' }, title),
+          SpeakButton({ text: title, label: '聽', variant: 'speak-button--option' }),
+        ]),
+        body,
+      ]));
     }
   }
   return root;

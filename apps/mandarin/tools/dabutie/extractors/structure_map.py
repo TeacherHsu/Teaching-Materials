@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import find_lesson_file, read_pdf_text, resolve_path
+from common import find_lesson_file, read_pdf_text
+from volumes import not_in_volume, source_folder
 
 ITEM_RE = re.compile(r"(\d+)[.．]\s*(.+)")
 
@@ -50,8 +51,10 @@ def parse_text(text: str, lesson_title: str = "") -> list[dict]:
     return result
 
 
-def extract(src_dir: Path, lesson_no: int, lesson_title: str = "") -> dict:
-    folder = resolve_path(src_dir, "1.備課資料", "13課文結構表", "PDF")
+def extract(src_dir: Path, lesson_no: int, lesson_title: str = "", layout: dict | None = None) -> dict:
+    folder = source_folder(src_dir, layout, "structure_map")
+    if folder is None:
+        return not_in_volume("structure_map", items=[])
     path = find_lesson_file(folder, lesson_no, exts=(".pdf",))
     if path is None:
         return {"status": "missing", "source": str(folder), "items": []}
