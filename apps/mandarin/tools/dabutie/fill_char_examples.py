@@ -48,8 +48,13 @@ TEACHER = {
     ('115BG1H', '吧'): ['好吧'],
     ('115BG2H', '喝'): ['喝水', '喝湯'],
     ('115BG2H', '呵'): ['好呵'],
+    # 2026-12-21：詞表挑不到常用詞，CF 照建議指定
+    ('115BG4K', '艘'): ['一艘船'],
+    ('115BG4K', '蹼'): ['腳蹼'],
+    ('115BG4K', '盞'): ['一盞燈'],
 }
 TEACHER_SOURCE = '教師指定（CF 2026-12-09）'
+TEACHER_DATES = {('115BG4K', '艘'): '2026-12-21', ('115BG4K', '蹼'): '2026-12-21', ('115BG4K', '盞'): '2026-12-21'}
 
 
 def parse_range(s):
@@ -121,7 +126,8 @@ def main():
                 continue
             ch, z = c['char'], (c.get('zhuyin') or '').strip()
             if (args.volume, ch) in TEACHER:
-                c['examples'], c['examples_source'] = TEACHER[(args.volume, ch)], TEACHER_SOURCE
+                c['examples'] = TEACHER[(args.volume, ch)]
+                c['examples_source'] = f"教師指定（CF {TEACHER_DATES.get((args.volume, ch), '2026-12-09')}）"
                 filled += 1
                 changed = True
                 continue
