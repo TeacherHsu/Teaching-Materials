@@ -6,7 +6,7 @@
 import { readAsrLog, clearAsrLog, asrProblemTargets } from '../utils/asrLog.js';
 import { h, clear } from '../utils/dom.js';
 import { findModuleEntry } from '../activities/moduleRegistry.js';
-import { SCAFFOLD_LEVELS, getScaffoldLevelKey, setScaffoldLevel, getDeviceLabel, setDeviceLabel, getSheetUrl, setSheetUrl, getScaffoldLevel, getOverride, setOverride, getShowEarlyExit, setShowEarlyExit, getShowStepJump, setShowStepJump, DETAIL_SPECS, getLastGrade, hasGradeLevel, getStudentCode, setStudentCode } from '../utils/deviceSettings.js';
+import { SCAFFOLD_LEVELS, getScaffoldLevelKey, setScaffoldLevel, getDeviceLabel, setDeviceLabel, getSheetUrl, setSheetUrl, getScaffoldLevel, getOverride, setOverride, getShowEarlyExit, setShowEarlyExit, getShowStepJump, setShowStepJump, DETAIL_SPECS, getLastGrade, getLastVolume, hasGradeLevel, getStudentCode, setStudentCode } from '../utils/deviceSettings.js';
 import { makeTeacherChallenge, verifyTeacherChallenge } from '../utils/teacherGate.js';
 import { listRecords, recordsAsTsv, clearRecords, unsyncedAttempts, syncRecords, levelAdvice, listSkills } from '../utils/records.js';
 import { allMistakes, clearMistakes } from '../utils/mistakes.js';
@@ -369,9 +369,10 @@ function buildPanel(root) {
   root.appendChild(h('div', { class: 'quiz-option-row', style: 'margin-top:24px' }, [clearBtn]));
   // 回到老師進來之前的那一冊，不是整站首頁——不然每次調完設定都要重新點三層。
   const lastGrade = getLastGrade();
+  const lastVolume = getLastVolume();
   root.appendChild(h('a', {
     class: 'btn',
-    href: lastGrade ? `#/grade/${lastGrade}` : '#/',
+    href: lastGrade ? (lastVolume?.includes(`G${lastGrade}`) ? `#/grade/${lastGrade}/${lastVolume}` : `#/grade/${lastGrade}`) : '#/',
     style: 'margin-top:16px',
   }, lastGrade ? '回到課本' : '回首頁'));
 }
@@ -406,9 +407,10 @@ export function TeacherPage() {
     root.appendChild(error);
     // 回到老師進來之前的那一冊，不是整站首頁——不然每次調完設定都要重新點三層。
   const lastGrade = getLastGrade();
+  const lastVolume = getLastVolume();
   root.appendChild(h('a', {
     class: 'btn',
-    href: lastGrade ? `#/grade/${lastGrade}` : '#/',
+    href: lastGrade ? (lastVolume?.includes(`G${lastGrade}`) ? `#/grade/${lastGrade}/${lastVolume}` : `#/grade/${lastGrade}`) : '#/',
     style: 'margin-top:16px',
   }, lastGrade ? '回到課本' : '回首頁'));
   }

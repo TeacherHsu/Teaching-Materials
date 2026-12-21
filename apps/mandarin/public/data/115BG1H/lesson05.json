@@ -832,54 +832,18 @@
   "polyphones": [],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H05:b88a6726",
-      "group_no": "5",
+      "id": "lookalike:115BG1H05:10e12fa1",
+      "group_no": "1",
       "chars": [
         {
-          "char": "季",
+          "char": "囪",
           "zhuyin": null,
-          "example": "季節、四季"
+          "example": "煙囪"
         },
         {
-          "char": "字",
-          "zhuyin": "ㄗˋ",
-          "example": "國字、字典"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H05:d6330c30",
-      "group_no": "4",
-      "chars": [
-        {
-          "char": "游",
-          "zhuyin": "ㄧㄡˊ",
-          "example": "游泳、游牧"
-        },
-        {
-          "char": "遊",
-          "zhuyin": "ㄧㄡˊ",
-          "example": "遊戲、遊玩"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H05:8ee98596",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "省",
-          "zhuyin": null,
-          "example": "省錢、省力"
-        },
-        {
-          "char": "雀",
-          "zhuyin": "ㄑㄩㄝˋ",
-          "example": "孔雀、雀躍"
+          "char": "窗",
+          "zhuyin": "ㄔㄨㄤ",
+          "example": "窗戶、天窗"
         }
       ],
       "status": "ready",
@@ -904,64 +868,72 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:10e12fa1",
-      "group_no": "1",
+      "id": "lookalike:115BG1H05:8ee98596",
+      "group_no": "3",
       "chars": [
         {
-          "char": "囪",
+          "char": "省",
           "zhuyin": null,
-          "example": "煙囪"
+          "example": "省錢、省力"
         },
         {
-          "char": "窗",
-          "zhuyin": "ㄔㄨㄤ",
-          "example": "窗戶、天窗"
+          "char": "雀",
+          "zhuyin": "ㄑㄩㄝˋ",
+          "example": "孔雀、雀躍"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:d1c1c15e",
-      "group_no": "9",
+      "id": "lookalike:115BG1H05:d6330c30",
+      "group_no": "4",
       "chars": [
         {
-          "char": "荷",
-          "zhuyin": null,
-          "example": "荷花、荷葉"
+          "char": "游",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "游泳、游牧"
         },
         {
-          "char": "河",
-          "zhuyin": "ㄏㄜˊ",
-          "example": "河流、河水"
-        },
-        {
-          "char": "可",
-          "zhuyin": "ㄎㄜˇ",
-          "example": "可能、可愛"
+          "char": "遊",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "遊戲、遊玩"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:9855fead",
-      "group_no": "8",
+      "id": "lookalike:115BG1H05:b88a6726",
+      "group_no": "5",
       "chars": [
         {
-          "char": "禾",
+          "char": "季",
           "zhuyin": null,
-          "example": "稻禾"
+          "example": "季節、四季"
         },
         {
-          "char": "木",
+          "char": "字",
+          "zhuyin": "ㄗˋ",
+          "example": "國字、字典"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:d547575b",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "坦",
           "zhuyin": null,
-          "example": "木瓜、樹木"
+          "example": "坦白、平坦"
         },
         {
-          "char": "才",
-          "zhuyin": "ㄘㄞˊ",
-          "example": "才能、剛才"
+          "char": "但",
+          "zhuyin": "ㄉㄢˋ",
+          "example": "但是、不但"
         }
       ],
       "status": "ready",
@@ -991,36 +963,46 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:d547575b",
-      "group_no": "6",
+      "id": "lookalike:115BG1H05:9855fead",
+      "group_no": "8",
       "chars": [
         {
-          "char": "坦",
+          "char": "禾",
           "zhuyin": null,
-          "example": "坦白、平坦"
+          "example": "稻禾"
         },
         {
-          "char": "但",
-          "zhuyin": "ㄉㄢˋ",
-          "example": "但是、不但"
+          "char": "木",
+          "zhuyin": null,
+          "example": "木瓜、樹木"
+        },
+        {
+          "char": "才",
+          "zhuyin": "ㄘㄞˊ",
+          "example": "才能、剛才"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:53185ace",
-      "group_no": "11",
+      "id": "lookalike:115BG1H05:d1c1c15e",
+      "group_no": "9",
       "chars": [
         {
-          "char": "忍",
-          "zhuyin": "ㄖㄣˇ",
-          "example": "忍耐、容忍"
+          "char": "荷",
+          "zhuyin": null,
+          "example": "荷花、荷葉"
         },
         {
-          "char": "急",
-          "zhuyin": "ㄐㄧˊ",
-          "example": "急診、著急"
+          "char": "河",
+          "zhuyin": "ㄏㄜˊ",
+          "example": "河流、河水"
+        },
+        {
+          "char": "可",
+          "zhuyin": "ㄎㄜˇ",
+          "example": "可能、可愛"
         }
       ],
       "status": "ready",
@@ -1045,18 +1027,18 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H05:bcd5c608",
-      "group_no": "13",
+      "id": "lookalike:115BG1H05:53185ace",
+      "group_no": "11",
       "chars": [
         {
-          "char": "充",
-          "zhuyin": null,
-          "example": "充電、補充"
+          "char": "忍",
+          "zhuyin": "ㄖㄣˇ",
+          "example": "忍耐、容忍"
         },
         {
-          "char": "先",
-          "zhuyin": "ㄒㄧㄢ",
-          "example": "搶先、先後"
+          "char": "急",
+          "zhuyin": "ㄐㄧˊ",
+          "example": "急診、著急"
         }
       ],
       "status": "ready",
@@ -1075,6 +1057,24 @@
           "char": "跳",
           "zhuyin": "ㄊㄧㄠˋ",
           "example": "跳舞、跳高"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H05:bcd5c608",
+      "group_no": "13",
+      "chars": [
+        {
+          "char": "充",
+          "zhuyin": null,
+          "example": "充電、補充"
+        },
+        {
+          "char": "先",
+          "zhuyin": "ㄒㄧㄢ",
+          "example": "搶先、先後"
         }
       ],
       "status": "ready",
@@ -1508,7 +1508,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

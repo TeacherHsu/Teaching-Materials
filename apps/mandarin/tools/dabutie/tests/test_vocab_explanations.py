@@ -7,6 +7,7 @@ from extractors.vocab_explanations import (
     _resolve_polysemy_chars,
     _split_sections,
     parse_lookalike_grid,
+    pick_lookalike_rows,
 )
 
 
@@ -105,3 +106,17 @@ def test_parse_lookalike_grid_mismatched_columns_reports_todo_not_crash():
     groups = parse_lookalike_grid(["1."], ["水", "永"], ["：水準"], todos)
     assert groups == []
     assert todos and "略過" in todos[0]
+
+
+def test_pick_lookalike_rows_takes_first_three_rows_and_ignores_template_residue():
+    rows = [["2.", "", "1."], ["甲", "乙", "", "丙", "丁"], ["：甲例", "：乙例", "", "：丙例", "：丁例"],
+            ["殘", "殘", "", "殘", "殘"], ["：甲例", "：乙例", "", "：丙例", "：丁例"]]
+    picked = pick_lookalike_rows(rows)
+    assert picked == rows[:3]
+    groups = parse_lookalike_grid(*picked, [])
+    assert [g["label"] for g in groups] == ["2", "1"]
+
+
+def test_pick_lookalike_rows_rejects_vocabulary_tables():
+    assert pick_lookalike_rows([["2.", "1.", "生字"], ["甲", "乙", ""], ["甲", "本課語詞"]]) is None
+    assert pick_lookalike_rows([["1."], ["甲"]]) is None

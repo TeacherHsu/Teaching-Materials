@@ -1036,23 +1036,28 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H12:ffb4154b",
-      "group_no": "7",
+      "id": "lookalike:115BG2H12:90061182",
+      "group_no": "5",
       "chars": [
         {
-          "char": "燥",
+          "char": "封",
           "zhuyin": null,
-          "example": "乾燥、枯燥"
+          "example": "信封、封面"
         },
         {
-          "char": "澡",
+          "char": "佳",
           "zhuyin": null,
-          "example": "洗澡、泡澡"
+          "example": "佳作、佳句"
         },
         {
-          "char": "操",
-          "zhuyin": "ㄘㄠ",
-          "example": "操心、操場"
+          "char": "蛙",
+          "zhuyin": null,
+          "example": "青蛙、蛙鏡"
+        },
+        {
+          "char": "桂",
+          "zhuyin": "ㄍㄨㄟˋ",
+          "example": "桂花、桂圓"
         }
       ],
       "status": "ready",
@@ -1082,28 +1087,23 @@
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H12:90061182",
-      "group_no": "5",
+      "id": "lookalike:115BG2H12:ffb4154b",
+      "group_no": "7",
       "chars": [
         {
-          "char": "封",
+          "char": "燥",
           "zhuyin": null,
-          "example": "信封、封面"
+          "example": "乾燥、枯燥"
         },
         {
-          "char": "佳",
+          "char": "澡",
           "zhuyin": null,
-          "example": "佳作、佳句"
+          "example": "洗澡、泡澡"
         },
         {
-          "char": "蛙",
-          "zhuyin": null,
-          "example": "青蛙、蛙鏡"
-        },
-        {
-          "char": "桂",
-          "zhuyin": "ㄍㄨㄟˋ",
-          "example": "桂花、桂圓"
+          "char": "操",
+          "zhuyin": "ㄘㄠ",
+          "example": "操心、操場"
         }
       ],
       "status": "ready",
@@ -1508,7 +1508,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

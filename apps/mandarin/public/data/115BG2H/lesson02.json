@@ -1206,41 +1206,23 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H02:5066668a",
-      "group_no": "4",
+      "id": "lookalike:115BG2H02:47d2e34c",
+      "group_no": "1",
       "chars": [
         {
-          "char": "弟",
+          "char": "敵",
           "zhuyin": null,
-          "example": "兄弟、徒弟"
+          "example": "天敵、敵人"
         },
         {
-          "char": "第",
-          "zhuyin": "ㄉㄧˋ",
-          "example": "第一、等第"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H02:fcd7c485",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "趁",
+          "char": "適",
           "zhuyin": null,
-          "example": "趁機、趁早"
+          "example": "合適、舒適"
         },
         {
-          "char": "診",
-          "zhuyin": null,
-          "example": "診所、診治"
-        },
-        {
-          "char": "珍",
-          "zhuyin": "ㄓㄣ",
-          "example": "珍惜、珍貴"
+          "char": "滴",
+          "zhuyin": "ㄉㄧ",
+          "example": "水滴、滴答"
         }
       ],
       "status": "ready",
@@ -1270,77 +1252,59 @@
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H02:47d2e34c",
-      "group_no": "1",
+      "id": "lookalike:115BG2H02:fcd7c485",
+      "group_no": "3",
       "chars": [
         {
-          "char": "敵",
+          "char": "趁",
           "zhuyin": null,
-          "example": "天敵、敵人"
+          "example": "趁機、趁早"
         },
         {
-          "char": "適",
+          "char": "診",
           "zhuyin": null,
-          "example": "合適、舒適"
+          "example": "診所、診治"
         },
         {
-          "char": "滴",
-          "zhuyin": "ㄉㄧ",
-          "example": "水滴、滴答"
+          "char": "珍",
+          "zhuyin": "ㄓㄣ",
+          "example": "珍惜、珍貴"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H02:fcb6e9b0",
-      "group_no": "9",
+      "id": "lookalike:115BG2H02:5066668a",
+      "group_no": "4",
       "chars": [
         {
-          "char": "今",
+          "char": "弟",
           "zhuyin": null,
-          "example": "今天、如今"
+          "example": "兄弟、徒弟"
         },
         {
-          "char": "令",
-          "zhuyin": "ㄌㄧㄥˋ",
-          "example": "命令、法令"
+          "char": "第",
+          "zhuyin": "ㄉㄧˋ",
+          "example": "第一、等第"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H02:48f9b1fd",
-      "group_no": "8",
+      "id": "lookalike:115BG2H02:cada26ea",
+      "group_no": "5",
       "chars": [
         {
-          "char": "值",
+          "char": "用",
           "zhuyin": null,
-          "example": "價值、值得"
+          "example": "運用、用途"
         },
         {
-          "char": "植",
-          "zhuyin": "ㄓˊ",
-          "example": "植物、植栽"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H02:6fe3dbe8",
-      "group_no": "7",
-      "chars": [
-        {
-          "char": "球",
-          "zhuyin": "ㄑㄧㄡˊ",
-          "example": "全球、球拍"
-        },
-        {
-          "char": "救",
-          "zhuyin": "ㄐㄧㄡˋ",
-          "example": "救命、急救"
+          "char": "甩",
+          "zhuyin": "ㄕㄨㄞˇ",
+          "example": "甩掉、甩開"
         }
       ],
       "status": "ready",
@@ -1370,18 +1334,54 @@
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H02:cada26ea",
-      "group_no": "5",
+      "id": "lookalike:115BG2H02:6fe3dbe8",
+      "group_no": "7",
       "chars": [
         {
-          "char": "用",
-          "zhuyin": null,
-          "example": "運用、用途"
+          "char": "球",
+          "zhuyin": "ㄑㄧㄡˊ",
+          "example": "全球、球拍"
         },
         {
-          "char": "甩",
-          "zhuyin": "ㄕㄨㄞˇ",
-          "example": "甩掉、甩開"
+          "char": "救",
+          "zhuyin": "ㄐㄧㄡˋ",
+          "example": "救命、急救"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H02:48f9b1fd",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "值",
+          "zhuyin": null,
+          "example": "價值、值得"
+        },
+        {
+          "char": "植",
+          "zhuyin": "ㄓˊ",
+          "example": "植物、植栽"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H02:fcb6e9b0",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "今",
+          "zhuyin": null,
+          "example": "今天、如今"
+        },
+        {
+          "char": "令",
+          "zhuyin": "ㄌㄧㄥˋ",
+          "example": "命令、法令"
         }
       ],
       "status": "ready",
@@ -1779,7 +1779,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

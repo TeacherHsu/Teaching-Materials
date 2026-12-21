@@ -957,108 +957,72 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H02:8d055769",
-      "group_no": "11",
+      "id": "lookalike:115BG1H02:4993c7fc",
+      "group_no": "1",
       "chars": [
         {
-          "char": "毛",
-          "zhuyin": "ㄇㄠˊ",
-          "example": "毛衣、眉毛"
+          "char": "兩",
+          "zhuyin": "ㄌㄧㄤˇ",
+          "example": "兩旁、兩端"
         },
         {
-          "char": "手",
-          "zhuyin": "ㄕㄡˇ",
-          "example": "手套、拍手"
+          "char": "雨",
+          "zhuyin": "ㄩˇ",
+          "example": "雨傘、淋雨"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:4063c114",
-      "group_no": "10",
+      "id": "lookalike:115BG1H02:175cdebb",
+      "group_no": "2",
       "chars": [
         {
-          "char": "明",
+          "char": "受",
+          "zhuyin": "ㄕㄡˋ",
+          "example": "接受、受傷"
+        },
+        {
+          "char": "愛",
+          "zhuyin": "ㄞˋ",
+          "example": "愛心、可愛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H02:316e536c",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "倡",
           "zhuyin": null,
-          "example": "明天、明亮"
+          "example": "提倡、倡導"
         },
         {
-          "char": "朋",
-          "zhuyin": "ㄆㄥˊ",
-          "example": "朋友、呼朋引伴"
+          "char": "唱",
+          "zhuyin": "ㄔㄤˋ",
+          "example": "唱歌、歡唱"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:c2133361",
-      "group_no": "9",
+      "id": "lookalike:115BG1H02:b0db08b2",
+      "group_no": "4",
       "chars": [
         {
-          "char": "術",
+          "char": "哥",
           "zhuyin": null,
-          "example": "魔術、術語"
+          "example": "哥哥、大哥"
         },
         {
-          "char": "街",
-          "zhuyin": "ㄐㄧㄝ",
-          "example": "街道、街景"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H02:65066a4c",
-      "group_no": "8",
-      "chars": [
-        {
-          "char": "決",
-          "zhuyin": "ㄐㄩㄝˊ",
-          "example": "決定、解決"
-        },
-        {
-          "char": "快",
-          "zhuyin": "ㄎㄨㄞˋ",
-          "example": "快速、愉快"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H02:b8942d27",
-      "group_no": "7",
-      "chars": [
-        {
-          "char": "徑",
-          "zhuyin": null,
-          "example": "田徑、路徑"
-        },
-        {
-          "char": "輕",
-          "zhuyin": "ㄑㄧㄥ",
-          "example": "輕易、輕鬆"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H02:bbce7a83",
-      "group_no": "6",
-      "chars": [
-        {
-          "char": "何",
-          "zhuyin": null,
-          "example": "何況、何必"
-        },
-        {
-          "char": "河",
-          "zhuyin": "ㄏㄜˊ",
-          "example": "河流、拔河"
+          "char": "歌",
+          "zhuyin": "ㄍㄜ",
+          "example": "歌曲、國歌"
         }
       ],
       "status": "ready",
@@ -1088,72 +1052,108 @@
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:b0db08b2",
-      "group_no": "4",
+      "id": "lookalike:115BG1H02:bbce7a83",
+      "group_no": "6",
       "chars": [
         {
-          "char": "哥",
+          "char": "何",
           "zhuyin": null,
-          "example": "哥哥、大哥"
+          "example": "何況、何必"
         },
         {
-          "char": "歌",
-          "zhuyin": "ㄍㄜ",
-          "example": "歌曲、國歌"
+          "char": "河",
+          "zhuyin": "ㄏㄜˊ",
+          "example": "河流、拔河"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:316e536c",
-      "group_no": "3",
+      "id": "lookalike:115BG1H02:b8942d27",
+      "group_no": "7",
       "chars": [
         {
-          "char": "倡",
+          "char": "徑",
           "zhuyin": null,
-          "example": "提倡、倡導"
+          "example": "田徑、路徑"
         },
         {
-          "char": "唱",
-          "zhuyin": "ㄔㄤˋ",
-          "example": "唱歌、歡唱"
+          "char": "輕",
+          "zhuyin": "ㄑㄧㄥ",
+          "example": "輕易、輕鬆"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:175cdebb",
-      "group_no": "2",
+      "id": "lookalike:115BG1H02:65066a4c",
+      "group_no": "8",
       "chars": [
         {
-          "char": "受",
-          "zhuyin": "ㄕㄡˋ",
-          "example": "接受、受傷"
+          "char": "決",
+          "zhuyin": "ㄐㄩㄝˊ",
+          "example": "決定、解決"
         },
         {
-          "char": "愛",
-          "zhuyin": "ㄞˋ",
-          "example": "愛心、可愛"
+          "char": "快",
+          "zhuyin": "ㄎㄨㄞˋ",
+          "example": "快速、愉快"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H02:4993c7fc",
-      "group_no": "1",
+      "id": "lookalike:115BG1H02:c2133361",
+      "group_no": "9",
       "chars": [
         {
-          "char": "兩",
-          "zhuyin": "ㄌㄧㄤˇ",
-          "example": "兩旁、兩端"
+          "char": "術",
+          "zhuyin": null,
+          "example": "魔術、術語"
         },
         {
-          "char": "雨",
-          "zhuyin": "ㄩˇ",
-          "example": "雨傘、淋雨"
+          "char": "街",
+          "zhuyin": "ㄐㄧㄝ",
+          "example": "街道、街景"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H02:4063c114",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "明",
+          "zhuyin": null,
+          "example": "明天、明亮"
+        },
+        {
+          "char": "朋",
+          "zhuyin": "ㄆㄥˊ",
+          "example": "朋友、呼朋引伴"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H02:8d055769",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "毛",
+          "zhuyin": "ㄇㄠˊ",
+          "example": "毛衣、眉毛"
+        },
+        {
+          "char": "手",
+          "zhuyin": "ㄕㄡˇ",
+          "example": "手套、拍手"
         }
       ],
       "status": "ready",
@@ -1703,7 +1703,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

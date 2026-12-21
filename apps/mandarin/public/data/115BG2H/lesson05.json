@@ -1131,41 +1131,108 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H05:58c8df8c",
-      "group_no": "9",
+      "id": "lookalike:115BG2H05:8a036e8e",
+      "group_no": "1",
       "chars": [
         {
-          "char": "曼",
+          "char": "去",
           "zhuyin": null,
-          "example": "曼妙"
+          "example": "失去、回去"
         },
         {
-          "char": "漫",
-          "zhuyin": null,
-          "example": "漫長、浪漫"
-        },
-        {
-          "char": "慢",
-          "zhuyin": "ㄇㄢˋ",
-          "example": "緩慢、慢吞吞"
+          "char": "丟",
+          "zhuyin": "ㄉㄧㄡ",
+          "example": "丟臉、丟三落四"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H05:0fc802c2",
-      "group_no": "8",
+      "id": "lookalike:115BG2H05:084974b1",
+      "group_no": "2",
       "chars": [
         {
-          "char": "新",
+          "char": "角",
           "zhuyin": null,
-          "example": "新聞、更新"
+          "example": "角落、牛角"
         },
         {
-          "char": "親",
-          "zhuyin": "ㄑㄧㄣ",
-          "example": "親自、親密"
+          "char": "負",
+          "zhuyin": "ㄈㄨˋ",
+          "example": "負擔、欺負"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H05:f8929d62",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "青",
+          "zhuyin": null,
+          "example": "青春、踏青"
+        },
+        {
+          "char": "責",
+          "zhuyin": "ㄗㄜˊ",
+          "example": "責任、指責"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H05:11ba8d29",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "姿",
+          "zhuyin": null,
+          "example": "姿勢、姿態"
+        },
+        {
+          "char": "資",
+          "zhuyin": "ㄗ",
+          "example": "資料、資訊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H05:359d4c11",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "嶄",
+          "zhuyin": null,
+          "example": "嶄新、嶄露頭角"
+        },
+        {
+          "char": "漸",
+          "zhuyin": "ㄐㄧㄢˋ",
+          "example": "逐漸、漸進"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H05:c97fd49c",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "喚",
+          "zhuyin": null,
+          "example": "呼喚、喚醒"
+        },
+        {
+          "char": "換",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "交換、換季"
         }
       ],
       "status": "ready",
@@ -1195,18 +1262,41 @@
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H05:c97fd49c",
-      "group_no": "6",
+      "id": "lookalike:115BG2H05:0fc802c2",
+      "group_no": "8",
       "chars": [
         {
-          "char": "喚",
+          "char": "新",
           "zhuyin": null,
-          "example": "呼喚、喚醒"
+          "example": "新聞、更新"
         },
         {
-          "char": "換",
-          "zhuyin": "ㄏㄨㄢˋ",
-          "example": "交換、換季"
+          "char": "親",
+          "zhuyin": "ㄑㄧㄣ",
+          "example": "親自、親密"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H05:58c8df8c",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "曼",
+          "zhuyin": null,
+          "example": "曼妙"
+        },
+        {
+          "char": "漫",
+          "zhuyin": null,
+          "example": "漫長、浪漫"
+        },
+        {
+          "char": "慢",
+          "zhuyin": "ㄇㄢˋ",
+          "example": "緩慢、慢吞吞"
         }
       ],
       "status": "ready",
@@ -1656,7 +1746,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

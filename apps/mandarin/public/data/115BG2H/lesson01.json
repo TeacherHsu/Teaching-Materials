@@ -1101,6 +1101,70 @@
   ],
   "lookalikes": [
     {
+      "id": "lookalike:115BG2H01:4e383b7e",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "沙",
+          "zhuyin": null,
+          "example": "沙灘、沙發"
+        },
+        {
+          "char": "炒",
+          "zhuyin": null,
+          "example": "炒菜、熱炒"
+        },
+        {
+          "char": "吵",
+          "zhuyin": "ㄔㄠˇ",
+          "example": "吵鬧、吵架"
+        },
+        {
+          "char": "妙",
+          "zhuyin": "ㄇㄧㄠˋ",
+          "example": "美妙、巧妙"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:8d0cf64b",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "分",
+          "zhuyin": null,
+          "example": "分享、分開"
+        },
+        {
+          "char": "公",
+          "zhuyin": "ㄍㄨㄥ",
+          "example": "公平、公物"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:02e84385",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "遠",
+          "zhuyin": null,
+          "example": "遠行、遠方"
+        },
+        {
+          "char": "園",
+          "zhuyin": "ㄩㄢˊ",
+          "example": "花園、動物園"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
       "id": "lookalike:115BG2H01:4007e116",
       "group_no": "4",
       "chars": [
@@ -1129,110 +1193,18 @@
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H01:02e84385",
-      "group_no": "3",
+      "id": "lookalike:115BG2H01:a11c59aa",
+      "group_no": "5",
       "chars": [
         {
-          "char": "遠",
+          "char": "土",
           "zhuyin": null,
-          "example": "遠行、遠方"
+          "example": "泥土、土地"
         },
         {
-          "char": "園",
-          "zhuyin": "ㄩㄢˊ",
-          "example": "花園、動物園"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H01:8d0cf64b",
-      "group_no": "2",
-      "chars": [
-        {
-          "char": "分",
-          "zhuyin": null,
-          "example": "分享、分開"
-        },
-        {
-          "char": "公",
-          "zhuyin": "ㄍㄨㄥ",
-          "example": "公平、公物"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H01:4e383b7e",
-      "group_no": "1",
-      "chars": [
-        {
-          "char": "沙",
-          "zhuyin": null,
-          "example": "沙灘、沙發"
-        },
-        {
-          "char": "炒",
-          "zhuyin": null,
-          "example": "炒菜、熱炒"
-        },
-        {
-          "char": "吵",
-          "zhuyin": null,
-          "example": "吵鬧、吵架"
-        },
-        {
-          "char": "妙",
-          "zhuyin": "ㄇㄧㄠˋ",
-          "example": "美妙、巧妙"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H01:4d6ac4e9",
-      "group_no": "8",
-      "chars": [
-        {
-          "char": "墨",
-          "zhuyin": null,
-          "example": "墨水、墨寶"
-        },
-        {
-          "char": "黑",
-          "zhuyin": "ㄏㄟ",
-          "example": "黑色、黑板"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H01:8812345b",
-      "group_no": "7",
-      "chars": [
-        {
-          "char": "簽",
-          "zhuyin": null,
-          "example": "簽名、簽收"
-        },
-        {
-          "char": "臉",
-          "zhuyin": null,
-          "example": "笑臉、臉盆"
-        },
-        {
-          "char": "檢",
-          "zhuyin": null,
-          "example": "檢查、檢驗"
-        },
-        {
-          "char": "險",
-          "zhuyin": "ㄒㄧㄢˇ",
-          "example": "危險、冒險"
+          "char": "士",
+          "zhuyin": "ㄕˋ",
+          "example": "士兵、博士"
         }
       ],
       "status": "ready",
@@ -1257,18 +1229,46 @@
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H01:a11c59aa",
-      "group_no": "5",
+      "id": "lookalike:115BG2H01:8812345b",
+      "group_no": "7",
       "chars": [
         {
-          "char": "土",
+          "char": "簽",
           "zhuyin": null,
-          "example": "泥土、土地"
+          "example": "簽名、簽收"
         },
         {
-          "char": "士",
-          "zhuyin": "ㄕˋ",
-          "example": "士兵、博士"
+          "char": "臉",
+          "zhuyin": "ㄌㄧㄢˇ",
+          "example": "笑臉、臉盆"
+        },
+        {
+          "char": "檢",
+          "zhuyin": null,
+          "example": "檢查、檢驗"
+        },
+        {
+          "char": "險",
+          "zhuyin": "ㄒㄧㄢˇ",
+          "example": "危險、冒險"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H01:4d6ac4e9",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "墨",
+          "zhuyin": null,
+          "example": "墨水、墨寶"
+        },
+        {
+          "char": "黑",
+          "zhuyin": "ㄏㄟ",
+          "example": "黑色、黑板"
         }
       ],
       "status": "ready",
@@ -1779,7 +1779,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

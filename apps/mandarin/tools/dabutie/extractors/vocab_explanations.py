@@ -202,28 +202,62 @@ def parse_lookalike_grid(num_row: list[str], char_row: list[str], def_row: list[
     return groups
 
 
+LABEL_CELL = re.compile(r"^\d+[.．]$")
+
+
+def pick_lookalike_rows(cell_texts: list[list[str]]) -> list[list[str]] | None:
+    """判斷一張表是不是字形辨別表：第一列只有「數字＋點」的組號（其餘為空格），
+    且至少 3 列。只取前 3 列（數字列／字列／例詞列）；後面的列是範本殘留
+    （2026-12-21 發現二下第 3、4 課多出重複的字列與例詞列，舊規則要求恰好 3 列而整張略過）。
+    純函式，方便單元測試。"""
+    if len(cell_texts) < 3:
+        return None
+    labels = [c.strip() for c in cell_texts[0] if c.strip()]
+    if not labels or not all(LABEL_CELL.match(c) for c in labels):
+        return None
+    return cell_texts[:3]
+
+
 def _parse_lookalikes(path: Path, todos: list[str]) -> list[dict]:
-    """■字形辨別：內容在文字方塊裡的表格，3 列結構：數字列／字列／例詞列
-    （「：詞、詞」）。表格結構跟預期不同就略過該表並記 todo，不硬湊。"""
+    """■字形辨別：3 列表格（數字列／字列／例詞列「：詞、詞」）。表格可能在文字方塊裡，
+    也可能直接在內文（2026-12-21：二下第 5 課第 1～5 組在內文，舊規則只看文字方塊而漏抓）。
+    同一組號重複出現（文字方塊的相容備援副本）只取第一次；結構跟預期不同就略過並記 todo，不硬湊。"""
     with zipfile.ZipFile(path) as z:
         xml = z.read("word/document.xml")
     root = etree.fromstring(xml)
-    groups: list[dict] = []
-    for box in root.findall(".//w:txbxContent", NS):
-        tbl = box.find(".//w:tbl", NS)
-        if tbl is None:
-            continue
+    by_label: dict[str, dict] = {}
+    pending: list[tuple[list[str], list[list[str]], list[list[str]]]] = []
+    for tbl in root.iter(f"{{{NS['w']}}}tbl"):
         rows = tbl.findall("w:tr", NS)
-        if len(rows) != 3:
-            continue
         cell_texts = [
             ["".join(t.text or "" for t in c.findall(".//w:t", NS)) for c in row.findall("w:tc", NS)]
             for row in rows
         ]
-        num_row, char_row, def_row = cell_texts
-        groups.extend(parse_lookalike_grid(num_row, char_row, def_row, todos))
+        picked = pick_lookalike_rows(cell_texts)
+        if picked is None:
+            continue
+        num_row, char_row, def_row = picked
+        labels = [c.strip().rstrip(".．") for c in num_row if c.strip()]
+        chars, defs = _split_by_empty(char_row), _split_by_empty(def_row)
+        if len(labels) != len(chars) and len(chars) == len(defs):
+            # 原檔漏打組號（二下第 4 課只標「3.」）：先記下，等其他表的組號都收齊再用缺號補
+            pending.append((labels, chars, defs))
+            continue
+        for g in parse_lookalike_grid(num_row, char_row, def_row, todos):
+            by_label.setdefault(g["label"], g)
+    for labels, chars, defs in pending:
+        top = max([int(k) for k in by_label] + [int(x) for x in labels if x.isdigit()] + [0])
+        missing = [str(i) for i in range(top, 0, -1) if str(i) not in by_label]
+        # 表格由右往左排（大號在前）；缺號數要剛好等於組數、且原有的組號都在缺號裡才採用
+        if len(missing) == len(chars) and all(x in missing for x in labels):
+            joined = lambda chunks: sum(([*c, ""] for c in chunks), [])[:-1]
+            for g in parse_lookalike_grid([f"{x}." for x in missing], joined(chars), joined(defs), todos):
+                by_label.setdefault(g["label"], g)
+            continue
+        todos.append(f"字形辨別：表格組號對不齊（只標 {labels}，{len(chars)} 組），略過此表")
+    groups = sorted(by_label.values(), key=lambda g: int(re.sub(r"\D", "", g["label"]) or 0))
     if not groups:
-        todos.append("字形辨別：未抽到任何形似字組（文字方塊結構與預期不同或本課無此段）")
+        todos.append("字形辨別：未抽到任何形似字組（表格結構與預期不同或本課無此段）")
     return groups
 
 

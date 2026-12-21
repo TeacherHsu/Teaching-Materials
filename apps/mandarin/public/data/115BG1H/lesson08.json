@@ -969,54 +969,108 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H08:d26ab742",
-      "group_no": "10",
+      "id": "lookalike:115BG1H08:9f8c7153",
+      "group_no": "1",
       "chars": [
         {
-          "char": "佣",
-          "zhuyin": null,
-          "example": "佣金、佣人"
+          "char": "雨",
+          "zhuyin": "ㄩˇ",
+          "example": "雨衣、雨傘"
         },
         {
-          "char": "用",
-          "zhuyin": "ㄩㄥˋ",
-          "example": "用法、用心"
+          "char": "兩",
+          "zhuyin": "ㄌㄧㄤˇ",
+          "example": "兩旁、兩端"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H08:49d4b9ae",
-      "group_no": "9",
+      "id": "lookalike:115BG1H08:8d06d7b0",
+      "group_no": "2",
       "chars": [
         {
-          "char": "妄",
+          "char": "窒",
           "zhuyin": null,
-          "example": "妄想、狂妄"
+          "example": "窒息、窒礙"
         },
         {
-          "char": "忘",
-          "zhuyin": "ㄨㄤˋ",
-          "example": "忘記、忘卻"
+          "char": "室",
+          "zhuyin": "ㄕˋ",
+          "example": "教室、室內"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H08:fe4a5e73",
-      "group_no": "8",
+      "id": "lookalike:115BG1H08:d8943672",
+      "group_no": "3",
       "chars": [
         {
-          "char": "匆",
+          "char": "貝",
           "zhuyin": null,
-          "example": "匆忙、匆匆"
+          "example": "寶貝、貝殼"
         },
         {
-          "char": "忽",
-          "zhuyin": "ㄏㄨ",
-          "example": "忽視、忽然"
+          "char": "見",
+          "zhuyin": "ㄐㄧㄢˋ",
+          "example": "見面、再見"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H08:150d70b0",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "卓",
+          "zhuyin": null,
+          "example": "卓越、卓見"
+        },
+        {
+          "char": "桌",
+          "zhuyin": "ㄓㄨㄛ",
+          "example": "餐桌、桌面"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H08:4805ca86",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "章",
+          "zhuyin": null,
+          "example": "文章、章節"
+        },
+        {
+          "char": "意",
+          "zhuyin": "ㄧˋ",
+          "example": "心意、生意"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H08:c613afd9",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "恩",
+          "zhuyin": null,
+          "example": "恩惠、感恩"
+        },
+        {
+          "char": "思",
+          "zhuyin": "ㄙ",
+          "example": "思念、沉思"
         }
       ],
       "status": "ready",
@@ -1046,108 +1100,54 @@
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H08:c613afd9",
-      "group_no": "6",
+      "id": "lookalike:115BG1H08:fe4a5e73",
+      "group_no": "8",
       "chars": [
         {
-          "char": "恩",
+          "char": "匆",
           "zhuyin": null,
-          "example": "恩惠、感恩"
+          "example": "匆忙、匆匆"
         },
         {
-          "char": "思",
-          "zhuyin": "ㄙ",
-          "example": "思念、沉思"
+          "char": "忽",
+          "zhuyin": "ㄏㄨ",
+          "example": "忽視、忽然"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H08:4805ca86",
-      "group_no": "5",
+      "id": "lookalike:115BG1H08:49d4b9ae",
+      "group_no": "9",
       "chars": [
         {
-          "char": "章",
+          "char": "妄",
           "zhuyin": null,
-          "example": "文章、章節"
+          "example": "妄想、狂妄"
         },
         {
-          "char": "意",
-          "zhuyin": "ㄧˋ",
-          "example": "心意、生意"
+          "char": "忘",
+          "zhuyin": "ㄨㄤˋ",
+          "example": "忘記、忘卻"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H08:150d70b0",
-      "group_no": "4",
+      "id": "lookalike:115BG1H08:d26ab742",
+      "group_no": "10",
       "chars": [
         {
-          "char": "卓",
+          "char": "佣",
           "zhuyin": null,
-          "example": "卓越、卓見"
+          "example": "佣金、佣人"
         },
         {
-          "char": "桌",
-          "zhuyin": "ㄓㄨㄛ",
-          "example": "餐桌、桌面"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H08:d8943672",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "貝",
-          "zhuyin": null,
-          "example": "寶貝、貝殼"
-        },
-        {
-          "char": "見",
-          "zhuyin": "ㄐㄧㄢˋ",
-          "example": "見面、再見"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H08:8d06d7b0",
-      "group_no": "2",
-      "chars": [
-        {
-          "char": "窒",
-          "zhuyin": null,
-          "example": "窒息、窒礙"
-        },
-        {
-          "char": "室",
-          "zhuyin": "ㄕˋ",
-          "example": "教室、室內"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H08:9f8c7153",
-      "group_no": "1",
-      "chars": [
-        {
-          "char": "雨",
-          "zhuyin": "ㄩˇ",
-          "example": "雨衣、雨傘"
-        },
-        {
-          "char": "兩",
-          "zhuyin": "ㄌㄧㄤˇ",
-          "example": "兩旁、兩端"
+          "char": "用",
+          "zhuyin": "ㄩㄥˋ",
+          "example": "用法、用心"
         }
       ],
       "status": "ready",
@@ -1570,7 +1570,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

@@ -1,6 +1,6 @@
 import { route, notFoundRoute, startRouter } from './router/router.js';
 import { unlockFromStore } from './utils/classroomKey.js';
-import { setLastGrade } from './utils/deviceSettings.js';
+import { setLastGrade, setLastVolume } from './utils/deviceSettings.js';
 import { HomePage } from './pages/HomePage.js';
 import { GradePage } from './pages/GradePage.js';
 import { LessonDashboard } from './pages/LessonDashboard.js';
@@ -80,6 +80,7 @@ async function loadLesson(lessonId) {
 // 鷹架等級依年級記，直接從書籤進到大項也要拿到對的等級。
 function remember(lesson) {
   if (lesson?.volume?.grade !== undefined) setLastGrade(String(lesson.volume.grade));
+  if (lesson?.volume?.code) setLastVolume(lesson.volume.code);
   return lesson;
 }
 
@@ -185,9 +186,17 @@ route(/^\/grade\/(?<grade>[^/]+)$/, async ({ grade }) => {
   mount(GradePage(courseIndex, grade));
 });
 
+// 單一冊別頁（首頁一冊一個按鈕，例如 #/grade/1/115BG1H）
+route(/^\/grade\/(?<grade>[^/]+)\/(?<volume>[^/]+)$/, async ({ grade, volume }) => {
+  setLastGrade(grade);
+  setLastVolume(volume);
+  const courseIndex = await loadCourseIndex();
+  mount(GradePage(courseIndex, grade, volume));
+});
+
 route(/^\/lesson\/(?<lessonId>[^/]+)$/, async ({ lessonId }) => {
   const lesson = await loadLesson(lessonId);
-  if (lesson) setLastGrade(String(lesson.volume.grade));
+  if (lesson) { setLastGrade(String(lesson.volume.grade)); if (lesson.volume.code) setLastVolume(lesson.volume.code); }
   if (!lesson) {
     mount(h('div', { class: 'container' }, h('div', { class: 'missing-content' }, '找不到這一課的資料。')));
     return;

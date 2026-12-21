@@ -959,46 +959,18 @@
   "polyphones": [],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H10:f9007799",
-      "group_no": "4",
+      "id": "lookalike:115BG2H10:c54e781a",
+      "group_no": "1",
       "chars": [
         {
-          "char": "坡",
+          "char": "鴉",
           "zhuyin": null,
-          "example": "山坡、坡地"
+          "example": "烏鴉、塗鴉"
         },
         {
-          "char": "波",
-          "zhuyin": null,
-          "example": "波動、波浪"
-        },
-        {
-          "char": "破",
-          "zhuyin": "ㄆㄛˋ",
-          "example": "破裂、破壞"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H10:df56c4a0",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "飽",
-          "zhuyin": "ㄅㄠˇ",
-          "example": "飽滿、飽足"
-        },
-        {
-          "char": "泡",
-          "zhuyin": null,
-          "example": "泡沫、泡茶"
-        },
-        {
-          "char": "抱",
-          "zhuyin": "ㄅㄠˋ",
-          "example": "抱怨、擁抱"
+          "char": "鴨",
+          "zhuyin": "ㄧㄚ",
+          "example": "鴨蛋、烤鴨"
         }
       ],
       "status": "ready",
@@ -1028,41 +1000,46 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H10:c54e781a",
-      "group_no": "1",
+      "id": "lookalike:115BG2H10:df56c4a0",
+      "group_no": "3",
       "chars": [
         {
-          "char": "鴉",
-          "zhuyin": null,
-          "example": "烏鴉、塗鴉"
+          "char": "飽",
+          "zhuyin": "ㄅㄠˇ",
+          "example": "飽滿、飽足"
         },
         {
-          "char": "鴨",
-          "zhuyin": "ㄧㄚ",
-          "example": "鴨蛋、烤鴨"
+          "char": "泡",
+          "zhuyin": null,
+          "example": "泡沫、泡茶"
+        },
+        {
+          "char": "抱",
+          "zhuyin": "ㄅㄠˋ",
+          "example": "抱怨、擁抱"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H10:01dfce90",
-      "group_no": "6",
+      "id": "lookalike:115BG2H10:f9007799",
+      "group_no": "4",
       "chars": [
         {
-          "char": "弧",
+          "char": "坡",
           "zhuyin": null,
-          "example": "弧線、弧度"
+          "example": "山坡、坡地"
         },
         {
-          "char": "狐",
+          "char": "波",
           "zhuyin": null,
-          "example": "狐狸、狐疑"
+          "example": "波動、波浪"
         },
         {
-          "char": "孤",
-          "zhuyin": "ㄍㄨ",
-          "example": "孤單、孤兒"
+          "char": "破",
+          "zhuyin": "ㄆㄛˋ",
+          "example": "破裂、破壞"
         }
       ],
       "status": "ready",
@@ -1091,6 +1068,29 @@
           "char": "雪",
           "zhuyin": "ㄒㄩㄝˇ",
           "example": "下雪、雪人"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H10:01dfce90",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "弧",
+          "zhuyin": null,
+          "example": "弧線、弧度"
+        },
+        {
+          "char": "狐",
+          "zhuyin": null,
+          "example": "狐狸、狐疑"
+        },
+        {
+          "char": "孤",
+          "zhuyin": "ㄍㄨ",
+          "example": "孤單、孤兒"
         }
       ],
       "status": "ready",
@@ -2285,7 +2285,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

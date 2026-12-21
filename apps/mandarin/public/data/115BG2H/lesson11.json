@@ -935,18 +935,28 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H11:c09c1909",
-      "group_no": "3",
+      "id": "lookalike:115BG2H11:7b33c00e",
+      "group_no": "1",
       "chars": [
         {
-          "char": "托",
+          "char": "袋",
           "zhuyin": null,
-          "example": "托育、襯托"
+          "example": "袋子、口袋"
         },
         {
-          "char": "託",
-          "zhuyin": "ㄊㄨㄛ",
-          "example": "託付、請託"
+          "char": "裝",
+          "zhuyin": null,
+          "example": "裝備、包裝"
+        },
+        {
+          "char": "製",
+          "zhuyin": null,
+          "example": "製造、複製"
+        },
+        {
+          "char": "裂",
+          "zhuyin": "ㄌㄧㄝˋ",
+          "example": "分裂、裂開"
         }
       ],
       "status": "ready",
@@ -981,46 +991,36 @@
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H11:7b33c00e",
-      "group_no": "1",
+      "id": "lookalike:115BG2H11:c09c1909",
+      "group_no": "3",
       "chars": [
         {
-          "char": "袋",
+          "char": "托",
           "zhuyin": null,
-          "example": "袋子、口袋"
+          "example": "托育、襯托"
         },
         {
-          "char": "裝",
-          "zhuyin": null,
-          "example": "裝備、包裝"
-        },
-        {
-          "char": "製",
-          "zhuyin": null,
-          "example": "製造、複製"
-        },
-        {
-          "char": "裂",
-          "zhuyin": "ㄌㄧㄝˋ",
-          "example": "分裂、裂開"
+          "char": "託",
+          "zhuyin": "ㄊㄨㄛ",
+          "example": "託付、請託"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H11:6a491de3",
-      "group_no": "6",
+      "id": "lookalike:115BG2H11:54a36ff7",
+      "group_no": "4",
       "chars": [
         {
-          "char": "右",
+          "char": "見",
           "zhuyin": null,
-          "example": "右手、右邊"
+          "example": "看見、偏見"
         },
         {
-          "char": "石",
-          "zhuyin": "ㄕˊ",
-          "example": "岩石、石雕"
+          "char": "貝",
+          "zhuyin": "ㄅㄟˋ",
+          "example": "貝殼、寶貝"
         }
       ],
       "status": "ready",
@@ -1050,18 +1050,18 @@
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H11:54a36ff7",
-      "group_no": "4",
+      "id": "lookalike:115BG2H11:6a491de3",
+      "group_no": "6",
       "chars": [
         {
-          "char": "見",
+          "char": "右",
           "zhuyin": null,
-          "example": "看見、偏見"
+          "example": "右手、右邊"
         },
         {
-          "char": "貝",
-          "zhuyin": "ㄅㄟˋ",
-          "example": "貝殼、寶貝"
+          "char": "石",
+          "zhuyin": "ㄕˊ",
+          "example": "岩石、石雕"
         }
       ],
       "status": "ready",
@@ -1855,7 +1855,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

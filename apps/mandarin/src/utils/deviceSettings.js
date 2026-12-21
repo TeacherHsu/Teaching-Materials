@@ -104,6 +104,18 @@ export function setLastGrade(grade) {
   return write({ ...read(), lastGrade: String(grade) });
 }
 
+// 最後看的冊別代碼（例如 115BG1H）：首頁改成一冊一個按鈕後，教師設定頁要回到那一冊，
+// 不是同年級兩個學期混在一起的頁面。
+export function getLastVolume() {
+  const code = read().lastVolume;
+  return typeof code === 'string' && code ? code : null;
+}
+
+export function setLastVolume(code) {
+  if (!code) return false;
+  return write({ ...read(), lastVolume: String(code) });
+}
+
 export const EARLY_EXIT_LABEL = '本課先完成';
 
 /**

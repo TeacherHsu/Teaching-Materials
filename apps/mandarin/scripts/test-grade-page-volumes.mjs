@@ -76,3 +76,35 @@ console.log('test-grade-page-volumes: ok');
   assert.equal(creditsTermText(null), '上學期');
   console.log('credits term text: ok');
 }
+
+// 4) 單一冊別頁（#/grade/1/115BG1H）：只顯示這一冊，標題是「翰林一下」，不分段
+{
+  const index = { grades: [{ grade: 1, label: '翰林一上、翰林一下', volumes: [volume('115AG1H', '上', '翰林', 2), volume('115BG1H', '下', '翰林', 3)] }] };
+  const page = GradePage(index, 1, '115BG1H');
+  assert.equal(find(page, (n) => String(n.tagName).toUpperCase() === 'H1')[0].textContent, '翰林一下');
+  assert.equal(find(page, (n) => hasClass(n, 'course-volume')).length, 0, '單一冊別頁不分段');
+  assert.deepEqual(lessonHrefs(page), ['#/lesson/115BG1H01', '#/lesson/115BG1H02', '#/lesson/115BG1H03']);
+  const missing = GradePage(index, 1, '115CG1H');
+  assert.equal(find(missing, (n) => hasClass(n, 'missing-content')).length, 1, '找不到的冊別要顯示提示，不可退回整年級');
+}
+
+// 5) 首頁：一冊一個按鈕、依學期分區；2027-01-13 起下學期在上方
+{
+  const { HomePage } = await import('../src/pages/HomePage.js');
+  const index = { grades: [
+    { grade: 1, label: '翰林一上、翰林一下', volumes: [volume('115AG1H', '上', '翰林', 2), volume('115BG1H', '下', '翰林', 3)] },
+    { grade: 3, label: '翰林三上', volumes: [volume('115AG3H', '上', '翰林', 2)] },
+    { grade: 4, label: '康軒四上、康軒四下', volumes: [volume('115AG4K', '上', '康軒', 2), volume('115BG4K', '下', '康軒', 2)] },
+  ] };
+  const sectionsOf = (page) => find(page, (n) => hasClass(n, 'home-term')).map((s) => ({
+    title: find(s, (n) => hasClass(n, 'home-term__title'))[0].textContent,
+    buttons: find(s, (n) => hasClass(n, 'nav-card--cover')).map((n) => [n.textContent, n.getAttribute('href')]),
+  }));
+  const before = sectionsOf(HomePage(index, new Date(2027, 0, 12, 23, 59)));
+  assert.deepEqual(before.map((s) => s.title), ['上學期', '下學期'], '期末考當天（含）以前上學期在上方');
+  assert.deepEqual(before[0].buttons, [['翰林一上', '#/grade/1/115AG1H'], ['翰林三上', '#/grade/3/115AG3H'], ['康軒四上', '#/grade/4/115AG4K']]);
+  assert.deepEqual(before[1].buttons, [['翰林一下', '#/grade/1/115BG1H'], ['康軒四下', '#/grade/4/115BG4K']]);
+  const after = sectionsOf(HomePage(index, new Date(2027, 0, 13, 0, 0)));
+  assert.deepEqual(after.map((s) => s.title), ['下學期', '上學期'], '2027-01-13 起下學期在上方');
+}
+console.log('volume page + home term order: ok');

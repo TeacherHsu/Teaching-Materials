@@ -376,7 +376,8 @@ def main():
                 module_entry("聽聽看", "listening-quiz", len(listening["items"]),
                              note="教材審核中：" + ("16聆聽練習無此課對應檔案（規格 §6 風險3）" if listening["status"] == "missing" else "結構未確認，待人工比對")),
                 existing, listening["items"]),
-            "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric), threshold=1 if kangxuan else 3),
+            "rhetoric": module_entry("修辭小偵探", "rhetoric-quiz", len(rhetoric), threshold=1 if kangxuan else 3,
+                                     note="本冊大補帖沒有修辭題。" if raw["rhetoric"].get("status") == "not_in_volume" and not rhetoric else ""),
             "review": module_entry("舊字新詞", "review-words", 0, note="教材待補：需累積跨課 review_words.by_lesson 後才可用"),
             # 照樣造短語：內容（phrase_builders）由網站端另行撰寫，模組狀態由前端依資料判斷
             "phrase_builder": {"label": "照樣造短語"},

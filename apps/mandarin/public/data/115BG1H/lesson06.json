@@ -949,72 +949,18 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H06:ac4aa5db",
-      "group_no": "6",
+      "id": "lookalike:115BG1H06:f23372ca",
+      "group_no": "1",
       "chars": [
         {
-          "char": "遊",
-          "zhuyin": "ㄧㄡˊ",
-          "example": "遊玩、郊遊"
+          "char": "手",
+          "zhuyin": "ㄕㄡˇ",
+          "example": "牽手、幫手"
         },
         {
-          "char": "游",
-          "zhuyin": "ㄧㄡˊ",
-          "example": "游動、游泳池"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H06:fbecde5b",
-      "group_no": "5",
-      "chars": [
-        {
-          "char": "申",
-          "zhuyin": null,
-          "example": "申請、引申"
-        },
-        {
-          "char": "中",
-          "zhuyin": "ㄓㄨㄥ",
-          "example": "中間、集中"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H06:4d7aeb09",
-      "group_no": "4",
-      "chars": [
-        {
-          "char": "占",
-          "zhuyin": null,
-          "example": "占有、占領"
-        },
-        {
-          "char": "站",
-          "zhuyin": "ㄓㄢˋ",
-          "example": "站立、車站"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H06:0e7dac79",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "元",
-          "zhuyin": null,
-          "example": "多元、元旦"
-        },
-        {
-          "char": "光",
-          "zhuyin": "ㄍㄨㄤ",
-          "example": "燈光、光線"
+          "char": "毛",
+          "zhuyin": "ㄇㄠˊ",
+          "example": "毛衣、眉毛"
         }
       ],
       "status": "ready",
@@ -1039,41 +985,113 @@
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H06:f23372ca",
-      "group_no": "1",
+      "id": "lookalike:115BG1H06:0e7dac79",
+      "group_no": "3",
       "chars": [
         {
-          "char": "手",
-          "zhuyin": "ㄕㄡˇ",
-          "example": "牽手、幫手"
+          "char": "元",
+          "zhuyin": null,
+          "example": "多元、元旦"
         },
         {
-          "char": "毛",
-          "zhuyin": "ㄇㄠˊ",
-          "example": "毛衣、眉毛"
+          "char": "光",
+          "zhuyin": "ㄍㄨㄤ",
+          "example": "燈光、光線"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H06:69373379",
-      "group_no": "10",
+      "id": "lookalike:115BG1H06:4d7aeb09",
+      "group_no": "4",
       "chars": [
         {
-          "char": "進",
-          "zhuyin": "ㄐㄧㄣˋ",
-          "example": "進行、改進"
-        },
-        {
-          "char": "堆",
+          "char": "占",
           "zhuyin": null,
-          "example": "堆積、堆疊"
+          "example": "占有、占領"
         },
         {
-          "char": "推",
-          "zhuyin": "ㄊㄨㄟ",
-          "example": "推動、推理"
+          "char": "站",
+          "zhuyin": "ㄓㄢˋ",
+          "example": "站立、車站"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:fbecde5b",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "申",
+          "zhuyin": null,
+          "example": "申請、引申"
+        },
+        {
+          "char": "中",
+          "zhuyin": "ㄓㄨㄥ",
+          "example": "中間、集中"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:ac4aa5db",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "遊",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "遊玩、郊遊"
+        },
+        {
+          "char": "游",
+          "zhuyin": "ㄧㄡˊ",
+          "example": "游動、游泳池"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:854fc9b3",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "娃",
+          "zhuyin": null,
+          "example": "洋娃"
+        },
+        {
+          "char": "哇",
+          "zhuyin": null,
+          "example": "跳哇跳"
+        },
+        {
+          "char": "蛙",
+          "zhuyin": "ㄨㄚ",
+          "example": "蛙式、蛙鞋"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H06:b63c9c1d",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "蝶",
+          "zhuyin": null,
+          "example": "蝴蝶、蝶式"
+        },
+        {
+          "char": "葉",
+          "zhuyin": "ㄧㄝˋ",
+          "example": "葉片、樹葉"
         }
       ],
       "status": "ready",
@@ -1103,41 +1121,23 @@
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H06:b63c9c1d",
-      "group_no": "8",
+      "id": "lookalike:115BG1H06:69373379",
+      "group_no": "10",
       "chars": [
         {
-          "char": "蝶",
-          "zhuyin": null,
-          "example": "蝴蝶、蝶式"
+          "char": "進",
+          "zhuyin": "ㄐㄧㄣˋ",
+          "example": "進行、改進"
         },
         {
-          "char": "葉",
-          "zhuyin": "ㄧㄝˋ",
-          "example": "葉片、樹葉"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H06:854fc9b3",
-      "group_no": "7",
-      "chars": [
-        {
-          "char": "娃",
+          "char": "堆",
           "zhuyin": null,
-          "example": "洋娃"
+          "example": "堆積、堆疊"
         },
         {
-          "char": "哇",
-          "zhuyin": null,
-          "example": "跳哇跳"
-        },
-        {
-          "char": "蛙",
-          "zhuyin": "ㄨㄚ",
-          "example": "蛙式、蛙鞋"
+          "char": "推",
+          "zhuyin": "ㄊㄨㄟ",
+          "example": "推動、推理"
         }
       ],
       "status": "ready",
@@ -1748,7 +1748,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

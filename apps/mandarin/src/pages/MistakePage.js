@@ -11,7 +11,7 @@ import { uiIconMarkup } from '../components/icons.js';
 import { ChoiceQuiz } from '../components/ChoiceQuiz.js';
 import { TaskBanner } from '../components/TaskBanner.js';
 import { SpeakButton } from '../components/SpeakButton.js';
-import { volumeLabel } from '../utils/volumeLabel.js';
+import { volumeLabel, volumeHref } from '../utils/volumeLabel.js';
 import { getScaffoldLevel } from '../utils/deviceSettings.js';
 import { shuffle } from '../utils/shuffle.js';
 import { SentenceWriter } from '../components/SentenceWriter.js';
@@ -35,7 +35,7 @@ export function MistakePage(lesson) {
 
   const crumbs = [h('a', { href: '#/' }, '首頁')];
   if (lesson) {
-    crumbs.push(h('a', { href: `#/grade/${lesson.volume.grade}` }, volumeLabel(lesson.volume)));
+    crumbs.push(h('a', { href: volumeHref(lesson.volume) }, volumeLabel(lesson.volume)));
     crumbs.push(h('a', { href: `#/lesson/${lesson.lesson_id}` }, `第 ${lesson.lesson_no} 課`));
   }
   crumbs.push(h('span', { class: 'breadcrumb__current' }, '錯題複習'));
