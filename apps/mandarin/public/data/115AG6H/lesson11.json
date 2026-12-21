@@ -2556,5 +2556,37 @@
       "model": "我先把蛋打散，再倒進鍋裡，最後撒一點鹽。",
       "pattern_id": "sentence_pattern:115AG6H11:word:1"
     }
-  }
+  },
+  "typing_words": [
+    {
+      "id": "typing:115AG6H11:01",
+      "word": "喉嚨",
+      "zhuyin": "ㄏㄡˊ ㄌㄨㄥˊ",
+      "for_char": "喉",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115AG6H11:02",
+      "word": "餃子",
+      "zhuyin": "ㄐㄧㄠˇ ˙ㄗ",
+      "for_char": "餃",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文；簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115AG6H11:03",
+      "word": "香菇",
+      "zhuyin": "ㄒㄧㄤ ㄍㄨ",
+      "for_char": "菇",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    }
+  ]
 }
