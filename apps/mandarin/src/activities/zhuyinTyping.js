@@ -14,7 +14,7 @@ import { TaskBanner } from '../components/TaskBanner.js';
 import { HintPanel } from '../components/HintPanel.js';
 import { CompletionFeedback } from '../components/CompletionFeedback.js';
 import { ZhuyinKeyboard, KEY_MAP } from '../components/ZhuyinKeyboard.js';
-import { splitSyllables, syllablesMatchWord } from '../utils/zhuyin.js';
+import { splitSyllables, syllablesMatchWord, syllableKeys } from '../utils/zhuyin.js';
 import { getScaffoldLevel } from '../utils/deviceSettings.js';
 import { recordOutcome } from '../utils/scoreSession.js';
 import { speak } from '../utils/speech.js';
@@ -224,9 +224,13 @@ export function buildZhuyinTypingActivity(lesson, onModuleDone) {
       chooserEl.appendChild(row);
     }
 
+    // 比對用「敲鍵順序」：輕聲在資料裡前置（˙ㄗ），但輸入法是最後才按聲調（ㄗ→˙）。
+    // 原本直接拿顯示形式比對，學生照輸入法習慣打輕聲反而被判錯（2026-12-21 修）。
+    const keysAt = (i) => syllableKeys(syllables[i] || '').join('');
+
     function press(symbol) {
       if (slot >= chars.length || chooserEl.childElementCount > 0) return;
-      const target = syllables[slot];
+      const target = keysAt(slot);
       const attempt = typed + symbol;
       if (target.startsWith(attempt)) {
         typed = attempt;
@@ -278,7 +282,7 @@ export function buildZhuyinTypingActivity(lesson, onModuleDone) {
     // 多了一層轉換；直接標在鍵上、同時聽到那個音，才是把注意力引到答案上。
     const hintBtn = h('button', { class: 'btn', type: 'button' }, '提示');
     hintBtn.addEventListener('click', () => {
-      const target = syllables[slot] || '';
+      const target = keysAt(slot);
       const symbol = target[typed.length];
       if (!symbol || chooserEl.childElementCount > 0) return;
       usedHelp = true;

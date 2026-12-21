@@ -8,7 +8,7 @@ import { splitSyllables, syllablesMatchWord, syllableKeys } from '../src/utils/z
 import { KEY_MAP, KEYBOARD_ROWS, symbolKind } from '../src/components/ZhuyinKeyboard.js';
 
 installFakeDom();
-const { typableWords, canStartZhuyinTyping, pickCandidates } = await import('../src/activities/zhuyinTyping.js');
+const { typableWords, canStartZhuyinTyping, pickCandidates, buildZhuyinTypingActivity } = await import('../src/activities/zhuyinTyping.js');
 
 // ---- 音節切分：有無空白都要對 ----
 assert.deepEqual(splitSyllables('ㄧㄡˊㄩㄥˇ'), ['ㄧㄡˊ', 'ㄩㄥˇ'], '無空白也要切得開');
@@ -77,8 +77,26 @@ assert.ok(homophones.length >= 3, `同音字應優先作為干擾項，實際 ${
   assert.equal(lesson.words[0].word, '海倫‧凱勒', '不可改動原資料');
 }
 
+// ---- 輕聲照輸入法順序打：ㄗ 再 ˙（資料存前置 ˙ㄗ，比對要用敲鍵順序）----
+{
+  const w = { id: 'n1', word: '餃子', zhuyin: 'ㄐㄧㄠˇ ˙ㄗ', status: 'approved' };
+  const container = buildZhuyinTypingActivity({ words: [], typing_words: [w, w, w] }, () => {});
+  const keyFor = (sym) => container.findAll((n) => n.tagName === 'button').find((b) => b.getAttribute('data-symbol') === sym);
+  const pickChar = (ch) => {
+    const btn = container.findAll((n) => n.tagName === 'button').find((b) => b.hasClass('zt__candidate') && b.textContent === ch);
+    assert.ok(btn, `打完注音後應出現候選字「${ch}」`);
+    btn.dispatch('click');
+  };
+  for (const sym of ['ㄐ', 'ㄧ', 'ㄠ', 'ˇ']) keyFor(sym).dispatch('click');
+  pickChar('餃');
+  keyFor('ㄗ').dispatch('click');
+  keyFor('˙').dispatch('click');
+  pickChar('子');
+  if (container.__cleanup) container.__cleanup();
+}
+
 // ---- 每個生字至少出現在一個可出題語詞裡（已補齊的冊別才檢查）----
-const FULL_COVERAGE_VOLUMES = ['115AG4K'];
+const FULL_COVERAGE_VOLUMES = ['115AG4K', '115AG6H'];
 
 // ---- 出題閘門：沒有注音就不出題（fail-closed）----
 const dataRoot = fileURLToPath(new URL('../public/data/', import.meta.url));

@@ -11,6 +11,7 @@ import { buildApplicationActivity } from '../src/activities/application.js';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { installFakeDom, FakeElement } from './fake-dom.mjs';
+import { syllableKeys } from '../src/utils/zhuyin.js';
 
 installFakeDom();
 // 「本課先完成」預設關閉（教師設定，避免學生為了拿星星跳過練習）。
@@ -390,7 +391,8 @@ for (const entry of MODULE_REGISTRY) {
       const currentSlot = container.find((n) => n.hasClass('zt__slot--current'));
       const typedNode = currentSlot && currentSlot.find((n) => n.hasClass('zt__slot-zhuyin'));
       const typed = (typedNode ? typedNode.textContent : '').trim().replace(/\u3000/g, '');
-      const next = [...target][typed.length];
+      // 敲鍵順序：輕聲最後按（˙ㄗ → ㄗ、˙），與輸入法一致
+      const next = syllableKeys(target)[typed.length];
       const key = keys.find((b) => b.getAttribute('data-symbol') === next);
       if (!key) break;
       key.dispatch('click');
