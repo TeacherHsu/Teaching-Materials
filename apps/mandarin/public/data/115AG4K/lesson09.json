@@ -3218,5 +3218,27 @@
       "model": "我家附近有游泳池，所以請你帶泳衣。",
       "pattern_id": "sentence_pattern:115AG4K09:pasted:03"
     }
-  }
+  },
+  "typing_words": [
+    {
+      "id": "typing:115AG4K09:01",
+      "word": "佛教",
+      "zhuyin": "ㄈㄛˊ ㄐㄧㄠˋ",
+      "for_char": "佛",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文；簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115AG4K09:02",
+      "word": "寺廟",
+      "zhuyin": "ㄙˋ ㄇㄧㄠˋ",
+      "for_char": "廟",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    }
+  ]
 }

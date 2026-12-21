@@ -199,7 +199,8 @@ def module_entry(label: str, activity: str, count: int, threshold: int = 3, note
 
 
 # 網站端另寫、大補帖沒有來源的內容：重跑匯入時原樣保留（含教師的 approved／rejected 決定）。
-SITE_AUTHORED_KEYS = ("phrase_builders", "discussion_questions", "application")
+# typing_words：注音高手補充語詞（補足沒被語詞涵蓋的生字，2026-12-21）
+SITE_AUTHORED_KEYS = ("phrase_builders", "discussion_questions", "application", "typing_words")
 
 
 def carry_site_authored(lesson: dict, existing: dict | None) -> dict:

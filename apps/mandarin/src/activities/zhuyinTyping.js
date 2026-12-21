@@ -37,11 +37,27 @@ async function loadCharIndex(base = '') {
   return charIndexCache;
 }
 
-/** 可以出題的語詞：有注音、有圖、且注音音節數對得上字數。 */
+// 間隔號與商標符號不是要打的字：「海倫‧凱勒」「東京晴空塔®」原本因為把符號算成字、
+// 音節數對不上而整筆被濾掉（L05 凱勒、L08 京晴塔因此沒出題，2026-12-21）。
+const NON_HAN = /[^\p{Script=Han}]/gu;
+const ZHUYIN_SEPARATORS = /[‧．·・]/gu;
+
+/** 出題用的形式：拿掉語詞裡的非國字、注音裡的間隔號；不改動原資料。 */
+function typingForm(w) {
+  const word = String(w.word || '').replace(NON_HAN, '');
+  const zhuyin = String(w.zhuyin || '').replace(ZHUYIN_SEPARATORS, ' ').replace(/\s+/g, ' ').trim();
+  return word === w.word && zhuyin === w.zhuyin ? w : { ...w, word, zhuyin };
+}
+
+/**
+ * 可以出題的語詞：有注音、且注音音節數對得上字數。
+ * 來源＝課文語詞（words）＋注音高手補充語詞（typing_words：讓每個生字都至少
+ * 出現在一個語詞裡；本站編寫、教師核准才上線）。
+ */
 export function typableWords(lesson) {
-  return filterByStatus(lesson.words || []).filter(
-    (w) => w.word && w.zhuyin && syllablesMatchWord(w.word, w.zhuyin),
-  );
+  return [...filterByStatus(lesson.words || []), ...filterByStatus(lesson.typing_words || [])]
+    .map(typingForm)
+    .filter((w) => w.word && w.zhuyin && syllablesMatchWord(w.word, w.zhuyin));
 }
 
 export function canStartZhuyinTyping(lesson) {
