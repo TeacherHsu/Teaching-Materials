@@ -56,6 +56,30 @@ const five = pickCandidates('是', 'ㄕˋ', index, 5).filter((c) => c !== '是')
 const homophones = five.filter((c) => (index.chars[c]?.z || []).includes('ㄕˋ'));
 assert.ok(homophones.length >= 3, `同音字應優先作為干擾項，實際 ${homophones.length}/4`);
 
+// ---- 間隔號、商標符號不算字；補充語詞（typing_words）要出題，草稿不出題 ----
+{
+  const lesson = {
+    words: [
+      { id: 'w1', word: '海倫‧凱勒', zhuyin: 'ㄏㄞˇ ㄌㄨㄣˊ ‧ ㄎㄞˇ ㄌㄜˋ', status: 'ready' },
+      { id: 'w2', word: '東京晴空塔®', zhuyin: 'ㄉㄨㄥ ㄐㄧㄥ ㄑㄧㄥˊ ㄎㄨㄥ ㄊㄚˇ', status: 'ready' },
+    ],
+    typing_words: [
+      { id: 't1', word: '醋飯', zhuyin: 'ㄘㄨˋ ㄈㄢˋ', status: 'approved' },
+      { id: 't2', word: '草稿', zhuyin: 'ㄘㄠˇ ㄍㄠˇ', status: 'draft' },
+    ],
+  };
+  const got = typableWords(lesson).map((w) => `${w.word}|${w.zhuyin}`);
+  assert.deepEqual(got, [
+    '海倫凱勒|ㄏㄞˇ ㄌㄨㄣˊ ㄎㄞˇ ㄌㄜˋ',
+    '東京晴空塔|ㄉㄨㄥ ㄐㄧㄥ ㄑㄧㄥˊ ㄎㄨㄥ ㄊㄚˇ',
+    '醋飯|ㄘㄨˋ ㄈㄢˋ',
+  ], '符號要拿掉才出題；未核准的補充語詞不出題');
+  assert.equal(lesson.words[0].word, '海倫‧凱勒', '不可改動原資料');
+}
+
+// ---- 每個生字至少出現在一個可出題語詞裡（已補齊的冊別才檢查）----
+const FULL_COVERAGE_VOLUMES = ['115AG4K'];
+
 // ---- 出題閘門：沒有注音就不出題（fail-closed）----
 const dataRoot = fileURLToPath(new URL('../public/data/', import.meta.url));
 const ready = {};
@@ -66,6 +90,11 @@ for (const volume of readdirSync(dataRoot, { withFileTypes: true }).filter((e) =
     for (const w of typableWords(lesson)) {
       assert.ok(w.zhuyin, `${lesson.lesson_id}: 沒有注音的語詞不得出題`);
       assert.ok(syllablesMatchWord(w.word, w.zhuyin), `${lesson.lesson_id} ${w.word}: 音節數必須對得上字數`);
+    }
+    if (FULL_COVERAGE_VOLUMES.includes(volume.name)) {
+      const covered = new Set(typableWords(lesson).map((w) => w.word).join(''));
+      const missing = (lesson.characters || []).map((c) => c.char).filter((c) => !covered.has(c));
+      assert.deepEqual(missing, [], `${lesson.lesson_id}: 注音高手缺生字 ${missing.join('')}`);
     }
     if (canStartZhuyinTyping(lesson)) lessons += 1;
   }

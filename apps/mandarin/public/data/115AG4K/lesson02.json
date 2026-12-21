@@ -3271,5 +3271,37 @@
       "model": "放學後，我有時寫功課，有時看書，有時去公園玩。",
       "pattern_id": "sentence:02:04"
     }
-  }
+  },
+  "typing_words": [
+    {
+      "id": "typing:115AG4K02:01",
+      "word": "紅豆湯",
+      "zhuyin": "ㄏㄨㄥˊ ㄉㄡˋ ㄊㄤ",
+      "for_char": "湯",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115AG4K02:02",
+      "word": "拋到腦後",
+      "zhuyin": "ㄆㄠ ㄉㄠˋ ㄋㄠˇ ㄏㄡˋ",
+      "for_char": "拋",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115AG4K02:03",
+      "word": "否則",
+      "zhuyin": "ㄈㄡˇ ㄗㄜˊ",
+      "for_char": "則",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    }
+  ]
 }

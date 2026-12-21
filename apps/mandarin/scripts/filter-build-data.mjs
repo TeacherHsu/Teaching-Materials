@@ -102,6 +102,10 @@ function filterLesson(lesson) {
   // 我會應用的生活任務是新編內容：沒核准就整份不帶出去（預覽模式用 dev server 看）
   if (l.application && !isPublic(l.application.status)) delete l.application;
   l.listening = (l.listening || []).filter((item) => isPublic(item.status));
+  // 注音高手補充語詞：本站編寫，教師核准才進正式站（2026-12-21）
+  if (Array.isArray(l.typing_words)) {
+    l.typing_words = l.typing_words.filter((w) => isPublic(w.status));
+  }
   l.polysemy = (l.polysemy || []).filter((p) => isPublic(p.status));
   l.extensions = (l.extensions || []).filter((e) => isPublic(e.status));
 
