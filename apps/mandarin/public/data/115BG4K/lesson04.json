@@ -2602,5 +2602,47 @@
       "model": "無論是白飯還是稀飯，我都很喜歡。",
       "pattern_id": "sentence_pattern:115BG4K04:04332230"
     }
-  }
+  },
+  "typing_words": [
+    {
+      "id": "typing:115BG4K04:01",
+      "word": "米粒",
+      "zhuyin": "ㄇㄧˇ ㄌㄧˋ",
+      "for_char": "粒",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：簡編本詞條）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115BG4K04:02",
+      "word": "蒸熟",
+      "zhuyin": "ㄓㄥ ㄕㄡˊ",
+      "for_char": "蒸",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文；簡編本單字音）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115BG4K04:03",
+      "word": "鹹湯圓",
+      "zhuyin": "ㄒㄧㄢˊ ㄊㄤ ㄩㄢˊ",
+      "for_char": "鹹",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文；簡編本單字音）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    },
+    {
+      "id": "typing:115BG4K04:04",
+      "word": "草仔粿",
+      "zhuyin": "ㄘㄠˇ ㄗˇ ㄍㄨㄛˇ",
+      "for_char": "粿",
+      "status": "approved",
+      "source": "本站編寫：補足注音高手未涵蓋的生字（讀音依據：課文；簡編本單字音；「仔」CF 2026-12-21 裁定 ㄗˇ）",
+      "approved_by": "CF",
+      "approved_on": "2026-12-21"
+    }
+  ]
 }
