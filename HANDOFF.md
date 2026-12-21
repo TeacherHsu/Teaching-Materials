@@ -1,5 +1,9 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-22｜Windows｜Codex｜狀態：🚧 115BG3H L01～06 共用插圖整合
+<!-- AUTO-RESUME: none -->
+- 範圍為國語三下第 1～6 課共用插圖、檔名對照索引及交接；既有課次教材 JSON 由家中 Mac 接續登記。
+
 ## 2026-12-22｜雲端｜Claude Code｜狀態：✅ 教材插圖共用規則寫進接力守則（`docs/shared-illustrations` → main）
 <!-- AUTO-RESUME: none -->
 - CF 2026-12-22 選「寫進守則」：根目錄 `AGENTS.md`／`CLAUDE.md` 新增第五節「教材插圖共用」。唯一正本是 `apps/mandarin/public/assets/<冊別代碼>/lesson<NN>/`；做學習單、Wordwall、複習卷前先找再生；新生的 AI 無字圖轉 960 WebP 放回正本並推送；出版社原圖、有字或有個資的圖不進 repo。
