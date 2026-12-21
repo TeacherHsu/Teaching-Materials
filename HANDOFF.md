@@ -1,5 +1,14 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-22｜雲端｜Claude Code｜狀態：✅ 教材插圖共用規則寫進接力守則（`docs/shared-illustrations` → main）
+<!-- AUTO-RESUME: none -->
+- CF 2026-12-22 選「寫進守則」：根目錄 `AGENTS.md`／`CLAUDE.md` 新增第五節「教材插圖共用」。唯一正本是 `apps/mandarin/public/assets/<冊別代碼>/lesson<NN>/`；做學習單、Wordwall、複習卷前先找再生；新生的 AI 無字圖轉 960 WebP 放回正本並推送；出版社原圖、有字或有個資的圖不進 repo。
+- `apps/mandarin/tools/dabutie/IMAGE-HANDOFF.md`：規格改成 960×960、≤300 KiB（舊的 4:3、200KB 停用），開頭指向第五節；第 1 課清單標為已放齊。
+- 只改文件，沒有動圖檔、JSON 或程式。
+- 驗證：`npm run validate`、`build`＋`check-dist`、工作流完整性通過；`test-*.mjs` 123 支中 3 支（situation alangyi／soup／tasty）因雲端沒有教室密碼失敗，pytest 104 中 1 支因雲端沒有 macOS `textutil` 失敗；未修改的 main 在同一環境結果相同，與本次無關。
+- 沒有先推「施工中」一行：CF 要求推送前先確認。
+- 配套：sped-os 新增 ADR-0054，worksheet-pipeline、wordwall-publish、kewen-fuxi 三支 skill 與複習卷 WORKFLOW 改為先用本 repo 的共用插圖、新圖放回；CF 2026-12-22 要求兩邊一起推。
+
 ## 2026-12-21｜家中 Mac｜Claude Code｜狀態：✅ 115B 三冊內容稽核補漏＋首頁一冊一按鈕（`feat/115b-audit-term-tabs` → main）
 <!-- AUTO-RESUME: none -->
 - 首頁：一冊一個按鈕（翰林一上、翰林一下…），依學期分兩區，目前學期在上方；`src/utils/termSchedule.js` 設定 2027-01-13 起下學期在上（上學期期末考 2027-01-12 考完隔天）。新路由 `#/grade/<年級>/<冊別代碼>` 只顯示該冊；舊的 `#/grade/<年級>` 仍可用。麵包屑、教師設定頁「回到課本」都回到單一冊別頁。
