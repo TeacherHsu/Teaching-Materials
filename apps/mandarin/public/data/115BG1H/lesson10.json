@@ -1006,18 +1006,36 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H10:d314583e",
-      "group_no": "4",
+      "id": "lookalike:115BG1H10:c45cf2b5",
+      "group_no": "1",
       "chars": [
         {
-          "char": "士",
+          "char": "顆",
           "zhuyin": null,
-          "example": "士兵、巴士"
+          "example": "三顆糖"
         },
         {
-          "char": "土",
-          "zhuyin": "ㄊㄨˇ",
-          "example": "土地、泥土"
+          "char": "棵",
+          "zhuyin": "ㄎㄜ",
+          "example": "一棵樹"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H10:eae700b2",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "釘",
+          "zhuyin": null,
+          "example": "鐵釘、釘鞋"
+        },
+        {
+          "char": "打",
+          "zhuyin": "ㄉㄚˇ",
+          "example": "打開、拍打"
         }
       ],
       "status": "ready",
@@ -1057,42 +1075,6 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H10:eae700b2",
-      "group_no": "2",
-      "chars": [
-        {
-          "char": "釘",
-          "zhuyin": null,
-          "example": "鐵釘、釘鞋"
-        },
-        {
-          "char": "打",
-          "zhuyin": "ㄉㄚˇ",
-          "example": "打開、拍打"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:c45cf2b5",
-      "group_no": "1",
-      "chars": [
-        {
-          "char": "顆",
-          "zhuyin": null,
-          "example": "三顆糖"
-        },
-        {
-          "char": "棵",
-          "zhuyin": "ㄎㄜ",
-          "example": "一棵樹"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
       "id": "lookalike:115BG1H10:d314583e",
       "group_no": "4",
       "chars": [
@@ -1111,128 +1093,18 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H10:f6036d1f",
-      "group_no": "3",
+      "id": "lookalike:115BG1H10:7b0fa079",
+      "group_no": "5",
       "chars": [
         {
-          "char": "電",
+          "char": "撥",
           "zhuyin": null,
-          "example": "電話、電燈"
+          "example": "撥開、挑撥"
         },
         {
-          "char": "需",
-          "zhuyin": "ㄒㄩ",
-          "example": "需要、必需品"
-        },
-        {
-          "char": "雪",
-          "zhuyin": null,
-          "example": "雪人、滑雪"
-        },
-        {
-          "char": "雲",
-          "zhuyin": null,
-          "example": "雲朵、烏雲"
-        },
-        {
-          "char": "雷",
-          "zhuyin": "ㄌㄟˊ",
-          "example": "雷射、打雷"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:eae700b2",
-      "group_no": "2",
-      "chars": [
-        {
-          "char": "釘",
-          "zhuyin": null,
-          "example": "鐵釘、釘鞋"
-        },
-        {
-          "char": "打",
-          "zhuyin": "ㄉㄚˇ",
-          "example": "打開、拍打"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:c45cf2b5",
-      "group_no": "1",
-      "chars": [
-        {
-          "char": "顆",
-          "zhuyin": null,
-          "example": "三顆糖"
-        },
-        {
-          "char": "棵",
-          "zhuyin": "ㄎㄜ",
-          "example": "一棵樹"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:ec779b87",
-      "group_no": "9",
-      "chars": [
-        {
-          "char": "信",
-          "zhuyin": null,
-          "example": "相信、信封"
-        },
-        {
-          "char": "這",
-          "zhuyin": "ㄓㄜˋ",
-          "example": "這樣、這邊"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:76dfe417",
-      "group_no": "8",
-      "chars": [
-        {
-          "char": "美",
-          "zhuyin": "ㄇㄟˇ",
-          "example": "美麗、甜美"
-        },
-        {
-          "char": "羊",
-          "zhuyin": "ㄧㄤˊ",
-          "example": "綿羊、羊毛"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:362978ca",
-      "group_no": "7",
-      "chars": [
-        {
-          "char": "餃",
-          "zhuyin": null,
-          "example": "水餃、煎餃"
-        },
-        {
-          "char": "校",
-          "zhuyin": null,
-          "example": "學校、校慶"
-        },
-        {
-          "char": "咬",
-          "zhuyin": "ㄧㄠˇ",
-          "example": "咬斷、咬緊"
+          "char": "發",
+          "zhuyin": "ㄈㄚ",
+          "example": "發現、發明"
         }
       ],
       "status": "ready",
@@ -1262,36 +1134,23 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H10:7b0fa079",
-      "group_no": "5",
+      "id": "lookalike:115BG1H10:362978ca",
+      "group_no": "7",
       "chars": [
         {
-          "char": "撥",
+          "char": "餃",
           "zhuyin": null,
-          "example": "撥開、挑撥"
+          "example": "水餃、煎餃"
         },
         {
-          "char": "發",
-          "zhuyin": "ㄈㄚ",
-          "example": "發現、發明"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:ec779b87",
-      "group_no": "9",
-      "chars": [
-        {
-          "char": "信",
+          "char": "校",
           "zhuyin": null,
-          "example": "相信、信封"
+          "example": "學校、校慶"
         },
         {
-          "char": "這",
-          "zhuyin": "ㄓㄜˋ",
-          "example": "這樣、這邊"
+          "char": "咬",
+          "zhuyin": "ㄧㄠˇ",
+          "example": "咬斷、咬緊"
         }
       ],
       "status": "ready",
@@ -1316,64 +1175,18 @@
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H10:362978ca",
-      "group_no": "7",
+      "id": "lookalike:115BG1H10:ec779b87",
+      "group_no": "9",
       "chars": [
         {
-          "char": "餃",
+          "char": "信",
           "zhuyin": null,
-          "example": "水餃、煎餃"
+          "example": "相信、信封"
         },
         {
-          "char": "校",
-          "zhuyin": null,
-          "example": "學校、校慶"
-        },
-        {
-          "char": "咬",
-          "zhuyin": "ㄧㄠˇ",
-          "example": "咬斷、咬緊"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:e4d441e1",
-      "group_no": "6",
-      "chars": [
-        {
-          "char": "柏",
-          "zhuyin": null,
-          "example": "柏樹、柏油"
-        },
-        {
-          "char": "伯",
-          "zhuyin": null,
-          "example": "伯父、伯母"
-        },
-        {
-          "char": "怕",
-          "zhuyin": "ㄆㄚˋ",
-          "example": "害怕、可怕"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H10:7b0fa079",
-      "group_no": "5",
-      "chars": [
-        {
-          "char": "撥",
-          "zhuyin": null,
-          "example": "撥開、挑撥"
-        },
-        {
-          "char": "發",
-          "zhuyin": "ㄈㄚ",
-          "example": "發現、發明"
+          "char": "這",
+          "zhuyin": "ㄓㄜˋ",
+          "example": "這樣、這邊"
         }
       ],
       "status": "ready",
@@ -1886,7 +1699,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

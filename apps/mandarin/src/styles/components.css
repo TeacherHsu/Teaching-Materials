@@ -290,6 +290,10 @@
 .course-volume { margin-top: var(--space-5); }
 .course-volume__title { margin: 0; font-size: var(--font-size-section); }
 .course-volume__head { margin-bottom: var(--space-2); }
+/* 首頁依學期分區（CF 2026-12-21）：目前學期在上方 */
+.home-term + .home-term { margin-top: var(--space-5); }
+.home-term__title { margin: 0; font-size: var(--font-size-section); }
+.home-term__head { margin-bottom: var(--space-2); }
 
 .course-review {
   margin-top: var(--space-4);

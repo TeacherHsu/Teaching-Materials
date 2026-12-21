@@ -21,7 +21,7 @@ import {
   isUnlocked,
   unlockWithPassword,
 } from '../utils/classroomKey.js';
-import { volumeLabel } from '../utils/volumeLabel.js';
+import { volumeLabel, volumeHref } from '../utils/volumeLabel.js';
 import { ZhuyinText } from '../components/ZhuyinText.js';
 import { segmentWords } from '../utils/readingUnits.js';
 
@@ -50,7 +50,7 @@ export function ReaderPage(lesson) {
   root.appendChild(
     h('p', { class: 'breadcrumb' }, [
       h('a', { href: '#/' }, '首頁'),
-      h('a', { href: `#/grade/${lesson.volume.grade}` }, volumeLabel(lesson.volume)),
+      h('a', { href: volumeHref(lesson.volume) }, volumeLabel(lesson.volume)),
       h('a', { href: `#/lesson/${lesson.lesson_id}` }, `第 ${lesson.lesson_no} 課`),
       h('span', { class: 'breadcrumb__current' }, '課文點讀'),
     ]),

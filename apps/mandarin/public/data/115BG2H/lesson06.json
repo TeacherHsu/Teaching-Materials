@@ -1149,28 +1149,118 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H06:d6a7e762",
-      "group_no": "8",
+      "id": "lookalike:115BG2H06:0137cce3",
+      "group_no": "1",
       "chars": [
         {
-          "char": "易",
+          "char": "鉤",
           "zhuyin": null,
-          "example": "容易、交易"
+          "example": "鉤子、鐵鉤"
         },
         {
-          "char": "惕",
-          "zhuyin": null,
-          "example": "警惕"
+          "char": "狗",
+          "zhuyin": "ㄍㄡˇ",
+          "example": "小狗、土狗"
         },
         {
-          "char": "剔",
+          "char": "夠",
+          "zhuyin": "ㄍㄡˋ",
+          "example": "足夠、能夠"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H06:f75f3870",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "作",
           "zhuyin": null,
-          "example": "剔透、剔除"
+          "example": "工作、作文"
         },
         {
-          "char": "踢",
-          "zhuyin": "ㄊㄧ",
-          "example": "踢球、踢腿"
+          "char": "昨",
+          "zhuyin": "ㄗㄨㄛˊ",
+          "example": "昨天、昨晚"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H06:f75ad648",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "救",
+          "zhuyin": "ㄐㄧㄡˋ",
+          "example": "救命、求救"
+        },
+        {
+          "char": "球",
+          "zhuyin": "ㄑㄧㄡˊ",
+          "example": "皮球、球場"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H06:960fba4f",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "棒",
+          "zhuyin": "ㄅㄤˋ",
+          "example": "棒球、冰棒"
+        },
+        {
+          "char": "捧",
+          "zhuyin": "ㄆㄥˇ",
+          "example": "捧場、捧花"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H06:96306962",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "複",
+          "zhuyin": null,
+          "example": "複習、重複"
+        },
+        {
+          "char": "復",
+          "zhuyin": null,
+          "example": "恢復、復健"
+        },
+        {
+          "char": "腹",
+          "zhuyin": "ㄈㄨˋ",
+          "example": "腹部、腹痛"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H06:f32ed27b",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "拆",
+          "zhuyin": null,
+          "example": "拆除、拆封"
+        },
+        {
+          "char": "訴",
+          "zhuyin": "ㄙㄨˋ",
+          "example": "投訴、訴求"
         }
       ],
       "status": "ready",
@@ -1200,41 +1290,28 @@
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H06:f32ed27b",
-      "group_no": "6",
+      "id": "lookalike:115BG2H06:d6a7e762",
+      "group_no": "8",
       "chars": [
         {
-          "char": "拆",
+          "char": "易",
           "zhuyin": null,
-          "example": "拆除、拆封"
+          "example": "容易、交易"
         },
         {
-          "char": "訴",
-          "zhuyin": "ㄙㄨˋ",
-          "example": "投訴、訴求"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H06:96306962",
-      "group_no": "5",
-      "chars": [
-        {
-          "char": "複",
+          "char": "惕",
           "zhuyin": null,
-          "example": "複習、重複"
+          "example": "警惕"
         },
         {
-          "char": "復",
+          "char": "剔",
           "zhuyin": null,
-          "example": "恢復、復健"
+          "example": "剔透、剔除"
         },
         {
-          "char": "腹",
-          "zhuyin": "ㄈㄨˋ",
-          "example": "腹部、腹痛"
+          "char": "踢",
+          "zhuyin": "ㄊㄧ",
+          "example": "踢球、踢腿"
         }
       ],
       "status": "ready",
@@ -1518,7 +1595,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

@@ -948,115 +948,23 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H09:23a267ba",
-      "group_no": "7",
+      "id": "lookalike:115BG2H09:1d74c079",
+      "group_no": "1",
       "chars": [
         {
-          "char": "詩",
+          "char": "橙",
+          "zhuyin": "ㄔㄥˊ",
+          "example": "柳橙、橙色"
+        },
+        {
+          "char": "瞪",
           "zhuyin": null,
-          "example": "詩歌、詩人"
+          "example": "瞪眼、目瞪口呆"
         },
         {
-          "char": "時",
-          "zhuyin": null,
-          "example": "時間、平時"
-        },
-        {
-          "char": "持",
-          "zhuyin": "ㄔˊ",
-          "example": "保持、堅持"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H09:38aab9da",
-      "group_no": "6",
-      "chars": [
-        {
-          "char": "檢",
-          "zhuyin": null,
-          "example": "檢查、檢驗"
-        },
-        {
-          "char": "臉",
-          "zhuyin": "ㄌㄧㄢˇ",
-          "example": "臉蛋、臉型"
-        },
-        {
-          "char": "驗",
-          "zhuyin": "ㄧㄢˋ",
-          "example": "經驗、實驗"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H09:821d55b3",
-      "group_no": "5",
-      "chars": [
-        {
-          "char": "巧",
-          "zhuyin": null,
-          "example": "乖巧、巧妙"
-        },
-        {
-          "char": "攻",
-          "zhuyin": null,
-          "example": "攻擊、攻打"
-        },
-        {
-          "char": "功",
-          "zhuyin": "ㄍㄨㄥ",
-          "example": "功課、功能"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H09:e88b3778",
-      "group_no": "4",
-      "chars": [
-        {
-          "char": "懷",
-          "zhuyin": null,
-          "example": "懷念、懷抱"
-        },
-        {
-          "char": "壞",
-          "zhuyin": "ㄏㄨㄞˋ",
-          "example": "壞話、損壞"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H09:7ce89584",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "繞",
-          "zhuyin": null,
-          "example": "環繞、繞道"
-        },
-        {
-          "char": "饒",
-          "zhuyin": null,
-          "example": "豐饒、求饒"
-        },
-        {
-          "char": "澆",
-          "zhuyin": null,
-          "example": "澆水、澆灌"
-        },
-        {
-          "char": "燒",
-          "zhuyin": "ㄕㄠ",
-          "example": "燃燒、紅燒"
+          "char": "燈",
+          "zhuyin": "ㄉㄥ",
+          "example": "燈塔、燈泡"
         }
       ],
       "status": "ready",
@@ -1091,23 +999,115 @@
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H09:1d74c079",
-      "group_no": "1",
+      "id": "lookalike:115BG2H09:7ce89584",
+      "group_no": "3",
       "chars": [
         {
-          "char": "橙",
-          "zhuyin": "ㄔㄥˊ",
-          "example": "柳橙、橙色"
-        },
-        {
-          "char": "瞪",
+          "char": "繞",
           "zhuyin": null,
-          "example": "瞪眼、目瞪口呆"
+          "example": "環繞、繞道"
         },
         {
-          "char": "燈",
-          "zhuyin": "ㄉㄥ",
-          "example": "燈塔、燈泡"
+          "char": "饒",
+          "zhuyin": null,
+          "example": "豐饒、求饒"
+        },
+        {
+          "char": "澆",
+          "zhuyin": null,
+          "example": "澆水、澆灌"
+        },
+        {
+          "char": "燒",
+          "zhuyin": "ㄕㄠ",
+          "example": "燃燒、紅燒"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:e88b3778",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "懷",
+          "zhuyin": null,
+          "example": "懷念、懷抱"
+        },
+        {
+          "char": "壞",
+          "zhuyin": "ㄏㄨㄞˋ",
+          "example": "壞話、損壞"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:821d55b3",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "巧",
+          "zhuyin": null,
+          "example": "乖巧、巧妙"
+        },
+        {
+          "char": "攻",
+          "zhuyin": null,
+          "example": "攻擊、攻打"
+        },
+        {
+          "char": "功",
+          "zhuyin": "ㄍㄨㄥ",
+          "example": "功課、功能"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:38aab9da",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "檢",
+          "zhuyin": null,
+          "example": "檢查、檢驗"
+        },
+        {
+          "char": "臉",
+          "zhuyin": "ㄌㄧㄢˇ",
+          "example": "臉蛋、臉型"
+        },
+        {
+          "char": "驗",
+          "zhuyin": "ㄧㄢˋ",
+          "example": "經驗、實驗"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H09:23a267ba",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "詩",
+          "zhuyin": null,
+          "example": "詩歌、詩人"
+        },
+        {
+          "char": "時",
+          "zhuyin": null,
+          "example": "時間、平時"
+        },
+        {
+          "char": "持",
+          "zhuyin": "ㄔˊ",
+          "example": "保持、堅持"
         }
       ],
       "status": "ready",
@@ -1689,7 +1689,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

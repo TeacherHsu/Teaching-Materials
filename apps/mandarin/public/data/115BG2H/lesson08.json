@@ -966,46 +966,82 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG2H08:a50a8e9e",
-      "group_no": "7",
+      "id": "lookalike:115BG2H08:5831d350",
+      "group_no": "1",
       "chars": [
         {
-          "char": "每",
+          "char": "異",
           "zhuyin": null,
-          "example": "每天、每隔"
+          "example": "差異、異動"
         },
         {
-          "char": "毋",
-          "zhuyin": null,
-          "example": "毋須"
+          "char": "界",
+          "zhuyin": "ㄐㄧㄝˋ",
+          "example": "世界、邊界"
         },
         {
-          "char": "母",
-          "zhuyin": "ㄇㄨˇ",
-          "example": "母親、父母"
+          "char": "男",
+          "zhuyin": "ㄋㄢˊ",
+          "example": "男裝、男生"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H08:8f1290e7",
-      "group_no": "6",
+      "id": "lookalike:115BG2H08:38bb81b6",
+      "group_no": "2",
       "chars": [
         {
-          "char": "限",
+          "char": "刻",
           "zhuyin": null,
-          "example": "限定、限制"
+          "example": "雕刻、深刻"
         },
         {
-          "char": "眼",
+          "char": "該",
           "zhuyin": null,
-          "example": "眼睛、眼淚"
+          "example": "應該、不該"
         },
         {
-          "char": "根",
-          "zhuyin": "ㄍㄣ",
-          "example": "根部、根本"
+          "char": "孩",
+          "zhuyin": "ㄏㄞˊ",
+          "example": "孩童、孩子"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H08:67c23208",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "淨",
+          "zhuyin": null,
+          "example": "潔淨、乾淨"
+        },
+        {
+          "char": "靜",
+          "zhuyin": "ㄐㄧㄥˋ",
+          "example": "寧靜、靜止"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H08:38987e53",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "溪",
+          "zhuyin": null,
+          "example": "小溪、溪流"
+        },
+        {
+          "char": "雞",
+          "zhuyin": "ㄐㄧ",
+          "example": "公雞、雞蛋"
         }
       ],
       "status": "ready",
@@ -1040,82 +1076,46 @@
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H08:38987e53",
-      "group_no": "4",
+      "id": "lookalike:115BG2H08:8f1290e7",
+      "group_no": "6",
       "chars": [
         {
-          "char": "溪",
+          "char": "限",
           "zhuyin": null,
-          "example": "小溪、溪流"
+          "example": "限定、限制"
         },
         {
-          "char": "雞",
-          "zhuyin": "ㄐㄧ",
-          "example": "公雞、雞蛋"
+          "char": "眼",
+          "zhuyin": null,
+          "example": "眼睛、眼淚"
+        },
+        {
+          "char": "根",
+          "zhuyin": "ㄍㄣ",
+          "example": "根部、根本"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG2H08:67c23208",
-      "group_no": "3",
+      "id": "lookalike:115BG2H08:a50a8e9e",
+      "group_no": "7",
       "chars": [
         {
-          "char": "淨",
+          "char": "每",
           "zhuyin": null,
-          "example": "潔淨、乾淨"
+          "example": "每天、每隔"
         },
         {
-          "char": "靜",
-          "zhuyin": "ㄐㄧㄥˋ",
-          "example": "寧靜、靜止"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H08:38bb81b6",
-      "group_no": "2",
-      "chars": [
-        {
-          "char": "刻",
+          "char": "毋",
           "zhuyin": null,
-          "example": "雕刻、深刻"
+          "example": "毋須"
         },
         {
-          "char": "該",
-          "zhuyin": null,
-          "example": "應該、不該"
-        },
-        {
-          "char": "孩",
-          "zhuyin": "ㄏㄞˊ",
-          "example": "孩童、孩子"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG2H08:5831d350",
-      "group_no": "1",
-      "chars": [
-        {
-          "char": "異",
-          "zhuyin": null,
-          "example": "差異、異動"
-        },
-        {
-          "char": "界",
-          "zhuyin": "ㄐㄧㄝˋ",
-          "example": "世界、邊界"
-        },
-        {
-          "char": "男",
-          "zhuyin": "ㄋㄢˊ",
-          "example": "男裝、男生"
+          "char": "母",
+          "zhuyin": "ㄇㄨˇ",
+          "example": "母親、父母"
         }
       ],
       "status": "ready",
@@ -1564,7 +1564,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",

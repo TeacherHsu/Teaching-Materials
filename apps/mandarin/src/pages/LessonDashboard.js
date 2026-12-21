@@ -8,7 +8,7 @@ import { SpeakButton, SpeakTip } from '../components/SpeakButton.js';
 import { moduleIconMarkup, STATUS_ICONS, uiIconMarkup } from '../components/icons.js';
 import { getModuleStars, getLessonStars } from '../utils/storage.js';
 import { starsMarkup } from '../utils/scoring.js';
-import { volumeLabel } from '../utils/volumeLabel.js';
+import { volumeLabel, volumeHref } from '../utils/volumeLabel.js';
 import { hasReading, isUnlocked } from '../utils/classroomKey.js';
 import { reciteSummary } from '../utils/reciteRecords.js';
 import { dueCount } from '../utils/mistakes.js';
@@ -45,7 +45,7 @@ export function LessonDashboard(lesson) {
   root.appendChild(
     h('p', { class: 'breadcrumb' }, [
       h('a', { href: '#/' }, '首頁'),
-      h('a', { href: `#/grade/${lesson.volume.grade}` }, volumeLabel(lesson.volume)),
+      h('a', { href: volumeHref(lesson.volume) }, volumeLabel(lesson.volume)),
       h('span', { class: 'breadcrumb__current' }, `第 ${lesson.lesson_no} 課`),
     ]),
   );

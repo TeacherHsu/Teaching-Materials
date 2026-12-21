@@ -8,7 +8,7 @@
 import { h } from '../utils/dom.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { isPreview } from '../utils/preview.js';
-import { volumeLabel } from '../utils/volumeLabel.js';
+import { volumeLabel, volumeHref } from '../utils/volumeLabel.js';
 
 const ROLE_LABEL = { 義符: '表示意思', 聲符: '表示讀音', 象形: '照樣子畫', 指事: '用符號指出' };
 
@@ -58,7 +58,7 @@ export function CharacterStoryPage(lesson, char) {
 
   root.appendChild(h('p', { class: 'breadcrumb' }, [
     h('a', { href: '#/' }, '首頁'),
-    h('a', { href: `#/grade/${lesson.volume.grade}` }, volumeLabel(lesson.volume)),
+    h('a', { href: volumeHref(lesson.volume) }, volumeLabel(lesson.volume)),
     h('a', { href: `#/lesson/${lesson.lesson_id}` }, `第 ${lesson.lesson_no} 課`),
     h('a', { href: `#/lesson/${lesson.lesson_id}/module/characters` }, '認識生字'),
     h('span', { class: 'breadcrumb__current' }, `${char} 的故事`),

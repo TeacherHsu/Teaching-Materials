@@ -11,12 +11,17 @@ export function volumeSectionTitle(volume, gradeNo) {
   return `${volume.publisher || ''}${CN_NUM[Number(gradeNo)] || gradeNo}${volume.term || ''}`;
 }
 
-export function GradePage(courseIndex, gradeNo) {
-  const grade = courseIndex.grades.find((g) => String(g.grade) === String(gradeNo));
+// volumeCode：只顯示這一冊（首頁一冊一個按鈕，CF 2026-12-21）；省略時顯示整個年級（舊連結仍可用）。
+export function GradePage(courseIndex, gradeNo, volumeCode = null) {
+  const fullGrade = courseIndex.grades.find((g) => String(g.grade) === String(gradeNo));
+  const onlyVolume = fullGrade && volumeCode ? fullGrade.volumes.find((v) => v.code === volumeCode) : null;
+  const grade = onlyVolume
+    ? { ...fullGrade, label: volumeSectionTitle(onlyVolume, fullGrade.grade), volumes: [onlyVolume] }
+    : (volumeCode ? null : fullGrade);
   const root = h('div', { class: 'container' });
-  root.appendChild(h('p', { class: 'breadcrumb' }, [h('a', { href: '#/' }, '首頁'), h('span', { class: 'breadcrumb__current' }, grade ? grade.label : '找不到年級')]));
+  root.appendChild(h('p', { class: 'breadcrumb' }, [h('a', { href: '#/' }, '首頁'), h('span', { class: 'breadcrumb__current' }, grade ? grade.label : '找不到課本')]));
   if (!grade) {
-    root.appendChild(h('div', { class: 'missing-content' }, '找不到這個年級的資料。'));
+    root.appendChild(h('div', { class: 'missing-content' }, '找不到這本課本的資料。'));
     return root;
   }
   root.appendChild(
@@ -29,7 +34,8 @@ export function GradePage(courseIndex, gradeNo) {
   );
   // 繼續學習：只顯示這個年級（＋學生代碼）的上次進度
   const last = getLastLesson(grade.grade);
-  if (last?.lessonId) {
+  // 單一冊別頁只接續這一冊的課（上學期的進度不要出現在下學期頁）
+  if (last?.lessonId && (!onlyVolume || last.lessonId.startsWith(onlyVolume.code))) {
     root.appendChild(h('div', { class: 'continue-card quiz-option-row' }, [
       h('a', { class: 'btn btn--primary continue-card__btn', href: `#/lesson/${last.lessonId}` }, `繼續學習：${last.label}`),
       SpeakButton({ text: `繼續學習：${last.label}`, label: '聽', variant: 'speak-button--option' }),

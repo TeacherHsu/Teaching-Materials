@@ -1040,54 +1040,18 @@
   ],
   "lookalikes": [
     {
-      "id": "lookalike:115BG1H04:47b6f95c",
-      "group_no": "5",
+      "id": "lookalike:115BG1H04:cab9d29f",
+      "group_no": "1",
       "chars": [
         {
-          "char": "票",
+          "char": "休",
           "zhuyin": null,
-          "example": "車票、票選"
+          "example": "休息、休閒"
         },
         {
-          "char": "要",
-          "zhuyin": "ㄧㄠˋ",
-          "example": "重要、要緊"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H04:f69d777d",
-      "group_no": "4",
-      "chars": [
-        {
-          "char": "目",
-          "zhuyin": null,
-          "example": "目標、目的"
-        },
-        {
-          "char": "日",
-          "zhuyin": "ㄖˋ",
-          "example": "日期、日子"
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "lookalike:115BG1H04:feb50d6a",
-      "group_no": "3",
-      "chars": [
-        {
-          "char": "牛",
-          "zhuyin": null,
-          "example": "牛肉、鬥牛"
-        },
-        {
-          "char": "生",
-          "zhuyin": "ㄕㄥ",
-          "example": "生氣、陌生人"
+          "char": "什",
+          "zhuyin": "ㄕㄣˊ",
+          "example": "什麼"
         }
       ],
       "status": "ready",
@@ -1112,59 +1076,82 @@
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H04:cab9d29f",
-      "group_no": "1",
+      "id": "lookalike:115BG1H04:feb50d6a",
+      "group_no": "3",
       "chars": [
         {
-          "char": "休",
+          "char": "牛",
           "zhuyin": null,
-          "example": "休息、休閒"
+          "example": "牛肉、鬥牛"
         },
         {
-          "char": "什",
-          "zhuyin": "ㄕㄣˊ",
-          "example": "什麼"
+          "char": "生",
+          "zhuyin": "ㄕㄥ",
+          "example": "生氣、陌生人"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H04:4c8ece0e",
-      "group_no": "9",
+      "id": "lookalike:115BG1H04:f69d777d",
+      "group_no": "4",
       "chars": [
         {
-          "char": "書",
-          "zhuyin": "ㄕㄨ",
-          "example": "書本、書信"
+          "char": "目",
+          "zhuyin": null,
+          "example": "目標、目的"
         },
         {
-          "char": "畫",
-          "zhuyin": "ㄏㄨㄚˋ",
-          "example": "圖畫、筆畫"
+          "char": "日",
+          "zhuyin": "ㄖˋ",
+          "example": "日期、日子"
         }
       ],
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H04:a7e60c78",
-      "group_no": "8",
+      "id": "lookalike:115BG1H04:47b6f95c",
+      "group_no": "5",
       "chars": [
         {
-          "char": "下",
+          "char": "票",
           "zhuyin": null,
-          "example": "下課、底下"
+          "example": "車票、票選"
         },
         {
-          "char": "上",
+          "char": "要",
+          "zhuyin": "ㄧㄠˋ",
+          "example": "重要、要緊"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H04:bd27241a",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "娘",
           "zhuyin": null,
-          "example": "上午、馬上"
+          "example": "老闆娘、新娘"
         },
         {
-          "char": "卡",
-          "zhuyin": "ㄎㄚˇ",
-          "example": "卡通、卡車"
+          "char": "媽",
+          "zhuyin": "ㄇㄚ",
+          "example": "舅媽、媽媽"
+        },
+        {
+          "char": "姑",
+          "zhuyin": null,
+          "example": "姑媽、姑姑"
+        },
+        {
+          "char": "姐",
+          "zhuyin": "ㄐㄧㄝˇ",
+          "example": "小姐、姐姐"
         }
       ],
       "status": "ready",
@@ -1194,28 +1181,41 @@
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
     },
     {
-      "id": "lookalike:115BG1H04:bd27241a",
-      "group_no": "6",
+      "id": "lookalike:115BG1H04:a7e60c78",
+      "group_no": "8",
       "chars": [
         {
-          "char": "娘",
+          "char": "下",
           "zhuyin": null,
-          "example": "老闆娘、新娘"
+          "example": "下課、底下"
         },
         {
-          "char": "媽",
-          "zhuyin": "ㄇㄚ",
-          "example": "舅媽、媽媽"
-        },
-        {
-          "char": "姑",
+          "char": "上",
           "zhuyin": null,
-          "example": "姑媽、姑姑"
+          "example": "上午、馬上"
         },
         {
-          "char": "姐",
-          "zhuyin": "ㄐㄧㄝˇ",
-          "example": "小姐、姐姐"
+          "char": "卡",
+          "zhuyin": "ㄎㄚˇ",
+          "example": "卡通、卡車"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG1H04:4c8ece0e",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "書",
+          "zhuyin": "ㄕㄨ",
+          "example": "書本、書信"
+        },
+        {
+          "char": "畫",
+          "zhuyin": "ㄏㄨㄚˋ",
+          "example": "圖畫、筆畫"
         }
       ],
       "status": "ready",
@@ -1561,7 +1561,7 @@
       "label": "修辭小偵探",
       "status": "missing",
       "activity": "rhetoric-quiz",
-      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+      "note": "本冊大補帖沒有修辭題。"
     },
     "review": {
       "label": "舊字新詞",
