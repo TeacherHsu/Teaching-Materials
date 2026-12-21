@@ -1,8 +1,11 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-22｜Windows｜Codex｜狀態：🚧 115BG3H L01～06 共用插圖整合
+## 2026-12-22｜Windows｜Codex｜狀態：✅ 115BG3H L01～06 共用插圖整合
 <!-- AUTO-RESUME: none -->
-- 範圍為國語三下第 1～6 課共用插圖、檔名對照索引及交接；既有課次教材 JSON 由家中 Mac 接續登記。
+- 已將三下學習單的 100 張 Codex OAuth AI 插圖放入 `apps/mandarin/public/assets/115BG3H/lesson01～06/`。49 張語詞、36 張成語、15 張課文情境圖。各課依序 14、18、17、17、17、17 張；含第二課備用語詞「擋」。第 1 課三張出版社原圖留在本機。
+- 語詞、成語、情境圖的精確圖檔對照與 SHA-256 記在 [115BG3H 插圖索引](apps/mandarin/public/illustration-index/115BG3H.json)。語詞圖號依官方語詞次序保留缺圖號碼，用索引按詞匹配。課文情境採 `story/scene-NN.webp`。尚未建立本冊課次 JSON，由 Mac 匯入時直接使用索引登記到相應的資料欄位。
+- 100 張圖逐張查驗均為 960×960 WebP、≤300 KiB，最大約 215 KiB；縮圖總覽已檢視，無可辨識文字或個資。檔案保留已核准圖像內容，索引連結與雜湊驗證通過。新增跨機共用索引規則及 `scripts/validate_shared_illustrations.py`。
+- 網站 `npm run validate`、`build`＋`check-dist`／`check-assets` 通過。123 支 `test-*.mjs` 中 116 支通過，3 支 situation 測試因無教室密碼、4 支因 Windows 路徑或 Vite 模組解析失敗；本次未修改相關前端或測試程式。課文密文交叉檢查也因無密碼略過。
 
 ## 2026-12-22｜雲端｜Claude Code｜狀態：✅ 教材插圖共用規則寫進接力守則（`docs/shared-illustrations` → main）
 <!-- AUTO-RESUME: none -->

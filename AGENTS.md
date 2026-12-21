@@ -50,14 +50,17 @@
    - `vocabulary/`：語詞圖，檔名是 `l<NN>-<序號>.webp`（例 `l01-03.webp`）。哪張圖是哪個語詞，查 `apps/mandarin/public/data/<冊別代碼>/lesson<NN>.json` 的 `words[].word` 和 `words[].image`，不要從檔名猜。
    - `idioms/`：成語圖，檔名就是成語本身（例 `三思而行.webp`），對應同一個 JSON 的 `idioms[].image`。
    - `application/`：我會應用的看圖題圖。
+   - `story/`：課文情境插圖，採 `scene-NN.webp`，情境描述由共用插圖索引提供。
    - 跨課共用的圖：`phrases/`（照樣造短語，`<課次ID>-<英文>.webp`）、`picture-sentences/`、`situation/<課次ID>/`。
    - 冊別代碼＝學年＋學期（`A` 上、`B` 下）＋`G` 年級＋出版社（`H` 翰林、`K` 康軒），例：`115BG2H` 是 115 學年翰林二下，`115BG4K` 是 115 學年康軒四下。
 2. **要用圖時先找，找不到才生**：做學習單、Wordwall、複習卷之前，先查上面的資料夾和該課 JSON，已經有的圖直接用。
+   - 若課次 JSON 尚未建立、詞圖欄位待登記或需要課文情境圖，先查 `apps/mandarin/public/illustration-index/<冊別代碼>.json`（例如 `115BG3H.json`）。索引以課次、類別、詞／情境、實際相對路徑與 SHA-256 對照；既有課次 JSON 的已登記路徑優先，索引須同時更新而不可重編舊圖號。
    - 線上網址：`https://teacherhsu.github.io/Teaching-Materials/mandarin/assets/<冊別代碼>/lesson<NN>/...`（中文檔名要做網址編碼）。
    - Wordwall 或 Word 需要 PNG 時，在自己電腦上從 WebP 轉檔使用；轉出來的檔案不用放回 repo。
 3. **新生的圖要放回正本**：任何電腦、任何 AI 生成的課文插圖，符合下列條件就轉成網站規格放進第 1 點的資料夾，commit 並推送，其他電腦才拿得到：
    - 是 AI 生成的圖，畫面沒有文字，沒有學生照片或個資。
    - 規格照 `apps/mandarin/AGENTS.md` 的「產圖規格」：960×960 正方形 WebP、單張 ≤300 KiB、白底、低彩度、一圖一重點。
-   - 檔名照第 1 點。JSON 已經寫好檔名的（成語圖一律如此，語詞圖看 `words[].image`），用完全相同的檔名放進去即可。JSON 還沒有這個欄位時，沒有 `~/mandarin-work/` 的電腦**不要**改 JSON（見 `apps/mandarin/AGENTS.md`），只放圖，並在 `HANDOFF.md` 列出待登記的檔名和對應語詞，交給家裡 Mac 登記。
-   - 同一個語詞或成語已經有圖，就不要再生一張。要換圖時覆蓋同名檔案，並在 `HANDOFF.md` 寫明原因。
+   - 檔名照第 1 點。JSON 已經寫好檔名的（成語圖一律如此，語詞圖看 `words[].image`），用完全相同的檔名放進去即可。JSON 還沒有這個欄位時，沒有 `~/mandarin-work/` 的電腦**不要**改 JSON（見 `apps/mandarin/AGENTS.md`），把圖、詞與情境對照寫進共用插圖索引，並在 `HANDOFF.md` 連結索引，交給家裡 Mac 登記。Mac 登記時按詞精確匹配現有路徑，避免重畫或把既有檔名重編。
+   - 更新插圖索引後執行 `python apps/mandarin/scripts/validate_shared_illustrations.py`（需 Pillow），驗證尺寸、格式、容量、路徑與雜湊。
+   - 同一個語詞或成語已經有圖，就不要再生一張。要換圖時覆蓋同名檔案，並更新索引 SHA-256、在 `HANDOFF.md` 寫明原因。
 4. **不放進 repo 的圖**：出版社大補帖或課本裡的原圖、畫面有文字的圖、有學生照片或個資的圖。這些留在各台電腦本機（`~/mandarin-work/`、學習單批次資料夾等）。學習單用的原始 PNG 可以留在原處，只要同一張圖已經轉成 WebP 放進正本，就算共用完成。
