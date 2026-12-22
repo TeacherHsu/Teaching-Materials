@@ -1,5 +1,9 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-22｜Windows｜Claude Code｜狀態：🚧 115BG6H L02～06 共用插圖整合
+<!-- AUTO-RESUME: none -->
+- 範圍：`apps/mandarin/public/assets/115BG6H/lesson02～06/`、`illustration-index/115BG6H.json` 與本檔。不改課次 JSON；圖片登記由家中 Mac 接續。
+
 ## 2026-12-22｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下 12 課、115BG6H 六下 9 課文字題上線（唯一來源 115 課本／教專），圖片待補（`feat/volumes-115b-g3-g6` → main）
 <!-- AUTO-RESUME: none -->
 - 來源：CF 裁定 114 大補帖不正確，這兩冊完全不讀 114。逐課來源檔在私有區 `~/mandarin-work/<冊>/source-115/`；步驟見 `apps/mandarin/docs/lesson-generation-workflow.md`「翰林三下、六下」。
