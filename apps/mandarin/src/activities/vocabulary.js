@@ -107,7 +107,7 @@ export function buildVocabularyActivity(lesson, onBack) {
       const canContinue = !isLastRound;
       container.appendChild(
         TaskBanner({
-          label: '看圖片認識語詞：點選卡片查看解釋',
+          label: `${recognitionRounds[roundIndex].some((w) => w.image) ? '看圖片認識語詞' : '認識語詞'}：點選卡片查看解釋`,
           step: stepLabel,
         }),
       );

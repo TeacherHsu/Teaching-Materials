@@ -1,0 +1,1661 @@
+{
+  "lesson_id": "115BG3H11",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "奇幻故事屋"
+  },
+  "lesson_no": 11,
+  "title": "畫龍點睛",
+  "author": "王家珍",
+  "blurb": "古代畫家的龍，點上眼睛後竟然飛走了！一起認識「畫龍點睛」。",
+  "characters": [
+    {
+      "char": "維",
+      "zhuyin": "ㄨㄟˊ",
+      "stroke_count": 14,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "維護",
+        "維持",
+        "思維"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=維",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "肖",
+      "zhuyin": "ㄒㄧㄠˋ",
+      "stroke_count": 7,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "肖像",
+        "生肖"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=肖",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "佛",
+      "zhuyin": "ㄈㄛˊ",
+      "stroke_count": 7,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拜佛",
+        "活佛",
+        "佛陀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=佛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "寺",
+      "zhuyin": "ㄙˋ",
+      "stroke_count": 6,
+      "radical": "寸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "寺廟",
+        "龍山寺",
+        "寺院"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=寺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "梁",
+      "zhuyin": "ㄌㄧㄤˊ",
+      "stroke_count": 11,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鼻梁",
+        "梁柱",
+        "橋梁"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=梁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "尚",
+      "zhuyin": "ㄕㄤˋ",
+      "stroke_count": 8,
+      "radical": "小",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "崇尚",
+        "尚未",
+        "和尚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=尚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "困",
+      "zhuyin": "ㄎㄨㄣˋ",
+      "stroke_count": 7,
+      "radical": "囗",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "困難",
+        "貧困",
+        "困擾"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=困",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鷹",
+      "zhuyin": "ㄧㄥ",
+      "stroke_count": 24,
+      "radical": "鳥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鷹架",
+        "老鷹",
+        "獵鷹"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鷹",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "邀",
+      "zhuyin": "ㄧㄠ",
+      "stroke_count": 17,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "邀集",
+        "邀請",
+        "應邀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=邀",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "逼",
+      "zhuyin": "ㄅㄧ",
+      "stroke_count": 13,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "逼迫",
+        "逼近",
+        "逼真"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=逼",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "孫",
+      "zhuyin": "ㄙㄨㄣ",
+      "stroke_count": 10,
+      "radical": "子",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "子孫",
+        "孫女",
+        "外孫"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=孫",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "追",
+      "zhuyin": "ㄓㄨㄟ",
+      "stroke_count": 10,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "追趕",
+        "追求",
+        "緊追"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=追",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "相",
+      "zhuyin": "ㄒㄧㄤ",
+      "stroke_count": 9,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "互相",
+        "相關",
+        "相信"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=相",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "朗",
+      "zhuyin": "ㄌㄤˇ",
+      "stroke_count": 10,
+      "radical": "月",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "爽朗",
+        "朗讀",
+        "伊朗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=朗",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "蹤",
+      "zhuyin": "ㄗㄨㄥ",
+      "stroke_count": 18,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "跟蹤",
+        "蹤影",
+        "追蹤"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蹤",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "糞",
+      "zhuyin": "ㄈㄣˋ",
+      "stroke_count": 17,
+      "radical": "米",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "糞土",
+        "糞便",
+        "馬糞"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=糞",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H11:b0a2a84d",
+      "word": "維妙維肖",
+      "zhuyin": "ㄨㄟˊ ㄇㄧㄠˋ ㄨㄟˊ ㄒㄧㄠˋ",
+      "meaning": "模仿得精細巧妙，逼真傳神",
+      "example_sentence": "這隻黏土小狗捏得維妙維肖。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:797d439f",
+      "word": "佛寺",
+      "zhuyin": "ㄈㄛˊ ㄙˋ",
+      "meaning": "供佛的寺廟、寺院",
+      "example_sentence": "假日時，阿嬤帶我到山上的佛寺走走。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:2e0694ec",
+      "word": "屋梁",
+      "zhuyin": "ㄨ ㄌㄧㄤˊ",
+      "meaning": "支撐屋頂的梁木",
+      "example_sentence": "老房子的屋梁上，有一個燕子窩。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:5651668a",
+      "word": "鳥糞",
+      "zhuyin": "ㄋㄧㄠˇ ㄈㄣˋ",
+      "meaning": "鳥類的肛門排泄物",
+      "example_sentence": "車頂上有一點鳥糞，爸爸拿水沖乾淨。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:c427cb77",
+      "word": "和尚",
+      "zhuyin": "ㄏㄜˊ ㄕㄤˋ",
+      "meaning": "泛稱男性僧侶",
+      "example_sentence": "清晨，和尚拿著掃把在院子裡掃落葉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:a9bfc9a4",
+      "word": "困擾",
+      "zhuyin": "ㄎㄨㄣˋ ㄖㄠˇ",
+      "meaning": "為難、煩擾",
+      "example_sentence": "蚊子一直在耳邊飛，讓我很困擾。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:7e1536a6",
+      "word": "老鷹",
+      "zhuyin": "ㄌㄠˇ ㄧㄥ",
+      "meaning": "動物名。全身呈褐色，尾形像魚尾，翼大擅飛翔，嘴呈鉤曲狀，眼睛非常銳利，趾有銳利的爪",
+      "example_sentence": "老鷹張開大翅膀，在天空中盤旋。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:1452c1cd",
+      "word": "受邀",
+      "zhuyin": "ㄕㄡˋ ㄧㄠ",
+      "meaning": "接受邀請",
+      "example_sentence": "阿姨受邀到學校說故事。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:ff084be6",
+      "word": "逼真",
+      "zhuyin": "ㄅㄧ ㄓㄣ",
+      "meaning": "近於真實，酷似原物",
+      "example_sentence": "這盤塑膠水果做得很逼真。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:9e68016e",
+      "word": "孫子",
+      "zhuyin": "ㄙㄨㄣ ˙ㄗ",
+      "meaning": "稱謂。泛稱兒女的子女",
+      "example_sentence": "爺爺牽著孫子到公園餵魚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:ab6bb17e",
+      "word": "追",
+      "zhuyin": "ㄓㄨㄟ",
+      "meaning": "跟在後面或由後面趕上去",
+      "example_sentence": "小狗追著紅色的球跑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:18ab81cb",
+      "word": "相信",
+      "zhuyin": "ㄒㄧㄤ ㄒㄧㄣˋ",
+      "meaning": "認為確實如此而不懷疑",
+      "example_sentence": "我相信只要多練習，就會進步。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:3dc8a7ad",
+      "word": "晴朗",
+      "zhuyin": "ㄑㄧㄥˊ ㄌㄤˇ",
+      "meaning": "陽光普照，沒有雲霧",
+      "example_sentence": "天氣晴朗，我們到操場放風箏。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H11:6df655ef",
+      "word": "無影無蹤",
+      "zhuyin": "ㄨˊ ㄧㄥˇ ㄨˊ ㄗㄨㄥ",
+      "meaning": "消失得沒有蹤影",
+      "example_sentence": "一陣風吹來，泡泡很快就無影無蹤。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H11:b7ad58e5",
+      "idiom": "進退維谷",
+      "definition": "形容前進後退都無路可走的困窘處境。",
+      "related_char": "維",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H11:0e7e884e",
+      "idiom": "餘音繞梁",
+      "definition": "形容歌聲或音樂美妙感人，餘味不絕。",
+      "related_char": "梁",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H11:f5fea3f6",
+      "idiom": "禮尚往來",
+      "definition": "指別人以禮相待，自己也要以禮回報。",
+      "related_char": "尚",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H11:dae9da20",
+      "idiom": "名落孫山",
+      "definition": "指參加考試或選拔沒有被錄取。",
+      "related_char": "孫",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H11:a758ea14",
+      "idiom": "另眼相看",
+      "definition": "以特別的眼光或態度相待，以示重視或歧視。",
+      "related_char": "相",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H11:1ea34526",
+      "idiom": "豁然開朗",
+      "definition": "形容心境忽然變得開闊暢快，也用於形容突然領悟到某個道理。",
+      "related_char": "朗",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H11:進退維谷:64e19515",
+      "idiom_id": "idiom:115BG3H11:b7ad58e5",
+      "rewritten": "巷子太窄，車子進不去也退不出，真是進退維谷。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H11:餘音繞梁:2179a9fc",
+      "idiom_id": "idiom:115BG3H11:0e7e884e",
+      "rewritten": "音樂會結束了，好聽的歌聲還是餘音繞梁。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H11:禮尚往來:3442200c",
+      "idiom_id": "idiom:115BG3H11:f5fea3f6",
+      "rewritten": "鄰居送來一袋橘子，媽媽禮尚往來，回送一盤餅乾。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H11:名落孫山:c705e535",
+      "idiom_id": "idiom:115BG3H11:dae9da20",
+      "rewritten": "這次比賽他名落孫山，但他決定明年再試一次。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H11:另眼相看:a9e5b435",
+      "idiom_id": "idiom:115BG3H11:a758ea14",
+      "rewritten": "平常很安靜的她上臺唱歌，讓大家另眼相看。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H11:豁然開朗:24a36103",
+      "idiom_id": "idiom:115BG3H11:1ea34526",
+      "rewritten": "老師畫圖說明後，我豁然開朗，一下就懂了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H11:934077a7",
+      "category": "造句練習",
+      "head": "（誰）不得不（做什麼）",
+      "structure": "不得不",
+      "description": "必須、必要如此。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "雨下得很大，妹妹不得不撐傘。",
+        "手上沾滿泥巴，弟弟不得不去洗手。",
+        "腳扭到了，哥哥不得不坐下休息。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H11:71be3653",
+      "category": "造句練習",
+      "head": "無影無蹤",
+      "structure": "無影無蹤",
+      "description": "消逝得沒有蹤跡。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "太陽一出來，地上的水就無影無蹤。",
+        "小魚一下子游進石縫，消失得無影無蹤。",
+        "聽完笑話，我的壞心情無影無蹤。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H11:5a938a2d",
+      "category": "句型練習",
+      "head": "……竟然……",
+      "structure": "（有什麼情況），竟然（預料之外的後果）。",
+      "description": "先說發生什麼事，再說讓人想不到的結果。",
+      "guide": "",
+      "analysis": "用「竟然」帶出沒想到的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "小小的種子竟然長成一棵大樹。",
+        "我以為會遲到，竟然第一個到教室。",
+        "看起來很難的拼圖，弟弟竟然一下子就完成了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H11:cf3083a1",
+      "category": "句型練習",
+      "head": "一旦……就……",
+      "structure": "一旦（假設發生的情況）＋就（會產生的結果）。",
+      "description": "先假設一件事發生了，再說會有什麼結果。",
+      "guide": "",
+      "analysis": "「一旦」先假設事情發生，「就」說出後面的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "一旦聽到上課鈴聲，我們就回教室。",
+        "一旦天氣變冷，阿嬤就會煮熱湯。",
+        "一旦把手放開，氣球就飛走了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H11:d95b59d1",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "風箏﹁飛呀飛﹂，飛得好高好高。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H11:fc3ff792",
+      "figure": "設問",
+      "note": "故意用問句來說話，引起讀者注意，讓人想一想。",
+      "example": "﹁是誰把地板擦得這麼亮呢？﹂原來是值日生。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H11:fe9435fa",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到的感覺仔細寫出來。",
+      "example": "夕陽把天空染成﹁橘紅色﹂，晚風﹁涼涼的﹂吹過來。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H11:38f9f507",
+      "para_no": 1,
+      "summary": "大畫家張僧繇什麼都畫得維妙維肖，連他畫的老鷹，都讓野鳥不敢飛近，幫和尚解決了困擾。",
+      "structure_role": "人物背景",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "paragraph_span": [
+        1,
+        2
+      ],
+      "structure_block": "人物背景"
+    },
+    {
+      "id": "paragraph_summary:115BG3H11:9f45dde3",
+      "para_no": 3,
+      "summary": "他受邀到佛寺畫龍，畫得太逼真，老奶奶嚇得想跑，孫子告訴她龍沒有眼珠，是假的。",
+      "structure_role": "畫龍緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "paragraph_span": [
+        3,
+        4
+      ],
+      "structure_block": "畫龍緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG3H11:3449da1a",
+      "para_no": 5,
+      "summary": "大家追著問他為什麼不畫眼睛，他說畫了龍會飛走。有人不相信，吵個不停，他只好為兩條龍畫上眼珠。",
+      "structure_role": "爭論焦點",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "paragraph_span": [
+        5,
+        7
+      ],
+      "structure_block": "爭論焦點"
+    },
+    {
+      "id": "paragraph_summary:115BG3H11:1d968808",
+      "para_no": 8,
+      "summary": "晴朗的天空忽然雷雨交加，那兩條龍飛上天，很快就無影無蹤，牆上只留下另外兩條。",
+      "structure_role": "故事結局",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "故事結局"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H11:e3ad6578",
+    "gist": "張僧繇很會畫畫。他在佛寺的牆上畫龍時，故意不畫眼睛；大家為了信不信吵起來，他只好點上兩條龍的眼珠，龍真的飛走了，看的人都驚訝極了。",
+    "theme": "認識「畫龍點睛」這個成語的故事。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H11:vague",
+        "type": "vague",
+        "text": "課文寫了一位古人的故事，讀起來很神奇。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H11:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼畫花草和動物，還要準備哪些畫畫工具。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H11:86be1466",
+      "stem": "張僧繇畫龍時，為什麼先不畫眼珠？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他認為畫上眼珠，龍就會飛走。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H11:953f5eae",
+      "stem": "課文中有哪些事，可以看出他畫得很像真的？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "野鳥不敢靠近牆上的老鷹，老奶奶也被龍嚇到。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H11:d2f27110",
+      "stem": "他到安樂寺畫龍時，為什麼吸引很多人來看？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為大家知道他很會畫畫，想親眼看看他的本領。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H11:773b073e",
+      "stem": "他最後為什麼幫兩條龍畫上眼珠？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "有人不相信龍會飛走，大家吵得很大聲，他只好證明給大家看。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H11:24005783",
+      "stem": "讀完故事，你覺得「畫龍點睛」是什麼意思？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "比喻在重要的地方加上一筆，讓整件事更精采生動。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H11:9bb9d107",
+      "stem": "如果最後是另一個很會畫畫的孩子去點眼珠，故事可能怎麼發展？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：龍也飛起來，孩子和龍成了朋友。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H11:646f2bc6",
+      "char": "相",
+      "readings": [
+        {
+          "zhuyin": "ㄒㄧㄤ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫：互相、相同",
+          "senses": [
+            {
+              "definition": "彼此、交互。",
+              "examples": [
+                "互相",
+                "相同"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄒㄧㄤˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫：長相、相片",
+          "senses": [
+            {
+              "definition": "容貌、外形。",
+              "examples": [
+                "長相",
+                "相片"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H11:69e36636",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "維",
+          "zhuyin": "ㄨㄟˊ",
+          "example": "維持"
+        },
+        {
+          "char": "唯",
+          "zhuyin": null,
+          "example": "唯美"
+        },
+        {
+          "char": "錐",
+          "zhuyin": null,
+          "example": "錐形"
+        },
+        {
+          "char": "椎",
+          "zhuyin": null,
+          "example": "脊椎"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H11:abe93274",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "寺",
+          "zhuyin": "ㄙˋ",
+          "example": "寺廟"
+        },
+        {
+          "char": "時",
+          "zhuyin": null,
+          "example": "時間"
+        },
+        {
+          "char": "等",
+          "zhuyin": null,
+          "example": "等待"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H11:5ddb4c3e",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "邀",
+          "zhuyin": "ㄧㄠ",
+          "example": "邀約"
+        },
+        {
+          "char": "繳",
+          "zhuyin": null,
+          "example": "繳交"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H11:77faff09",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "孫",
+          "zhuyin": "ㄙㄨㄣ",
+          "example": "孫女"
+        },
+        {
+          "char": "係",
+          "zhuyin": null,
+          "example": "關係"
+        },
+        {
+          "char": "系",
+          "zhuyin": null,
+          "example": "系統"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H11:11e5ff7c",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "朗",
+          "zhuyin": "ㄌㄤˇ",
+          "example": "開朗"
+        },
+        {
+          "char": "廊",
+          "zhuyin": null,
+          "example": "走廊"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H11:d5f0bab3",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "蹤",
+          "zhuyin": "ㄗㄨㄥ",
+          "example": "追蹤"
+        },
+        {
+          "char": "縱",
+          "zhuyin": null,
+          "example": "縱谷"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H11:01",
+      "passage": "很久以前，張僧繇畫的老鷹太像真的，野鳥看了都不敢靠近。",
+      "stem": "很久以前，張僧繇畫的老鷹太像真的，野鳥看了都不敢靠近。",
+      "question": "野鳥為什麼不敢靠近？",
+      "options": [
+        "牆上的老鷹太像真的",
+        "牆上的水太冷",
+        "和尚在樹下唱歌"
+      ],
+      "answer": "牆上的老鷹太像真的",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H11:02",
+      "passage": "張僧繇告訴大家，龍一有了眼珠，就會飛走。",
+      "stem": "張僧繇告訴大家，龍一有了眼珠，就會飛走。",
+      "question": "他說畫上眼珠會怎麼樣？",
+      "options": [
+        "龍會飛走",
+        "龍會睡著",
+        "龍會變小"
+      ],
+      "answer": "龍會飛走",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H11:03",
+      "passage": "他幫兩條龍畫上眼珠後，龍真的飛上天空，不見了。",
+      "stem": "他幫兩條龍畫上眼珠後，龍真的飛上天空，不見了。",
+      "question": "畫上眼珠的龍後來怎麼了？",
+      "options": [
+        "飛上天空不見了",
+        "掉到地上",
+        "躲進屋梁裡"
+      ],
+      "answer": "飛上天空不見了",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ],
+      "8": [
+        "守",
+        "者",
+        "展",
+        "潑",
+        "談",
+        "秩",
+        "邁",
+        "疾",
+        "徐",
+        "伐",
+        "挺",
+        "胸",
+        "某",
+        "扮",
+        "造"
+      ],
+      "9": [
+        "慣",
+        "較",
+        "圍",
+        "餐",
+        "套",
+        "扁",
+        "房",
+        "廚",
+        "煮",
+        "端",
+        "免",
+        "取",
+        "化"
+      ],
+      "10": [
+        "無",
+        "際",
+        "幅",
+        "帽",
+        "圖",
+        "蛇",
+        "鯨",
+        "瞪",
+        "呆",
+        "揮",
+        "寵",
+        "既",
+        "胃",
+        "瞧",
+        "拇"
+      ],
+      "11": [
+        "維",
+        "肖",
+        "佛",
+        "寺",
+        "梁",
+        "尚",
+        "困",
+        "鷹",
+        "邀",
+        "逼",
+        "孫",
+        "追",
+        "相",
+        "朗",
+        "蹤",
+        "糞"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:f8a6abeb",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%B6%AD%E8%82%96%E4%BD%9B%E5%AF%BA%E6%A2%81%E5%B0%9A%E5%9B%B0%E9%B7%B9%E9%82%80%E9%80%BC%E5%AD%AB%E8%BF%BD%E7%9B%B8%E6%9C%97%E8%B9%A4%E7%B3%9E",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第11課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課16個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H11:01",
+      "pattern_ref": "sentence_pattern:115BG3H11:934077a7",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（誰）不得不（做什麼）",
+        "examples": [],
+        "structure": "不得不"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "who",
+          "label": "誰",
+          "ask": "圖裡是誰？"
+        },
+        {
+          "fixed": "不得不"
+        },
+        {
+          "role": "do",
+          "label": "做什麼",
+          "ask": "他只好做什麼？"
+        }
+      ],
+      "explain": "先說誰，再說「不得不」，最後說只好做的事。",
+      "example": {
+        "chunks": [
+          "弟弟",
+          "不得不",
+          "洗手"
+        ]
+      },
+      "bank": [
+        {
+          "text": "弟弟",
+          "role": "who"
+        },
+        {
+          "text": "妹妹",
+          "role": "who"
+        },
+        {
+          "text": "哥哥",
+          "role": "who"
+        },
+        {
+          "text": "洗手",
+          "role": "do"
+        },
+        {
+          "text": "撐傘",
+          "role": "do"
+        },
+        {
+          "text": "休息",
+          "role": "do"
+        }
+      ],
+      "accepted": [
+        [
+          "弟弟",
+          "不得不",
+          "洗手"
+        ],
+        [
+          "弟弟",
+          "不得不",
+          "撐傘"
+        ],
+        [
+          "弟弟",
+          "不得不",
+          "休息"
+        ],
+        [
+          "妹妹",
+          "不得不",
+          "洗手"
+        ],
+        [
+          "妹妹",
+          "不得不",
+          "撐傘"
+        ],
+        [
+          "妹妹",
+          "不得不",
+          "休息"
+        ],
+        [
+          "哥哥",
+          "不得不",
+          "洗手"
+        ],
+        [
+          "哥哥",
+          "不得不",
+          "撐傘"
+        ],
+        [
+          "哥哥",
+          "不得不",
+          "休息"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "弟弟滿手泥巴，站在水龍頭前洗手",
+            "prompt": "a little boy with muddy hands washing them at a tap, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H11-wash"
+          },
+          "image_hint": "看圖：他的手怎麼了？只好做什麼？",
+          "answer": [
+            "弟弟",
+            "不得不",
+            "洗手"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "弟弟不得不洗手",
+                "correct": true,
+                "feedback": "對！弟弟不得不洗手。"
+              },
+              {
+                "text": "弟弟不得不撐傘",
+                "correct": false,
+                "feedback": "圖裡沒有下雨，弟弟是在洗手。"
+              }
+            ]
+          },
+          "scene": "弟弟手上都是泥巴。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "下雨天，妹妹撐著傘走路",
+            "prompt": "a little girl walking in the rain holding an umbrella, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H11-umbrella"
+          },
+          "image_hint": "看圖：天氣怎麼樣？妹妹只好做什麼？",
+          "answer": [
+            "妹妹",
+            "不得不",
+            "撐傘"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "妹妹不得不撐傘",
+                "correct": true,
+                "feedback": "對！妹妹不得不撐傘。"
+              },
+              {
+                "text": "妹妹不得不洗手",
+                "correct": false,
+                "feedback": "圖裡是下雨天撐傘，不是洗手。"
+              }
+            ]
+          },
+          "scene": "突然下雨了。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "哥哥腳踝貼著藥布，坐在椅子上",
+            "prompt": "an older boy sitting on a chair resting his bandaged ankle, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H11-rest"
+          },
+          "image_hint": "看圖：哥哥的腳怎麼了？只好做什麼？",
+          "answer": [
+            "哥哥",
+            "不得不",
+            "休息"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "哥哥不得不休息",
+                "correct": true,
+                "feedback": "對！哥哥不得不休息。"
+              },
+              {
+                "text": "哥哥不得不撐傘",
+                "correct": false,
+                "feedback": "圖裡哥哥坐著讓腳休息。"
+              }
+            ]
+          },
+          "scene": "哥哥扭到腳了。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H11:own01",
+      "stem": "如果你有一支神奇的畫筆，你想畫什麼？畫好後會發生什麼事？",
+      "answer_hint": "自由回答，例如：我想畫一隻小狗，畫好眼睛後牠就跑出來陪我玩。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H11:own02",
+      "stem": "做哪一件事時，最後加上一點點，就會變得更棒？",
+      "answer_hint": "自由回答，例如：卡片寫好後畫一顆愛心，看起來更溫暖。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H11",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "活動海報",
+    "situation": "走廊上貼了一張活動海報。",
+    "title": "彩繪風箏活動",
+    "passage": "星期六上午，如果天氣晴朗，我們在操場彩繪風箏。\n老鷹風箏的眼睛最後再畫，畫完會更逼真。\n下雨就改在活動中心。",
+    "signature": "美勞社",
+    "lesson_words": [
+      "晴朗",
+      "逼真",
+      "老鷹"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H11:q1",
+        "question": "天氣晴朗時，活動在哪裡？",
+        "options": [
+          "操場",
+          "圖書館",
+          "音樂教室"
+        ],
+        "answer": "操場",
+        "explanation": "海報寫：「如果天氣晴朗，我們在操場彩繪風箏」。",
+        "evidence": [
+          "操場"
+        ]
+      },
+      {
+        "id": "application:115BG3H11:q2",
+        "question": "下雨時活動改在哪裡？",
+        "options": [
+          "活動中心",
+          "操場",
+          "校門口"
+        ],
+        "answer": "活動中心",
+        "explanation": "海報寫：「下雨就改在活動中心」。",
+        "evidence": [
+          "活動中心"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H11:response",
+      "question": "同學畫眼睛時手抖了一下，很難過。你可以說哪一句？",
+      "options": [
+        "沒關係，我們一起想辦法把它改得更好看。",
+        "畫壞了，丟掉吧。",
+        "你畫得真糟糕。"
+      ],
+      "answer": "沒關係，我們一起想辦法把它改得更好看。",
+      "explanation": "鼓勵同學，再一起想辦法。"
+    },
+    "write": {
+      "prompt": "用「一旦……就……」說說下雨時會怎麼做。",
+      "model": "一旦下雨，我們就到活動中心畫風箏。",
+      "pattern_id": "sentence_pattern:115BG3H11:cf3083a1"
+    }
+  }
+}

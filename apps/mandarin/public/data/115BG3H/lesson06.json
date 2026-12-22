@@ -1,0 +1,1583 @@
+{
+  "lesson_id": "115BG3H06",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "臺灣風情畫"
+  },
+  "lesson_no": 6,
+  "title": "月世界之旅",
+  "author": "岑澎維",
+  "blurb": "和作者一起去月世界，看看它和想像的一不一樣。",
+  "characters": [
+    {
+      "char": "境",
+      "zhuyin": "ㄐㄧㄥˋ",
+      "stroke_count": 14,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "困境",
+        "境界",
+        "環境"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=境",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "湖",
+      "zhuyin": "ㄏㄨˊ",
+      "stroke_count": 12,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "湖邊",
+        "湖水",
+        "湖泊"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=湖",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "懷",
+      "zhuyin": "ㄏㄨㄞˊ",
+      "stroke_count": 19,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "懷念",
+        "懷疑",
+        "關懷"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=懷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "戶",
+      "zhuyin": "ㄏㄨˋ",
+      "stroke_count": 4,
+      "radical": "戶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "窗戶",
+        "戶外教育",
+        "住戶"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=戶",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "育",
+      "zhuyin": "ㄩˋ",
+      "stroke_count": 7,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "發育",
+        "戶外教育",
+        "體育"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=育",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "訪",
+      "zhuyin": "ㄈㄤˇ",
+      "stroke_count": 11,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "訪談",
+        "訪問",
+        "採訪"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=訪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "丘",
+      "zhuyin": "ㄑㄧㄡ",
+      "stroke_count": 5,
+      "radical": "一",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "沙丘",
+        "山丘",
+        "丘陵"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=丘",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "並",
+      "zhuyin": "ㄅㄧㄥˋ",
+      "stroke_count": 8,
+      "radical": "一",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "並進",
+        "並排",
+        "並且"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=並",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "灰",
+      "zhuyin": "ㄏㄨㄟ",
+      "stroke_count": 6,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "灰燼",
+        "灰塵",
+        "石灰"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=灰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "濃",
+      "zhuyin": "ㄋㄨㄥˊ",
+      "stroke_count": 16,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "濃眉",
+        "濃度",
+        "濃濃"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=濃",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嗝",
+      "zhuyin": "ㄍㄜˊ",
+      "stroke_count": 13,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "飽嗝",
+        "打嗝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嗝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "漿",
+      "zhuyin": "ㄐㄧㄤ",
+      "stroke_count": 15,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "米漿",
+        "岩漿",
+        "豆漿"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=漿",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "噴",
+      "zhuyin": "ㄆㄣ",
+      "stroke_count": 15,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "噴水池",
+        "噴灑",
+        "噴射"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=噴",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "蹦",
+      "zhuyin": "ㄅㄥˋ",
+      "stroke_count": 18,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "蹦蹦跳跳",
+        "活蹦亂跳",
+        "蹦跳"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蹦",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "集",
+      "zhuyin": "ㄐㄧˊ",
+      "stroke_count": 12,
+      "radical": "隹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "密集",
+        "集中",
+        "蒐集"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=集",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H06:8c832740",
+      "word": "仙境",
+      "zhuyin": "ㄒㄧㄢ ㄐㄧㄥˋ",
+      "meaning": "神仙居住的地方。亦用來比喻景致優美的地方",
+      "example_sentence": "花園裡起了薄霧，美得像仙境。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-01.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H06:b58c9280",
+      "word": "懷抱",
+      "zhuyin": "ㄏㄨㄞˊ ㄅㄠˋ",
+      "meaning": "胸前",
+      "example_sentence": "小貓在奶奶的懷抱裡睡覺。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:b3662804",
+      "word": "拜訪",
+      "zhuyin": "ㄅㄞˋ ㄈㄤˇ",
+      "meaning": "拜候、探望",
+      "example_sentence": "週末我們要去拜訪外婆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:ec51281e",
+      "word": "山丘",
+      "zhuyin": "ㄕㄢ ㄑㄧㄡ",
+      "meaning": "較低的山",
+      "example_sentence": "小山丘上開滿了野花。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-06.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H06:eaf0b99f",
+      "word": "灰色",
+      "zhuyin": "ㄏㄨㄟ ㄙㄜˋ",
+      "meaning": "介於黑、白之間的顏色",
+      "example_sentence": "下雨前，天空變成灰色。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:34d49004",
+      "word": "濃密",
+      "zhuyin": "ㄋㄨㄥˊ ㄇㄧˋ",
+      "meaning": "濃厚茂密",
+      "example_sentence": "公園裡的樹葉很濃密。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-09.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H06:e709ba30",
+      "word": "打嗝",
+      "zhuyin": "ㄉㄚˇ ㄍㄜˊ",
+      "meaning": "因噎氣或吃得太飽，引起聲門急速關閉而發出特殊的聲音",
+      "example_sentence": "弟弟喝汽水喝太快，打嗝了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:4240e0b9",
+      "word": "泥漿",
+      "zhuyin": "ㄋㄧˊ ㄐㄧㄤ",
+      "meaning": "泥土和水混合成的黏濁半流體",
+      "example_sentence": "下雨後，鞋子沾滿泥漿。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-11.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H06:d0331a24",
+      "word": "噴發",
+      "zhuyin": "ㄆㄣ ㄈㄚ",
+      "meaning": "氣體或液體急速冒出、湧出",
+      "example_sentence": "電視上播出火山噴發的畫面。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H06:33fcec7a",
+      "word": "活蹦亂跳",
+      "zhuyin": "ㄏㄨㄛˊ ㄅㄥˋ ㄌㄨㄢˋ ㄊㄧㄠˋ",
+      "meaning": "蹦蹦跳跳。形容生氣蓬勃的樣子",
+      "example_sentence": "小狗活蹦亂跳的迎接我。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:7d22ec1a",
+      "word": "集合",
+      "zhuyin": "ㄐㄧˊ ㄏㄜˊ",
+      "meaning": "聚在一起",
+      "example_sentence": "下課後，全班在操場集合。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H06:776e9c6e",
+      "word": "並排",
+      "zhuyin": "ㄅㄧㄥˋ ㄆㄞˊ",
+      "meaning": "排列在同一條線上，不分前後",
+      "example_sentence": "我和同學並排走在走廊上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-07.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H06:66b730ad",
+      "word": "湖水",
+      "zhuyin": "ㄏㄨˊ ㄕㄨㄟˇ",
+      "meaning": "湖泊中蓄積的水",
+      "example_sentence": "湖水很清，看得到小魚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-02.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H06:591d4f44",
+      "word": "戶外教育",
+      "zhuyin": "ㄏㄨˋ ㄨㄞˋ ㄐㄧㄠˋ ㄩˋ",
+      "meaning": "在學校以外的場所，進行已規劃好的教學活動",
+      "example_sentence": "今天戶外教育，我們去看昆蟲。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson06/vocabulary/l06-04.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H06:cd2ef9b5",
+      "idiom": "漸入佳境",
+      "definition": "比喻情況逐漸好轉或發展至更好的境地。",
+      "related_char": "境",
+      "image": "idioms/漸入佳境.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H06:b43353c5",
+      "idiom": "湖光山色",
+      "definition": "湖水的波光，山中的景色。形容美好的風景。",
+      "related_char": "湖",
+      "image": "idioms/湖光山色.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H06:80e0dc6f",
+      "idiom": "虛懷若谷",
+      "definition": "形容為人謙虛，能接納他人的意見。",
+      "related_char": "懷",
+      "image": "idioms/虛懷若谷.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H06:1a19f31e",
+      "idiom": "一丘之貉",
+      "definition": "比喻彼此同樣低劣，並無差異。貶義。",
+      "related_char": "丘",
+      "image": "idioms/一丘之貉.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H06:b78aa86e",
+      "idiom": "並駕齊驅",
+      "definition": "並排駕車，齊頭奔馳。比喻彼此實力相當。",
+      "related_char": "並",
+      "image": "idioms/並駕齊驅.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H06:6343c904",
+      "idiom": "死灰復燃",
+      "definition": "比喻已經平息的事物，又重新活動起來。",
+      "related_char": "灰",
+      "image": "idioms/死灰復燃.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H06:漸入佳境:13b6c212",
+      "idiom_id": "idiom:115BG3H06:cd2ef9b5",
+      "rewritten": "剛開始學直排輪常跌倒，後來漸入佳境。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H06:湖光山色:b9cc7589",
+      "idiom_id": "idiom:115BG3H06:b43353c5",
+      "rewritten": "我們坐在湖邊，欣賞美麗的湖光山色。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H06:虛懷若谷:613bdc43",
+      "idiom_id": "idiom:115BG3H06:80e0dc6f",
+      "rewritten": "老師虛懷若谷，也會聽學生的意見。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H06:一丘之貉:2c5a05a5",
+      "idiom_id": "idiom:115BG3H06:1a19f31e",
+      "rewritten": "故事裡的狐狸和野狼都愛騙人，是一丘之貉。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H06:並駕齊驅:9bba3048",
+      "idiom_id": "idiom:115BG3H06:b78aa86e",
+      "rewritten": "兩人跑得一樣快，在操場上並駕齊驅。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H06:死灰復燃:3d79d26c",
+      "idiom_id": "idiom:115BG3H06:6343c904",
+      "rewritten": "他本來不咬指甲了，這幾天老毛病又死灰復燃。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H06:0ddb51b7",
+      "category": "短語練習",
+      "head": "（副詞）的（動詞）在（名詞）的（名詞）",
+      "structure": "副詞（怎麼樣）＋的＋動詞（動作）＋在＋名詞（誰）＋的＋名詞（位置）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "開心的坐在爺爺的旁邊",
+        "靜靜的坐在窗戶的旁邊",
+        "輕輕的飄在小河的水面上"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H06:e2f206a7",
+      "category": "造句練習",
+      "head": "驚呼",
+      "structure": "驚呼",
+      "description": "因驚奇或害怕而大叫。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "看到大象噴水，我忍不住驚呼。",
+        "蛋糕突然滑落，大家一陣驚呼。",
+        "她打開禮物，開心得驚呼一聲。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H06:efed15ed",
+      "category": "造句練習",
+      "head": "活蹦亂跳",
+      "structure": "活蹦亂跳",
+      "description": "蹦蹦跳跳。形容生氣蓬勃的樣子。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "小兔子在草地上活蹦亂跳。",
+        "弟弟感冒好了，又活蹦亂跳。",
+        "漁夫網子裡的魚活蹦亂跳。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H06:e235f144",
+      "category": "句型練習",
+      "head": "……連……都……",
+      "structure": "（什麼事物有什麼情形），連（什麼）都（怎麼樣）。",
+      "description": "先說一個情形，再舉更特別的例子，讓人知道有多厲害。",
+      "guide": "",
+      "analysis": "用最明顯的例子，讓前面說的情形更清楚。",
+      "analysis_status": "approved",
+      "examples": [
+        "天氣太熱，連風都是熱的。",
+        "他看書很專心，連鈴聲都沒聽到。",
+        "這題很簡單，連弟弟都會算。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H06:d8eb882c",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "小花在風中﹁點點頭﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H06:3b1e9fdb",
+      "figure": "譬喻",
+      "note": "用相似的東西來比方，讓人更容易懂。",
+      "example": "白雲﹁像一團棉花糖﹂，飄在天上。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H06:69e8af9f",
+      "figure": "設問",
+      "note": "用問句寫出心裡的疑問，也讓讀的人一起想一想。",
+      "example": "﹁週末該去哪裡玩呢？﹂我想了很久。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H06:bf898b86",
+      "para_no": 1,
+      "summary": "聽到月世界這個名字，作者想像那裡像仙境，有綠色湖水和圓月亮。",
+      "structure_role": "旅遊背景",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "旅遊背景"
+    },
+    {
+      "id": "paragraph_summary:115BG3H06:3bea146f",
+      "para_no": 2,
+      "summary": "戶外教育這天，全班要拜訪月世界，看看是不是和想的一樣。",
+      "structure_role": "旅遊背景",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "旅遊背景"
+    },
+    {
+      "id": "paragraph_summary:115BG3H06:c174e210",
+      "para_no": 3,
+      "summary": "那裡的山丘是灰色的，像月球表面，沒有濃密的樹林，草也很少。",
+      "structure_role": "旅遊經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "旅遊經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H06:1bafe3cc",
+      "para_no": 4,
+      "summary": "泥火山的泥漿冒出像打嗝的聲音，噴發時像跳動的魚，大家都驚呼。",
+      "structure_role": "旅遊經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "旅遊經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H06:b47e9416",
+      "para_no": 5,
+      "summary": "全班看到沒見過的景色，覺得月世界讓人很難忘記。",
+      "structure_role": "旅遊感想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "旅遊感想"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H06:f96471f8",
+    "gist": "作者本來把月世界想得很美，親自走訪後，看到灰色山丘和泥火山，印象很深刻。",
+    "theme": "比較想像和親眼看到的景象，介紹月世界的特別之處。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H06:vague",
+        "type": "vague",
+        "text": "課文寫了作者和同學的一天，讀起來很新鮮。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H06:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹太空人怎麼搭火箭到月球上生活。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H06:5f861e7d",
+      "stem": "作者還沒去以前，想像中的月世界是什麼樣子？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "安靜又神祕，有綠色的湖和圓圓的月亮。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:d9ba2491",
+      "stem": "到了現場，作者看見的月世界長什麼樣子？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "到處是灰色山丘，樹和草很少，還有泥火山。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:76e98249",
+      "stem": "親眼看到月世界，作者有什麼感覺？你怎麼知道？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "很驚奇。因為和想像不同，看泥火山時還大聲叫出來。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:c84011ea",
+      "stem": "作者用什麼方法寫月世界，讓我們好像親眼看到？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "用比喻。例如把山丘比作大象，把泥漿的聲音寫成打嗝。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:896328a8",
+      "stem": "猜一猜，這個地方可能在臺灣哪裡？說說理由。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如南部，因為那裡很熱，草木長得很少。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:943731db",
+      "stem": "如果拿掉寫泥火山的那一段，文章會變得怎麼樣？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "會少了最特別的景象，也不知道大家為什麼覺得難忘。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H06:f3f7aed6",
+      "stem": "作者喜歡這次戶外教育嗎？你怎麼知道？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "喜歡。他看得很入迷，還說月世界讓人難忘。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H06:cc33c304",
+      "char": "的",
+      "readings": [
+        {
+          "zhuyin": "ㄉㄧˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「目的」",
+          "senses": [
+            {
+              "definition": "箭靶的中心",
+              "examples": [
+                "目的"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "˙ㄉㄜ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「的」字 ˙ㄉㄜ 條",
+          "senses": [
+            {
+              "definition": "助詞：置於形容詞後",
+              "examples": [
+                "美麗的風景"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H06:20f6a509",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "湖",
+          "zhuyin": "ㄏㄨˊ",
+          "example": "湖泊"
+        },
+        {
+          "char": "糊",
+          "zhuyin": null,
+          "example": "漿糊"
+        },
+        {
+          "char": "蝴",
+          "zhuyin": null,
+          "example": "蝴蝶"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:c5a5f0d1",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "懷",
+          "zhuyin": "ㄏㄨㄞˊ",
+          "example": "關懷"
+        },
+        {
+          "char": "壞",
+          "zhuyin": null,
+          "example": "破壞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:51f8256a",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "訪",
+          "zhuyin": "ㄈㄤˇ",
+          "example": "訪問"
+        },
+        {
+          "char": "仿",
+          "zhuyin": null,
+          "example": "模仿"
+        },
+        {
+          "char": "彷",
+          "zhuyin": null,
+          "example": "彷彿"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:3ac082bb",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "灰",
+          "zhuyin": "ㄏㄨㄟ",
+          "example": "灰塵"
+        },
+        {
+          "char": "恢",
+          "zhuyin": null,
+          "example": "恢復"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:74a69558",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "嗝",
+          "zhuyin": "ㄍㄜˊ",
+          "example": "飽嗝"
+        },
+        {
+          "char": "隔",
+          "zhuyin": null,
+          "example": "分隔"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:7c6af861",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "漿",
+          "zhuyin": "ㄐㄧㄤ",
+          "example": "豆漿"
+        },
+        {
+          "char": "醬",
+          "zhuyin": null,
+          "example": "果醬"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:1dac7a9e",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "噴",
+          "zhuyin": "ㄆㄣ",
+          "example": "噴發"
+        },
+        {
+          "char": "憤",
+          "zhuyin": null,
+          "example": "憤怒"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H06:53d5d66c",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "蹦",
+          "zhuyin": "ㄅㄥˋ",
+          "example": "蹦跳"
+        },
+        {
+          "char": "繃",
+          "zhuyin": null,
+          "example": "緊繃"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H06:01",
+      "passage": "作者聽到這個地名，心裡想那裡美得像仙境。",
+      "stem": "作者聽到這個地名，心裡想那裡美得像仙境。",
+      "question": "作者原本以為那裡像什麼？",
+      "options": [
+        "仙境",
+        "市場",
+        "工廠"
+      ],
+      "answer": "仙境",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H06:02",
+      "passage": "月世界的山丘是灰色的，草長得很少。",
+      "stem": "月世界的山丘是灰色的，草長得很少。",
+      "question": "山丘是什麼顏色？",
+      "options": [
+        "灰色",
+        "綠色",
+        "紅色"
+      ],
+      "answer": "灰色",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H06:03",
+      "passage": "泥火山冒出泥漿，聲音好像有人在打嗝。",
+      "stem": "泥火山冒出泥漿，聲音好像有人在打嗝。",
+      "question": "泥火山的聲音像什麼？",
+      "options": [
+        "打嗝",
+        "拍手",
+        "敲鼓"
+      ],
+      "answer": "打嗝",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:564d0c31",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%A2%83%E6%B9%96%E6%87%B7%E6%88%B6%E8%82%B2%E8%A8%AA%E4%B8%98%E4%B8%A6%E7%81%B0%E6%BF%83%E5%97%9D%E6%BC%BF%E5%99%B4%E8%B9%A6%E9%9B%86",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第6課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H06:01",
+      "pattern_ref": "sentence_pattern:115BG3H06:0ddb51b7",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（副詞）的（動詞）在（名詞）的（名詞）",
+        "examples": [],
+        "structure": "副詞（怎麼樣）＋的＋動詞（動作）＋在＋名詞（誰）＋的＋名詞（位置）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "how",
+          "label": "怎麼樣",
+          "ask": "他坐著的樣子怎麼樣？"
+        },
+        {
+          "fixed": "的坐在"
+        },
+        {
+          "role": "place",
+          "label": "在哪裡",
+          "ask": "他坐在什麼地方？"
+        }
+      ],
+      "explain": "先說「怎麼樣」的坐，再說坐在哪裡。",
+      "example": {
+        "chunks": [
+          "安靜",
+          "的坐在",
+          "窗戶的旁邊"
+        ]
+      },
+      "bank": [
+        {
+          "text": "舒服",
+          "role": "how"
+        },
+        {
+          "text": "開心",
+          "role": "how"
+        },
+        {
+          "text": "專心",
+          "role": "how"
+        },
+        {
+          "text": "奶奶的懷裡",
+          "role": "place"
+        },
+        {
+          "text": "長椅的上面",
+          "role": "place"
+        },
+        {
+          "text": "鋼琴的前面",
+          "role": "place"
+        }
+      ],
+      "accepted": [
+        [
+          "舒服",
+          "的坐在",
+          "奶奶的懷裡"
+        ],
+        [
+          "舒服",
+          "的坐在",
+          "長椅的上面"
+        ],
+        [
+          "舒服",
+          "的坐在",
+          "鋼琴的前面"
+        ],
+        [
+          "開心",
+          "的坐在",
+          "奶奶的懷裡"
+        ],
+        [
+          "開心",
+          "的坐在",
+          "長椅的上面"
+        ],
+        [
+          "開心",
+          "的坐在",
+          "鋼琴的前面"
+        ],
+        [
+          "專心",
+          "的坐在",
+          "奶奶的懷裡"
+        ],
+        [
+          "專心",
+          "的坐在",
+          "長椅的上面"
+        ],
+        [
+          "專心",
+          "的坐在",
+          "鋼琴的前面"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一隻小貓瞇著眼睛坐在奶奶懷裡",
+            "prompt": "a content cat with half-closed eyes sitting in a grandmother's lap, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H06-grandma"
+          },
+          "image_hint": "看圖：小貓在誰的懷裡？牠覺得怎麼樣？",
+          "answer": [
+            "舒服",
+            "的坐在",
+            "奶奶的懷裡"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "舒服的坐在奶奶的懷裡",
+                "correct": true,
+                "feedback": "對！小貓坐在奶奶懷裡，瞇著眼睛，很舒服。"
+              },
+              {
+                "text": "開心的坐在長椅的上面",
+                "correct": false,
+                "feedback": "再看一次圖。小貓坐在奶奶懷裡，瞇著眼睛，很舒服。"
+              }
+            ]
+          },
+          "scene": "小貓坐在奶奶懷裡，瞇著眼睛，很舒服。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "兩個小朋友坐在公園長椅上大笑",
+            "prompt": "two children laughing happily on a park bench, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H06-bench"
+          },
+          "image_hint": "看圖：他們坐在哪裡？臉上是什麼表情？",
+          "answer": [
+            "開心",
+            "的坐在",
+            "長椅的上面"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "開心的坐在長椅的上面",
+                "correct": true,
+                "feedback": "對！兩個小朋友在公園裡笑得很開心。"
+              },
+              {
+                "text": "專心的坐在鋼琴的前面",
+                "correct": false,
+                "feedback": "再看一次圖。兩個小朋友在公園裡笑得很開心。"
+              }
+            ]
+          },
+          "scene": "兩個小朋友在公園裡笑得很開心。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友坐在鋼琴前面看著琴譜練習",
+            "prompt": "a child sitting at a piano, looking closely at sheet music and practicing, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H06-piano"
+          },
+          "image_hint": "看圖：她坐在哪裡？她練琴時認不認真？",
+          "answer": [
+            "專心",
+            "的坐在",
+            "鋼琴的前面"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "專心的坐在鋼琴的前面",
+                "correct": true,
+                "feedback": "對！她看著琴譜，很專心的練習。"
+              },
+              {
+                "text": "舒服的坐在奶奶的懷裡",
+                "correct": false,
+                "feedback": "再看一次圖。她看著琴譜，很專心的練習。"
+              }
+            ]
+          },
+          "scene": "她看著琴譜，很專心的練習。"
+        }
+      ],
+      "semantic_rejects": [],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H06:own01",
+      "stem": "你有沒有去一個地方，發現和想像的不一樣？說說看。",
+      "answer_hint": "自由回答，例如我以為動物園很小，去了才知道好大。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H06:own02",
+      "stem": "如果你去看泥火山，你想注意哪些安全事項？",
+      "answer_hint": "自由回答，例如站在欄杆外面，不靠近泥漿，跟著老師走。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H06",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "通知單",
+    "situation": "老師發下一張戶外教育通知單。",
+    "title": "月世界戶外教育",
+    "passage": "星期五是戶外教育日，早上八點在校門口集合。\n請穿好走的鞋子，帶水壺和帽子。\n看泥火山時，只能站在欄杆外面。",
+    "signature": "班級老師",
+    "lesson_words": [
+      "集合",
+      "戶外教育"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H06:q1",
+        "question": "大家要在哪裡集合？",
+        "options": [
+          "校門口",
+          "停車場",
+          "教室"
+        ],
+        "answer": "校門口",
+        "explanation": "通知單寫：「在校門口集合。」",
+        "evidence": [
+          "校門口"
+        ]
+      },
+      {
+        "id": "application:115BG3H06:q2",
+        "question": "看泥火山時要站在哪裡？",
+        "options": [
+          "欄杆外面",
+          "泥漿旁邊",
+          "山丘上面"
+        ],
+        "answer": "欄杆外面",
+        "explanation": "通知單寫：「只能站在欄杆外面。」",
+        "evidence": [
+          "欄杆外面"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H06:response",
+      "question": "同學想跨過欄杆摸泥漿，你可以說什麼？",
+      "options": [
+        "不可以進去，我們站在外面看。",
+        "好啊，我也要摸。",
+        "快點，趁老師沒看到。"
+      ],
+      "answer": "不可以進去，我們站在外面看。",
+      "explanation": "通知單規定要站在欄杆外，提醒同學才能保持安全。"
+    },
+    "write": {
+      "prompt": "用「……連……都……」寫一句，說說你看到的景色。",
+      "model": "天氣很好，連遠山都看得清楚。",
+      "pattern_id": "sentence_pattern:115BG3H06:e235f144"
+    }
+  }
+}

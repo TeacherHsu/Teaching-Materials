@@ -1,0 +1,1913 @@
+{
+  "lesson_id": "115BG3H01",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "人物組曲"
+  },
+  "lesson_no": 1,
+  "title": "拔不起來的筆",
+  "author": "王文華",
+  "blurb": "看王獻之怎麼專心練字，連爸爸也抽不走他手裡的筆。",
+  "characters": [
+    {
+      "char": "拔",
+      "zhuyin": "ㄅㄚˊ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拔牙",
+        "拔河",
+        "海拔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拔",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "潔",
+      "zhuyin": "ㄐㄧㄝˊ",
+      "stroke_count": 15,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "整潔",
+        "潔白",
+        "清潔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=潔",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "牆",
+      "zhuyin": "ㄑㄧㄤˊ",
+      "stroke_count": 17,
+      "radical": "爿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "牆角",
+        "牆壁",
+        "圍牆"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=牆",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "壁",
+      "zhuyin": "ㄅㄧˋ",
+      "stroke_count": 16,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "壁爐",
+        "壁畫",
+        "牆壁"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=壁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "往",
+      "zhuyin": "ㄨㄤˇ",
+      "stroke_count": 8,
+      "radical": "彳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "往事",
+        "往往",
+        "前往"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=往",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "究",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "stroke_count": 7,
+      "radical": "穴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "研究",
+        "究竟",
+        "探究"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=究",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "楚",
+      "zhuyin": "ㄔㄨˇ",
+      "stroke_count": 13,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "苦楚",
+        "清楚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=楚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "練",
+      "zhuyin": "ㄌㄧㄢˋ",
+      "stroke_count": 15,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "磨練",
+        "練習",
+        "訓練"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=練",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "肯",
+      "zhuyin": "ㄎㄣˇ",
+      "stroke_count": 8,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "肯定",
+        "不肯"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=肯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "願",
+      "zhuyin": "ㄩㄢˋ",
+      "stroke_count": 19,
+      "radical": "頁",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "心願",
+        "願意",
+        "志願"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=願",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "即",
+      "zhuyin": "ㄐㄧˊ",
+      "stroke_count": 7,
+      "radical": "卩",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "即將",
+        "即使",
+        "立即"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=即",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "約",
+      "zhuyin": "ㄩㄝ",
+      "stroke_count": 9,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "預約",
+        "約定",
+        "邀約"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=約",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "仍",
+      "zhuyin": "ㄖㄥˊ",
+      "stroke_count": 4,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "仍舊",
+        "仍然"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=仍",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "牢",
+      "zhuyin": "ㄌㄠˊ",
+      "stroke_count": 7,
+      "radical": "牛",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "牢固",
+        "牢牢",
+        "牢記"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=牢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "勁",
+      "zhuyin": "ㄐㄧㄥˋ",
+      "stroke_count": 9,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "衝勁",
+        "強勁",
+        "起勁"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "膽",
+      "zhuyin": "ㄉㄢˇ",
+      "stroke_count": 17,
+      "radical": "肉",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "膽小",
+        "大膽",
+        "膽量"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=膽",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "罰",
+      "zhuyin": "ㄈㄚˊ",
+      "stroke_count": 14,
+      "radical": "网",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "罰單",
+        "處罰",
+        "罰金"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=罰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "棄",
+      "zhuyin": "ㄑㄧˋ",
+      "stroke_count": 11,
+      "radical": "木",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "丟棄",
+        "棄養",
+        "放棄"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=棄",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H01:a0a145fc",
+      "word": "拔",
+      "zhuyin": "ㄅㄚˊ",
+      "meaning": "拉起、抽出",
+      "example_sentence": "爸爸蹲在院子裡拔雜草。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:fc357d5a",
+      "word": "潔白",
+      "zhuyin": "ㄐㄧㄝˊ ㄅㄞˊ",
+      "meaning": "乾淨清白",
+      "example_sentence": "新買的床單又潔白又柔軟。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-01.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:8ce52936",
+      "word": "牆壁",
+      "zhuyin": "ㄑㄧㄤˊ ㄅㄧˋ",
+      "meaning": "以磚石、泥土、木板等做成，用以隔間或屏障的建築物",
+      "example_sentence": "我把獎狀貼在房間的牆壁上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-02.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:a52eee13",
+      "word": "來來往往",
+      "zhuyin": "ㄌㄞˊ ㄌㄞˊ ㄨㄤˇ ㄨㄤˇ",
+      "meaning": "不斷的來去",
+      "example_sentence": "夜市裡的人來來往往，好熱鬧。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-03.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:b4534f2e",
+      "word": "究竟",
+      "zhuyin": "ㄐㄧㄡˋ ㄐㄧㄥˋ",
+      "meaning": "到底",
+      "example_sentence": "桌上的餅乾究竟是誰送的？",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:6d9d2aeb",
+      "word": "大膽",
+      "zhuyin": "ㄉㄚˋ ㄉㄢˇ",
+      "meaning": "不畏怯",
+      "example_sentence": "妹妹大膽舉手，上臺唱歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:64284b32",
+      "word": "處罰",
+      "zhuyin": "ㄔㄨˇ ㄈㄚˊ",
+      "meaning": "懲罰",
+      "example_sentence": "弟弟主動認錯，媽媽沒有處罰他。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:5865becf",
+      "word": "練字",
+      "zhuyin": "ㄌㄧㄢˋ ㄗˋ",
+      "meaning": "本指練習書法，後泛指練習寫字",
+      "example_sentence": "哥哥每天晚上練字十分鐘。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-07.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:6c15807a",
+      "word": "不肯",
+      "zhuyin": "ㄅㄨˋ ㄎㄣˇ",
+      "meaning": "不願意",
+      "example_sentence": "小狗不肯回家，還想再玩。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-08.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:fedef271",
+      "word": "不願",
+      "zhuyin": "ㄅㄨˊ ㄩㄢˋ",
+      "meaning": "不甘心、不情願",
+      "example_sentence": "奶奶不願浪費食物，把飯吃光。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-09.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "115 教專第 9 頁標音（「不」變調），CF 2026-12-22 同意採用"
+    },
+    {
+      "id": "word:115BG3H01:055fff47",
+      "word": "放棄",
+      "zhuyin": "ㄈㄤˋ ㄑㄧˋ",
+      "meaning": "拋棄",
+      "example_sentence": "拼圖很難，我還是不想放棄。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:30d0f923",
+      "word": "即使",
+      "zhuyin": "ㄐㄧˊ ㄕˇ",
+      "meaning": "縱使、就算是",
+      "example_sentence": "即使下雨，我也要去上學。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:d0538bdd",
+      "word": "仍然",
+      "zhuyin": "ㄖㄥˊ ㄖㄢˊ",
+      "meaning": "和往常一樣未曾改變的",
+      "example_sentence": "天黑了，爸爸仍然在修車。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:6f6d4229",
+      "word": "牢牢",
+      "zhuyin": "ㄌㄠˊ ㄌㄠˊ",
+      "meaning": "堅固的樣子",
+      "example_sentence": "妹妹牢牢的牽著媽媽的手。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:abf9e2ee",
+      "word": "有勁",
+      "zhuyin": "ㄧㄡˇ ㄐㄧㄥˋ",
+      "meaning": "有力氣、力量",
+      "example_sentence": "吃飽以後，我跑步很有勁。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson01/vocabulary/l01-13.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H01:64632c3a",
+      "word": "清楚",
+      "zhuyin": "ㄑㄧㄥ ㄔㄨˇ",
+      "meaning": "清晰明白",
+      "example_sentence": "請你把名字寫清楚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:4a2fa0dc",
+      "word": "約",
+      "zhuyin": "ㄩㄝ",
+      "meaning": "邀請",
+      "example_sentence": "我約同學放學後一起打球。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H01:4aba83b6",
+      "word": "成就",
+      "zhuyin": "ㄔㄥˊ ㄐㄧㄡˋ",
+      "meaning": "績效、成果",
+      "example_sentence": "她每天練琴，後來有很好的成就。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H01:d9f7b0db",
+      "idiom": "一毛不拔",
+      "definition": "形容人非常小氣。",
+      "related_char": "拔",
+      "image": "idioms/一毛不拔.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H01:86946017",
+      "idiom": "家徒四壁",
+      "definition": "家中只剩下四周的牆壁。形容家境極為貧困。",
+      "related_char": "壁",
+      "image": "idioms/家徒四壁.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H01:09f5343b",
+      "idiom": "如願以償",
+      "definition": "心願得以實現。",
+      "related_char": "願",
+      "image": "idioms/如願以償.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H01:10d9a555",
+      "idiom": "一觸即發",
+      "definition": "一經觸動就立即有所感發或反應。後用來比喻很緊張的情勢或很危險的時刻。",
+      "related_char": "即",
+      "image": "idioms/一觸即發.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H01:9c900ab8",
+      "idiom": "不約而同",
+      "definition": "沒有事先約定，意見或行為卻相同。",
+      "related_char": "約",
+      "image": "idioms/不約而同.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H01:b04c2180",
+      "idiom": "亡羊補牢",
+      "definition": "丟失了羊，就趕快修補羊圈。比喻犯錯後及時更正，尚能補救。",
+      "related_char": "牢",
+      "image": "idioms/亡羊補牢.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H01:一毛不拔:5beade2d",
+      "idiom_id": "idiom:115BG3H01:d9f7b0db",
+      "rewritten": "故事裡的富翁一毛不拔，連一杯水也捨不得分人。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H01:家徒四壁:e65f8d23",
+      "idiom_id": "idiom:115BG3H01:86946017",
+      "rewritten": "故事裡的書生家徒四壁，屋裡連椅子都沒有。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H01:如願以償:994495b4",
+      "idiom_id": "idiom:115BG3H01:09f5343b",
+      "rewritten": "我存錢好久，終於如願以償買到故事書。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H01:一觸即發:182687a5",
+      "idiom_id": "idiom:115BG3H01:10d9a555",
+      "rewritten": "兩隊為了搶球越吵越大聲，場面一觸即發。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H01:不約而同:c4ea365c",
+      "idiom_id": "idiom:115BG3H01:9c900ab8",
+      "rewritten": "看到彩虹，大家不約而同抬頭說：「好美！」",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H01:亡羊補牢:65bad54b",
+      "idiom_id": "idiom:115BG3H01:b04c2180",
+      "rewritten": "發現功課漏寫，他馬上補好，亡羊補牢還不晚。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H01:240c98a4",
+      "category": "短語練習",
+      "head": "拔不起來的筆",
+      "structure": "動詞（動作）＋不（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "打不開的盒子",
+        "聽不懂的話",
+        "搬不動的桌子"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:16c78114",
+      "category": "短語練習",
+      "head": "一個一個問清楚",
+      "structure": "一＋量詞＋一＋量詞＋動詞（動作）＋（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一件一件收整齊",
+        "一口一口吃乾淨",
+        "一張一張貼整齊"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:5bd0763e",
+      "category": "造句練習",
+      "head": "來來往往",
+      "structure": "來來往往",
+      "description": "不斷的來去。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "公園裡散步的人來來往往。",
+        "螞蟻在樹下來來往往搬食物。",
+        "車站裡旅客來來往往。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:1243b0b4",
+      "category": "造句練習",
+      "head": "交頭接耳",
+      "structure": "交頭接耳",
+      "description": "彼此低聲私語。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "兩個同學交頭接耳，討論遊戲。",
+        "看電影時，不可以交頭接耳。",
+        "大家交頭接耳，猜禮物是什麼。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:f48834c2",
+      "category": "句型練習",
+      "head": "以為……沒想到……",
+      "structure": "以為（本來認為應該怎樣），沒想到（結果跟認為的不一樣）。",
+      "description": "先說本來怎麼想，再說後來發生了想不到的事。",
+      "guide": "",
+      "analysis": "先說心裡原本怎麼想，再說後來發生不一樣的事。",
+      "analysis_status": "approved",
+      "examples": [
+        "我以為會下雨，沒想到出太陽了。",
+        "弟弟以為很難，沒想到一下就學會。",
+        "我以為飯盒空了，沒想到還有蛋。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:3eee61ba",
+      "category": "句型練習",
+      "head": "即使……也……",
+      "structure": "即使（什麼事情發生），（誰）也（怎麼樣）。",
+      "description": "就算前面的事發生了，後面的做法還是一樣。",
+      "guide": "",
+      "analysis": "前面說遇到的情況，後面說做法還是不會改變。",
+      "analysis_status": "approved",
+      "examples": [
+        "即使很累，我也會刷完牙再睡。",
+        "即使天氣冷，爺爺也早起運動。",
+        "即使輸了球，我們也會替對手拍手。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H01:f774c919",
+      "category": "句型練習",
+      "head": "只要……一定……",
+      "structure": "只要（怎麼做），（什麼）一定（怎麼樣）。",
+      "description": "只要做到前面的事，後面的結果就會出現。",
+      "guide": "",
+      "analysis": "先說要做到的事，再說做到後會有的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "只要多練習，跳繩一定會進步。",
+        "只要慢慢說，別人一定聽得懂。",
+        "只要早點睡，明天一定有精神。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H01:ad1e9a12",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "小貓﹁輕輕﹂走，小狗﹁慢慢﹂跟，院子裡好安靜。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H01:146d4c9e",
+      "figure": "映襯",
+      "note": "把相反或不同的情況放在一起比較，讓差別更清楚。",
+      "example": "烏龜走得﹁很慢﹂，兔子跑得﹁很快﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H01:6bf11b7a",
+      "figure": "設問",
+      "note": "用問句寫出心裡的疑問，也讓讀的人一起想一想。",
+      "example": "這麼香的味道，﹁是誰在烤麵包呢？﹂",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H01:3abed441",
+      "para_no": 1,
+      "summary": "王家潔白的牆壁上出現一個「大」字，路上來來往往的人都很好奇。",
+      "structure_role": "學字起因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "學字起因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H01:39bb512f",
+      "para_no": 2,
+      "summary": "王羲之問出是小兒子寫的，沒有處罰他，還答應讓他學寫字。",
+      "structure_role": "學字起因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "學字起因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H01:e85ee378",
+      "para_no": 3,
+      "summary": "獻之早就想學字，爸爸不答應，他也沒放棄。開始學以後，他專心到不跟朋友玩。",
+      "structure_role": "學字經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "學字經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H01:72dfdbd7",
+      "para_no": 4,
+      "summary": "爸爸趁他寫字時突然抽筆，獻之仍然牢牢握著筆。",
+      "structure_role": "學字結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "學字結果"
+    },
+    {
+      "id": "paragraph_summary:115BG3H01:5e2d0e19",
+      "para_no": 5,
+      "summary": "爸爸誇他手很有勁，只要繼續練，以後一定有好成就。",
+      "structure_role": "學字結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "學字結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H01:d757a2f5",
+    "gist": "王獻之認真跟爸爸學寫字，寫字時很專心，爸爸想抽走他的筆，卻抽不動。",
+    "theme": "做事專心又肯努力，就會一天比一天進步。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H01:vague",
+        "type": "vague",
+        "text": "課文寫了一家人的故事，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H01:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹毛筆是怎麼做出來的，還教我們怎麼挑紙。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H01:bd4d9c78",
+      "stem": "王獻之為什麼在牆上寫一個「大」字？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "他想讓爸爸知道自己長大了，可以學寫字了。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:a928dcad",
+      "stem": "獻之在牆上寫字，爸爸為什麼沒有罰他？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "爸爸看出他不是故意搗蛋，是真的很想學，所以願意教他。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:c0c7e832",
+      "stem": "爸爸走進書房，獻之為什麼沒發現？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他寫字寫得太專心了。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:b2bacdf6",
+      "stem": "爸爸為什麼突然把獻之的筆往上提？你怎麼知道？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "想看他握筆牢不牢。從爸爸誇他手有勁可以知道。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:f50342cc",
+      "stem": "你覺得王獻之是怎樣的學生？請說出兩個理由。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "認真又專心。例如朋友約他也不出去，爸爸抽筆也抽不走。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:90dbcb93",
+      "stem": "如果幫這個故事換一個題目，你會取什麼？為什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如「專心的獻之」，因為他寫字很專心。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H01:9ad5cc77",
+      "stem": "你覺得王獻之以後能把書法學好嗎？為什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如能，因為他很想學，也願意一直練。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H01:bf41dc6d",
+      "char": "為",
+      "readings": [
+        {
+          "zhuyin": "ㄨㄟˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「認為」",
+          "senses": [
+            {
+              "definition": "當作",
+              "examples": [
+                "認為"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄨㄟˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「因為」",
+          "senses": [
+            {
+              "definition": "相當於「因」，表示原因",
+              "examples": [
+                "因為"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG3H01:a27bc3ec",
+      "char": "嚇",
+      "readings": [
+        {
+          "zhuyin": "ㄒㄧㄚˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「驚嚇」",
+          "senses": [
+            {
+              "definition": "害怕、使人害怕",
+              "examples": [
+                "驚嚇"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄏㄜˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「嚇阻」",
+          "senses": [
+            {
+              "definition": "用言語怒叱或武力逼迫，使人害怕",
+              "examples": [
+                "嚇阻"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H01:6554d3e1",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "壁",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "隔壁"
+        },
+        {
+          "char": "避",
+          "zhuyin": null,
+          "example": "躲避"
+        },
+        {
+          "char": "璧",
+          "zhuyin": null,
+          "example": "璧玉"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:5606af00",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "膽",
+          "zhuyin": "ㄉㄢˇ",
+          "example": "膽量"
+        },
+        {
+          "char": "擔",
+          "zhuyin": null,
+          "example": "擔心"
+        },
+        {
+          "char": "瞻",
+          "zhuyin": null,
+          "example": "瞻望"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:a28c43bd",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "楚",
+          "zhuyin": "ㄔㄨˇ",
+          "example": "痛楚"
+        },
+        {
+          "char": "礎",
+          "zhuyin": null,
+          "example": "基礎"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:ca8f3781",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "練",
+          "zhuyin": "ㄌㄧㄢˋ",
+          "example": "練習"
+        },
+        {
+          "char": "鍊",
+          "zhuyin": null,
+          "example": "項鍊"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:6081a8a9",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "願",
+          "zhuyin": "ㄩㄢˋ",
+          "example": "心願"
+        },
+        {
+          "char": "顏",
+          "zhuyin": null,
+          "example": "顏色"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:d77f7439",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "即",
+          "zhuyin": "ㄐㄧˊ",
+          "example": "立即"
+        },
+        {
+          "char": "既",
+          "zhuyin": "ㄐㄧˋ",
+          "example": "既然"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:8123610b",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "約",
+          "zhuyin": "ㄩㄝ",
+          "example": "約定"
+        },
+        {
+          "char": "釣",
+          "zhuyin": null,
+          "example": "釣魚"
+        },
+        {
+          "char": "勺",
+          "zhuyin": null,
+          "example": "勺子"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H01:f466ac33",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "仍",
+          "zhuyin": "ㄖㄥˊ",
+          "example": "仍舊"
+        },
+        {
+          "char": "扔",
+          "zhuyin": null,
+          "example": "扔掉"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H01:01",
+      "passage": "王家的牆上出現一個很大的字。",
+      "stem": "王家的牆上出現一個很大的字。",
+      "question": "牆上出現了什麼？",
+      "options": [
+        "一個大字",
+        "一幅圖畫",
+        "一張紙條"
+      ],
+      "answer": "一個大字",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H01:02",
+      "passage": "獻之很想學寫字，爸爸後來答應教他。",
+      "stem": "獻之很想學寫字，爸爸後來答應教他。",
+      "question": "獻之想學什麼？",
+      "options": [
+        "寫字",
+        "畫畫",
+        "彈琴"
+      ],
+      "answer": "寫字",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H01:03",
+      "passage": "爸爸用力抽獻之的筆，可是抽不走。",
+      "stem": "爸爸用力抽獻之的筆，可是抽不走。",
+      "question": "爸爸想抽走什麼？",
+      "options": [
+        "毛筆",
+        "書本",
+        "椅子"
+      ],
+      "answer": "毛筆",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:3dd305b7",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%8B%94%E6%BD%94%E7%89%86%E5%A3%81%E5%BE%80%E7%A9%B6%E6%A5%9A%E7%B7%B4%E8%82%AF%E9%A1%98%E5%8D%B3%E7%B4%84%E4%BB%8D%E7%89%A2%E5%8B%81%E8%86%BD%E7%BD%B0%E6%A3%84",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第1課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課18個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "missing",
+      "activity": "review-words",
+      "note": "第 1 課沒有前課資料。"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H01:01",
+      "pattern_ref": "sentence_pattern:115BG3H01:240c98a4",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "拔不起來的筆",
+        "examples": [],
+        "structure": "動詞（動作）＋不（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "圖裡的人想做什麼動作？"
+        },
+        {
+          "role": "result",
+          "label": "結果",
+          "ask": "結果做得到嗎？怎麼樣？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "是什麼東西？"
+        }
+      ],
+      "explain": "先說動作，再說「做不到」的樣子，加上「的」，最後說是什麼東西。",
+      "example": {
+        "chunks": [
+          "拔",
+          "不起來",
+          "的",
+          "筆"
+        ]
+      },
+      "bank": [
+        {
+          "text": "吃",
+          "role": "verb"
+        },
+        {
+          "text": "踢",
+          "role": "verb"
+        },
+        {
+          "text": "拿",
+          "role": "verb"
+        },
+        {
+          "text": "不下去",
+          "role": "result"
+        },
+        {
+          "text": "不出去",
+          "role": "result"
+        },
+        {
+          "text": "不起來",
+          "role": "result"
+        },
+        {
+          "text": "飯",
+          "role": "thing"
+        },
+        {
+          "text": "球",
+          "role": "thing"
+        },
+        {
+          "text": "鍋",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "吃",
+          "不下去",
+          "的",
+          "飯"
+        ],
+        [
+          "踢",
+          "不出去",
+          "的",
+          "球"
+        ],
+        [
+          "踢",
+          "不起來",
+          "的",
+          "球"
+        ],
+        [
+          "拿",
+          "不出去",
+          "的",
+          "球"
+        ],
+        [
+          "拿",
+          "不出去",
+          "的",
+          "鍋"
+        ],
+        [
+          "拿",
+          "不起來",
+          "的",
+          "球"
+        ],
+        [
+          "拿",
+          "不起來",
+          "的",
+          "鍋"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友摸著圓圓的肚子，面前還有一碗飯",
+            "prompt": "a child holding a full round tummy, a bowl of rice still on the table in front, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H01-eat"
+          },
+          "image_hint": "看圖：他吃飽了，碗裡的東西怎麼了？",
+          "answer": [
+            "吃",
+            "不下去",
+            "的",
+            "飯"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "吃不下去的飯",
+                "correct": true,
+                "feedback": "對！他太飽了，飯吃不下去。"
+              },
+              {
+                "text": "踢不出去的球",
+                "correct": false,
+                "feedback": "再看一次圖。他太飽了，飯吃不下去。"
+              }
+            ]
+          },
+          "scene": "他太飽了，飯吃不下去。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一顆球卡在椅子下面，小朋友用腳踢",
+            "prompt": "a ball stuck under a chair while a child tries to kick it, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H01-kick"
+          },
+          "image_hint": "看圖：球卡在哪裡？踢得動嗎？",
+          "answer": [
+            "踢",
+            "不出去",
+            "的",
+            "球"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "踢不出去的球",
+                "correct": true,
+                "feedback": "對！球卡住了，踢不出去。"
+              },
+              {
+                "text": "拿不起來的鍋",
+                "correct": false,
+                "feedback": "再看一次圖。球卡住了，踢不出去。"
+              }
+            ]
+          },
+          "scene": "球卡住了，踢不出去。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個很大的鍋子，小朋友用雙手也拿不動",
+            "prompt": "a very big heavy pot on the floor, a child trying to lift it with both hands without success, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H01-pot"
+          },
+          "image_hint": "看圖：鍋子很重，他拿得動嗎？",
+          "answer": [
+            "拿",
+            "不起來",
+            "的",
+            "鍋"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "拿不起來的鍋",
+                "correct": true,
+                "feedback": "對！鍋子太重，拿不起來。"
+              },
+              {
+                "text": "吃不下去的飯",
+                "correct": false,
+                "feedback": "再看一次圖。鍋子太重，拿不起來。"
+              }
+            ]
+          },
+          "scene": "鍋子太重，拿不起來。"
+        }
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "吃",
+            "不下去",
+            "的",
+            "球"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不下去的球」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不下去",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不下去的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不出去",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不出去的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不出去",
+            "的",
+            "球"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不出去的球」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不出去",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不出去的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不起來",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不起來的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不起來",
+            "的",
+            "球"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不起來的球」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "吃",
+            "不起來",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「吃不起來的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不下去",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不下去的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不下去",
+            "的",
+            "球"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不下去的球」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不下去",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不下去的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不出去",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不出去的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不出去",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不出去的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不起來",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不起來的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "踢",
+            "不起來",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「踢不起來的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "拿",
+            "不下去",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「拿不下去的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "拿",
+            "不下去",
+            "的",
+            "球"
+          ],
+          "feedback": "順序對了。可是平常會說「拿不下去的球」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "拿",
+            "不下去",
+            "的",
+            "鍋"
+          ],
+          "feedback": "順序對了。可是平常會說「拿不下去的鍋」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "拿",
+            "不出去",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「拿不出去的飯」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "拿",
+            "不起來",
+            "的",
+            "飯"
+          ],
+          "feedback": "順序對了。可是平常會說「拿不起來的飯」嗎？想想前後配不配。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H01:90dbcb93",
+      "stem": "如果幫這個故事換一個題目，你會取什麼？為什麼？",
+      "answer_hint": "自由回答，例如「專心的獻之」，因為他寫字很專心。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問；開放題改寫後移到說說看（CF 2026-12-22 核准）",
+      "from_reading_question": "reading_question:115BG3H01:90dbcb93",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H01:9ad5cc77",
+      "stem": "你覺得王獻之以後能把書法學好嗎？為什麼？",
+      "answer_hint": "自由回答，例如能，因為他很想學，也願意一直練。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問；開放題改寫後移到說說看（CF 2026-12-22 核准）",
+      "from_reading_question": "reading_question:115BG3H01:9ad5cc77",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H01:own01",
+      "stem": "你有沒有很專心做一件事的時候？那是什麼事？",
+      "answer_hint": "自由回答，例如我拼積木時很專心，沒聽到媽媽叫我。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H01",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "留言",
+    "situation": "放學回家，你在書桌上看到爸爸寫的紙條。",
+    "title": "給孩子的紙條",
+    "passage": "今天晚上七點，我陪你練字。\n請先把書桌擦乾淨，再準備好紙和筆。\n寫字時筆要握牢，寫不好也不要放棄。",
+    "signature": "爸爸",
+    "lesson_words": [
+      "練字",
+      "放棄"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H01:q1",
+        "question": "爸爸幾點要陪孩子練字？",
+        "options": [
+          "晚上七點",
+          "早上七點",
+          "下午三點"
+        ],
+        "answer": "晚上七點",
+        "explanation": "紙條上寫：「今天晚上七點，我陪你練字。」",
+        "evidence": [
+          "晚上七點"
+        ]
+      },
+      {
+        "id": "application:115BG3H01:q2",
+        "question": "練字以前要先做什麼？",
+        "options": [
+          "把書桌擦乾淨",
+          "先看電視",
+          "到公園玩"
+        ],
+        "answer": "把書桌擦乾淨",
+        "explanation": "紙條上寫：「請先把書桌擦乾淨。」",
+        "evidence": [
+          "把書桌擦乾淨"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H01:response",
+      "question": "你有一個字寫了好幾次還是不好看，可以怎麼說？",
+      "options": [
+        "爸爸，這個字好難，可以教我嗎？",
+        "我不寫了，把紙丟掉。",
+        "隨便寫一寫就好。"
+      ],
+      "answer": "爸爸，這個字好難，可以教我嗎？",
+      "explanation": "遇到困難可以開口請人幫忙，不用馬上放棄。"
+    },
+    "write": {
+      "prompt": "用「即使……也……」寫一句，說說你不放棄的事。",
+      "model": "即使字很難寫，我也會再試一次。",
+      "pattern_id": "sentence_pattern:115BG3H01:3eee61ba"
+    }
+  }
+}

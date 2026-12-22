@@ -26,7 +26,7 @@ sys.path.insert(0, str(HERE))
 from extractors import characters as ex_characters  # noqa: E402
 from extractors import kangxuan as ex_kangxuan  # noqa: E402
 from extractors import vocab_explanations as ex_vocab  # noqa: E402
-from volumes import get_volume, is_kangxuan, pedia_path, source_folder  # noqa: E402
+from volumes import characters_override, get_volume, is_kangxuan, pedia_path, source_folder  # noqa: E402
 
 MOE_DIR = Path.home() / "mandarin-work" / "moe-dict"
 LEXICON = MOE_DIR / "concised_lexicon_2014_20260929.json"
@@ -102,7 +102,8 @@ def build(volume: dict, src: Path, work: Path, lessons: list[int]) -> tuple[dict
             todos.extend(raw.get("todos", []))
         else:
             raw = ex_characters.extract(src, n, grade=volume["grade"], term=volume["term"],
-                                        layout=volume["layout"], filename=volume["characters_file"])
+                                        layout=volume["layout"], filename=volume["characters_file"],
+                                        override=characters_override(volume), lesson_id=f"{volume['code']}{n:02d}")
         if raw.get("status") != "ready":
             todos.append(f"第{n}課：生字表抽不到或與核對來源不一致（{raw.get('source')}）")
             continue
@@ -112,7 +113,7 @@ def build(volume: dict, src: Path, work: Path, lessons: list[int]) -> tuple[dict
             vocab = ex_vocab.extract(work, n)
         words = [w["word"] for w in vocab.get("words", [])]
         lesson_id = f"{volume['code']}{n:02d}"
-        ref["lessons"][lesson_id] = {"title": titles.get(n, "") if kangxuan else lesson_title(src, volume["layout"], n),
+        ref["lessons"][lesson_id] = {"title": titles.get(n, "") if kangxuan else raw.get("title") or lesson_title(src, volume["layout"], n),
                                      "習寫字": raw["basic_chars"], "認讀字": raw["extended_chars"]}
         for ch in raw["basic_chars"] + raw["extended_chars"]:
             entries = char_index.get(ch)

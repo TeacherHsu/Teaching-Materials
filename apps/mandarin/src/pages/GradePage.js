@@ -124,9 +124,11 @@ export function GradePage(courseIndex, gradeNo, volumeCode = null) {
       for (const [start, end] of [[1, 6], [7, 12]]) {
         const group = items.filter(({ lesson }) => lesson.lesson_no >= start && lesson.lesson_no <= end);
         if (!group.length) continue;
+        // 六下只有 9 課：標題寫實際的最後一課，不寫固定的 12
+        const last = Math.max(...group.map(({ lesson }) => lesson.lesson_no));
         const details = h('details', { class: 'course-group' });
         details.appendChild(h('summary', { class: 'course-group__summary' }, [
-          h('span', {}, `第 ${start}～${end} 課`),
+          h('span', {}, `第 ${start}～${last} 課`),
           h('span', { class: 'course-group__count' }, `${group.length} 課`),
         ]));
         details.appendChild(makeGrid(group));

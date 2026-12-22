@@ -1,0 +1,1763 @@
+{
+  "lesson_id": "115BG6H04",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "童年你我他"
+  },
+  "lesson_no": 4,
+  "title": "王戎辨苦李",
+  "author": "劉義慶",
+  "blurb": "七歲的王戎看一眼就猜出李子是苦的，他是怎麼判斷的呢？",
+  "characters": [
+    {
+      "char": "戎",
+      "zhuyin": "ㄖㄨㄥˊ",
+      "stroke_count": 6,
+      "radical": "戈",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "戎裝",
+        "投筆從戎"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=戎",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "李",
+      "zhuyin": "ㄌㄧˇ",
+      "stroke_count": 7,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "行李",
+        "桃李",
+        "行李箱"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=李",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "劉",
+      "zhuyin": "ㄌㄧㄡˊ",
+      "stroke_count": 15,
+      "radical": "刀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=劉",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專未列造詞"
+    },
+    {
+      "char": "彙",
+      "zhuyin": "ㄏㄨㄟˋ",
+      "stroke_count": 13,
+      "radical": "彐",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "彙報",
+        "彙集",
+        "彙整"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=彙",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "軼",
+      "zhuyin": "ㄧˋ",
+      "stroke_count": 12,
+      "radical": "車",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "軼事",
+        "軼聞"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=軼",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "撰",
+      "zhuyin": "ㄓㄨㄢˋ",
+      "stroke_count": 15,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "撰文",
+        "杜撰",
+        "撰寫"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=撰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "雋",
+      "zhuyin": "ㄐㄩㄢˋ",
+      "stroke_count": 12,
+      "radical": "隹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "雋語",
+        "雋永"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=雋",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "遣",
+      "zhuyin": "ㄑㄧㄢˇ",
+      "stroke_count": 14,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "調遣",
+        "排遣",
+        "遣返"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "栩",
+      "zhuyin": "ㄒㄩˇ",
+      "stroke_count": 10,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "栩栩",
+        "栩栩如生"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=栩",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "唯",
+      "zhuyin": "ㄨㄟˊ",
+      "stroke_count": 11,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "唯獨",
+        "唯恐",
+        "唯一"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=唯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "濬",
+      "zhuyin": "ㄐㄩㄣˋ",
+      "stroke_count": 17,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "疏濬",
+        "濬河"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=濬",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "纍",
+      "zhuyin": "ㄌㄟˊ",
+      "stroke_count": 21,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "纍纍",
+        "結實纍纍"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=纍",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "澀",
+      "zhuyin": "ㄙㄜˋ",
+      "stroke_count": 17,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "青澀",
+        "艱澀",
+        "苦澀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=澀",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "賅",
+      "zhuyin": "ㄍㄞ",
+      "stroke_count": 13,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "賅博",
+        "言簡意賅"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=賅",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "敘",
+      "zhuyin": "ㄒㄩˋ",
+      "stroke_count": 11,
+      "radical": "攴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "敘舊",
+        "敘說",
+        "敘述"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=敘",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H04:134046e8",
+      "word": "戎",
+      "zhuyin": "ㄖㄨㄥˊ",
+      "meaning": "軍事、作戰",
+      "example_sentence": "照片裡的曾祖父一身戎裝，看起來很有精神。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:f055745f",
+      "word": "李",
+      "zhuyin": "ㄌㄧˇ",
+      "meaning": "植物名。春天開白花，熟時為紅紫色或黃色，味酸，可供生食或作蜜餞",
+      "example_sentence": "夏天到了，水果攤上擺著一籃紅色的李子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:d14fe2bf",
+      "word": "劉",
+      "zhuyin": "ㄌㄧㄡˊ",
+      "meaning": "姓",
+      "example_sentence": "「劉」是常見的姓，點名時常能聽到。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:72f33e73",
+      "word": "彙整",
+      "zhuyin": "ㄏㄨㄟˋ ㄓㄥˇ",
+      "meaning": "聚集整理",
+      "example_sentence": "小組長把大家的意見彙整成一張表。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:558dbaf5",
+      "word": "軼聞",
+      "zhuyin": "ㄧˋ ㄨㄣˊ",
+      "meaning": "不見於正式記載的雜談瑣聞",
+      "example_sentence": "導覽員分享了許多古人的軼聞，聽起來很新奇。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:696010d6",
+      "word": "編撰",
+      "zhuyin": "ㄅㄧㄢ ㄓㄨㄢˋ",
+      "meaning": "編寫撰述",
+      "example_sentence": "老師們合力編撰一本介紹家鄉的小書。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:afa2d42b",
+      "word": "遣辭",
+      "zhuyin": "ㄑㄧㄢˇ ㄘˊ",
+      "meaning": "用辭",
+      "example_sentence": "寫道歉卡片時，遣辭要誠懇有禮貌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:63566c6e",
+      "word": "栩栩如生",
+      "zhuyin": "ㄒㄩˇ ㄒㄩˇ ㄖㄨˊ ㄕㄥ",
+      "meaning": "形貌生動逼真，像真的一樣",
+      "example_sentence": "哥哥用黏土捏的小鳥栩栩如生，好像會飛走。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:b3a72791",
+      "word": "唯",
+      "zhuyin": "ㄨㄟˊ",
+      "meaning": "獨、只有",
+      "example_sentence": "大家都舉手了，唯有他還在思考。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:c770af3a",
+      "word": "濬",
+      "zhuyin": "ㄐㄩㄣˋ",
+      "meaning": "疏通或挖深水道",
+      "example_sentence": "颱風季前，工人先疏濬水溝，排水才順暢。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:02e5557c",
+      "word": "結實纍纍",
+      "zhuyin": "ㄐㄧㄝˊ ㄕˊ ㄌㄟˊ ㄌㄟˊ",
+      "meaning": "形容果實繁多、累積的樣子",
+      "example_sentence": "秋天的柿子樹結實纍纍，樹枝都垂下來了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:20e6ad87",
+      "word": "苦澀",
+      "zhuyin": "ㄎㄨˇ ㄙㄜˋ",
+      "meaning": "味道又苦又澀",
+      "example_sentence": "這杯茶泡得太久，喝起來有點苦澀。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:4d697b06",
+      "word": "言簡意賅",
+      "zhuyin": "ㄧㄢˊ ㄐㄧㄢˇ ㄧˋ ㄍㄞ",
+      "meaning": "言辭簡單而要義賅括",
+      "example_sentence": "班長的提醒言簡意賅，大家一聽就懂。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:9783e1f0",
+      "word": "敘寫",
+      "zhuyin": "ㄒㄩˋ ㄒㄧㄝˇ",
+      "meaning": "描述撰寫",
+      "example_sentence": "這篇日記敘寫了我和阿公釣魚的一天。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H04:d8e2fd99",
+      "word": "雋永",
+      "zhuyin": "ㄐㄩㄢˋ ㄩㄥˇ",
+      "meaning": "意義深長而耐人尋味",
+      "example_sentence": "這首短詩很雋永，讀完還會一直回想。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H04:11337a97",
+      "idiom": "投筆從戎",
+      "definition": "戎，指軍隊或戰爭。投筆從戎指棄文從軍。",
+      "related_char": "戎",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:a67b22fd",
+      "idiom": "投桃報李",
+      "definition": "比喻彼此間的贈答。",
+      "related_char": "李",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:83bb937c",
+      "idiom": "憑空杜撰",
+      "definition": "私自設想，完全沒有依據。",
+      "related_char": "撰",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:fcaf7ca4",
+      "idiom": "調兵遣將",
+      "definition": "調遣士兵，派任將領。泛指部署人力。",
+      "related_char": "遣",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:9b03f984",
+      "idiom": "唯利是圖",
+      "definition": "只要有利益，什麼事都可以做。",
+      "related_char": "唯",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:e3536fa1",
+      "idiom": "阮囊羞澀",
+      "definition": "形容自己貧困窘乏，一無所有。",
+      "related_char": "澀",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H04:27208f50",
+      "idiom": "平鋪直敘",
+      "definition": "無曲折雕飾，只按次序平淡的敘述。",
+      "related_char": "敘",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H04:投筆從戎:8903acb8",
+      "idiom_id": "idiom:115BG6H04:11337a97",
+      "rewritten": "故事裡的書生投筆從戎，放下毛筆去保衛國家。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:投桃報李:c8535abd",
+      "idiom_id": "idiom:115BG6H04:a67b22fd",
+      "rewritten": "鄰居送我們青菜，媽媽回送水果，正是投桃報李。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:憑空杜撰:96d79e79",
+      "idiom_id": "idiom:115BG6H04:83bb937c",
+      "rewritten": "寫觀察日記要記真實的情形，不能憑空杜撰。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:調兵遣將:30abf27e",
+      "idiom_id": "idiom:115BG6H04:fcaf7ca4",
+      "rewritten": "打躲避球前，隊長調兵遣將，安排每個人的位置。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:唯利是圖:fe0b132d",
+      "idiom_id": "idiom:115BG6H04:9b03f984",
+      "rewritten": "做生意要講誠信，不可以唯利是圖、只想賺錢。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:阮囊羞澀:2fa59cef",
+      "idiom_id": "idiom:115BG6H04:e3536fa1",
+      "rewritten": "月底阮囊羞澀，哥哥決定先不買新玩具。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H04:平鋪直敘:9389829e",
+      "idiom_id": "idiom:115BG6H04:27208f50",
+      "rewritten": "他平鋪直敘的說出經過，沒有加油添醋。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H04:7b35ae19",
+      "category": "短語練習",
+      "head": "將（名詞）（名詞）（動詞）得（四字形容詞）",
+      "structure": "將＋名詞（事物）、名詞（事物）＋動詞（動作）＋得＋四字形容詞（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "將顏色、線條搭配得恰到好處。",
+        "將道理、例子說明得清清楚楚。",
+        "將書本、文具收拾得乾乾淨淨。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H04:5a5a13de",
+      "category": "短語練習",
+      "head": "（動詞）（名詞）（四字形容詞）的（名詞）",
+      "structure": "動詞（動作）＋名詞（誰）＋四字形容詞（個性怎樣）＋的＋名詞（狀態）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "演出小狗忠心耿耿的模樣。",
+        "寫出奶奶慈祥和藹的笑容。",
+        "畫出弟弟活潑好動的神情。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H04:7520a0fd",
+      "category": "造句練習",
+      "head": "栩栩如生",
+      "structure": "栩栩如生",
+      "description": "形貌生動逼真，像真的一樣。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "博物館裡的恐龍模型栩栩如生。",
+        "她把故事中的人物畫得栩栩如生。",
+        "這隻紙摺的蝴蝶栩栩如生，像停在花上。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H04:29415722",
+      "category": "造句練習",
+      "head": "結實纍纍",
+      "structure": "結實纍纍",
+      "description": "形容果實繁多、累積的樣子。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "果園裡的芒果樹結實纍纍，香味四處飄散。",
+        "看到結實纍纍的葡萄架，阿公笑得很開心。",
+        "這棵木瓜樹結實纍纍，再過幾週就能採收。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H04:5e5e6c60",
+      "category": "造句練習",
+      "head": "不為所動",
+      "structure": "不為所動",
+      "description": "心意已定，不因任何人或事而改變。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "電視聲音很大，他仍不為所動的寫功課。",
+        "看到零食廣告，姊姊不為所動，堅持先吃飯。",
+        "同學約他抄答案，他完全不為所動。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H04:c19505ff",
+      "category": "句型練習",
+      "head": "……甚至……",
+      "structure": "遞進複句──（原本狀態就已經有別於常態），甚至（更加劇的狀態）。",
+      "description": "先說已經很特別的情形，再說更特別的情形。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "今天的風很大，甚至把帽子吹到樹上。",
+        "他很喜歡恐龍，甚至能背出幾十種名稱。",
+        "這本書太精彩了，我甚至忘了吃點心。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H04:41135110",
+      "figure": "映襯",
+      "note": "把不同或相反的事物放在一起比較，讓特點更明顯。",
+      "example": "下課鐘一響，同學﹁衝向操場﹂，只有他﹁留在座位﹂看書。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H04:d43a51b7",
+      "para_no": 1,
+      "summary": "前言先交代故事來自哪本書、想傳達的道理，以及它在文學上的價值。",
+      "structure_role": "前言",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "is_part": true,
+      "structure_block": "前言"
+    },
+    {
+      "id": "paragraph_summary:115BG6H04:42e47b34",
+      "para_no": 2,
+      "summary": "原文敘述七歲的王戎看見結實纍纍的李樹，別人搶著摘，他卻推測果子很苦，結果真的沒錯。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "is_part": true,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H04:a6de55cf",
+      "para_no": 3,
+      "summary": "注釋解釋古文裡較難懂的字詞和句子。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "is_part": true,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H04:5498a5b6",
+      "para_no": 4,
+      "summary": "語譯用現代白話把整個故事重新說一次。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "is_part": true,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H04:c46f63ad",
+      "para_no": 5,
+      "summary": "賞析說明這篇短文言簡意賅，靠對比和問答表現王戎敏銳的觀察力。",
+      "structure_role": "賞析",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "is_part": true,
+      "structure_block": "賞析"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H04:f92f1c31",
+    "gist": "王戎看到路邊結滿果子的李樹卻沒人摘，推想李子一定很苦，同伴嘗過後證明他說得對。",
+    "theme": "做事前先仔細觀察、動腦想一想，不要只跟著別人行動。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H04:vague",
+        "type": "vague",
+        "text": "課文講了一個古時候小朋友的故事，讀起來很有趣。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H04:offtopic",
+        "type": "offtopic",
+        "text": "課文教大家怎樣種李樹，才能讓果子又甜又多。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H04:8b283df8",
+      "stem": "請把王戎的故事分成「原因、經過、結果」三部分說一說。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "原因：王戎和同伴出遊。經過：別人搶摘李子，他不動並說明理由。結果：李子果然是苦的。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H04:2dffcb6a",
+      "stem": "孩子們玩耍時看到了什麼？大家怎麼做？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "看到路邊長滿果子的李樹。多數孩子跑去摘，王戎站著不動。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H04:44fc819c",
+      "stem": "作者用什麼方法讓我們知道王戎心裡的想法？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "用問答。有人問他為什麼不摘，王戎回答時說出自己的推理。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H04:1b471813",
+      "stem": "故事的結尾是怎麼寫的？有什麼效果？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "只用幾個字寫出嘗過後證實了，簡短有力。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H04:97179814",
+      "stem": "故事裡兩次摘取李子，有什麼相同和不同？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "相同：都是摘路邊樹上的李子。不同：第一次沒多想就摘，第二次是為了確認王戎說得對不對。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H04:d3ffd268",
+      "stem": "面對同一棵李樹，王戎和其他孩子的做法有什麼不同？原因是什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "別的孩子看到果子就去摘，沒多想；王戎先想「路邊的果子為什麼沒人摘」，判斷是苦的。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H04:9d3adce5",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "戎",
+          "zhuyin": "ㄖㄨㄥˊ",
+          "example": "投筆從戎"
+        },
+        {
+          "char": "戒",
+          "zhuyin": null,
+          "example": "戒指"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:d34702f2",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "劉",
+          "zhuyin": "ㄌㄧㄡˊ",
+          "example": "劉先生"
+        },
+        {
+          "char": "瀏",
+          "zhuyin": null,
+          "example": "瀏覽"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:4cbdaa30",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "軼",
+          "zhuyin": "ㄧˋ",
+          "example": "軼事"
+        },
+        {
+          "char": "佚",
+          "zhuyin": null,
+          "example": "佚名"
+        },
+        {
+          "char": "跌",
+          "zhuyin": null,
+          "example": "跌落"
+        },
+        {
+          "char": "迭",
+          "zhuyin": null,
+          "example": "更迭"
+        },
+        {
+          "char": "秩",
+          "zhuyin": null,
+          "example": "秩序"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:bdfa6ebe",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "遣",
+          "zhuyin": "ㄑㄧㄢˇ",
+          "example": "消遣"
+        },
+        {
+          "char": "遺",
+          "zhuyin": null,
+          "example": "遺落"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:c782338a",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "栩",
+          "zhuyin": "ㄒㄩˇ",
+          "example": "栩栩"
+        },
+        {
+          "char": "詡",
+          "zhuyin": null,
+          "example": "自詡"
+        },
+        {
+          "char": "翔",
+          "zhuyin": null,
+          "example": "飛翔"
+        },
+        {
+          "char": "翻",
+          "zhuyin": null,
+          "example": "翻身"
+        },
+        {
+          "char": "翅",
+          "zhuyin": null,
+          "example": "翅膀"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:cc88e150",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "纍",
+          "zhuyin": "ㄌㄟˊ",
+          "example": "果實纍纍"
+        },
+        {
+          "char": "壘",
+          "zhuyin": null,
+          "example": "堡壘"
+        },
+        {
+          "char": "疊",
+          "zhuyin": null,
+          "example": "堆疊"
+        },
+        {
+          "char": "儡",
+          "zhuyin": null,
+          "example": "傀儡"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H04:19513ca4",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "賅",
+          "zhuyin": "ㄍㄞ",
+          "example": "言簡意賅"
+        },
+        {
+          "char": "刻",
+          "zhuyin": null,
+          "example": "刻骨銘心"
+        },
+        {
+          "char": "核",
+          "zhuyin": null,
+          "example": "核能"
+        },
+        {
+          "char": "劾",
+          "zhuyin": null,
+          "example": "彈劾"
+        },
+        {
+          "char": "咳",
+          "zhuyin": null,
+          "example": "咳嗽"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H04:01",
+      "passage": "王戎和同伴出遊時，看見路邊有一棵結滿果實的李樹。",
+      "stem": "王戎和同伴出遊時，看見路邊有一棵結滿果實的李樹。",
+      "question": "他們在路邊看見什麼樹？",
+      "options": [
+        "李樹",
+        "松樹",
+        "榕樹"
+      ],
+      "answer": "李樹",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H04:02",
+      "passage": "大家爭著跑去摘果子，只有王戎站在原地不動。",
+      "stem": "大家爭著跑去摘果子，只有王戎站在原地不動。",
+      "question": "誰沒有跑去摘果子？",
+      "options": [
+        "王戎",
+        "所有的孩子",
+        "種樹的人"
+      ],
+      "answer": "王戎",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H04:03",
+      "passage": "王戎認為路邊果子這麼多卻沒人摘，味道一定是苦的。",
+      "stem": "王戎認為路邊果子這麼多卻沒人摘，味道一定是苦的。",
+      "question": "王戎猜這些李子是什麼味道？",
+      "options": [
+        "苦的",
+        "甜的",
+        "鹹的"
+      ],
+      "answer": "苦的",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ],
+      "4": [
+        "戎",
+        "李",
+        "劉",
+        "彙",
+        "軼",
+        "撰",
+        "雋",
+        "遣",
+        "栩",
+        "唯",
+        "濬",
+        "纍",
+        "澀",
+        "賅",
+        "敘"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:b3df128f",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%88%8E%E6%9D%8E%E5%8A%89%E5%BD%99%E8%BB%BC%E6%92%B0%E9%9B%8B%E9%81%A3%E6%A0%A9%E5%94%AF%E6%BF%AC%E7%BA%8D%E6%BE%80%E8%B3%85%E6%95%98",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第4課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 1 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H04:01",
+      "pattern_ref": "sentence_pattern:115BG6H04:5a5a13de",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（動詞）（名詞）（四字形容詞）的（名詞）",
+        "examples": [],
+        "structure": "動詞（動作）＋名詞（誰）＋四字形容詞（個性怎樣）＋的＋名詞（狀態）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "動作",
+          "ask": "用什麼方式表現？"
+        },
+        {
+          "role": "who",
+          "label": "誰",
+          "ask": "表現的是誰？"
+        },
+        {
+          "role": "adj",
+          "label": "個性",
+          "ask": "他的個性怎麼樣？"
+        },
+        {
+          "fixed": "的模樣"
+        }
+      ],
+      "explain": "先說動作和人物，再用四個字說個性，最後接「的模樣」。",
+      "example": {
+        "chunks": [
+          "表現",
+          "弟弟",
+          "天真可愛",
+          "的模樣"
+        ]
+      },
+      "bank": [
+        {
+          "text": "畫出",
+          "role": "verb"
+        },
+        {
+          "text": "演出",
+          "role": "verb"
+        },
+        {
+          "text": "寫出",
+          "role": "verb"
+        },
+        {
+          "text": "爺爺",
+          "role": "who"
+        },
+        {
+          "text": "妹妹",
+          "role": "who"
+        },
+        {
+          "text": "店員",
+          "role": "who"
+        },
+        {
+          "text": "慈祥和藹",
+          "role": "adj"
+        },
+        {
+          "text": "活潑好動",
+          "role": "adj"
+        },
+        {
+          "text": "認真負責",
+          "role": "adj"
+        }
+      ],
+      "accepted": [
+        [
+          "畫出",
+          "爺爺",
+          "慈祥和藹",
+          "的模樣"
+        ],
+        [
+          "畫出",
+          "爺爺",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "畫出",
+          "妹妹",
+          "活潑好動",
+          "的模樣"
+        ],
+        [
+          "畫出",
+          "妹妹",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "畫出",
+          "店員",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "演出",
+          "爺爺",
+          "慈祥和藹",
+          "的模樣"
+        ],
+        [
+          "演出",
+          "爺爺",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "演出",
+          "妹妹",
+          "活潑好動",
+          "的模樣"
+        ],
+        [
+          "演出",
+          "妹妹",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "演出",
+          "店員",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "寫出",
+          "爺爺",
+          "慈祥和藹",
+          "的模樣"
+        ],
+        [
+          "寫出",
+          "爺爺",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "寫出",
+          "妹妹",
+          "活潑好動",
+          "的模樣"
+        ],
+        [
+          "寫出",
+          "妹妹",
+          "認真負責",
+          "的模樣"
+        ],
+        [
+          "寫出",
+          "店員",
+          "認真負責",
+          "的模樣"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "畫出",
+            "爺爺",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」多半形容小孩。爺爺可以換成「慈祥和藹」試試。"
+        },
+        {
+          "chunks": [
+            "畫出",
+            "妹妹",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "畫出",
+            "店員",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "畫出",
+            "店員",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」常形容小孩子，形容店員要想一想。"
+        },
+        {
+          "chunks": [
+            "演出",
+            "爺爺",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」多半形容小孩。爺爺可以換成「慈祥和藹」試試。"
+        },
+        {
+          "chunks": [
+            "演出",
+            "妹妹",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "演出",
+            "店員",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "演出",
+            "店員",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」常形容小孩子，形容店員要想一想。"
+        },
+        {
+          "chunks": [
+            "寫出",
+            "爺爺",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」多半形容小孩。爺爺可以換成「慈祥和藹」試試。"
+        },
+        {
+          "chunks": [
+            "寫出",
+            "妹妹",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "寫出",
+            "店員",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「慈祥和藹」多用來形容長輩。"
+        },
+        {
+          "chunks": [
+            "寫出",
+            "店員",
+            "活潑好動",
+            "的模樣"
+          ],
+          "feedback": "順序對了。「活潑好動」常形容小孩子，形容店員要想一想。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友在圖畫紙上畫笑咪咪的爺爺",
+            "prompt": "a child drawing a portrait of a kind smiling grandfather on paper with crayons, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H04-grandpa"
+          },
+          "image_hint": "看圖：小朋友用什麼方式表現爺爺？爺爺看起來怎麼樣？",
+          "answer": [
+            "畫出",
+            "爺爺",
+            "慈祥和藹",
+            "的模樣"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "畫出爺爺慈祥和藹的模樣",
+                "correct": true,
+                "feedback": "對！畫出爺爺慈祥和藹的模樣。"
+              },
+              {
+                "text": "畫出爺爺活潑好動的模樣",
+                "correct": false,
+                "feedback": "圖裡的爺爺笑咪咪的，用「慈祥和藹」更合適。"
+              }
+            ]
+          },
+          "scene": "紙上的爺爺笑得很親切。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "舞臺上一個孩子扮成蹦蹦跳跳的小妹妹",
+            "prompt": "a child on a small stage acting as an energetic little girl jumping around, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H04-sister"
+          },
+          "image_hint": "看圖：舞臺上的同學在扮演誰？動作怎麼樣？",
+          "answer": [
+            "演出",
+            "妹妹",
+            "活潑好動",
+            "的模樣"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "演出妹妹活潑好動的模樣",
+                "correct": true,
+                "feedback": "對！演出妹妹活潑好動的模樣。"
+              },
+              {
+                "text": "寫出妹妹活潑好動的模樣",
+                "correct": false,
+                "feedback": "圖裡是在舞臺上表演，要用「演出」。"
+              }
+            ]
+          },
+          "scene": "臺上的孩子蹦蹦跳跳。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友在作文簿寫字，想著仔細排貨的店員",
+            "prompt": "a child writing in a notebook while imagining a shop clerk carefully arranging goods on a shelf, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H04-clerk"
+          },
+          "image_hint": "看圖：小朋友在紙上寫什麼？寫的人工作認不認真？",
+          "answer": [
+            "寫出",
+            "店員",
+            "認真負責",
+            "的模樣"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "寫出店員認真負責的模樣",
+                "correct": true,
+                "feedback": "對！寫出店員認真負責的模樣。"
+              },
+              {
+                "text": "演出店員認真負責的模樣",
+                "correct": false,
+                "feedback": "圖裡是在寫字，要用「寫出」。"
+              }
+            ]
+          },
+          "scene": "作文裡記下店員仔細排貨的樣子。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H04:own01",
+      "stem": "看到很多人都在做同一件事時，你可以先想哪些問題？",
+      "answer_hint": "自由回答，例如：先想這樣安全嗎？為什麼要做？我真的需要嗎？",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H04:48e0e91e",
+      "stem": "如果王戎猜到李子是苦的，卻還是跟著大家去摘，故事會變得怎樣？",
+      "answer_hint": "自由回答，例如：他就和別人沒什麼不同，看不出觀察力，故事也不特別了。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H04:97179814",
+      "stem": "你覺得這一課想告訴我們什麼看法？",
+      "answer_hint": "自由回答，例如：要多觀察身邊的細節，也要相信自己想清楚後的判斷。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H04",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "閱讀任務卡",
+    "situation": "老師在圖書角放了一張小組閱讀任務卡。",
+    "title": "古人故事任務卡",
+    "passage": "本週請各組讀一則古人的小故事。\n先找出人物和事情經過，再彙整成三句話。\n報告時要言簡意賅，每組最多兩分鐘。\n想畫圖的組別，可以把人物畫得栩栩如生。",
+    "signature": "閱讀小老師",
+    "lesson_words": [
+      "彙整",
+      "言簡意賅",
+      "栩栩如生"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H04:q1",
+        "question": "讀完故事後，要整理成幾句話？",
+        "options": [
+          "三句話",
+          "十句話",
+          "不用整理"
+        ],
+        "answer": "三句話",
+        "explanation": "任務卡寫：「彙整成三句話。」",
+        "evidence": [
+          "三句話"
+        ]
+      },
+      {
+        "id": "application:115BG6H04:q2",
+        "question": "每一組報告最多可以用多久？",
+        "options": [
+          "兩分鐘",
+          "二十分鐘",
+          "一整節課"
+        ],
+        "answer": "兩分鐘",
+        "explanation": "任務卡寫：「每組最多兩分鐘。」",
+        "evidence": [
+          "兩分鐘"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H04:response",
+      "question": "小組討論時，你的看法和大家不同，你會怎麼說？",
+      "options": [
+        "我有另一個想法，可以聽我說說看嗎？",
+        "你們都錯了，聽我的就對了。",
+        "算了，我什麼都不說。"
+      ],
+      "answer": "我有另一個想法，可以聽我說說看嗎？",
+      "explanation": "有自己的看法可以好好提出來，也要聽聽別人的理由。"
+    },
+    "write": {
+      "prompt": "用「……甚至……」寫一句，說說你很投入的一件事。",
+      "model": "我很喜歡這本故事書，甚至連午休都想著它。",
+      "pattern_id": "sentence_pattern:115BG6H04:c19505ff"
+    }
+  }
+}

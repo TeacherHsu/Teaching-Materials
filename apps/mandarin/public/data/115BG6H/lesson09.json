@@ -1,0 +1,1935 @@
+{
+  "lesson_id": "115BG6H09",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "成長與祝福"
+  },
+  "lesson_no": 9,
+  "title": "雛鳥試飛",
+  "author": "趙天儀",
+  "blurb": "看小雛鳥練習起飛，感受不怕風浪、勇敢嘗試的力量。",
+  "characters": [
+    {
+      "char": "雛",
+      "zhuyin": "ㄔㄨˊ",
+      "stroke_count": 18,
+      "radical": "隹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "雛形",
+        "雛鳥",
+        "雛菊"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=雛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "膛",
+      "zhuyin": "ㄊㄤˊ",
+      "stroke_count": 15,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "槍膛",
+        "胸膛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=膛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "芒",
+      "zhuyin": "ㄇㄤˊ",
+      "stroke_count": 7,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "芒果",
+        "鋒芒",
+        "光芒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=芒",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "啾",
+      "zhuyin": "ㄐㄧㄡ",
+      "stroke_count": 12,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "啁啾",
+        "啾啾"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=啾",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "拙",
+      "zhuyin": "ㄓㄨㄛˊ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "口拙",
+        "拙見",
+        "笨拙"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拙",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "懼",
+      "zhuyin": "ㄐㄩˋ",
+      "stroke_count": 21,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "恐懼",
+        "畏懼",
+        "懼怕"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=懼",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "凶",
+      "zhuyin": "ㄒㄩㄥ",
+      "stroke_count": 4,
+      "radical": "凵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "凶險",
+        "凶猛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=凶",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "漲",
+      "zhuyin": "ㄓㄤˇ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "高漲",
+        "漲跌",
+        "漲價"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=漲",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鷗",
+      "zhuyin": "ㄡ",
+      "stroke_count": 22,
+      "radical": "鳥",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "沙鷗",
+        "海鷗",
+        "燕鷗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鷗",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嘹",
+      "zhuyin": "ㄌㄧㄠˊ",
+      "stroke_count": 15,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嘹亮"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嘹",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "滔",
+      "zhuyin": "ㄊㄠ",
+      "stroke_count": 13,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "滔天",
+        "滔滔不絕",
+        "滔滔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滔",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "濤",
+      "zhuyin": "ㄊㄠˊ",
+      "stroke_count": 17,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "浪濤",
+        "海濤",
+        "波濤"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=濤",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "襲",
+      "zhuyin": "ㄒㄧˊ",
+      "stroke_count": 22,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "突襲",
+        "吹襲",
+        "襲擊"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=襲",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "陷",
+      "zhuyin": "ㄒㄧㄢˋ",
+      "stroke_count": 11,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "淪陷",
+        "陷害",
+        "陷入"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=陷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "阱",
+      "zhuyin": "ㄐㄧㄥˇ",
+      "stroke_count": 7,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "陷阱"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=阱",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嫩",
+      "zhuyin": "ㄋㄣˋ",
+      "stroke_count": 14,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嫩芽",
+        "嬌嫩",
+        "稚嫩"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嫩",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "畏",
+      "zhuyin": "ㄨㄟˋ",
+      "stroke_count": 9,
+      "radical": "田",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "畏怯",
+        "畏罪",
+        "畏懼"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=畏",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H09:92f55bfe",
+      "word": "雛鳥",
+      "zhuyin": "ㄔㄨˊ ㄋㄧㄠˇ",
+      "meaning": "幼鳥",
+      "example_sentence": "巢裡的雛鳥張開嘴巴，等著鳥媽媽餵食。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:01f6359d",
+      "word": "胸膛",
+      "zhuyin": "ㄒㄩㄥ ㄊㄤˊ",
+      "meaning": "胸部",
+      "example_sentence": "得到獎狀後，弟弟挺起胸膛，走得很神氣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:af41d2fa",
+      "word": "光芒",
+      "zhuyin": "ㄍㄨㄤ ㄇㄤˊ",
+      "meaning": "四散射出的光線",
+      "example_sentence": "清晨的太陽發出金色的光芒。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:af492121",
+      "word": "啾啾",
+      "zhuyin": "ㄐㄧㄡ ㄐㄧㄡ",
+      "meaning": "形容鳥蟲的鳴聲",
+      "example_sentence": "窗外的小鳥啾啾叫，好像在說早安。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:62f185a1",
+      "word": "稚拙",
+      "zhuyin": "ㄓˋ ㄓㄨㄛˊ",
+      "meaning": "幼稚樸拙。多用以形容人的行為或作品等",
+      "example_sentence": "弟弟用稚拙的筆畫，寫下自己的名字。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:34568c42",
+      "word": "懼",
+      "zhuyin": "ㄐㄩˋ",
+      "meaning": "害怕",
+      "example_sentence": "消防員不懼辛苦，努力保護大家的安全。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:58f45452",
+      "word": "凶",
+      "zhuyin": "ㄒㄩㄥ",
+      "meaning": "厲害、激烈",
+      "example_sentence": "這場雨下得很凶，我們先在走廊等一等。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:37e6a875",
+      "word": "漲潮",
+      "zhuyin": "ㄓㄤˇ ㄔㄠˊ",
+      "meaning": "由於太陽和月亮之間的引力作用，使得海洋水位上升的現象",
+      "example_sentence": "漲潮時海水慢慢升高，我們退到安全的地方。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:e0c57f4f",
+      "word": "海鷗",
+      "zhuyin": "ㄏㄞˇ ㄡ",
+      "meaning": "動物名。廣泛分布於世界各海洋上空，體色以白色為主，頭、尾、背等呈黑褐色。擅長游泳及飛行",
+      "example_sentence": "幾隻海鷗在港口上空盤旋。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:44cfe446",
+      "word": "嘹亮",
+      "zhuyin": "ㄌㄧㄠˊ ㄌㄧㄤˋ",
+      "meaning": "聲音清澈響亮",
+      "example_sentence": "操場上傳來嘹亮的歌聲。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:be37be5a",
+      "word": "滔滔",
+      "zhuyin": "ㄊㄠ ㄊㄠ",
+      "meaning": "水流滾滾不絕的樣子",
+      "example_sentence": "大雨過後溪水滔滔，我們不可以靠近溪邊。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:ff020803",
+      "word": "波濤",
+      "zhuyin": "ㄅㄛ ㄊㄠˊ",
+      "meaning": "大波浪",
+      "example_sentence": "從船上望出去，海面波濤起伏。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:b570f1a9",
+      "word": "襲擊",
+      "zhuyin": "ㄒㄧˊ ㄐㄧˊ",
+      "meaning": "趁人沒有防備的時候，突然發動攻擊",
+      "example_sentence": "寒流半夜襲擊北部，早上大家都穿上厚外套。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:d0a9f7ee",
+      "word": "陷阱",
+      "zhuyin": "ㄒㄧㄢˋ ㄐㄧㄥˇ",
+      "meaning": "害人的計謀",
+      "example_sentence": "中獎簡訊可能是陷阱，不要隨便點進去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:a1edfd39",
+      "word": "稚嫩",
+      "zhuyin": "ㄓˋ ㄋㄣˋ",
+      "meaning": "幼小、細嫩",
+      "example_sentence": "小班弟妹用稚嫩的聲音唱生日歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H09:122c2ec4",
+      "word": "畏懼",
+      "zhuyin": "ㄨㄟˋ ㄐㄩˋ",
+      "meaning": "害怕、恐懼",
+      "example_sentence": "上臺讓我有點畏懼，練習幾次後就比較安心了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H09:2c6785dd",
+      "idiom": "初露鋒芒",
+      "definition": "鋒芒，刀劍的尖刃。初露鋒芒比喻剛開始顯露出才能和力量。",
+      "related_char": "芒",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:ea713520",
+      "idiom": "勤能補拙",
+      "definition": "勤奮努力可以彌補天賦的不足。",
+      "related_char": "拙",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:64592e3d",
+      "idiom": "凶神惡煞",
+      "definition": "凶惡的神魔。用以指凶惡的人。",
+      "related_char": "凶",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:10baf296",
+      "idiom": "水漲船高",
+      "definition": "比喻人或事物，隨著憑藉對象的增長而提升。",
+      "related_char": "漲",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:fc0fc5c6",
+      "idiom": "滔天大罪",
+      "definition": "形容極大的罪行。",
+      "related_char": "滔",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:0046c59b",
+      "idiom": "驚濤駭浪",
+      "definition": "猛烈的風浪。後亦比喻險惡的環境。",
+      "related_char": "濤",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:debe7dd4",
+      "idiom": "衝鋒陷陣",
+      "definition": "深入敵方陣地向敵人攻擊。形容英勇作戰。",
+      "related_char": "陷",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H09:4693142c",
+      "idiom": "畏首畏尾",
+      "definition": "前也畏懼，後也畏懼。後用「畏首畏尾」形容疑慮顧忌，膽小怕事。",
+      "related_char": "畏",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H09:初露鋒芒:d6915339",
+      "idiom_id": "idiom:115BG6H09:2c6785dd",
+      "rewritten": "她第一次參加朗讀比賽就得獎，可說是初露鋒芒。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:勤能補拙:314c6424",
+      "idiom_id": "idiom:115BG6H09:ea713520",
+      "rewritten": "我跳繩學得慢，但天天練習，勤能補拙，終於跳過二十下。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:凶神惡煞:92aef297",
+      "idiom_id": "idiom:115BG6H09:64592e3d",
+      "rewritten": "戲臺上的門神畫得凶神惡煞，其實是在守護大家。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:水漲船高:865cafbc",
+      "idiom_id": "idiom:115BG6H09:10baf296",
+      "rewritten": "夜市越來越熱鬧，附近店面的租金也水漲船高。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:滔天大罪:92e67c97",
+      "idiom_id": "idiom:115BG6H09:fc0fc5c6",
+      "rewritten": "童話裡的大臣偷走全城的糧食，犯下滔天大罪。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:驚濤駭浪:c65e3ea8",
+      "idiom_id": "idiom:115BG6H09:0046c59b",
+      "rewritten": "老船長經歷過許多驚濤駭浪，仍平安把船開回港口。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:衝鋒陷陣:01caed02",
+      "idiom_id": "idiom:115BG6H09:debe7dd4",
+      "rewritten": "故事裡的將軍騎著馬衝鋒陷陣，帶領士兵保衛家鄉。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H09:畏首畏尾:0805f848",
+      "idiom_id": "idiom:115BG6H09:4693142c",
+      "rewritten": "想學新東西就大方嘗試，不要畏首畏尾。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H09:f786f181",
+      "category": "短語練習",
+      "head": "疊字（副詞）（動詞）著疊字（形容詞）的（名詞）",
+      "structure": "疊字副詞＋動詞（動作）＋著＋疊字形容詞（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "輕輕搖晃著小小的鈴鐺。",
+        "慢慢推動著重重的木門。",
+        "靜靜觀察著小小的螞蟻。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H09:940a06d5",
+      "category": "短語練習",
+      "head": "（名詞）是這樣的（四字形容詞）",
+      "structure": "名詞（人事物）＋是這樣的＋四字形容詞（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "校園是這樣的生氣蓬勃。",
+        "爺爺的笑容是這樣的和藹可親。",
+        "山上的夜晚是這樣的寧靜安詳。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H09:c4ad0aac",
+      "category": "造句練習",
+      "head": "光芒",
+      "structure": "光芒",
+      "description": "四散射出的光線。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "鑽石在燈光下閃著漂亮的光芒。",
+        "晚上的燈塔發出光芒，指引船隻回家。",
+        "聽到好消息，妹妹的眼睛亮起開心的光芒。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H09:860388ad",
+      "category": "造句練習",
+      "head": "嘹亮",
+      "structure": "嘹亮",
+      "description": "聲音清澈響亮。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "公雞嘹亮的叫聲把大家叫醒了。",
+        "嘹亮的哨音一響，比賽正式開始。",
+        "他的口號喊得嘹亮又有精神。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H09:cdea055e",
+      "category": "造句練習",
+      "head": "陷阱",
+      "structure": "陷阱",
+      "description": "（1）為捉捕野獸而掘的坑穴。（2）害人的計謀。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "獵人挖的陷阱會傷到野生動物，我們要保護牠們。",
+        "網路上的免費禮物，有時是騙人的陷阱。",
+        "遊戲裡的小老鼠繞過陷阱，拿到了起司。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H09:138603a8",
+      "figure": "類疊",
+      "note": "讓同一個字、詞或句子反覆出現，增加節奏和語氣。",
+      "example": "風箏﹁高高﹂的飛，白雲﹁輕輕﹂的飄。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H09:70f9ee90",
+      "figure": "轉化",
+      "note": "把事物寫得像人，或像另一種東西，讓畫面更生動。",
+      "example": "春天到了，小草﹁伸伸懶腰﹂，從土裡探出頭。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H09:9a0f5d58",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到、摸到的感覺仔細寫出來。",
+      "example": "屋簷下的風鈴﹁叮叮噹噹﹂響，﹁清脆又好聽﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H09:e1a18fd9",
+      "figure": "雙關",
+      "note": "一個詞或一句話，同時表示兩種意思。",
+      "example": "除夕桌上有一條﹁魚﹂，奶奶笑著祝大家年年有﹁餘﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H09:547a5897",
+      "para_no": 1,
+      "summary": "小小的雛鳥在海邊的岩石和沙灘上拍動翅膀，練習飛行。",
+      "structure_role": "雛鳥登場",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "雛鳥登場"
+    },
+    {
+      "id": "paragraph_summary:115BG6H09:1a596ba2",
+      "para_no": 2,
+      "summary": "雛鳥想飛向青天和大海，不怕漲潮和風浪，先在低空練習。",
+      "structure_role": "勇敢試飛",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "paragraph_span": [
+        2,
+        3
+      ],
+      "structure_block": "勇敢試飛"
+    },
+    {
+      "id": "paragraph_summary:115BG6H09:c28762bf",
+      "para_no": 4,
+      "summary": "海鷗飛得靈活，白頭翁歌聲嘹亮，都是雛鳥想學習的榜樣。",
+      "structure_role": "嚮往鷗鳥",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "嚮往鷗鳥"
+    },
+    {
+      "id": "paragraph_summary:115BG6H09:591b52d9",
+      "para_no": 5,
+      "summary": "雛鳥的羽毛漸漸長齊，能在波濤上忽高忽低的飛。",
+      "structure_role": "羽翼漸豐",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "paragraph_span": [
+        5,
+        6
+      ],
+      "structure_block": "羽翼漸豐"
+    },
+    {
+      "id": "paragraph_summary:115BG6H09:03f8b4d6",
+      "para_no": 7,
+      "summary": "作者祝福雛鳥放心飛吧，不必擔心風浪和陷阱。",
+      "structure_role": "飛上青天",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "飛上青天"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H09:1c7f4d77",
+    "gist": "詩裡的雛鳥從海邊練習起飛，向海鷗和白頭翁看齊，不斷努力，最後勇敢飛上天空。",
+    "theme": "像雛鳥一樣不怕困難、勇敢嘗試，就有機會成功。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H09:vague",
+        "type": "vague",
+        "text": "詩裡寫了幾種小鳥，描寫牠們可愛的樣子。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H09:offtopic",
+        "type": "offtopic",
+        "text": "詩裡介紹海邊的潮水為什麼會漲、為什麼會退。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H09:7a930df3",
+      "stem": "詩的開頭有個「你」正在練習飛，「你」是誰？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "是雛鳥，從詩的題目和拍翅膀的描寫可以知道。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:65e81904",
+      "stem": "詩裡的岩石和沙灘，除了是雛鳥練飛的地方，還可以代表什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "可以代表我們學習的地方：會遇到挫折和考驗，也會讓我們慢慢進步。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:b1ea3c8a",
+      "stem": "雛鳥年紀小、志氣卻很大，從哪些地方看得出來？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "翅膀小、聲音稚嫩，卻想飛向青天和大海。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:dfd81235",
+      "stem": "詩裡為什麼要寫小海鷗和白頭翁？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "牠們飛得快、叫得好聽，是雛鳥想學習的對象。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:d7d94c3c",
+      "stem": "雛鳥一開始和後來飛的高度一樣嗎？請說說看。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "不一樣。先在低空練習，後來能忽高忽低，再飛上天空。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:996520ce",
+      "stem": "整首詩裡，「飛吧」一共出現幾次？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "六次，在第二、五、七段。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:34ead9a9",
+      "stem": "每一次「飛吧」的感覺都一樣嗎？說說你的看法。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：前面像在為遠大目標加油，最後像溫柔的祝福。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:ca24b7bc",
+      "stem": "詩中的「你」，除了雛鳥，還可能指誰？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "例如：快要畢業、準備迎接新挑戰的我們。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H09:7d917b17",
+      "stem": "讀完課文後面的賞析，你覺得詩人想送給讀者什麼祝福？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：希望我們遇到挫折也不要害怕，勇敢朝自己的目標前進。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H09:ddae40d1",
+      "char": "漲",
+      "readings": [
+        {
+          "zhuyin": "ㄓㄤˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「漲」ㄓㄤˇ音項",
+          "senses": [
+            {
+              "definition": "數目、價錢等的上升、提高",
+              "examples": [
+                "調漲"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄓㄤˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「漲」ㄓㄤˋ音項",
+          "senses": [
+            {
+              "definition": "物體擴張。通「脹」",
+              "examples": [
+                "漲大"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H09:3370e630",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "雛",
+          "zhuyin": "ㄔㄨˊ",
+          "example": "雛形"
+        },
+        {
+          "char": "皺",
+          "zhuyin": null,
+          "example": "皺摺"
+        },
+        {
+          "char": "鄒",
+          "zhuyin": null,
+          "example": "鄒族"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:07770ca0",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "芒",
+          "zhuyin": "ㄇㄤˊ",
+          "example": "芒果"
+        },
+        {
+          "char": "忙",
+          "zhuyin": null,
+          "example": "匆忙"
+        },
+        {
+          "char": "茫",
+          "zhuyin": null,
+          "example": "茫然"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:55a78442",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "啾",
+          "zhuyin": "ㄐㄧㄡ",
+          "example": "啁啾"
+        },
+        {
+          "char": "揪",
+          "zhuyin": null,
+          "example": "揪耳朵"
+        },
+        {
+          "char": "鰍",
+          "zhuyin": null,
+          "example": "泥鰍"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:49840842",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "拙",
+          "zhuyin": "ㄓㄨㄛˊ",
+          "example": "笨拙"
+        },
+        {
+          "char": "咄",
+          "zhuyin": null,
+          "example": "咄咄逼人"
+        },
+        {
+          "char": "絀",
+          "zhuyin": null,
+          "example": "相形見絀"
+        },
+        {
+          "char": "茁",
+          "zhuyin": "ㄓㄨㄛˊ",
+          "example": "茁壯"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:d93e8173",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "嘹",
+          "zhuyin": "ㄌㄧㄠˊ",
+          "example": "嘹亮"
+        },
+        {
+          "char": "繚",
+          "zhuyin": null,
+          "example": "繚繞"
+        },
+        {
+          "char": "撩",
+          "zhuyin": null,
+          "example": "眼花撩亂"
+        },
+        {
+          "char": "僚",
+          "zhuyin": null,
+          "example": "同僚"
+        },
+        {
+          "char": "潦",
+          "zhuyin": null,
+          "example": "潦草"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:4a0bcbee",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "滔",
+          "zhuyin": "ㄊㄠ",
+          "example": "滔天"
+        },
+        {
+          "char": "稻",
+          "zhuyin": null,
+          "example": "稻穀"
+        },
+        {
+          "char": "蹈",
+          "zhuyin": null,
+          "example": "重蹈覆轍"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:533e08c2",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "濤",
+          "zhuyin": "ㄊㄠˊ",
+          "example": "波濤洶湧"
+        },
+        {
+          "char": "禱",
+          "zhuyin": null,
+          "example": "祈禱"
+        },
+        {
+          "char": "壽",
+          "zhuyin": null,
+          "example": "壽命"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:741c76f9",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "襲",
+          "zhuyin": "ㄒㄧˊ",
+          "example": "抄襲"
+        },
+        {
+          "char": "壟",
+          "zhuyin": null,
+          "example": "壟斷"
+        },
+        {
+          "char": "籠",
+          "zhuyin": null,
+          "example": "燈籠"
+        },
+        {
+          "char": "寵",
+          "zhuyin": null,
+          "example": "恩寵"
+        },
+        {
+          "char": "攏",
+          "zhuyin": null,
+          "example": "圍攏"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:8b7f5c85",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "陷",
+          "zhuyin": "ㄒㄧㄢˋ",
+          "example": "深陷"
+        },
+        {
+          "char": "焰",
+          "zhuyin": null,
+          "example": "火焰"
+        },
+        {
+          "char": "掐",
+          "zhuyin": null,
+          "example": "掐指一算"
+        },
+        {
+          "char": "諂",
+          "zhuyin": null,
+          "example": "諂媚"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:baef442a",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "嫩",
+          "zhuyin": "ㄋㄣˋ",
+          "example": "鮮嫩"
+        },
+        {
+          "char": "整",
+          "zhuyin": null,
+          "example": "整理"
+        },
+        {
+          "char": "敕",
+          "zhuyin": null,
+          "example": "敕令"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H09:f528c957",
+      "group_no": "12",
+      "chars": [
+        {
+          "char": "畏",
+          "zhuyin": "ㄨㄟˋ",
+          "example": "畏縮"
+        },
+        {
+          "char": "餵",
+          "zhuyin": null,
+          "example": "餵食"
+        },
+        {
+          "char": "偎",
+          "zhuyin": null,
+          "example": "依偎"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H09:01",
+      "passage": "一隻雛鳥在岩石和沙灘上拍著翅膀，練習飛行。",
+      "stem": "一隻雛鳥在岩石和沙灘上拍著翅膀，練習飛行。",
+      "question": "雛鳥在練習什麼？",
+      "options": [
+        "飛行",
+        "游泳",
+        "挖洞"
+      ],
+      "answer": "飛行",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H09:02",
+      "passage": "小海鷗動作靈活，白頭翁歌聲嘹亮，雛鳥很想像牠們一樣。",
+      "stem": "小海鷗動作靈活，白頭翁歌聲嘹亮，雛鳥很想像牠們一樣。",
+      "question": "誰的歌聲很嘹亮？",
+      "options": [
+        "雛鳥",
+        "白頭翁",
+        "小海鷗"
+      ],
+      "answer": "白頭翁",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H09:03",
+      "passage": "雛鳥的羽毛漸漸長齊，飛起來有時高、有時低。",
+      "stem": "雛鳥的羽毛漸漸長齊，飛起來有時高、有時低。",
+      "question": "雛鳥長大後，飛得怎麼樣？",
+      "options": [
+        "只能在地上走",
+        "完全飛不動",
+        "能忽高忽低的飛"
+      ],
+      "answer": "能忽高忽低的飛",
+      "status": "approved",
+      "source": "original（本站自編）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ],
+      "4": [
+        "戎",
+        "李",
+        "劉",
+        "彙",
+        "軼",
+        "撰",
+        "雋",
+        "遣",
+        "栩",
+        "唯",
+        "濬",
+        "纍",
+        "澀",
+        "賅",
+        "敘"
+      ],
+      "5": [
+        "凰",
+        "葵",
+        "巔",
+        "盎",
+        "梭",
+        "緯",
+        "勺",
+        "晶",
+        "瑩",
+        "剪",
+        "裁",
+        "鋁",
+        "防",
+        "鈴",
+        "唷",
+        "頰",
+        "逝"
+      ],
+      "6": [
+        "仆",
+        "傾",
+        "溯",
+        "飢",
+        "刊",
+        "斤",
+        "貸",
+        "基",
+        "宣",
+        "抑",
+        "濟",
+        "歧",
+        "凌",
+        "績",
+        "緒",
+        "侷",
+        "燃"
+      ],
+      "7": [
+        "畢",
+        "驅",
+        "衷",
+        "滯",
+        "崗",
+        "秉",
+        "俱",
+        "誕",
+        "嬰",
+        "旺",
+        "鑰",
+        "匙",
+        "挫",
+        "蔽",
+        "域",
+        "掘",
+        "釐"
+      ],
+      "8": [
+        "駕",
+        "拈",
+        "職",
+        "豬",
+        "詫",
+        "啼",
+        "抉",
+        "苛",
+        "塌",
+        "稿",
+        "版",
+        "湛",
+        "鍛",
+        "旨",
+        "柢",
+        "茁",
+        "懵",
+        "驟"
+      ],
+      "9": [
+        "雛",
+        "膛",
+        "芒",
+        "啾",
+        "拙",
+        "懼",
+        "凶",
+        "漲",
+        "鷗",
+        "嘹",
+        "滔",
+        "濤",
+        "襲",
+        "陷",
+        "阱",
+        "嫩",
+        "畏"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:8ba346c4",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%9B%9B%E8%86%9B%E8%8A%92%E5%95%BE%E6%8B%99%E6%87%BC%E5%87%B6%E6%BC%B2%E9%B7%97%E5%98%B9%E6%BB%94%E6%BF%A4%E8%A5%B2%E9%99%B7%E9%98%B1%E5%AB%A9%E7%95%8F",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第9課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H09:01",
+      "pattern_ref": "sentence_pattern:115BG6H09:940a06d5",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（名詞）是這樣的（四字形容詞）",
+        "examples": [],
+        "structure": "名詞（人事物）＋是這樣的＋四字形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "thing",
+          "label": "什麼",
+          "ask": "圖裡在說什麼？"
+        },
+        {
+          "fixed": "是這樣的"
+        },
+        {
+          "role": "state",
+          "label": "怎麼樣",
+          "ask": "它給你什麼感覺？用四個字說。"
+        }
+      ],
+      "explain": "先說什麼，接「是這樣的」，最後用四個字說出它的樣子。",
+      "example": {
+        "chunks": [
+          "校園",
+          "是這樣的",
+          "生氣蓬勃"
+        ]
+      },
+      "bank": [
+        {
+          "text": "校園",
+          "role": "thing"
+        },
+        {
+          "text": "笑容",
+          "role": "thing"
+        },
+        {
+          "text": "夜晚",
+          "role": "thing"
+        },
+        {
+          "text": "生氣蓬勃",
+          "role": "state"
+        },
+        {
+          "text": "和藹可親",
+          "role": "state"
+        },
+        {
+          "text": "寧靜安詳",
+          "role": "state"
+        }
+      ],
+      "accepted": [
+        [
+          "校園",
+          "是這樣的",
+          "生氣蓬勃"
+        ],
+        [
+          "校園",
+          "是這樣的",
+          "寧靜安詳"
+        ],
+        [
+          "笑容",
+          "是這樣的",
+          "和藹可親"
+        ],
+        [
+          "夜晚",
+          "是這樣的",
+          "寧靜安詳"
+        ],
+        [
+          "笑容",
+          "是這樣的",
+          "寧靜安詳"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "校園",
+            "是這樣的",
+            "和藹可親"
+          ],
+          "feedback": "順序對了。「校園是這樣的和藹可親」這樣說得通嗎？想一想這四個字可以用來形容它嗎？"
+        },
+        {
+          "chunks": [
+            "笑容",
+            "是這樣的",
+            "生氣蓬勃"
+          ],
+          "feedback": "順序對了。「笑容是這樣的生氣蓬勃」這樣說得通嗎？想一想這四個字可以用來形容它嗎？"
+        },
+        {
+          "chunks": [
+            "夜晚",
+            "是這樣的",
+            "生氣蓬勃"
+          ],
+          "feedback": "順序對了。「夜晚是這樣的生氣蓬勃」這樣說得通嗎？想一想這四個字可以用來形容它嗎？"
+        },
+        {
+          "chunks": [
+            "夜晚",
+            "是這樣的",
+            "和藹可親"
+          ],
+          "feedback": "順序對了。「夜晚是這樣的和藹可親」這樣說得通嗎？想一想這四個字可以用來形容它嗎？"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "校園裡樹木翠綠，小朋友開心的跑跳",
+            "prompt": "a lively school yard with green trees and children playing, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H09-school"
+          },
+          "image_hint": "看圖：校園裡熱鬧嗎？有精神嗎？",
+          "answer": [
+            "校園",
+            "是這樣的",
+            "生氣蓬勃"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "校園是這樣的生氣蓬勃",
+                "correct": true,
+                "feedback": "對！校園是這樣的生氣蓬勃。"
+              },
+              {
+                "text": "夜晚是這樣的寧靜安詳",
+                "correct": false,
+                "feedback": "圖裡是白天熱鬧的校園。"
+              }
+            ]
+          },
+          "scene": "校園裡大家很有活力。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "老爺爺瞇著眼睛，溫和的微笑",
+            "prompt": "a kind grandfather smiling warmly, close portrait, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H09-smile"
+          },
+          "image_hint": "看圖：爺爺笑起來給人什麼感覺？",
+          "answer": [
+            "笑容",
+            "是這樣的",
+            "和藹可親"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "笑容是這樣的和藹可親",
+                "correct": true,
+                "feedback": "對！笑容是這樣的和藹可親。"
+              },
+              {
+                "text": "校園是這樣的生氣蓬勃",
+                "correct": false,
+                "feedback": "圖裡的重點是爺爺的笑臉。"
+              }
+            ]
+          },
+          "scene": "爺爺笑得很溫和。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "月亮掛在天上，小房子靜靜的亮著一盞燈",
+            "prompt": "a quiet night with a moon above a small house with one warm window, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H09-night"
+          },
+          "image_hint": "看圖：晚上吵不吵？",
+          "answer": [
+            "夜晚",
+            "是這樣的",
+            "寧靜安詳"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "夜晚是這樣的寧靜安詳",
+                "correct": true,
+                "feedback": "對！夜晚是這樣的寧靜安詳。"
+              },
+              {
+                "text": "笑容是這樣的和藹可親",
+                "correct": false,
+                "feedback": "圖裡是月亮和小房子的晚上。"
+              }
+            ]
+          },
+          "scene": "夜晚很安靜。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H09:ca24b7bc",
+      "stem": "讀完這首詩，你覺得詩裡的「你」還可以是誰？請說說看。",
+      "answer_hint": "自由回答，例如：是我們，因為快畢業了，也要勇敢嘗試新事情。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "converted_to_choice": false,
+      "from_reading_question": "reading_question:115BG6H09:ca24b7bc",
+      "source": "115 教專閱讀理解提問的開放題，改寫後移到說說看（CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H09:own01",
+      "stem": "你有沒有練習很多次才學會的事？請和大家分享。",
+      "answer_hint": "自由回答，例如：學騎腳踏車，跌倒幾次後，慢慢就能保持平衡。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "converted_to_choice": false,
+      "source": "original（自編生活連結題，CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H09",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "通知",
+    "situation": "戶外教學前，老師發給你一張海邊活動通知。",
+    "title": "海邊觀鳥活動通知",
+    "passage": "星期六上午到海邊觀察海鷗。\n請穿防滑的鞋子，並帶水壺和帽子。\n漲潮時海水升得很快，大家不可以靠近水邊。\n看到雛鳥請安靜欣賞，不要伸手摸牠。",
+    "signature": "自然老師",
+    "lesson_words": [
+      "海鷗",
+      "漲潮",
+      "雛鳥"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H09:q1",
+        "question": "參加活動要帶什麼？",
+        "options": [
+          "水壺和帽子",
+          "球和球拍",
+          "遊戲機"
+        ],
+        "answer": "水壺和帽子",
+        "explanation": "通知上寫：「帶水壺和帽子」。",
+        "evidence": [
+          "水壺和帽子"
+        ]
+      },
+      {
+        "id": "application:115BG6H09:q2",
+        "question": "看到雛鳥時，應該怎麼做？",
+        "options": [
+          "安靜欣賞，不伸手摸",
+          "抓起來帶回家",
+          "大聲叫牠飛"
+        ],
+        "answer": "安靜欣賞，不伸手摸",
+        "explanation": "通知上寫：「看到雛鳥請安靜欣賞，不要伸手摸牠。」",
+        "evidence": [
+          "安靜欣賞，不"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H09:response",
+      "question": "同學想走到水邊玩水，你可以說哪一句？",
+      "options": [
+        "漲潮很危險，我們回老師那邊吧。",
+        "快去快去，我幫你看著。",
+        "你自己決定就好。"
+      ],
+      "answer": "漲潮很危險，我們回老師那邊吧。",
+      "explanation": "提醒同學注意安全，並一起回到大人身邊。"
+    },
+    "write": {
+      "prompt": "用「光芒」寫一句海邊看到的景色。",
+      "model": "太陽照在海面上，閃著金色的光芒。",
+      "pattern_id": "sentence_pattern:115BG6H09:c4ad0aac"
+    }
+  }
+}

@@ -19,7 +19,7 @@ LOW_EXAMPLE_RE = re.compile(r"^[0-9０-９]+[.．、]?\s*(.+)$")
 FIELD_RE = re.compile(r"^(結構|說明|引導|解析)[：:]\s*(.*)$")
 
 
-def parse_lines(lines: list[str], low_grade: bool = False) -> dict:
+def parse_lines(lines: list[str], low_grade: bool = False, dotted_heads: bool = False) -> dict:
     sections = {"短語練習": [], "造句練習": [], "句型練習": []}
     section_names = ["短語練習", "造句練習", "句型練習", "短句練習"]  # 短句練習：一下二下版
     cur_section = None
@@ -31,6 +31,9 @@ def parse_lines(lines: list[str], low_grade: bool = False) -> dict:
 
     for raw in lines:
         line = raw.strip()
+        if dotted_heads:  # 六下 .doc：標題「1.」、例句「(1)」，換成三上的 ◎／⑴ 再走同一套規則
+            line = re.sub(r"^[0-9]+[.．]\s*", "◎", line)
+            line = re.sub(r"^[(（][0-9]+[)）]\s*", "⑴", line)
         if not line:
             continue
         if SECTION_RE.match(line):
@@ -72,7 +75,7 @@ def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
     if path.suffix.lower() == ".doc":  # 一下二下版只有 .doc
         # 來源有直書括號「︵︶」（一下第 2 課），橫書網站統一成全形括號
         text = read_doc_via_textutil(path).translate(str.maketrans({"︵": "（", "︶": "）", "﹙": "（", "﹚": "）"}))
-        sections = parse_lines(text.split("\n"), low_grade=True)
+        sections = parse_lines(text.split("\n"), low_grade=True, dotted_heads=bool(re.search(r"(?m)^\s*[(（]1[)）]", text)))
     else:
         sections = parse_lines(read_pdf_text(path, layout=True).split("\n"))
     has_any = any(sections.values())

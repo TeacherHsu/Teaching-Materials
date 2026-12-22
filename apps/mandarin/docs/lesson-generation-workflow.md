@@ -48,6 +48,25 @@ Word 轉檔卡住（相容模式文件會跳「存成 Open XML」確認框，App
 - 說說看：官方答案標「自由回答」的開放題複製成討論題（`from_reading_question` 指回原題）；討論題核准後，`reading.js` 不再讓原題出現在讀題步驟。開放題不足 2 題的課，補自編的生活連結題。`filter-build-data.mjs` 會濾掉未核准的討論題，`test-discussion-questions.mjs` 檢查格式與「不可依賴課本頁碼或插圖」。
 - 延伸連結：比照上學期，一課一個雄老師筆順練習連結（帶入本課生字），新進來一律 `draft`。
 
+### 翰林三下、六下（115BG3H、115BG6H）：唯一來源是 115 課本／教專
+
+CF 2026-12-22 裁定：114 大補帖內容不正確，這兩冊一律依 115 課本製作，**不讀也不參考 114**。私有資料（`~/mandarin-work/<冊別>/`）：
+
+| 位置 | 內容 |
+|---|---|
+| `raw/課本PDF/學生課本`、`教師專用課本` | 115 官方 PDF（六下只有教專） |
+| `characters-115.json` | 115 生字正本（缺課直接報錯） |
+| `source-115/lessonNN.json` | 匯入器唯一讀的內容來源：語詞解釋、造詞、形似字、多音字、短語／造句／句型、修辭、提問、大意、課文結構、成語，全部逐頁對照教專建立 |
+| `raw/大補帖-114/`、`converted/`、`overlay-115/` | 舊底稿，已停用，只留存查 |
+
+- `tools/dabutie/check_textbook_source.py --volume <冊別>`：逐條檢查能不能在該課 115 PDF 找到，並比對提問數與修辭種類有沒有漏收。文字層斷開的要看頁面後寫 `pdf_checked`；教專沒解釋的語詞用簡編本並寫 `origin`。
+- 重建：`tools/dabutie/rebuild_115b_hanlin.sh 115BG3H`（或 `115BG6H`，可加 `LESSONS="4 5"`）。先跑上面的檢查，有一條沒依據就中止；接著匯入、套用 `rewrites/`。說說看、短語、延伸、應用、誘答會保留。
+- 文字題先上、圖後補：`tools/dabutie/mark_pending_images.py --volume <冊>` 把沒有圖檔的位置標成待補（`image_pending`／短語 `image.slot`），圖檔補上後重跑就接回；重建腳本會自動跑。
+- 來源檔的特別欄位：`extra`＝課本紅字補充註解，不進學生語詞表；`student_description`＝給學生看的句型說明（教專說明多是教師語氣，且含「複句」時網站會換成固定句）；`public_head`＝短語的公開標題；`student_meaning`＝教師同意的學生版語詞解釋；成語的 `withheld`＝教專有收但教師決定不出題（值寫原因）。
+- 不做的欄位：字義分析（`word_meanings`）、教冊句型總表——只有 114 有，網站也用不到。
+- 課文比對：`check_source_overlap.py` 對這兩冊讀 115 PDF（需要 `pdftotext`）。
+- 三下第 1～6 課已有共用插圖，依 `public/illustration-index/115BG3H.json` 登記，不重畫。
+
 ### 康軒下學期（115BG4K，四下）
 
 冊別設定在 `tools/dabutie/volumes.py`（`VOLUMES["115BG4K"]`，康軒 format），抽取器是 `tools/dabutie/extractors/kangxuan.py`。來源放 `~/mandarin-work/115BG4K/raw/大補帖/`（.doc 用 `textutil` 就讀得出來，不需 Word 轉檔）；課文全文（03）只在記憶體內比對，所有原文、改寫檔、圖片 prompt 與 PNG 都留在 `~/mandarin-work/115BG4K/`，不進 repo。

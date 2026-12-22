@@ -1,0 +1,1580 @@
+{
+  "lesson_id": "115BG3H10",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "奇幻故事屋"
+  },
+  "lesson_no": 10,
+  "title": "飛行員和小王子",
+  "author": "安東尼・聖修伯里原著、林哲璋改寫",
+  "blurb": "跟著飛行員和小王子一起看畫，想一想「用心看」是什麼意思。",
+  "characters": [
+    {
+      "char": "無",
+      "zhuyin": "ㄨˊ",
+      "stroke_count": 12,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "無助",
+        "無法",
+        "毫無"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=無",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "際",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 14,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "國際",
+        "際遇",
+        "實際"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=際",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "幅",
+      "zhuyin": "ㄈㄨˊ",
+      "stroke_count": 12,
+      "radical": "巾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "篇幅",
+        "幅度",
+        "幅員"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=幅",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "帽",
+      "zhuyin": "ㄇㄠˋ",
+      "stroke_count": 12,
+      "radical": "巾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "安全帽",
+        "帽子",
+        "草帽"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=帽",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "圖",
+      "zhuyin": "ㄊㄨˊ",
+      "stroke_count": 14,
+      "radical": "囗",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拼圖",
+        "圖說",
+        "地圖"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=圖",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "蛇",
+      "zhuyin": "ㄕㄜˊ",
+      "stroke_count": 11,
+      "radical": "虫",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "蛇行",
+        "蟒蛇"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蛇",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鯨",
+      "zhuyin": "ㄐㄧㄥ",
+      "stroke_count": 19,
+      "radical": "魚",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鯨吞",
+        "鯨魚",
+        "藍鯨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鯨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "瞪",
+      "zhuyin": "ㄉㄥˋ",
+      "stroke_count": 17,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "乾瞪眼",
+        "瞪眼",
+        "瞪大"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瞪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "呆",
+      "zhuyin": "ㄉㄞ",
+      "stroke_count": 7,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "發呆",
+        "呆板",
+        "呆住"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=呆",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "揮",
+      "zhuyin": "ㄏㄨㄟ",
+      "stroke_count": 12,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "揮別",
+        "揮手",
+        "發揮"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=揮",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "寵",
+      "zhuyin": "ㄔㄨㄥˇ",
+      "stroke_count": 19,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "受寵",
+        "寵物",
+        "寵愛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=寵",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "既",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 9,
+      "radical": "无",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "既定",
+        "既然",
+        "既有"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=既",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "胃",
+      "zhuyin": "ㄨㄟˋ",
+      "stroke_count": 9,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "胃口",
+        "腸胃",
+        "胃酸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=胃",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "瞧",
+      "zhuyin": "ㄑㄧㄠˊ",
+      "stroke_count": 17,
+      "radical": "目",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "瞧見",
+        "瞧瞧",
+        "瞧不起"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瞧",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "拇",
+      "zhuyin": "ㄇㄨˇ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拇指",
+        "大拇指",
+        "小拇指"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=拇",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H10:08bae890",
+      "word": "一望無際",
+      "zhuyin": "ㄧˊ ㄨㄤˋ ㄨˊ ㄐㄧˋ",
+      "meaning": "一眼望去看不著邊際。形容寬廣、遼闊。",
+      "example_sentence": "站在海邊，眼前的大海一望無際。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:a96d7319",
+      "word": "一幅",
+      "zhuyin": "ㄧˋ ㄈㄨˊ",
+      "meaning": "一張",
+      "example_sentence": "妹妹畫了一幅全家郊遊的畫。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:88d5d213",
+      "word": "帽子",
+      "zhuyin": "ㄇㄠˋ ˙ㄗ",
+      "meaning": "戴在頭上，可以遮陽、避雨、保暖的衣物。",
+      "example_sentence": "太陽很大，出門要戴帽子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:63476ae4",
+      "word": "圖畫",
+      "zhuyin": "ㄊㄨˊ ㄏㄨㄚˋ",
+      "meaning": "以線條、色彩繪成的畫",
+      "example_sentence": "這本故事書裡有很多可愛的圖畫。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:0bc598c6",
+      "word": "蛇",
+      "zhuyin": "ㄕㄜˊ",
+      "meaning": "動物名，體型圓長，無四肢，身上有鱗片，並以腹鱗抵物彎曲爬行",
+      "example_sentence": "在動物園裡，蛇捲在樹枝上休息。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:f9968a44",
+      "word": "大鯨魚",
+      "zhuyin": "ㄉㄚˋ ㄐㄧㄥ ㄩˊ",
+      "meaning": "動物名。生活在海洋中，是現今世界上最大的動物。外形像魚，用肺呼吸，鼻孔位於頭頂上，所以常露出水面呼吸。",
+      "example_sentence": "影片裡的大鯨魚在海面上噴水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:fce18dc9",
+      "word": "目瞪口呆",
+      "zhuyin": "ㄇㄨˋ ㄉㄥˋ ㄎㄡˇ ㄉㄞ",
+      "meaning": "形容因驚嚇或錯愕而神情呆滯的樣子",
+      "example_sentence": "魔術師變出一隻小鳥，大家看得目瞪口呆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:55f1b2d0",
+      "word": "揮動",
+      "zhuyin": "ㄏㄨㄟ ㄉㄨㄥˋ",
+      "meaning": "揮舞、舞動",
+      "example_sentence": "遊行時，小朋友揮動手上的旗子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:4946d3c1",
+      "word": "寵物",
+      "zhuyin": "ㄔㄨㄥˇ ㄨˋ",
+      "meaning": "因喜愛而於家中飼養的動物。如：狗、貓等",
+      "example_sentence": "小倉鼠是我的寵物，我每天幫牠換水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:446999cd",
+      "word": "既然",
+      "zhuyin": "ㄐㄧˋ ㄖㄢˊ",
+      "meaning": "連詞。多用在上半句的句首，表示前提，而後再加以推論",
+      "example_sentence": "既然太陽出來了，我們就去散步吧。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:140ad3f0",
+      "word": "大胃王",
+      "zhuyin": "ㄉㄚˋ ㄨㄟˋ ㄨㄤˊ",
+      "meaning": "食量很大的人",
+      "example_sentence": "哥哥一次吃了三碗飯，像個大胃王。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:c032847a",
+      "word": "瞧",
+      "zhuyin": "ㄑㄧㄠˊ",
+      "meaning": "看",
+      "example_sentence": "你瞧，花盆裡長出小芽了！",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H10:b9222e5b",
+      "word": "大拇指",
+      "zhuyin": "ㄉㄚˋ ㄇㄨˇ ㄓˇ",
+      "meaning": "手和腳的第一個指頭",
+      "example_sentence": "老師對我豎起大拇指，說我做得好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H10:a578153b",
+      "idiom": "無濟於事",
+      "definition": "對事情毫無幫助。",
+      "related_char": "無",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H10:a38ea824",
+      "idiom": "不修邊幅",
+      "definition": "形容不注意衣飾、儀容的打扮。",
+      "related_char": "幅",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H10:ba8a9d24",
+      "idiom": "按圖索驥",
+      "definition": "比喻按照所掌握的線索辦事。",
+      "related_char": "圖",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H10:9ff406cd",
+      "idiom": "畫蛇添足",
+      "definition": "比喻多此一舉，反將事情弄糟。",
+      "related_char": "蛇",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H10:c133d85c",
+      "idiom": "揮金如土",
+      "definition": "比喻極端浪費錢財。",
+      "related_char": "揮",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H10:731c0585",
+      "idiom": "既往不咎",
+      "definition": "對過去的錯誤不再追究責難。",
+      "related_char": "既",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H10:無濟於事:ff94c307",
+      "idiom_id": "idiom:115BG3H10:a578153b",
+      "rewritten": "牛奶已經灑了，一直生氣也無濟於事，趕快擦乾吧。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H10:不修邊幅:ac1c6ea3",
+      "idiom_id": "idiom:115BG3H10:a38ea824",
+      "rewritten": "叔叔忙著種菜，衣服沾滿泥土，看起來不修邊幅。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H10:按圖索驥:f9024548",
+      "idiom_id": "idiom:115BG3H10:ba8a9d24",
+      "rewritten": "我們照著校園地圖按圖索驥，很快找到了藏寶箱。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H10:畫蛇添足:2c451a8b",
+      "idiom_id": "idiom:115BG3H10:9ff406cd",
+      "rewritten": "卡片已經很漂亮，再貼滿貼紙就畫蛇添足了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H10:揮金如土:ca3f246d",
+      "idiom_id": "idiom:115BG3H10:c133d85c",
+      "rewritten": "故事裡的富翁揮金如土，不久就把錢花光了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H10:既往不咎:fd15ac47",
+      "idiom_id": "idiom:115BG3H10:731c0585",
+      "rewritten": "弟弟誠心道歉，哥哥既往不咎，又和他一起玩。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H10:f9d83a95",
+      "category": "短語練習",
+      "head": "一（量詞）（動詞）的（名詞）",
+      "structure": "一＋量詞＋動詞（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一個裝滿玩具的箱子",
+        "一朵沾著露水的花",
+        "一條繡著名字的毛巾"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H10:8918db12",
+      "category": "短語練習",
+      "head": "瞧了又瞧",
+      "structure": "動詞（動作）＋了又＋動詞（動作）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "摸了又摸",
+        "看了又看",
+        "問了又問"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H10:98672fc2",
+      "category": "造句練習",
+      "head": "而且",
+      "structure": "而且",
+      "description": "表示更進一層的連詞。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟會游泳，而且游得很快。",
+        "這碗麵很香，而且分量很多。",
+        "公園很大，而且有很多大樹。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H10:00b7ab4f",
+      "category": "造句練習",
+      "head": "目瞪口呆",
+      "structure": "目瞪口呆",
+      "description": "形容因驚嚇或錯愕而神情呆滯的樣子。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "看到爸爸變出硬幣，弟弟目瞪口呆。",
+        "打開門發現滿屋氣球，我驚訝得目瞪口呆。",
+        "小狗會用腳開門，大家都目瞪口呆。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H10:00a64a6b",
+      "category": "造句練習",
+      "head": "了不起",
+      "structure": "了不起",
+      "description": "非常傑出。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "妹妹第一次自己騎腳踏車，真了不起！",
+        "能每天幫忙倒垃圾，也是了不起的事。",
+        "這位爺爺八十歲還在學畫畫，真了不起。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H10:91620219",
+      "category": "句型練習",
+      "head": "既然……就……",
+      "structure": "既然＋（發生了事情）＋就＋（產生的反應）",
+      "description": "先說已經發生的事，再說因此決定怎麼做。",
+      "guide": "",
+      "analysis": "用「既然」接住對方的狀況，再用「就」說出做法。",
+      "analysis_status": "approved",
+      "examples": [
+        "既然你想學摺紙，我就教你一步一步摺。",
+        "既然外面下雨，我們就在家看書吧。",
+        "既然大家都餓了，就先吃點心吧。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H10:31c5cf52",
+      "figure": "設問",
+      "note": "故意用問句來說話，引起讀者注意，讓人想一想。",
+      "example": "﹁你知道是誰幫花澆了水嗎？﹂原來是妹妹。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H10:bdc659c2",
+      "figure": "感嘆",
+      "note": "用「啊、呀」等語氣，說出心裡強烈的感受。",
+      "example": "﹁哇﹂！這座沙堡堆得好高﹁啊﹂！",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H10:143b3b80",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "小雨﹁細細的、輕輕的﹂落在草地上。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H10:eddc3132",
+      "para_no": 1,
+      "summary": "在沙漠裡，飛行員拿出一幅像帽子的圖畫請小王子猜，小王子一眼就看出是吞了大象的蛇。",
+      "structure_role": "故事緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "故事緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG3H10:48173c83",
+      "para_no": 2,
+      "summary": "小王子想要一隻羊，飛行員揮動畫筆畫了好幾次，他都不滿意。",
+      "structure_role": "故事經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "故事經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H10:35774eb8",
+      "para_no": 3,
+      "summary": "飛行員乾脆畫一個寵物箱，說羊在裡面。小王子很高興，飛行員也稱讚他會用心欣賞，還豎起大拇指。",
+      "structure_role": "故事結局",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "故事結局"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H10:b3aa0648",
+    "gist": "小王子很特別，一看就懂飛行員畫的東西。他請飛行員畫羊，畫好的幾隻都不合意，直到看見一個箱子，才能想像出自己喜歡的小羊。",
+    "theme": "用心去感受，才能看見真正的美，得到快樂。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H10:vague",
+        "type": "vague",
+        "text": "課文寫了兩個人聊天的故事，讀起來很特別。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H10:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼開飛機，還有飛到沙漠要帶什麼東西。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H10:93749490",
+      "stem": "故事裡兩個人的心情，一開始和最後有什麼不同？為什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "一開始兩人猜畫猜得很高興；後來小王子不滿意畫好的羊，飛行員也有點不高興；最後小王子得到喜歡的羊很開心，飛行員很佩服他。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:a790cefd",
+      "stem": "飛行員為什麼以為小王子會說那是一頂帽子？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為很多人看到這張畫都這樣猜，他自己也說了出來。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:4971f805",
+      "stem": "飛行員前後畫了哪些圖？把它們記下來，對讀懂故事有什麼幫助？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "蛇吞大象、三隻不同的羊和一個箱子；能知道小王子為什麼滿意或不滿意。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:a13d6b04",
+      "stem": "飛行員最後為什麼改畫箱子給小王子？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "前面畫的羊都不合意，改畫箱子後，他就能在心裡想出喜歡的羊。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:f6551b9a",
+      "stem": "飛行員替小王子畫羊時，心情有哪些改變？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "一開始很樂意，後來有點不高興，看到小王子喜歡箱子很驚訝，最後很佩服他。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:40f9686a",
+      "stem": "小王子用「心」看畫，是什麼意思？請舉一個例子。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為他能想像畫裡看不到的東西，例如蛇肚子裡的大象和箱子裡的羊。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H10:8ebfe92a",
+      "stem": "你覺得小王子是怎樣的人？從課文找兩個證據。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如很特別：他一眼看出蛇吞了大象，也看見箱子裡的羊。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H10:dc9cf6ed",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "無",
+          "zhuyin": "ㄨˊ",
+          "example": "無比"
+        },
+        {
+          "char": "舞",
+          "zhuyin": null,
+          "example": "飛舞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:18255501",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "幅",
+          "zhuyin": "ㄈㄨˊ",
+          "example": "幅員"
+        },
+        {
+          "char": "福",
+          "zhuyin": null,
+          "example": "幸福"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:9b457a8c",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "圖",
+          "zhuyin": "ㄊㄨˊ",
+          "example": "圖案"
+        },
+        {
+          "char": "圓",
+          "zhuyin": null,
+          "example": "圓圈"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:cfd8230a",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "瞪",
+          "zhuyin": "ㄉㄥˋ",
+          "example": "乾瞪眼"
+        },
+        {
+          "char": "證",
+          "zhuyin": null,
+          "example": "證明"
+        },
+        {
+          "char": "澄",
+          "zhuyin": null,
+          "example": "澄清"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:9ba37c09",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "揮",
+          "zhuyin": "ㄏㄨㄟ",
+          "example": "揮手"
+        },
+        {
+          "char": "輝",
+          "zhuyin": null,
+          "example": "光輝"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:505e00c3",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "胃",
+          "zhuyin": "ㄨㄟˋ",
+          "example": "胃口"
+        },
+        {
+          "char": "謂",
+          "zhuyin": null,
+          "example": "無謂"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:4bb03a31",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "瞧",
+          "zhuyin": "ㄑㄧㄠˊ",
+          "example": "瞧見"
+        },
+        {
+          "char": "蕉",
+          "zhuyin": null,
+          "example": "香蕉"
+        },
+        {
+          "char": "樵",
+          "zhuyin": null,
+          "example": "樵夫"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H10:f32fc734",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "拇",
+          "zhuyin": "ㄇㄨˇ",
+          "example": "拇指"
+        },
+        {
+          "char": "每",
+          "zhuyin": null,
+          "example": "每天"
+        },
+        {
+          "char": "姆",
+          "zhuyin": null,
+          "example": "保姆"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H10:01",
+      "passage": "飛行員的圖看起來像帽子，小王子卻馬上知道裡面是蛇和大象。",
+      "stem": "飛行員的圖看起來像帽子，小王子卻馬上知道裡面是蛇和大象。",
+      "question": "小王子看出那是什麼？",
+      "options": [
+        "吞了大象的蛇",
+        "一頂大帽子",
+        "一座小山"
+      ],
+      "answer": "吞了大象的蛇",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H10:02",
+      "passage": "小王子想要一隻小羊，飛行員畫了好幾次，他都搖搖頭。",
+      "stem": "小王子想要一隻小羊，飛行員畫了好幾次，他都搖搖頭。",
+      "question": "小王子想要飛行員幫他畫什麼？",
+      "options": [
+        "一隻羊",
+        "一架飛機",
+        "一朵花"
+      ],
+      "answer": "一隻羊",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H10:03",
+      "passage": "飛行員改畫一個箱子，說羊住在裡面，小王子看了笑咪咪。",
+      "stem": "飛行員改畫一個箱子，說羊住在裡面，小王子看了笑咪咪。",
+      "question": "小王子為什麼開心？",
+      "options": [
+        "他想要的羊在箱子裡",
+        "箱子裡有很多糖果",
+        "飛行員要帶他坐飛機"
+      ],
+      "answer": "他想要的羊在箱子裡",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ],
+      "8": [
+        "守",
+        "者",
+        "展",
+        "潑",
+        "談",
+        "秩",
+        "邁",
+        "疾",
+        "徐",
+        "伐",
+        "挺",
+        "胸",
+        "某",
+        "扮",
+        "造"
+      ],
+      "9": [
+        "慣",
+        "較",
+        "圍",
+        "餐",
+        "套",
+        "扁",
+        "房",
+        "廚",
+        "煮",
+        "端",
+        "免",
+        "取",
+        "化"
+      ],
+      "10": [
+        "無",
+        "際",
+        "幅",
+        "帽",
+        "圖",
+        "蛇",
+        "鯨",
+        "瞪",
+        "呆",
+        "揮",
+        "寵",
+        "既",
+        "胃",
+        "瞧",
+        "拇"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:b9897af0",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%84%A1%E9%9A%9B%E5%B9%85%E5%B8%BD%E5%9C%96%E8%9B%87%E9%AF%A8%E7%9E%AA%E5%91%86%E6%8F%AE%E5%AF%B5%E6%97%A2%E8%83%83%E7%9E%A7%E6%8B%87",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第10課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H10:01",
+      "pattern_ref": "sentence_pattern:115BG3H10:8918db12",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "瞧了又瞧",
+        "examples": [],
+        "structure": "動詞（動作）＋了又＋動詞（動作）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "他做什麼動作？"
+        },
+        {
+          "fixed": "了又"
+        },
+        {
+          "copy_of": 0,
+          "label": "再一次",
+          "role": "verb",
+          "ask": "同一個動作再說一次。"
+        }
+      ],
+      "explain": "同一個動作說兩次，中間放「了又」，表示做了很多次。",
+      "example": {
+        "chunks": [
+          "瞧",
+          "了又",
+          "瞧"
+        ]
+      },
+      "bank": [
+        {
+          "text": "瞧",
+          "role": "verb"
+        },
+        {
+          "text": "聞",
+          "role": "verb"
+        },
+        {
+          "text": "擦",
+          "role": "verb"
+        }
+      ],
+      "accepted": [
+        [
+          "瞧",
+          "了又",
+          "瞧"
+        ],
+        [
+          "聞",
+          "了又",
+          "聞"
+        ],
+        [
+          "擦",
+          "了又",
+          "擦"
+        ]
+      ],
+      "semantic_rejects": [],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友彎著腰，一直盯著魚缸裡的小魚",
+            "prompt": "a child bending down and staring closely at a small fish tank, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H10-look"
+          },
+          "image_hint": "看圖：他的眼睛在做什麼？",
+          "answer": [
+            "瞧",
+            "了又",
+            "瞧"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "瞧了又瞧",
+                "correct": true,
+                "feedback": "對！瞧了又瞧。"
+              },
+              {
+                "text": "聞了又聞",
+                "correct": false,
+                "feedback": "圖裡的小朋友用眼睛看，沒有用鼻子聞。"
+              }
+            ]
+          },
+          "scene": "小魚好可愛，他看個不停。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友把鼻子湊近花朵",
+            "prompt": "a child putting their nose close to a flower again and again, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H10-smell"
+          },
+          "image_hint": "看圖：他的鼻子在做什麼？",
+          "answer": [
+            "聞",
+            "了又",
+            "聞"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "聞了又聞",
+                "correct": true,
+                "feedback": "對！聞了又聞。"
+              },
+              {
+                "text": "擦了又擦",
+                "correct": false,
+                "feedback": "圖裡沒有抹布，他在聞花香。"
+              }
+            ]
+          },
+          "scene": "花好香，他聞個不停。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友拿著抹布反覆擦窗戶",
+            "prompt": "a child wiping a window pane repeatedly with a cloth, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H10-wipe"
+          },
+          "image_hint": "看圖：他手上拿著什麼？做什麼？",
+          "answer": [
+            "擦",
+            "了又",
+            "擦"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "擦了又擦",
+                "correct": true,
+                "feedback": "對！擦了又擦。"
+              },
+              {
+                "text": "瞧了又瞧",
+                "correct": false,
+                "feedback": "圖裡最清楚的動作是用抹布擦。"
+              }
+            ]
+          },
+          "scene": "窗戶要擦到亮晶晶。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H10:own01",
+      "stem": "如果箱子裡有一隻羊，你想像牠是什麼樣子？",
+      "answer_hint": "自由回答，例如：我想牠白白軟軟的，喜歡睡覺，吃一點草就飽了。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H10:own02",
+      "stem": "你畫的圖有沒有讓別人猜錯過？你怎麼跟他說明？",
+      "answer_hint": "自由回答，例如：我畫的雲被當成棉花糖，我指著天空告訴他。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H10",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "邀請卡",
+    "situation": "同學送給你一張邀請卡。",
+    "title": "畫畫分享會",
+    "passage": "星期三午休，圖書角有畫畫分享會。\n請帶一幅自己的圖畫，和大家說說你畫了什麼。\n別人猜錯也沒關係，慢慢說明就好。",
+    "signature": "小畫家社",
+    "lesson_words": [
+      "一幅",
+      "圖畫"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H10:q1",
+        "question": "分享會在哪裡舉行？",
+        "options": [
+          "圖書角",
+          "操場",
+          "合作社"
+        ],
+        "answer": "圖書角",
+        "explanation": "邀請卡寫：「圖書角有畫畫分享會」。",
+        "evidence": [
+          "圖書角"
+        ]
+      },
+      {
+        "id": "application:115BG3H10:q2",
+        "question": "參加的人要帶什麼？",
+        "options": [
+          "一幅自己的圖畫",
+          "一頂帽子",
+          "一隻寵物"
+        ],
+        "answer": "一幅自己的圖畫",
+        "explanation": "邀請卡寫：「請帶一幅自己的圖畫」。",
+        "evidence": [
+          "一幅自己的圖畫"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H10:response",
+      "question": "同學把你畫的雲看成棉花糖。你可以怎麼回答？",
+      "options": [
+        "很像耶！我畫的是雲，你看它在天上。",
+        "你連這個都看不懂！",
+        "我不要給你看了。"
+      ],
+      "answer": "很像耶！我畫的是雲，你看它在天上。",
+      "explanation": "別人猜錯時，好好說明就可以了。"
+    },
+    "write": {
+      "prompt": "用「既然……就……」回答：同學說他也想畫畫。",
+      "model": "既然你想畫畫，我就借你彩色筆。",
+      "pattern_id": "sentence_pattern:115BG3H10:91620219"
+    }
+  }
+}

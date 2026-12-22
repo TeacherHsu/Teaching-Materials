@@ -1,0 +1,1977 @@
+{
+  "lesson_id": "115BG6H06",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "童年你我他"
+  },
+  "lesson_no": 6,
+  "title": "會發光的約定",
+  "author": "喬望舒",
+  "blurb": "兒童權利公約是怎麼來的？也想想自己能怎麼尊重和幫助別人。",
+  "characters": [
+    {
+      "char": "仆",
+      "zhuyin": "ㄆㄨ",
+      "stroke_count": 4,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "顛仆",
+        "前仆後繼"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=仆",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "傾",
+      "zhuyin": "ㄑㄧㄥ",
+      "stroke_count": 13,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "傾斜",
+        "傾盆大雨",
+        "傾聽"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=傾",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "溯",
+      "zhuyin": "ㄙㄨˋ",
+      "stroke_count": 13,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "溯源",
+        "回溯",
+        "追溯"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=溯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "飢",
+      "zhuyin": "ㄐㄧ",
+      "stroke_count": 10,
+      "radical": "食",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "飢渴",
+        "充飢",
+        "飢餓"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=飢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "刊",
+      "zhuyin": "ㄎㄢ",
+      "stroke_count": 5,
+      "radical": "刀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "刊物",
+        "期刊",
+        "刊出"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=刊",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "斤",
+      "zhuyin": "ㄐㄧㄣ",
+      "stroke_count": 4,
+      "radical": "斤",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "斤兩",
+        "公斤",
+        "斤斤計較"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=斤",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "貸",
+      "zhuyin": "ㄉㄞˋ",
+      "stroke_count": 12,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "貸款",
+        "借貸",
+        "責無旁貸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=貸",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "基",
+      "zhuyin": "ㄐㄧ",
+      "stroke_count": 11,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "基本",
+        "基地",
+        "基金會"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=基",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "宣",
+      "zhuyin": "ㄒㄩㄢ",
+      "stroke_count": 9,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "宣判",
+        "宣導",
+        "宣言"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=宣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "抑",
+      "zhuyin": "ㄧˋ",
+      "stroke_count": 7,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "抑制",
+        "抑止",
+        "抑或"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=抑",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "濟",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 17,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "救濟",
+        "濟世",
+        "經濟"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=濟",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "歧",
+      "zhuyin": "ㄑㄧˊ",
+      "stroke_count": 8,
+      "radical": "止",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "分歧",
+        "歧異",
+        "歧視"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=歧",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "凌",
+      "zhuyin": "ㄌㄧㄥˊ",
+      "stroke_count": 10,
+      "radical": "冫",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "凌厲",
+        "凌空",
+        "凌晨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=凌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "績",
+      "zhuyin": "ㄐㄧ",
+      "stroke_count": 17,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "佳績",
+        "功績",
+        "績優"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=績",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "緒",
+      "zhuyin": "ㄒㄩˋ",
+      "stroke_count": 14,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "緒論",
+        "頭緒",
+        "情緒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=緒",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "侷",
+      "zhuyin": "ㄐㄩˊ",
+      "stroke_count": 9,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "侷促",
+        "侷限"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=侷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "燃",
+      "zhuyin": "ㄖㄢˊ",
+      "stroke_count": 16,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "燃料",
+        "燃燒",
+        "點燃"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=燃",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H06:756e0d82",
+      "word": "前仆後繼",
+      "zhuyin": "ㄑㄧㄢˊ ㄆㄨ ㄏㄡˋ ㄐㄧˋ",
+      "meaning": "比喻不怕犧牲，奮勇向前",
+      "example_sentence": "為了找到治病的方法，科學家前仆後繼的做研究。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:0b775775",
+      "word": "傾注",
+      "zhuyin": "ㄑㄧㄥ ㄓㄨˋ",
+      "meaning": "將精神、力量集中於某一事物",
+      "example_sentence": "老師把很多心力傾注在班級的小菜園裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:eb267607",
+      "word": "追溯",
+      "zhuyin": "ㄓㄨㄟ ㄙㄨˋ",
+      "meaning": "回溯以往，探索事物的原委",
+      "example_sentence": "這座老廟的歷史，可以追溯到兩百年前。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:af046681",
+      "word": "飢餓",
+      "zhuyin": "ㄐㄧ ㄜˋ",
+      "meaning": "腹空急欲得食的感覺",
+      "example_sentence": "中午還沒吃飯，我感到飢餓，肚子咕嚕咕嚕叫。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:8287f718",
+      "word": "刊登",
+      "zhuyin": "ㄎㄢ ㄉㄥ",
+      "meaning": "在報刊上登載",
+      "example_sentence": "我們班的合照刊登在學校的校刊上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:62004e62",
+      "word": "公斤",
+      "zhuyin": "ㄍㄨㄥ ㄐㄧㄣ",
+      "meaning": "量詞。計算重量的單位。公制一公斤等於一千公克",
+      "example_sentence": "這袋白米重五公斤，爸爸幫忙提回家。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:c3824260",
+      "word": "責無旁貸",
+      "zhuyin": "ㄗㄜˊ ㄨˊ ㄆㄤˊ ㄉㄞˋ",
+      "meaning": "自己應盡的責任，沒有理由推卸給別人",
+      "example_sentence": "值日生把黑板擦乾淨，是責無旁貸的事。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:99d07ab4",
+      "word": "基金會",
+      "zhuyin": "ㄐㄧ ㄐㄧㄣ ㄏㄨㄟˋ",
+      "meaning": "為興辦、發展某種事業或活動而組成的團體",
+      "example_sentence": "這個基金會募集圖書，送給偏鄉的小朋友。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:e3d44a27",
+      "word": "宣言",
+      "zhuyin": "ㄒㄩㄢ ㄧㄢˊ",
+      "meaning": "政府、政黨或其他團體為說明對事件的主張、態度或立場所發表的言論或文件",
+      "example_sentence": "同學們寫下護樹宣言，約定不折樹枝。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:2f9dcfa9",
+      "word": "抑或",
+      "zhuyin": "ㄧˋ ㄏㄨㄛˋ",
+      "meaning": "或者",
+      "example_sentence": "假日你想去圖書館，抑或到公園走走？",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:9e34c750",
+      "word": "經濟",
+      "zhuyin": "ㄐㄧㄥ ㄐㄧˋ",
+      "meaning": "指人類利用種種財貨，來滿足欲望的一切行為及狀態。通常指一國國民的生產、銷售及分配關係，或指國家、個人的收支狀況",
+      "example_sentence": "遊客變多了，小鎮的經濟也跟著好起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:9f0593c3",
+      "word": "歧視",
+      "zhuyin": "ㄑㄧˊ ㄕˋ",
+      "meaning": "輕視，以不公平的態度相待",
+      "example_sentence": "不管外表或口音如何，我們都不可以歧視別人。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:c5fb11df",
+      "word": "成績",
+      "zhuyin": "ㄔㄥˊ ㄐㄧ",
+      "meaning": "績效評量",
+      "example_sentence": "他每天複習一點點，數學成績慢慢進步了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:197c155e",
+      "word": "霸凌",
+      "zhuyin": "ㄅㄚˋ ㄌㄧㄥˊ",
+      "meaning": "指個人或集體持續以言語、文字、圖畫、符號、肢體動作、電子通訊、網際網路或其他方式，直接或間接對他人故意為貶抑、排擠、欺負、騷擾或戲弄等行為，使他人處於具有敵意或不友善環境，產生精神上、生理上或財產上之損害，或影響正常學習活動之進行",
+      "example_sentence": "發現有人被霸凌時，要趕快告訴老師。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:4d7720f3",
+      "word": "情緒",
+      "zhuyin": "ㄑㄧㄥˊ ㄒㄩˋ",
+      "meaning": "心理學上指個體因外在的刺激或內在的身體狀況所引起的心理狀態。包括喜、怒、哀、懼、愛、惡、欲等。泛指心情",
+      "example_sentence": "生氣的時候，我先深呼吸，讓情緒平靜下來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:994b32a0",
+      "word": "侷限",
+      "zhuyin": "ㄐㄩˊ ㄒㄧㄢˋ",
+      "meaning": "限制於固定的範圍內",
+      "example_sentence": "學習的地方不侷限在教室，菜市場也能學。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H06:3a69b448",
+      "word": "點燃",
+      "zhuyin": "ㄉㄧㄢˇ ㄖㄢˊ",
+      "meaning": "引火使其燃燒",
+      "example_sentence": "停電時，爸爸點燃蠟燭，房間亮了起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H06:87bd4814",
+      "idiom": "傾巢而出",
+      "definition": "形容全體出動。",
+      "related_char": "傾",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:a8898e18",
+      "idiom": "追本溯源",
+      "definition": "追溯事物的根本源頭。",
+      "related_char": "溯",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:057f5f73",
+      "idiom": "飢不擇食",
+      "definition": "飢餓時不挑選食物的好惡，有什麼吃什麼。比喻急迫時不作選擇、挑剔。",
+      "related_char": "飢",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:5778b6e4",
+      "idiom": "半斤八兩",
+      "definition": "一斤等於十六兩，半斤就是八兩。比喻彼此不相上下。",
+      "related_char": "斤",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:ff7c3d9f",
+      "idiom": "心照不宣",
+      "definition": "彼此心裡明白，不必言語說明。",
+      "related_char": "宣",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:322d4595",
+      "idiom": "抑揚頓挫",
+      "definition": "抑，降低。揚，升高。頓，停頓。挫，轉折。抑揚頓挫，形容詩文作品或音樂之聲響高低轉折，富變化又有節奏。",
+      "related_char": "抑",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:e0e95b7d",
+      "idiom": "同舟共濟",
+      "definition": "比喻同心協力，戰勝困難。",
+      "related_char": "濟",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:106fa213",
+      "idiom": "誤入歧途",
+      "definition": "因一時迷惑而走入錯誤的路途。",
+      "related_char": "歧",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:184cc020",
+      "idiom": "凌雲壯志",
+      "definition": "凌雲，超越天際的氣勢。壯志，偉大的志向。凌雲壯志比喻高遠的志向。",
+      "related_char": "凌",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:d5aa4f85",
+      "idiom": "千頭萬緒",
+      "definition": "形容事情雜亂，頭緒紛繁，難以處理。",
+      "related_char": "緒",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:f8114d01",
+      "idiom": "侷促不安",
+      "definition": "形容緊張恐懼，不知所措的樣子。",
+      "related_char": "侷",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H06:2c7a8bbb",
+      "idiom": "燃眉之急",
+      "definition": "像火燒眉毛般緊迫。形容事態嚴重，情況危急。",
+      "related_char": "燃",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H06:傾巢而出:a83d8b42",
+      "idiom_id": "idiom:115BG6H06:87bd4814",
+      "rewritten": "校慶園遊會一開始，全班傾巢而出，到各個攤位逛逛。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:追本溯源:17c26297",
+      "idiom_id": "idiom:115BG6H06:a8898e18",
+      "rewritten": "水管一直漏水，爸爸追本溯源，找到鬆掉的接頭。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:飢不擇食:68a24542",
+      "idiom_id": "idiom:115BG6H06:057f5f73",
+      "rewritten": "爬山回來太餓了，哥哥飢不擇食，連平常不愛的青椒也吃光。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:半斤八兩:0dbd81d1",
+      "idiom_id": "idiom:115BG6H06:5778b6e4",
+      "rewritten": "我和弟弟的書桌一樣亂，兩個人半斤八兩，誰也別笑誰。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:心照不宣:85684e1f",
+      "idiom_id": "idiom:115BG6H06:ff7c3d9f",
+      "rewritten": "我們偷偷準備生日驚喜，彼此心照不宣的笑了笑。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:抑揚頓挫:8501504f",
+      "idiom_id": "idiom:115BG6H06:322d4595",
+      "rewritten": "老師念故事時抑揚頓挫，聽起來好像在看卡通。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:同舟共濟:62d1e38f",
+      "idiom_id": "idiom:115BG6H06:e0e95b7d",
+      "rewritten": "大隊接力落後時，全班同舟共濟，互相加油打氣。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:誤入歧途:1dd0ebbe",
+      "idiom_id": "idiom:115BG6H06:106fa213",
+      "rewritten": "輔導老師耐心陪伴誤入歧途的少年，幫他回到正路。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:凌雲壯志:8e42d96f",
+      "idiom_id": "idiom:115BG6H06:184cc020",
+      "rewritten": "姐姐懷著凌雲壯志，希望長大後能設計太空船。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:千頭萬緒:255e3b68",
+      "idiom_id": "idiom:115BG6H06:d5aa4f85",
+      "rewritten": "搬家要做的事千頭萬緒，全家先列清單，再一件件完成。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:侷促不安:b36f7dd9",
+      "idiom_id": "idiom:115BG6H06:f8114d01",
+      "rewritten": "第一次上臺自我介紹，他侷促不安的拉著衣角。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H06:燃眉之急:064ce932",
+      "idiom_id": "idiom:115BG6H06:2c7a8bbb",
+      "rewritten": "忘記帶水彩用具，同學借我，解決了我的燃眉之急。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H06:c29240ac",
+      "category": "短語練習",
+      "head": "（動詞）（名詞）（動詞）來的（名詞）",
+      "structure": "動詞（動作）＋名詞（事物）＋動詞（動作）＋來的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "存下零用錢買來的禮物。",
+        "流下汗水換來的獎牌。",
+        "花費心思畫來的卡片。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:c550e1ac",
+      "category": "短語練習",
+      "head": "一個小小的（名詞）都有可能為（名詞）（動詞）（名詞）",
+      "structure": "一個小小的＋名詞（事物）＋都有可能為＋名詞（事物）＋動詞（動作）＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一個小小的微笑都有可能為同學帶來勇氣。",
+        "一個小小的點子都有可能為班級解決難題。",
+        "一個小小的問候都有可能為鄰居增添溫暖。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:86b6ee0b",
+      "category": "造句練習",
+      "head": "前仆後繼",
+      "structure": "前仆後繼",
+      "description": "比喻不怕犧牲，奮勇向前。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "志工前仆後繼的趕到災區，幫忙清理家園。",
+        "登山隊員前仆後繼的挑戰，終於登上那座高山。",
+        "為了保護森林，消防員前仆後繼的投入救火。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:c1e76da0",
+      "category": "造句練習",
+      "head": "責無旁貸",
+      "structure": "責無旁貸",
+      "description": "自己應盡的責任，沒有理由推卸給別人。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "愛護校園環境，是每個學生責無旁貸的事。",
+        "身為隊長，他責無旁貸的負責整理球具。",
+        "小狗是我想養的，每天帶牠散步，我責無旁貸。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:b132947f",
+      "category": "句型練習",
+      "head": "不論……都……",
+      "structure": "條件複句：不論（什麼條件），都（相同結果）。",
+      "description": "條件不一樣，結果還是相同。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "不論天氣多熱，我們都會記得幫小樹澆水。",
+        "不論題目多難，妹妹都願意先試一試。",
+        "不論走到哪裡，爺爺都帶著他的老花眼鏡。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:e93196bb",
+      "category": "句型練習",
+      "head": "為了……",
+      "structure": "目的複句：為了（什麼目的），（採取什麼行動）。",
+      "description": "先說想達成的事，再說為它做了什麼。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "為了看清楚星星，爸爸準備了一架望遠鏡。",
+        "為了讓奶奶開心，我每天練習唱她喜歡的歌。",
+        "為了保持教室整潔，大家輪流打掃。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:9973206f",
+      "category": "句型練習",
+      "head": "不管……都……",
+      "structure": "條件複句：不管（多項相對條件），都（一致的原則與結果）。",
+      "description": "不管是哪一種情況，做法或結果都一樣。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "不管是晴天或雨天，郵差都努力把信送到。",
+        "不管喜歡或不喜歡，上課都要尊重發言的人。",
+        "不管贏了還是輸了，我們都要跟對手握手。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H06:2c0e698c",
+      "category": "句型練習",
+      "head": "當……還可以……",
+      "structure": "遞進複句：當（怎麼樣），還可以（更進一步的做法）。",
+      "description": "在某個情況下，除了本來的事，還能多做一步。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "當你學會騎腳踏車的同時，還可以試著認識交通號誌。",
+        "當我整理好自己書包的同時，還可以幫同學撿起鉛筆。",
+        "當我們享受公園美景的同時，還可以順手撿起垃圾。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H06:dc997c8f",
+      "figure": "設問",
+      "note": "故意用問句表達，引起讀者的注意和思考。",
+      "example": "﹁為什麼要排隊呢？﹂因為這樣對每個人才公平。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H06:e37e9909",
+      "figure": "映襯",
+      "note": "把不同或相反的事物放在一起比較，讓特點更明顯。",
+      "example": "下雨天的走廊﹁又溼又冷﹂，走進教室卻﹁又乾又暖﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H06:6a319941",
+      "figure": "類疊",
+      "note": "讓同一個字、詞或句子反覆出現，增加節奏和語氣。",
+      "example": "同學﹁一句一句﹂的鼓勵，讓我﹁一步一步﹂走得更穩。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H06:c3613e00",
+      "para_no": 1,
+      "summary": "我們現在享有的保障，是很多人前仆後繼努力換來的。",
+      "structure_role": "主題引言",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "主題引言"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:a53ea199",
+      "para_no": 2,
+      "summary": "一九一九年，傑布女士在英國發傳單，替飢餓的孩子請命。",
+      "structure_role": "歷史緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "歷史緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:ecbcac54",
+      "para_no": 3,
+      "summary": "傑布女士認為守護孩子是大人責無旁貸的事，於是成立基金會，起草宣言。",
+      "structure_role": "歷史緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "歷史緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:9a37101a",
+      "para_no": 4,
+      "summary": "一九八九年，聯合國訂出兒童權利公約，讓十八歲以下的人受到保護；臺灣在二○一四年立了施行法。",
+      "structure_role": "公約的精神",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "公約的精神"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:8848406e",
+      "para_no": 5,
+      "summary": "公約像一份會發光的約定：不分男女和家境，每個孩子都應受到尊重。",
+      "structure_role": "公約的精神",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "公約的精神"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:b593e75b",
+      "para_no": 6,
+      "summary": "享有權利的我們，也要做到不歧視、不霸凌，守護別人的權利。",
+      "structure_role": "具體行動",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "具體行動"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:6d9fd497",
+      "para_no": 7,
+      "summary": "彰化南郭國小的學生替移工發聲，建議車站加上東南亞語言的購票說明。",
+      "structure_role": "具體行動",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "具體行動"
+    },
+    {
+      "id": "paragraph_summary:115BG6H06:28087744",
+      "para_no": 8,
+      "summary": "主動關心別人、互相尊重，小小的行動也能點燃希望。",
+      "structure_role": "具體行動",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "具體行動"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H06:3cb12816",
+    "gist": "從傑布女士幫助飢餓兒童說起，說明這份保護兒童的公約怎麼來的，再用南郭國小學生的行動，邀請大家一起守護權利。",
+    "theme": "知道兒童權利公約怎麼來、重點是什麼，並在生活中尊重別人、主動幫忙。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H06:vague",
+        "type": "vague",
+        "text": "課文介紹了幾個和小朋友有關的故事，讓人讀了很感動。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H06:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼在車站的自動售票機買車票，還有要注意什麼。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H06:09ed8709",
+      "stem": "課名「會發光的約定」是指什麼？在哪一段可以找到？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "指聯合國訂的兒童權利公約，在第五段。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:7d0386af",
+      "stem": "第一段說有「許多人」努力爭取權利，請舉出兩個例子。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "例如：傑布女士、基金會的成員、提案的波蘭政府、聯合國各國，以及在臺灣推動立法的人。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:4addeb75",
+      "stem": "關於兒童權利公約的法律規定，課文提供了哪些重要訊息？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "未滿十八歲都受保護；臺灣在二○一四年也立了法；不分性別和貧富，孩子都應受尊重。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:00ccd621",
+      "stem": "從宣言到公約的發展經過，要看哪幾段？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "第三段說宣言，第四段說公約，也可以對照大事記。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:05759927",
+      "stem": "大事記裡的年代，分別和課文哪些段落有關？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一九二四、一九五九年和第三段有關；一九七九、一九八九、二○一四年和第四段有關。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:df399bbb",
+      "stem": "作者放上年表有什麼用意？它對你的閱讀有幫助嗎？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：年表按時間排列，可以一眼看出事情的先後順序。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:6953001c",
+      "stem": "課文裡的兩個故事，分別是要告訴我們什麼？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "一個告訴我們公約從哪裡開始；一個讓我們知道，小朋友也能出力幫人。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:3f5a6b30",
+      "stem": "比一比：傑布女士和那群小學生，做的事有什麼不同和相同？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "不同：時代、身分和做法不一樣。相同：都主動替需要幫助的人說話。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H06:e4a5dc57",
+      "stem": "為什麼小標題要鼓勵大家「從小事做起」？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "因為權利要在生活中實現，像是不取笑同學，每個人都做得到。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H06:1f3a062f",
+      "char": "濟",
+      "readings": [
+        {
+          "zhuyin": "ㄐㄧˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫「濟世」",
+          "senses": [
+            {
+              "definition": "救助",
+              "examples": [
+                "濟世"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫「人才濟濟」",
+          "senses": [
+            {
+              "definition": "形容人才眾多",
+              "examples": [
+                "人才濟濟"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H06:49d1050e",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "傾",
+          "zhuyin": "ㄑㄧㄥ",
+          "example": "傾斜"
+        },
+        {
+          "char": "頃",
+          "zhuyin": null,
+          "example": "頃刻"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:087893fb",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "溯",
+          "zhuyin": "ㄙㄨˋ",
+          "example": "溯源"
+        },
+        {
+          "char": "塑",
+          "zhuyin": null,
+          "example": "塑膠"
+        },
+        {
+          "char": "朔",
+          "zhuyin": null,
+          "example": "朔月"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:66d8e06a",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "刊",
+          "zhuyin": "ㄎㄢ",
+          "example": "書刊"
+        },
+        {
+          "char": "刑",
+          "zhuyin": null,
+          "example": "刑罰"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:856883a7",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "貸",
+          "zhuyin": "ㄉㄞˋ",
+          "example": "借貸"
+        },
+        {
+          "char": "貨",
+          "zhuyin": "ㄏㄨㄛˋ",
+          "example": "貨車"
+        },
+        {
+          "char": "賃",
+          "zhuyin": null,
+          "example": "租賃"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:a2f87e18",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "宣",
+          "zhuyin": "ㄒㄩㄢ",
+          "example": "宣傳"
+        },
+        {
+          "char": "喧",
+          "zhuyin": null,
+          "example": "喧鬧"
+        },
+        {
+          "char": "渲",
+          "zhuyin": null,
+          "example": "渲染"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:016edca1",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "濟",
+          "zhuyin": "ㄐㄧˋ",
+          "example": "救濟"
+        },
+        {
+          "char": "儕",
+          "zhuyin": null,
+          "example": "同儕"
+        },
+        {
+          "char": "臍",
+          "zhuyin": null,
+          "example": "肚臍"
+        },
+        {
+          "char": "齊",
+          "zhuyin": null,
+          "example": "齊心協力"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:5ad1efd1",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "凌",
+          "zhuyin": "ㄌㄧㄥˊ",
+          "example": "凌亂"
+        },
+        {
+          "char": "陵",
+          "zhuyin": null,
+          "example": "丘陵"
+        },
+        {
+          "char": "綾",
+          "zhuyin": null,
+          "example": "綾羅綢緞"
+        },
+        {
+          "char": "稜",
+          "zhuyin": null,
+          "example": "稜角"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:2db7974b",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "績",
+          "zhuyin": "ㄐㄧ",
+          "example": "績效"
+        },
+        {
+          "char": "積",
+          "zhuyin": null,
+          "example": "積極"
+        },
+        {
+          "char": "蹟",
+          "zhuyin": null,
+          "example": "奇蹟"
+        },
+        {
+          "char": "漬",
+          "zhuyin": null,
+          "example": "汙漬"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:a50787d4",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "緒",
+          "zhuyin": "ㄒㄩˋ",
+          "example": "愁緒"
+        },
+        {
+          "char": "堵",
+          "zhuyin": null,
+          "example": "堵塞"
+        },
+        {
+          "char": "諸",
+          "zhuyin": null,
+          "example": "諸侯"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H06:347d72cd",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "侷",
+          "zhuyin": "ㄐㄩˊ",
+          "example": "侷促"
+        },
+        {
+          "char": "焗",
+          "zhuyin": null,
+          "example": "焗烤"
+        },
+        {
+          "char": "局",
+          "zhuyin": null,
+          "example": "局勢"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H06:01",
+      "passage": "傑布女士在街上發傳單，希望大家幫助飢餓的孩子。",
+      "stem": "傑布女士在街上發傳單，希望大家幫助飢餓的孩子。",
+      "question": "傑布女士發傳單是為了幫助誰？",
+      "options": [
+        "飢餓的孩子",
+        "迷路的小狗",
+        "年老的農夫"
+      ],
+      "answer": "飢餓的孩子",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H06:02",
+      "passage": "聯合國訂出兒童權利公約，未滿十八歲的人都受到保護。",
+      "stem": "聯合國訂出兒童權利公約，未滿十八歲的人都受到保護。",
+      "question": "公約保護的是哪些人？",
+      "options": [
+        "滿三十歲的人",
+        "未滿十八歲的人",
+        "六十歲以上的人"
+      ],
+      "answer": "未滿十八歲的人",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H06:03",
+      "passage": "南郭國小的學生建議車站加上東南亞語言說明，讓移工更方便買票。",
+      "stem": "南郭國小的學生建議車站加上東南亞語言說明，讓移工更方便買票。",
+      "question": "學生的建議讓移工什麼事更方便？",
+      "options": [
+        "寄包裹",
+        "借圖書",
+        "買車票"
+      ],
+      "answer": "買車票",
+      "status": "approved",
+      "source": "original（本站自編）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ],
+      "4": [
+        "戎",
+        "李",
+        "劉",
+        "彙",
+        "軼",
+        "撰",
+        "雋",
+        "遣",
+        "栩",
+        "唯",
+        "濬",
+        "纍",
+        "澀",
+        "賅",
+        "敘"
+      ],
+      "5": [
+        "凰",
+        "葵",
+        "巔",
+        "盎",
+        "梭",
+        "緯",
+        "勺",
+        "晶",
+        "瑩",
+        "剪",
+        "裁",
+        "鋁",
+        "防",
+        "鈴",
+        "唷",
+        "頰",
+        "逝"
+      ],
+      "6": [
+        "仆",
+        "傾",
+        "溯",
+        "飢",
+        "刊",
+        "斤",
+        "貸",
+        "基",
+        "宣",
+        "抑",
+        "濟",
+        "歧",
+        "凌",
+        "績",
+        "緒",
+        "侷",
+        "燃"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:782914ab",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E4%BB%86%E5%82%BE%E6%BA%AF%E9%A3%A2%E5%88%8A%E6%96%A4%E8%B2%B8%E5%9F%BA%E5%AE%A3%E6%8A%91%E6%BF%9F%E6%AD%A7%E5%87%8C%E7%B8%BE%E7%B7%92%E4%BE%B7%E7%87%83",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第6課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H06:01",
+      "pattern_ref": "sentence_pattern:115BG6H06:c29240ac",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（動詞）（名詞）（動詞）來的（名詞）",
+        "examples": [],
+        "structure": "動詞（動作）＋名詞（事物）＋動詞（動作）＋來的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "how",
+          "label": "怎麼得到",
+          "ask": "圖裡的人付出什麼、做了什麼？"
+        },
+        {
+          "fixed": "來的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "最後得到什麼東西？"
+        }
+      ],
+      "explain": "先說付出什麼、做什麼，接「來的」，最後說得到的東西。兩邊要配得起來。",
+      "example": {
+        "chunks": [
+          "努力存錢買",
+          "來的",
+          "禮物"
+        ]
+      },
+      "bank": [
+        {
+          "text": "努力存錢買",
+          "role": "how"
+        },
+        {
+          "text": "流下汗水換",
+          "role": "how"
+        },
+        {
+          "text": "花費心思畫",
+          "role": "how"
+        },
+        {
+          "text": "禮物",
+          "role": "thing"
+        },
+        {
+          "text": "獎牌",
+          "role": "thing"
+        },
+        {
+          "text": "卡片",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "努力存錢買",
+          "來的",
+          "禮物"
+        ],
+        [
+          "努力存錢買",
+          "來的",
+          "卡片"
+        ],
+        [
+          "流下汗水換",
+          "來的",
+          "禮物"
+        ],
+        [
+          "流下汗水換",
+          "來的",
+          "獎牌"
+        ],
+        [
+          "花費心思畫",
+          "來的",
+          "卡片"
+        ],
+        [
+          "花費心思畫",
+          "來的",
+          "禮物"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "流下汗水換",
+            "來的",
+            "卡片"
+          ],
+          "feedback": "順序對了。流汗努力，比較可能換到獎牌還是卡片？換一塊試試。"
+        },
+        {
+          "chunks": [
+            "花費心思畫",
+            "來的",
+            "獎牌"
+          ],
+          "feedback": "順序對了。獎牌是努力比賽得來的，換一塊試試。"
+        },
+        {
+          "chunks": [
+            "努力存錢買",
+            "來的",
+            "獎牌"
+          ],
+          "feedback": "順序對了。獎牌是努力比賽得來的，不是用錢買的，換一塊試試。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友把存錢筒裡的錢拿出來，手上抱著包好的禮物",
+            "prompt": "a child holding a wrapped gift box next to an emptied piggy bank, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H06-gift"
+          },
+          "image_hint": "看圖：小朋友先做了什麼，才有這份禮物？",
+          "answer": [
+            "努力存錢買",
+            "來的",
+            "禮物"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "努力存錢買來的禮物",
+                "correct": true,
+                "feedback": "對！努力存錢買來的禮物。"
+              },
+              {
+                "text": "花費心思畫來的禮物",
+                "correct": false,
+                "feedback": "圖裡是存錢筒，不是畫筆，所以是「存錢買」。"
+              }
+            ]
+          },
+          "scene": "小朋友存錢買了禮物。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "滿頭大汗的小朋友跑完步，胸前掛著獎牌",
+            "prompt": "a sweating child in sportswear proudly wearing a medal after running, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H06-medal"
+          },
+          "image_hint": "看圖：小朋友流了很多汗，得到什麼？",
+          "answer": [
+            "流下汗水換",
+            "來的",
+            "獎牌"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "流下汗水換來的獎牌",
+                "correct": true,
+                "feedback": "對！流下汗水換來的獎牌。"
+              },
+              {
+                "text": "努力存錢買來的獎牌",
+                "correct": false,
+                "feedback": "圖裡的小朋友在運動流汗，不是存錢。"
+              }
+            ]
+          },
+          "scene": "努力跑步後得到獎牌。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友坐在桌前，用彩色筆畫好一張卡片",
+            "prompt": "a child drawing a greeting card with colored pens at a desk, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H06-card"
+          },
+          "image_hint": "看圖：卡片是怎麼來的？",
+          "answer": [
+            "花費心思畫",
+            "來的",
+            "卡片"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "花費心思畫來的卡片",
+                "correct": true,
+                "feedback": "對！花費心思畫來的卡片。"
+              },
+              {
+                "text": "流下汗水換來的卡片",
+                "correct": false,
+                "feedback": "圖裡的小朋友在畫畫，是「花費心思畫」。"
+              }
+            ]
+          },
+          "scene": "小朋友用心畫卡片。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H06:df399bbb",
+      "stem": "你覺得年表能幫助你讀懂這一課嗎？請說說理由。",
+      "answer_hint": "自由回答，例如：可以，年代由早到晚排好，很容易看出事情的順序。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "converted_to_choice": false,
+      "from_reading_question": "reading_question:115BG6H06:df399bbb",
+      "source": "115 教專閱讀理解提問的開放題，改寫後移到說說看（CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H06:own01",
+      "stem": "在學校裡，你可以做哪一件小事，讓同學覺得受到尊重？",
+      "answer_hint": "自由回答，例如：好好聽同學把話說完、不替別人取綽號。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "converted_to_choice": false,
+      "source": "original（自編生活連結題，CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H06",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "公告",
+    "situation": "午休時，你在穿堂看到輔導室貼的公告。",
+    "title": "友善校園週",
+    "passage": "下週是友善校園週，請大家一起訂班級公約。\n公約裡要寫出怎麼尊重別人、不歧視同學。\n看到霸凌時，請立刻告訴老師。\n各班在星期三放學前，把公約交到輔導室。",
+    "signature": "輔導室",
+    "lesson_words": [
+      "歧視",
+      "霸凌"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H06:q1",
+        "question": "班級公約要交到哪裡？",
+        "options": [
+          "輔導室",
+          "圖書館",
+          "健康中心"
+        ],
+        "answer": "輔導室",
+        "explanation": "公告上寫：「把公約交到輔導室」。",
+        "evidence": [
+          "輔導室"
+        ]
+      },
+      {
+        "id": "application:115BG6H06:q2",
+        "question": "看到霸凌時，應該怎麼做？",
+        "options": [
+          "立刻告訴老師",
+          "在旁邊看熱鬧",
+          "假裝沒看到"
+        ],
+        "answer": "立刻告訴老師",
+        "explanation": "公告上寫：「看到霸凌時，請立刻告訴老師。」",
+        "evidence": [
+          "立刻告訴老師"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H06:response",
+      "question": "分組時，有位同學一直沒有人找他，你可以說哪一句？",
+      "options": [
+        "你要不要跟我們同一組？",
+        "我們這組人很多，你去別組。",
+        "你自己想辦法吧。"
+      ],
+      "answer": "你要不要跟我們同一組？",
+      "explanation": "主動邀請同學，能讓他感受到尊重和關心。"
+    },
+    "write": {
+      "prompt": "用「不論……都……」寫一句班級公約。",
+      "model": "不論和誰同組，我們都要好好聽對方說話。",
+      "pattern_id": "sentence_pattern:115BG6H06:b132947f"
+    }
+  }
+}

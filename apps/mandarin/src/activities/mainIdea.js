@@ -30,6 +30,13 @@ function approvedDistractors(mainIdea) {
   );
 }
 
+/** 段落大意前的標號：合併段落顯示範圍；教專分的是「部分」而不是自然段時不寫段號。 */
+export function summaryLabel(p, i) {
+  if (p.is_part) return `第 ${i + 1} 部分`;
+  if (p.paragraph_span) return `第 ${p.paragraph_span[0]}～${p.paragraph_span[1]} 段`;
+  return `第 ${p.paragraph_no ?? p.para_no ?? i + 1} 段`;
+}
+
 export function readyParagraphSummaries(lesson) {
   // 低年級拿掉「起：」這類結構術語前綴（和課文地圖同一規則）
   return gradeParagraphs(filterByStatus(lesson.paragraph_summary || []).filter((p) => p.summary), textMapBand(lessonGrade(lesson.lesson_id)));
@@ -113,7 +120,7 @@ export function buildMainIdeaActivity(lesson, onBack) {
       'li',
       { class: 'main-idea__summary' },
       [
-        h('span', { class: 'main-idea__summary-no' }, `第 ${p.paragraph_no ?? p.para_no ?? i + 1} 段`),
+        h('span', { class: 'main-idea__summary-no' }, summaryLabel(p, i)),
         h('span', { class: 'main-idea__summary-text' }, p.summary),
         SpeakButton({ text: p.summary, label: '聽', variant: 'speak-button--option' }),
       ],

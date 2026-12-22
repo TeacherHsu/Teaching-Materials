@@ -1,0 +1,1677 @@
+{
+  "lesson_id": "115BG3H05",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "臺灣風情畫"
+  },
+  "lesson_no": 5,
+  "title": "茶鄉鹿谷",
+  "author": "王郁軒",
+  "blurb": "到茶鄉鹿谷走一走，看看茶葉怎麼變成烏龍茶。",
+  "characters": [
+    {
+      "char": "茶",
+      "zhuyin": "ㄔㄚˊ",
+      "stroke_count": 10,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "茶包",
+        "茶葉",
+        "奶茶"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=茶",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "量",
+      "zhuyin": "ㄌㄧㄤˋ",
+      "stroke_count": 12,
+      "radical": "里",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "音量",
+        "雨量",
+        "重量"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=量",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "霧",
+      "zhuyin": "ㄨˋ",
+      "stroke_count": 19,
+      "radical": "雨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "蓮霧",
+        "霧氣",
+        "迷霧"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=霧",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "觀",
+      "zhuyin": "ㄍㄨㄢ",
+      "stroke_count": 25,
+      "radical": "見",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "樂觀",
+        "參觀",
+        "觀看"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=觀",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "程",
+      "zhuyin": "ㄔㄥˊ",
+      "stroke_count": 12,
+      "radical": "禾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "程度",
+        "課程",
+        "程式"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=程",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "摘",
+      "zhuyin": "ㄓㄞ",
+      "stroke_count": 14,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "摘取",
+        "摘要",
+        "採摘"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=摘",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "晒",
+      "zhuyin": "ㄕㄞˋ",
+      "stroke_count": 10,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "晒黑",
+        "晒乾",
+        "曝晒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=晒",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "酵",
+      "zhuyin": "ㄒㄧㄠˋ",
+      "stroke_count": 14,
+      "radical": "酉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "酵母菌",
+        "酵素",
+        "發酵"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=酵",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "揉",
+      "zhuyin": "ㄖㄡˊ",
+      "stroke_count": 12,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "揉合",
+        "揉揉",
+        "搓揉"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=揉",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "乾",
+      "zhuyin": "ㄍㄢ",
+      "stroke_count": 11,
+      "radical": "乙",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "乾杯",
+        "乾淨",
+        "餅乾"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=乾",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "燥",
+      "zhuyin": "ㄗㄠˋ",
+      "stroke_count": 17,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "枯燥",
+        "乾燥",
+        "燥熱"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=燥",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "烘",
+      "zhuyin": "ㄏㄨㄥ",
+      "stroke_count": 10,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "烘乾",
+        "烘焙",
+        "烘烤"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=烘",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "焙",
+      "zhuyin": "ㄅㄟˋ",
+      "stroke_count": 12,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "焙茶",
+        "烘焙",
+        "烘焙師"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=焙",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "講",
+      "zhuyin": "ㄐㄧㄤˇ",
+      "stroke_count": 17,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "聽講",
+        "講評",
+        "演講"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=講",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嘆",
+      "zhuyin": "ㄊㄢˋ",
+      "stroke_count": 14,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嘆氣",
+        "嘆息",
+        "讚嘆"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嘆",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H05:d101f0e4",
+      "word": "茶鄉",
+      "zhuyin": "ㄔㄚˊ ㄒㄧㄤ",
+      "meaning": "茶葉的故鄉。此指產茶的地方",
+      "example_sentence": "這個茶鄉的山上都是茶樹。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-01.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H05:3819d653",
+      "word": "雲霧",
+      "zhuyin": "ㄩㄣˊ ㄨˋ",
+      "meaning": "雲和霧",
+      "example_sentence": "清晨的山上有很多雲霧。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-04.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:4842e613",
+      "word": "參觀",
+      "zhuyin": "ㄘㄢ ㄍㄨㄢ",
+      "meaning": "實地觀覽",
+      "example_sentence": "週六全家去參觀博物館。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-05.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:b116d1b5",
+      "word": "過程",
+      "zhuyin": "ㄍㄨㄛˋ ㄔㄥˊ",
+      "meaning": "事物連續變化或進行間所經過的歷程",
+      "example_sentence": "我記下豆子發芽的過程。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-06.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:e9918011",
+      "word": "摘",
+      "zhuyin": "ㄓㄞ",
+      "meaning": "採取",
+      "example_sentence": "阿嬤在菜園摘番茄。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H05:5d25a9ad",
+      "word": "晒",
+      "zhuyin": "ㄕㄞˋ",
+      "meaning": "在太陽下照射",
+      "example_sentence": "媽媽把棉被拿到陽臺晒太陽。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H05:927fc914",
+      "word": "發酵",
+      "zhuyin": "ㄈㄚ ㄒㄧㄠˋ",
+      "meaning": "茶葉或麵團放一段時間，慢慢起變化，產生特別的香味。",
+      "example_sentence": "麵團發酵後會變大。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-09.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:0c2f2a2d",
+      "word": "揉",
+      "zhuyin": "ㄖㄡˊ",
+      "meaning": "用手就某一部位呈旋轉式的推按",
+      "example_sentence": "我幫媽媽揉麵團。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H05:9b657a36",
+      "word": "乾燥",
+      "zhuyin": "ㄍㄢ ㄗㄠˋ",
+      "meaning": "缺乏水分",
+      "example_sentence": "冬天空氣乾燥，要多喝水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-11.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:7bff4a83",
+      "word": "烘焙",
+      "zhuyin": "ㄏㄨㄥ ㄅㄟˋ",
+      "meaning": "用火或高溫烘烤",
+      "example_sentence": "姐姐在廚房烘焙小餅乾。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H05:78dd0583",
+      "word": "講究",
+      "zhuyin": "ㄐㄧㄤˇ ㄐㄧㄡˋ",
+      "meaning": "注重、重視",
+      "example_sentence": "爺爺很講究環境整潔。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H05:043af36f",
+      "word": "讚嘆",
+      "zhuyin": "ㄗㄢˋ ㄊㄢˋ",
+      "meaning": "讚美、驚嘆",
+      "example_sentence": "看到高高的瀑布，大家都讚嘆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H05:c75546bf",
+      "word": "雨量",
+      "zhuyin": "ㄩˇ ㄌㄧㄤˋ",
+      "meaning": "在一定時間、地區內下雨的總量",
+      "example_sentence": "夏天雨量多，水庫裝滿了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson05/vocabulary/l05-02.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H05:2c043573",
+      "idiom": "霧裡看花",
+      "definition": "形容視線模糊，看不清楚。後比喻看不清楚事情的真相。",
+      "related_char": "霧",
+      "image": "idioms/霧裡看花.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H05:2f14bc38",
+      "idiom": "鵬程萬里",
+      "definition": "大鵬飛行的路程數萬里。後用「鵬程萬里」比喻前程遠大，不可限量。",
+      "related_char": "程",
+      "image": "idioms/鵬程萬里.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H05:9fe4d4e0",
+      "idiom": "矯揉造作",
+      "definition": "虛假做作不自然。",
+      "related_char": "揉",
+      "image": "idioms/矯揉造作.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H05:8551811a",
+      "idiom": "外強中乾",
+      "definition": "比喻事物看似充實強盛，實則空虛衰弱。",
+      "related_char": "乾",
+      "image": "idioms/外強中乾.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H05:273f83d8",
+      "idiom": "講古論今",
+      "definition": "談論古今的事情。",
+      "related_char": "講",
+      "image": "idioms/講古論今.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H05:e5acfa12",
+      "idiom": "嘆為觀止",
+      "definition": "讚美所看到的事物好到極點，無與倫比。",
+      "related_char": "嘆",
+      "image": "idioms/嘆為觀止.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H05:霧裡看花:84e390a1",
+      "idiom_id": "idiom:115BG3H05:2c043573",
+      "rewritten": "我沒戴眼鏡看黑板，好像霧裡看花。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H05:鵬程萬里:463923d9",
+      "idiom_id": "idiom:115BG3H05:2f14bc38",
+      "rewritten": "畢業卡上寫著「鵬程萬里」，祝你前途光明。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H05:矯揉造作:91641634",
+      "idiom_id": "idiom:115BG3H05:9fe4d4e0",
+      "rewritten": "這個演員哭得太誇張，有點矯揉造作，不像真的。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H05:外強中乾:7e7b223f",
+      "idiom_id": "idiom:115BG3H05:8551811a",
+      "rewritten": "這棵樹看起來很壯，裡面卻空了，外強中乾。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H05:講古論今:63ff0c1d",
+      "idiom_id": "idiom:115BG3H05:273f83d8",
+      "rewritten": "爺爺喝著茶講古論今，從以前說到現在。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H05:嘆為觀止:4eeef82b",
+      "idiom_id": "idiom:115BG3H05:e5acfa12",
+      "rewritten": "魔術表演太精采，大家看得嘆為觀止。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H05:d666d93b",
+      "category": "短語練習",
+      "head": "是個（動詞）著（名詞）的（名詞）",
+      "structure": "是個＋動詞＋著＋名詞（事物）＋的＋名詞（地方）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "是個掛著彩燈的廣場",
+        "是個擺著玩具的房間",
+        "是個種著櫻花的小鎮"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:358aa48a",
+      "category": "短語練習",
+      "head": "對茶葉十分講究",
+      "structure": "對＋名詞（事物）＋十分＋動詞（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "對朋友十分真誠",
+        "對功課十分認真",
+        "對昆蟲十分好奇"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:e353d30e",
+      "category": "造句練習",
+      "head": "讚嘆",
+      "structure": "讚嘆",
+      "description": "讚美、驚嘆。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "看到滿天星星，我忍不住讚嘆。",
+        "他的畫很細，老師連聲讚嘆。",
+        "高山上的雲海讓人讚嘆。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:59fe3c8e",
+      "category": "造句練習",
+      "head": "品味",
+      "structure": "品味",
+      "description": "品嘗辨味，引申為對事物具高度的品鑑能力。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "爺爺慢慢品味剛泡好的茶。",
+        "請安靜品味這首好聽的曲子。",
+        "我細細品味媽媽做的湯。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:72c55c5e",
+      "category": "句型練習",
+      "head": "……先……接著……最後……",
+      "structure": "（誰）先（做什麼），接著（做什麼），最後（做什麼）。",
+      "description": "照著先後順序，把做的事一件一件說出來。",
+      "guide": "",
+      "analysis": "照做事的先後，一步接一步說清楚。",
+      "analysis_status": "approved",
+      "examples": [
+        "我先洗手，接著擦乾，最後吃飯。",
+        "弟弟先穿襪子，接著穿鞋，最後出門。",
+        "媽媽先洗菜，接著切菜，最後下鍋。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:b6482f3a",
+      "category": "句型練習",
+      "head": "一邊……一邊……",
+      "structure": "一邊（做什麼），一邊（做什麼）。",
+      "description": "同一個時間裡，做兩件不同的事。",
+      "guide": "",
+      "analysis": "兩個動作同時進行，沒有誰比較重要。",
+      "analysis_status": "approved",
+      "examples": [
+        "爸爸一邊掃地，一邊聽音樂。",
+        "我一邊走路，一邊看路邊的花。",
+        "奶奶一邊喝茶，一邊和我聊天。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H05:97879c6c",
+      "category": "句型練習",
+      "head": "除了……還……",
+      "structure": "除了（什麼），還（怎麼樣）。",
+      "description": "先說一件事，再多說一件，內容更豐富。",
+      "guide": "",
+      "analysis": "先說一項，再加上另一項。",
+      "analysis_status": "approved",
+      "examples": [
+        "早餐除了牛奶，還有一顆蛋。",
+        "他除了會游泳，還會打球。",
+        "公園除了有滑梯，還有沙坑。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H05:00878225",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "爸爸﹁一邊﹂切水果，﹁一邊﹂唱歌。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H05:34b1a280",
+      "figure": "雙關",
+      "note": "一個詞或一句話，同時有兩種意思。",
+      "example": "過年吃﹁蘋﹂果，希望全家﹁平﹂平安安。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H05:9a516ee4",
+      "figure": "感嘆",
+      "note": "用「啊、呀」等語氣，說出心裡強烈的感受。",
+      "example": "﹁這碗湯真好喝呀！﹂",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H05:2e0fc6d4",
+      "para_no": 1,
+      "summary": "嬸嬸帶我們全家回她的家鄉鹿谷玩，那個茶鄉到處都有茶香。",
+      "structure_role": "到鹿谷的原因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "到鹿谷的原因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H05:b6f6750a",
+      "para_no": 2,
+      "summary": "嬸嬸說明種茶需要溫和的天氣、足夠的雨量、早晚大溫差和常有的雲霧。",
+      "structure_role": "鹿谷的特產",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "鹿谷的特產"
+    },
+    {
+      "id": "paragraph_summary:115BG3H05:d5a5c973",
+      "para_no": 3,
+      "summary": "我們參觀烏龍茶的製作過程，茶葉要晒、發酵、揉成球，再乾燥和烘焙。",
+      "structure_role": "鹿谷的特產",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "鹿谷的特產"
+    },
+    {
+      "id": "paragraph_summary:115BG3H05:86b6bc7c",
+      "para_no": 4,
+      "summary": "師傅說臺灣人喝茶很講究，爸爸和叔叔喝了茶，連聲讚嘆。",
+      "structure_role": "鹿谷的特產",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "鹿谷的特產"
+    },
+    {
+      "id": "paragraph_summary:115BG3H05:c0f8a87d",
+      "para_no": 5,
+      "summary": "我看了美景，也學到知識，喜歡上鹿谷，希望更多人來聞聞茶香。",
+      "structure_role": "遊玩後的感想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "遊玩後的感想"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H05:a3a6f384",
+    "gist": "作者到嬸嬸的家鄉鹿谷，認識凍頂烏龍茶怎麼生長、怎麼製作，也愛上這個地方。",
+    "theme": "介紹凍頂烏龍茶需要的生長條件和製作步驟。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H05:vague",
+        "type": "vague",
+        "text": "課文寫了作者出門玩的一些事情，讀起來很開心。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H05:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹鹿谷的車站和旅館，還教我們怎麼訂房間。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H05:78caf746",
+      "stem": "作者為什麼會去鹿谷？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "嬸嬸邀請全家到她的家鄉玩。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:7ad8ff68",
+      "stem": "茶樹需要哪些條件才長得好？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "天氣溫和、雨量夠、早晚溫差大、常有雲霧。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:ed2b01b2",
+      "stem": "鹿谷做的凍頂烏龍茶，為什麼會出名？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "當地環境適合種茶，做茶的步驟也很用心。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:619959d3",
+      "stem": "請照順序說出做烏龍茶的步驟。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "摘茶、晒茶、發酵、高溫處理、揉成球、乾燥和烘焙。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:b16e7b37",
+      "stem": "做茶時，發酵和高溫處理後想得到什麼結果？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "要把茶的香味留下來。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:3797b2c7",
+      "stem": "最後一句的「香」為什麼加上引號？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "「香」和「鄉」同音，一個意思是茶的香味，一個意思是茶鄉鹿谷。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H05:7e5bb97c",
+      "stem": "作者希望大家到鹿谷聞茶香，他想表達什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他很喜歡鹿谷，想讓更多人認識這個好地方。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H05:00436353",
+      "char": "量",
+      "readings": [
+        {
+          "zhuyin": "ㄌㄧㄤˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「重量」",
+          "senses": [
+            {
+              "definition": "數量、數目",
+              "examples": [
+                "重量"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄌㄧㄤˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「測量」",
+          "senses": [
+            {
+              "definition": "以儀器來計算物體的長短、大小、多少或高低等",
+              "examples": [
+                "測量"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG3H05:0e3bbe31",
+      "char": "分",
+      "readings": [
+        {
+          "zhuyin": "ㄈㄣˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「糖分」",
+          "senses": [
+            {
+              "definition": "構成事物的質素",
+              "examples": [
+                "糖分"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄈㄣ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「分離」",
+          "senses": [
+            {
+              "definition": "將整體變成若干部分，或使合在一起的事物離開",
+              "examples": [
+                "分離"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG3H05:165ea13f",
+      "char": "處",
+      "readings": [
+        {
+          "zhuyin": "ㄔㄨˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「相處」",
+          "senses": [
+            {
+              "definition": "交往、對待",
+              "examples": [
+                "相處"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄔㄨˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「處」字 ㄔㄨˋ 條",
+          "senses": [
+            {
+              "definition": "地方、場所",
+              "examples": [
+                "各處"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H05:0a928b4d",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "觀",
+          "zhuyin": "ㄍㄨㄢ",
+          "example": "觀看"
+        },
+        {
+          "char": "歡",
+          "zhuyin": null,
+          "example": "歡笑"
+        },
+        {
+          "char": "勸",
+          "zhuyin": null,
+          "example": "勸告"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H05:273488c6",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "程",
+          "zhuyin": "ㄔㄥˊ",
+          "example": "旅程"
+        },
+        {
+          "char": "逞",
+          "zhuyin": null,
+          "example": "逞強"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H05:ecbe5d5e",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "摘",
+          "zhuyin": "ㄓㄞ",
+          "example": "摘花"
+        },
+        {
+          "char": "滴",
+          "zhuyin": null,
+          "example": "水滴"
+        },
+        {
+          "char": "適",
+          "zhuyin": "ㄕˋ",
+          "example": "適合"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H05:2a0d4884",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "燥",
+          "zhuyin": "ㄗㄠˋ",
+          "example": "枯燥"
+        },
+        {
+          "char": "噪",
+          "zhuyin": null,
+          "example": "噪音"
+        },
+        {
+          "char": "澡",
+          "zhuyin": null,
+          "example": "洗澡"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H05:55a86332",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "烘",
+          "zhuyin": "ㄏㄨㄥ",
+          "example": "烘烤"
+        },
+        {
+          "char": "哄",
+          "zhuyin": null,
+          "example": "鬧哄哄"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H05:afa41168",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "講",
+          "zhuyin": "ㄐㄧㄤˇ",
+          "example": "講話"
+        },
+        {
+          "char": "購",
+          "zhuyin": null,
+          "example": "購買"
+        },
+        {
+          "char": "溝",
+          "zhuyin": null,
+          "example": "水溝"
+        },
+        {
+          "char": "構",
+          "zhuyin": null,
+          "example": "構想"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H05:01",
+      "passage": "鹿谷是個山城，山上種了很多茶樹。",
+      "stem": "鹿谷是個山城，山上種了很多茶樹。",
+      "question": "鹿谷山上種了很多什麼？",
+      "options": [
+        "茶樹",
+        "稻子",
+        "香蕉"
+      ],
+      "answer": "茶樹",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H05:02",
+      "passage": "剛摘下的茶葉要先晒太陽，讓水分變少。",
+      "stem": "剛摘下的茶葉要先晒太陽，讓水分變少。",
+      "question": "茶葉晒太陽是為了什麼？",
+      "options": [
+        "減少水分",
+        "增加甜味",
+        "讓葉子變大"
+      ],
+      "answer": "減少水分",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H05:03",
+      "passage": "爸爸和叔叔喝了茶，都稱讚味道很好。",
+      "stem": "爸爸和叔叔喝了茶，都稱讚味道很好。",
+      "question": "爸爸和叔叔在做什麼？",
+      "options": [
+        "喝茶",
+        "下棋",
+        "釣魚"
+      ],
+      "answer": "喝茶",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:16697100",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%8C%B6%E9%87%8F%E9%9C%A7%E8%A7%80%E7%A8%8B%E6%91%98%E6%99%92%E9%85%B5%E6%8F%89%E4%B9%BE%E7%87%A5%E7%83%98%E7%84%99%E8%AC%9B%E5%98%86",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第5課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H05:01",
+      "pattern_ref": "sentence_pattern:115BG3H05:358aa48a",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "對茶葉十分講究",
+        "examples": [],
+        "structure": "對＋名詞（事物）＋十分＋動詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "對"
+        },
+        {
+          "role": "thing",
+          "label": "對什麼",
+          "ask": "圖裡的人在注意什麼？"
+        },
+        {
+          "fixed": "十分"
+        },
+        {
+          "role": "feel",
+          "label": "怎麼樣",
+          "ask": "他對它的態度是什麼？"
+        }
+      ],
+      "explain": "先說「對」什麼，接著說「十分」，最後說態度。",
+      "example": {
+        "chunks": [
+          "對",
+          "茶葉",
+          "十分",
+          "講究"
+        ]
+      },
+      "bank": [
+        {
+          "text": "小狗",
+          "role": "thing"
+        },
+        {
+          "text": "客人",
+          "role": "thing"
+        },
+        {
+          "text": "恐龍",
+          "role": "thing"
+        },
+        {
+          "text": "關心",
+          "role": "feel"
+        },
+        {
+          "text": "親切",
+          "role": "feel"
+        },
+        {
+          "text": "好奇",
+          "role": "feel"
+        }
+      ],
+      "accepted": [
+        [
+          "對",
+          "小狗",
+          "十分",
+          "關心"
+        ],
+        [
+          "對",
+          "小狗",
+          "十分",
+          "親切"
+        ],
+        [
+          "對",
+          "小狗",
+          "十分",
+          "好奇"
+        ],
+        [
+          "對",
+          "客人",
+          "十分",
+          "關心"
+        ],
+        [
+          "對",
+          "客人",
+          "十分",
+          "親切"
+        ],
+        [
+          "對",
+          "客人",
+          "十分",
+          "好奇"
+        ],
+        [
+          "對",
+          "恐龍",
+          "十分",
+          "關心"
+        ],
+        [
+          "對",
+          "恐龍",
+          "十分",
+          "好奇"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友幫小狗的腳包上繃帶",
+            "prompt": "a child gently wrapping a bandage on a puppy paw, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H05-dog"
+          },
+          "image_hint": "看圖：小朋友在為誰擔心？",
+          "answer": [
+            "對",
+            "小狗",
+            "十分",
+            "關心"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "對小狗十分關心",
+                "correct": true,
+                "feedback": "對！他很關心受傷的小狗。"
+              },
+              {
+                "text": "對客人十分親切",
+                "correct": false,
+                "feedback": "再看一次圖。他很關心受傷的小狗。"
+              }
+            ]
+          },
+          "scene": "他很關心受傷的小狗。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友微笑著端茶給來家裡的客人",
+            "prompt": "a smiling child offering a cup of tea to a visitor at home, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H05-guest"
+          },
+          "image_hint": "看圖：他怎麼招待客人？",
+          "answer": [
+            "對",
+            "客人",
+            "十分",
+            "親切"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "對客人十分親切",
+                "correct": true,
+                "feedback": "對！他笑著端茶給客人。"
+              },
+              {
+                "text": "對恐龍十分好奇",
+                "correct": false,
+                "feedback": "再看一次圖。他笑著端茶給客人。"
+              }
+            ]
+          },
+          "scene": "他笑著端茶給客人。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友睜大眼睛看恐龍骨架",
+            "prompt": "a wide-eyed child looking up at a dinosaur skeleton in a museum, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H05-dino"
+          },
+          "image_hint": "看圖：他盯著什麼看？想知道什麼嗎？",
+          "answer": [
+            "對",
+            "恐龍",
+            "十分",
+            "好奇"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "對恐龍十分好奇",
+                "correct": true,
+                "feedback": "對！他很想知道恐龍的事。"
+              },
+              {
+                "text": "對小狗十分關心",
+                "correct": false,
+                "feedback": "再看一次圖。他很想知道恐龍的事。"
+              }
+            ]
+          },
+          "scene": "他很想知道恐龍的事。"
+        }
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "對",
+            "恐龍",
+            "十分",
+            "親切"
+          ],
+          "feedback": "順序對了。可是平常會說「對恐龍十分親切」嗎？想想前後配不配。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H05:own01",
+      "stem": "你的家鄉或你去過的地方，有什麼好吃好喝的特產？",
+      "answer_hint": "自由回答，例如我去過屏東，那裡的芒果很甜。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H05:own02",
+      "stem": "如果你帶朋友到鹿谷玩，你想先介紹什麼？為什麼？",
+      "answer_hint": "自由回答，例如茶園，因為風景漂亮又有茶香。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H05",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "導覽單",
+    "situation": "你拿到一張茶園的活動導覽單。",
+    "title": "茶園體驗日",
+    "passage": "上午十點，參觀茶園。\n十一點，看師傅揉茶和烘焙。\n請戴帽子，也請不要亂摘茶葉。",
+    "signature": "茶園服務臺",
+    "lesson_words": [
+      "參觀",
+      "烘焙"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H05:q1",
+        "question": "上午十點要做什麼？",
+        "options": [
+          "參觀茶園",
+          "看師傅烘焙",
+          "吃午餐"
+        ],
+        "answer": "參觀茶園",
+        "explanation": "導覽單寫：「上午十點，參觀茶園。」",
+        "evidence": [
+          "參觀茶園"
+        ]
+      },
+      {
+        "id": "application:115BG3H05:q2",
+        "question": "在茶園裡不可以做什麼？",
+        "options": [
+          "亂摘茶葉",
+          "戴帽子",
+          "看風景"
+        ],
+        "answer": "亂摘茶葉",
+        "explanation": "導覽單寫：「也請不要亂摘茶葉。」",
+        "evidence": [
+          "亂摘茶葉"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H05:response",
+      "question": "喝到好茶，你想謝謝泡茶的師傅，可以說哪一句？",
+      "options": [
+        "謝謝師傅，這杯茶好香！",
+        "再快一點，我要走了。",
+        "茶有什麼好喝的。"
+      ],
+      "answer": "謝謝師傅，這杯茶好香！",
+      "explanation": "有禮貌的道謝，讓對方知道你喜歡他的用心。"
+    },
+    "write": {
+      "prompt": "用「一邊……一邊……」寫一句，說說在茶園可以做的事。",
+      "model": "我一邊散步，一邊看茶園。",
+      "pattern_id": "sentence_pattern:115BG3H05:b6482f3a"
+    }
+  }
+}

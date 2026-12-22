@@ -6,7 +6,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from common import cn_to_int, read_doc_via_textutil
+from common import cn_to_int, read_doc_via_textutil, read_docx_paragraphs
 from volumes import not_in_volume, source_folder
 
 LESSON_TAG_RE = re.compile(r"[（﹙]第(.+?)課[）﹚]\s*$")
@@ -50,11 +50,11 @@ def extract(src_dir: Path, lesson_no: int, layout: dict | None = None) -> dict:
     folder = source_folder(src_dir, layout, "sentence_patterns")
     if folder is None:
         return not_in_volume("sentence_patterns", items=[])
-    cands = list(folder.glob("*.doc")) + list(folder.glob("*.docx"))
+    cands = sorted(p for p in folder.glob("*.doc*") if p.suffix.lower() in (".doc", ".docx") and not p.name.startswith("~"))
     if not cands:
         return {"status": "missing", "source": str(folder), "items": []}
     path = cands[0]
-    text = read_doc_via_textutil(path) if path.suffix.lower() == ".doc" else ""
+    text = read_doc_via_textutil(path) if path.suffix.lower() == ".doc" else "\n".join(read_docx_paragraphs(path))
     all_items = parse_text(text)
     items = [it for it in all_items if it["lesson_no"] == lesson_no]
     return {

@@ -8,6 +8,7 @@
 // 純靜態站沒有寫回能力：這頁只做「本機暫存審核決定＋下載審核結果 JSON」，
 // 真正寫回 lesson JSON 要靠 `python3 tools/dabutie/apply_review.py`。
 import { h, clear } from '../utils/dom.js';
+import { summaryLabel } from '../activities/mainIdea.js';
 import { loadReviewDecisions, saveReviewDecisions } from '../utils/storage.js';
 
 // 每組 items() 回傳 [{id, statusField, content, requirement}]。
@@ -51,11 +52,11 @@ const GROUPS = [
     items(lesson) {
       return (lesson.paragraph_summary || [])
         .filter((p) => p.status === 'draft')
-        .map((p) => ({
+        .map((p, i) => ({
           id: p.id,
           content: p.summary || '（空白）',
           // 欄位名是 paragraph_no；原本寫 para_no，印出來一直是「第 undefined 段」
-          requirement: `第 ${p.paragraph_no} 段・結構區塊：${p.structure_block || p.structure_role || '（未標註）'}`,
+          requirement: `${summaryLabel(p, i)}・結構區塊：${p.structure_block || p.structure_role || '（未標註）'}`,
         }));
     },
   },

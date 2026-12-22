@@ -1,0 +1,1830 @@
+{
+  "lesson_id": "115BG3H08",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "生活小智慧"
+  },
+  "lesson_no": 8,
+  "title": "行人的守護者",
+  "author": "林茵",
+  "blurb": "聽路口的小綠人介紹自己的工作，認識行人號誌怎麼照顧我們的安全。",
+  "characters": [
+    {
+      "char": "守",
+      "zhuyin": "ㄕㄡˇ",
+      "stroke_count": 6,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "看守",
+        "守護者",
+        "遵守"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=守",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "者",
+      "zhuyin": "ㄓㄜˇ",
+      "stroke_count": 8,
+      "radical": "老",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "記者",
+        "作者",
+        "讀者"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=者",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "展",
+      "zhuyin": "ㄓㄢˇ",
+      "stroke_count": 10,
+      "radical": "尸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "伸展",
+        "展現",
+        "發展"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=展",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "潑",
+      "zhuyin": "ㄆㄛ",
+      "stroke_count": 15,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "潑水",
+        "活潑",
+        "潑灑"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=潑",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "談",
+      "zhuyin": "ㄊㄢˊ",
+      "stroke_count": 15,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "談話",
+        "談天",
+        "交談"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=談",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "秩",
+      "zhuyin": "ㄓˋ",
+      "stroke_count": 10,
+      "radical": "禾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "秩序井然",
+        "秩序"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=秩",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "邁",
+      "zhuyin": "ㄇㄞˋ",
+      "stroke_count": 17,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "年邁",
+        "邁向",
+        "邁入"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=邁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "疾",
+      "zhuyin": "ㄐㄧˊ",
+      "stroke_count": 10,
+      "radical": "疒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "疾病",
+        "疾風"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=疾",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "徐",
+      "zhuyin": "ㄒㄩˊ",
+      "stroke_count": 10,
+      "radical": "彳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "徐行",
+        "徐徐",
+        "不疾不徐"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=徐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "伐",
+      "zhuyin": "ㄈㄚ",
+      "stroke_count": 6,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "砍伐",
+        "伐木",
+        "步伐"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=伐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "挺",
+      "zhuyin": "ㄊㄧㄥˇ",
+      "stroke_count": 10,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "挺拔",
+        "挺進",
+        "挺直"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=挺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "胸",
+      "zhuyin": "ㄒㄩㄥ",
+      "stroke_count": 10,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "心胸",
+        "胸口",
+        "胸部"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=胸",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "某",
+      "zhuyin": "ㄇㄡˇ",
+      "stroke_count": 9,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "某日",
+        "某些",
+        "某人"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=某",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "扮",
+      "zhuyin": "ㄅㄢˋ",
+      "stroke_count": 7,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "扮演",
+        "打扮",
+        "扮裝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=扮",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "造",
+      "zhuyin": "ㄗㄠˋ",
+      "stroke_count": 11,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "造成",
+        "造型",
+        "製造"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=造",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H08:c95fe67a",
+      "word": "守護者",
+      "zhuyin": "ㄕㄡˇ ㄏㄨˋ ㄓㄜˇ",
+      "meaning": "專責看守、保護的人",
+      "example_sentence": "爺爺每天幫忙看顧菜園，是菜園的守護者。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:4cb13a6f",
+      "word": "展現",
+      "zhuyin": "ㄓㄢˇ ㄒㄧㄢˋ",
+      "meaning": "展示顯現",
+      "example_sentence": "哥哥在舞臺上展現他的好歌喉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:078c7c66",
+      "word": "活潑",
+      "zhuyin": "ㄏㄨㄛˊ ㄆㄛ",
+      "meaning": "生動而不呆板",
+      "example_sentence": "妹妹很活潑，喜歡和大家一起唱歌跳舞。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:b01ef3e4",
+      "word": "交談",
+      "zhuyin": "ㄐㄧㄠ ㄊㄢˊ",
+      "meaning": "互相談話",
+      "example_sentence": "下課時，我和同學在走廊上小聲交談。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:78d933a5",
+      "word": "秩序",
+      "zhuyin": "ㄓˋ ㄒㄩˋ",
+      "meaning": "次序、條理",
+      "example_sentence": "排隊領午餐時，大家都很守秩序。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:f37377b0",
+      "word": "邁",
+      "zhuyin": "ㄇㄞˋ",
+      "meaning": "抬腿跨步",
+      "example_sentence": "弟弟邁開腳步，走向講臺領獎。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:086ebf80",
+      "word": "不疾不徐",
+      "zhuyin": "ㄅㄨˋ ㄐㄧˊ ㄅㄨˋ ㄒㄩˊ",
+      "meaning": "不快不慢，形容能掌握事情進展的適當節奏",
+      "example_sentence": "阿公不疾不徐的泡茶，看起來很輕鬆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:be67842f",
+      "word": "步伐",
+      "zhuyin": "ㄅㄨˋ ㄈㄚ",
+      "meaning": "行進的腳步",
+      "example_sentence": "小隊員跟著音樂，步伐很整齊。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:f53a83e9",
+      "word": "抬頭挺胸",
+      "zhuyin": "ㄊㄞˊ ㄊㄡˊ ㄊㄧㄥˇ ㄒㄩㄥ",
+      "meaning": "身體挺立，很有精神的樣子",
+      "example_sentence": "升旗時，我抬頭挺胸站好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:e867c8db",
+      "word": "某些",
+      "zhuyin": "ㄇㄡˇ ㄒㄧㄝ",
+      "meaning": "對一些不指名的人、地或事物的代稱",
+      "example_sentence": "某些花朵到了晚上才會開。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:2781acc6",
+      "word": "打扮",
+      "zhuyin": "ㄉㄚˇ ㄅㄢˋ",
+      "meaning": "衣著穿戴",
+      "example_sentence": "園遊會那天，班長打扮成小廚師。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H08:549786ec",
+      "word": "造型",
+      "zhuyin": "ㄗㄠˋ ㄒㄧㄥˊ",
+      "meaning": "創造、設計的型態",
+      "example_sentence": "這個蛋糕做成小熊造型，好可愛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H08:54611859",
+      "idiom": "守株待兔",
+      "definition": "比喻妄想不勞而獲或等著目標自己送上門來。",
+      "related_char": "守",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H08:4dcc5704",
+      "idiom": "愁眉不展",
+      "definition": "雙眉緊鎖，很憂愁的樣子。",
+      "related_char": "展",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H08:00b78237",
+      "idiom": "紙上談兵",
+      "definition": "在文字上談論用兵的策略。後用「紙上談兵」比喻不切實際的議論。",
+      "related_char": "談",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H08:a295f231",
+      "idiom": "疾言厲色",
+      "definition": "指言語急迫，神色嚴厲。形容人發怒的樣子。",
+      "related_char": "疾",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H08:a0c1cc97",
+      "idiom": "胸有成竹",
+      "definition": "指畫竹之前，心中早已有了竹子的完整形象。後用「胸有成竹」比喻處事有定見。",
+      "related_char": "胸",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H08:f8f1ce96",
+      "idiom": "天造地設",
+      "definition": "形容人或事物彼此配合得自然得體，渾然天成。",
+      "related_char": "造",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H08:守株待兔:37f4c6f0",
+      "idiom_id": "idiom:115BG3H08:54611859",
+      "rewritten": "只等別人把答案送來，自己不動腦，就像守株待兔。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H08:愁眉不展:10f079ea",
+      "idiom_id": "idiom:115BG3H08:4dcc5704",
+      "rewritten": "找不到心愛的玩偶，妹妹整天愁眉不展。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H08:紙上談兵:ebf3b5f9",
+      "idiom_id": "idiom:115BG3H08:00b78237",
+      "rewritten": "光畫游泳圖卻不下水練習，只是紙上談兵。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H08:疾言厲色:ee9fc139",
+      "idiom_id": "idiom:115BG3H08:a295f231",
+      "rewritten": "弟弟打翻牛奶，爸爸沒有疾言厲色，只請他擦乾。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H08:胸有成竹:6306e923",
+      "idiom_id": "idiom:115BG3H08:a0c1cc97",
+      "rewritten": "練了好幾次，上臺前我胸有成竹，一點也不慌。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H08:天造地設:55dc3d9c",
+      "idiom_id": "idiom:115BG3H08:f8f1ce96",
+      "rewritten": "這兩個好朋友默契十足，真是天造地設的好搭檔。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H08:dbfd8c37",
+      "category": "短語練習",
+      "head": "（動作）不（怎樣）不（怎樣）的（東西）",
+      "structure": "動詞（動作）＋不（怎麼樣）不（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "捏出不大不小的飯糰",
+        "踏著不快不慢的腳步",
+        "端來不冷不熱的開水"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H08:67457672",
+      "category": "短語練習",
+      "head": "（副詞）的（動詞）著（名詞）",
+      "structure": "副詞＋的＋動詞（動作）＋著＋名詞（人或事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "開心的哼著歌曲",
+        "仔細的看著地圖",
+        "輕輕的摸著小兔子"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H08:2153f36e",
+      "category": "造句練習",
+      "head": "倒數計時",
+      "structure": "倒數計時",
+      "description": "將時間從後面往前數，比喻事情到達最後階段。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "烤箱正在倒數計時，餅乾快好了。",
+        "生日派對前一天，我開始倒數計時。",
+        "球賽進入倒數計時，大家更加專心。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H08:03c2475a",
+      "category": "造句練習",
+      "head": "展現",
+      "structure": "展現",
+      "description": "展示顯現。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "合唱團在音樂會上展現練習的成果。",
+        "他主動幫同學撿書，展現了好心腸。",
+        "妹妹畫出海底世界，展現豐富的想像力。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H08:87010fca",
+      "category": "造句練習",
+      "head": "不疾不徐",
+      "structure": "不疾不徐",
+      "description": "不快不慢，形容能掌握事情進展的適當節奏。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "老師不疾不徐的說明遊戲規則。",
+        "阿姨不疾不徐的把禮物包好。",
+        "就算排隊的人多，他還是不疾不徐的找零錢。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H08:56c2f5ae",
+      "category": "句型練習",
+      "head": "不管……總是……",
+      "structure": "不管（任何情況），（誰）總是（做出某種結果或狀態）。",
+      "description": "不論遇到什麼情況，做法或樣子都不會變。",
+      "guide": "",
+      "analysis": "用「不管」說出各種情況，再用「總是」說明不變的做法。",
+      "analysis_status": "approved",
+      "examples": [
+        "不管天氣冷熱，阿公總是早早起床散步。",
+        "不管功課多不多，姐姐總是先寫完再玩。",
+        "不管在哪裡，小狗總是跟著主人。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H08:33fe548f",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "路燈﹁站在﹂街角，﹁陪﹂著晚歸的人回家。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H08:c4ad9d98",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "雨滴﹁滴滴答答﹂的落在屋頂上。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H08:44d38a6c",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到的感覺仔細寫出來。",
+      "example": "紅色的氣球﹁圓鼓鼓﹂的，飄在藍藍的天空。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H08:09653450",
+      "para_no": 1,
+      "summary": "小綠人先向大家介紹自己：他在路口工作，和小紅人是守護行人的好搭檔。",
+      "structure_role": "總說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "總說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H08:4d2eda23",
+      "para_no": 2,
+      "summary": "小綠人聽見兩個小朋友交談，知道他們懂得遵守秩序，一下子就很有精神。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H08:602eff71",
+      "para_no": 3,
+      "summary": "輪到他出場，他邁著穩穩的步伐，快結束時用閃光提醒大家，讓人們平安走到對面。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H08:0ffe53dd",
+      "para_no": 4,
+      "summary": "他不管什麼天氣都認真值班，最希望每個人開心出門、安全到家。",
+      "structure_role": "總結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "總結"
+    },
+    {
+      "id": "paragraph_summary:115BG3H08:d845669c",
+      "para_no": 5,
+      "summary": "小綠人還說出一個小祕密：有些地方的他會打扮得不一樣。",
+      "structure_role": "總結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "總結"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H08:b14a84b4",
+    "gist": "小綠人說出自己和小紅人怎麼照顧走路過街的人。他每天用心工作，盼望大家都能平安，有些地方還能看見他的特別樣子。",
+    "theme": "了解路口的行人號誌對交通安全很重要。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H08:vague",
+        "type": "vague",
+        "text": "課文寫了路上的一些事情，讀起來很親切。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H08:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹各種車子的顏色，還教我們怎麼坐公車。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H08:0a2e10bf",
+      "stem": "課文裡保護走路過街的人是誰？請說出他們的名字。",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "小綠人和小紅人。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:71071cb6",
+      "stem": "小綠人和小紅人用什麼方法告訴大家能不能過馬路？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "小紅人站好不動表示要等，小綠人出現表示可以走。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:fe063541",
+      "stem": "過馬路時，小綠人前後有什麼改變？為什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "本來走得不快不慢；倒數快結束時閃出綠光，提醒行人加快腳步，安全走完。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:6767f906",
+      "stem": "兩個孩子說了什麼事，讓小綠人一下子有了精神？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "因為他發現孩子看得懂號誌，也會遵守規則。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:aaa769db",
+      "stem": "時間到的時候，小綠人為什麼想歡呼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為大家都在時間內平安走過馬路，他覺得開心又得意。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:d6a855f6",
+      "stem": "你覺得小綠人工作認真嗎？請從課文找一個理由。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "認真。例如：晴天雨天、白天晚上他都守在路口。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H08:f2e0d97b",
+      "stem": "這一課用「我」來說話，你讀起來有什麼感覺？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：好像小綠人在跟我聊天，很親切。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H08:c5d45227",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "者",
+          "zhuyin": "ㄓㄜˇ",
+          "example": "學者"
+        },
+        {
+          "char": "考",
+          "zhuyin": null,
+          "example": "考慮"
+        },
+        {
+          "char": "老",
+          "zhuyin": null,
+          "example": "老師"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:a57069bf",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "潑",
+          "zhuyin": "ㄆㄛ",
+          "example": "活潑"
+        },
+        {
+          "char": "撥",
+          "zhuyin": null,
+          "example": "撥開"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:ea4eb8cf",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "談",
+          "zhuyin": "ㄊㄢˊ",
+          "example": "談天"
+        },
+        {
+          "char": "淡",
+          "zhuyin": null,
+          "example": "清淡"
+        },
+        {
+          "char": "痰",
+          "zhuyin": null,
+          "example": "吐痰"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:c5c82904",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "秩",
+          "zhuyin": "ㄓˋ",
+          "example": "秩序"
+        },
+        {
+          "char": "跌",
+          "zhuyin": "ㄉㄧㄝˊ",
+          "example": "跌倒"
+        },
+        {
+          "char": "佚",
+          "zhuyin": null,
+          "example": "佚名"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:3be04ccb",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "邁",
+          "zhuyin": "ㄇㄞˋ",
+          "example": "邁步"
+        },
+        {
+          "char": "遇",
+          "zhuyin": null,
+          "example": "相遇"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:00f30bd1",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "徐",
+          "zhuyin": "ㄒㄩˊ",
+          "example": "徐行"
+        },
+        {
+          "char": "途",
+          "zhuyin": null,
+          "example": "旅途"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:48305406",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "伐",
+          "zhuyin": "ㄈㄚ",
+          "example": "砍伐"
+        },
+        {
+          "char": "代",
+          "zhuyin": null,
+          "example": "代替"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:fb47238f",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "挺",
+          "zhuyin": "ㄊㄧㄥˇ",
+          "example": "筆挺"
+        },
+        {
+          "char": "廷",
+          "zhuyin": null,
+          "example": "朝廷"
+        },
+        {
+          "char": "延",
+          "zhuyin": null,
+          "example": "延伸"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H08:609c4e67",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "扮",
+          "zhuyin": "ㄅㄢˋ",
+          "example": "假扮"
+        },
+        {
+          "char": "吩",
+          "zhuyin": null,
+          "example": "吩咐"
+        },
+        {
+          "char": "紛",
+          "zhuyin": null,
+          "example": "紛亂"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H08:01",
+      "passage": "我是路口的小綠人，每天和小紅人一起照顧過馬路的人。",
+      "stem": "我是路口的小綠人，每天和小紅人一起照顧過馬路的人。",
+      "question": "說話的人和誰一起照顧行人？",
+      "options": [
+        "小紅人",
+        "小黃狗",
+        "腳踏車"
+      ],
+      "answer": "小紅人",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H08:02",
+      "passage": "兩個小朋友說，要等小綠人出現才能走，小綠人聽了很有精神。",
+      "stem": "兩個小朋友說，要等小綠人出現才能走，小綠人聽了很有精神。",
+      "question": "小朋友說什麼時候才能走？",
+      "options": [
+        "小綠人出現時",
+        "小紅人站好時",
+        "沒有車的聲音時"
+      ],
+      "answer": "小綠人出現時",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H08:03",
+      "passage": "倒數快結束時，小綠人會閃出綠光，提醒正在過馬路的人走快一點。",
+      "stem": "倒數快結束時，小綠人會閃出綠光，提醒正在過馬路的人走快一點。",
+      "question": "綠光閃爍時，已經走在馬路上的人要怎麼做？",
+      "options": [
+        "加快腳步走完",
+        "停在路中間休息",
+        "坐下來等"
+      ],
+      "answer": "加快腳步走完",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ],
+      "8": [
+        "守",
+        "者",
+        "展",
+        "潑",
+        "談",
+        "秩",
+        "邁",
+        "疾",
+        "徐",
+        "伐",
+        "挺",
+        "胸",
+        "某",
+        "扮",
+        "造"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:624e8d0e",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%AE%88%E8%80%85%E5%B1%95%E6%BD%91%E8%AB%87%E7%A7%A9%E9%82%81%E7%96%BE%E5%BE%90%E4%BC%90%E6%8C%BA%E8%83%B8%E6%9F%90%E6%89%AE%E9%80%A0",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第8課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H08:01",
+      "pattern_ref": "sentence_pattern:115BG3H08:dbfd8c37",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（動作）不（怎樣）不（怎樣）的（東西）",
+        "examples": [],
+        "structure": "動詞（動作）＋不（怎麼樣）不（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "做什麼動作？"
+        },
+        {
+          "role": "how",
+          "label": "不…不…",
+          "ask": "那是怎樣的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "是什麼東西？"
+        }
+      ],
+      "explain": "先說動作，再用「不…不…」形容，加上「的」，最後說東西。",
+      "example": {
+        "chunks": [
+          "捏出",
+          "不大不小",
+          "的",
+          "飯糰"
+        ]
+      },
+      "bank": [
+        {
+          "text": "捏出",
+          "role": "verb"
+        },
+        {
+          "text": "踏著",
+          "role": "verb"
+        },
+        {
+          "text": "端來",
+          "role": "verb"
+        },
+        {
+          "text": "不大不小",
+          "role": "how"
+        },
+        {
+          "text": "不快不慢",
+          "role": "how"
+        },
+        {
+          "text": "不冷不熱",
+          "role": "how"
+        },
+        {
+          "text": "飯糰",
+          "role": "thing"
+        },
+        {
+          "text": "腳步",
+          "role": "thing"
+        },
+        {
+          "text": "開水",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "捏出",
+          "不大不小",
+          "的",
+          "飯糰"
+        ],
+        [
+          "踏著",
+          "不快不慢",
+          "的",
+          "腳步"
+        ],
+        [
+          "端來",
+          "不冷不熱",
+          "的",
+          "開水"
+        ],
+        [
+          "端來",
+          "不大不小",
+          "的",
+          "飯糰"
+        ],
+        [
+          "端來",
+          "不冷不熱",
+          "的",
+          "飯糰"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "捏出",
+            "不大不小",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「捏出不大不小的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不大不小",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「捏出不大不小的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不快不慢",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「捏出不快不慢的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不快不慢",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「捏出不快不慢的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不快不慢",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「捏出不快不慢的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不冷不熱",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「捏出不冷不熱的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不冷不熱",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「捏出不冷不熱的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "捏出",
+            "不冷不熱",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「捏出不冷不熱的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不大不小",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「踏著不大不小的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不大不小",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「踏著不大不小的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不大不小",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「踏著不大不小的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不快不慢",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「踏著不快不慢的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不快不慢",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「踏著不快不慢的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不冷不熱",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「踏著不冷不熱的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不冷不熱",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「踏著不冷不熱的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "踏著",
+            "不冷不熱",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「踏著不冷不熱的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不大不小",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「端來不大不小的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不大不小",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「端來不大不小的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不快不慢",
+            "的",
+            "飯糰"
+          ],
+          "feedback": "順序對了。「端來不快不慢的飯糰」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不快不慢",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「端來不快不慢的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不快不慢",
+            "的",
+            "開水"
+          ],
+          "feedback": "順序對了。「端來不快不慢的開水」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        },
+        {
+          "chunks": [
+            "端來",
+            "不冷不熱",
+            "的",
+            "腳步"
+          ],
+          "feedback": "順序對了。「端來不冷不熱的腳步」搭配起來怪怪的。動作、「不…不…」和東西要配得上。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友用手捏出剛剛好大小的飯糰",
+            "prompt": "a child shaping a medium sized rice ball with both hands, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H08-riceball"
+          },
+          "image_hint": "看圖：他手裡捏的東西大小怎麼樣？",
+          "answer": [
+            "捏出",
+            "不大不小",
+            "的",
+            "飯糰"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "捏出不大不小的飯糰",
+                "correct": true,
+                "feedback": "對！捏出不大不小的飯糰。"
+              },
+              {
+                "text": "端來不冷不熱的開水",
+                "correct": false,
+                "feedback": "圖裡是用手捏飯糰，沒有端水。"
+              }
+            ]
+          },
+          "scene": "飯糰大小剛剛好。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友用穩穩的速度走在路上",
+            "prompt": "a child walking calmly at a steady pace on a sidewalk, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H08-walk"
+          },
+          "image_hint": "看圖：他走路的速度怎麼樣？",
+          "answer": [
+            "踏著",
+            "不快不慢",
+            "的",
+            "腳步"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "踏著不快不慢的腳步",
+                "correct": true,
+                "feedback": "對！踏著不快不慢的腳步。"
+              },
+              {
+                "text": "捏出不大不小的飯糰",
+                "correct": false,
+                "feedback": "圖裡的小朋友在走路，沒有捏東西。"
+              }
+            ]
+          },
+          "scene": "他走得很穩。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "阿嬤端來一杯溫度剛好的開水",
+            "prompt": "a grandmother bringing a glass of warm water on a small tray, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H08-water"
+          },
+          "image_hint": "看圖：阿嬤端來的水溫度怎麼樣？",
+          "answer": [
+            "端來",
+            "不冷不熱",
+            "的",
+            "開水"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "端來不冷不熱的開水",
+                "correct": true,
+                "feedback": "對！端來不冷不熱的開水。"
+              },
+              {
+                "text": "踏著不快不慢的腳步",
+                "correct": false,
+                "feedback": "圖裡的重點是阿嬤端來的那杯水。"
+              }
+            ]
+          },
+          "scene": "水的溫度剛剛好，可以馬上喝。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H08:own01",
+      "stem": "如果你是小綠人，你想對過馬路的人說什麼？",
+      "answer_hint": "自由回答，例如：請看清楚號誌再走，不要邊走邊玩。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H08:own02",
+      "stem": "上學路上，你會怎麼做，讓自己平安過馬路？",
+      "answer_hint": "自由回答，例如：等小綠人出現，左右看一看，走斑馬線。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H08",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "公告",
+    "situation": "上學時，你看到校門口貼著一張公告。",
+    "title": "過馬路小提醒",
+    "passage": "校門口的小綠人已經換新了，走路的樣子很活潑。\n請大家守秩序，在路邊等小綠人出現。\n看到綠光閃閃，還沒出發的人請等下一次。",
+    "signature": "學務處",
+    "lesson_words": [
+      "秩序",
+      "活潑"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H08:q1",
+        "question": "要等什麼出現才能走？",
+        "options": [
+          "小綠人",
+          "小紅人",
+          "老師的車"
+        ],
+        "answer": "小綠人",
+        "explanation": "公告寫：「在路邊等小綠人出現」。",
+        "evidence": [
+          "小綠人"
+        ]
+      },
+      {
+        "id": "application:115BG3H08:q2",
+        "question": "綠光閃閃時，還沒出發的人要怎麼做？",
+        "options": [
+          "等下一次",
+          "趕快衝過去",
+          "站在路中間"
+        ],
+        "answer": "等下一次",
+        "explanation": "公告寫：「還沒出發的人請等下一次」。",
+        "evidence": [
+          "等下一次"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H08:response",
+      "question": "同學看到綠光在閃，想衝過馬路。你可以說哪一句？",
+      "options": [
+        "我們等下一次再走，比較安全。",
+        "快點衝，你跑得快。",
+        "沒關係，不用看號誌。"
+      ],
+      "answer": "我們等下一次再走，比較安全。",
+      "explanation": "快要變紅燈時不要搶，等一下比較安全。",
+      "evidence": [
+        "等下一次"
+      ]
+    },
+    "write": {
+      "prompt": "用「不管……總是……」說說你過馬路的好習慣。",
+      "model": "不管趕不趕時間，我總是等小綠人出現。",
+      "pattern_id": "sentence_pattern:115BG3H08:56c2f5ae"
+    }
+  }
+}

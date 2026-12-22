@@ -1,0 +1,1697 @@
+{
+  "lesson_id": "115BG3H04",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "臺灣風情畫"
+  },
+  "lesson_no": 4,
+  "title": "靜靜的淡水河",
+  "author": "林良",
+  "blurb": "跟著詩句看淡水河，找找它換了哪些顏色。",
+  "characters": [
+    {
+      "char": "廣",
+      "zhuyin": "ㄍㄨㄤˇ",
+      "stroke_count": 15,
+      "radical": "广",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "推廣",
+        "廣告",
+        "廣場"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=廣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "染",
+      "zhuyin": "ㄖㄢˇ",
+      "stroke_count": 9,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "傳染",
+        "染色",
+        "感染"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=染",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "媚",
+      "zhuyin": "ㄇㄟˋ",
+      "stroke_count": 12,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "明媚",
+        "嫵媚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=媚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "緣",
+      "zhuyin": "ㄩㄢˊ",
+      "stroke_count": 15,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "良緣",
+        "緣故",
+        "邊緣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=緣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "群",
+      "zhuyin": "ㄑㄩㄣˊ",
+      "stroke_count": 13,
+      "radical": "羊",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "合群",
+        "人群",
+        "群體"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=群",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "勉",
+      "zhuyin": "ㄇㄧㄢˇ",
+      "stroke_count": 9,
+      "radical": "力",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嘉勉",
+        "勉強",
+        "期勉"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勉",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "映",
+      "zhuyin": "ㄧㄥˋ",
+      "stroke_count": 9,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "上映",
+        "映照",
+        "反映"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=映",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "躍",
+      "zhuyin": "ㄩㄝˋ",
+      "stroke_count": 21,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "飛躍",
+        "躍升",
+        "踴躍"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=躍",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "茫",
+      "zhuyin": "ㄇㄤˊ",
+      "stroke_count": 10,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "白茫茫",
+        "茫然",
+        "茫茫"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=茫",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "暮",
+      "zhuyin": "ㄇㄨˋ",
+      "stroke_count": 15,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "朝暮",
+        "暮色",
+        "日暮"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=暮",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "祥",
+      "zhuyin": "ㄒㄧㄤˊ",
+      "stroke_count": 11,
+      "radical": "示",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "慈祥",
+        "祥和",
+        "吉祥"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=祥",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "耀",
+      "zhuyin": "ㄧㄠˋ",
+      "stroke_count": 20,
+      "radical": "羽",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "耀眼",
+        "榮耀",
+        "閃耀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=耀",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "泰",
+      "zhuyin": "ㄊㄞˋ",
+      "stroke_count": 10,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "泰然",
+        "泰國",
+        "泰語"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=泰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "凝",
+      "zhuyin": "ㄋㄧㄥˊ",
+      "stroke_count": 16,
+      "radical": "冫",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "凝結",
+        "凝聚",
+        "凝視"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=凝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "銀",
+      "zhuyin": "ㄧㄣˊ",
+      "stroke_count": 14,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "銀幕",
+        "銀行",
+        "銀牌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=銀",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "蘚",
+      "zhuyin": "ㄒㄧㄢˇ",
+      "stroke_count": 21,
+      "radical": "艸",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "蘚類",
+        "苔蘚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蘚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "霞",
+      "zhuyin": "ㄒㄧㄚˊ",
+      "stroke_count": 17,
+      "radical": "雨",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "彩霞",
+        "晚霞",
+        "霞光"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=霞",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H04:a4d30b04",
+      "word": "廣大",
+      "zhuyin": "ㄍㄨㄤˇ ㄉㄚˋ",
+      "meaning": "寬廣、廣闊",
+      "example_sentence": "廣大的草地上有很多牛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-01.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:65e39712",
+      "word": "苔蘚",
+      "zhuyin": "ㄊㄞˊ ㄒㄧㄢˇ",
+      "meaning": "綠色植物的一類。此類植物都很矮小，喜歡生長在潮溼的環境中",
+      "example_sentence": "石頭上長滿綠色的苔蘚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:8094f523",
+      "word": "染",
+      "zhuyin": "ㄖㄢˇ",
+      "meaning": "用顏料使東西沾上顏色",
+      "example_sentence": "果汁把白衣服染紅了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:32281441",
+      "word": "柔媚",
+      "zhuyin": "ㄖㄡˊ ㄇㄟˋ",
+      "meaning": "溫柔嫵媚",
+      "example_sentence": "風吹柳枝，看起來很柔媚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-05.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:59fe20ca",
+      "word": "邊緣",
+      "zhuyin": "ㄅㄧㄢ ㄩㄢˊ",
+      "meaning": "指物體外圍的狹小區域",
+      "example_sentence": "杯子不要放在桌子邊緣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-06.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:071e3bfe",
+      "word": "奮勉",
+      "zhuyin": "ㄈㄣˋ ㄇㄧㄢˇ",
+      "meaning": "振作勤勉",
+      "example_sentence": "工人們一早就奮勉工作。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:3e034fda",
+      "word": "映照",
+      "zhuyin": "ㄧㄥˋ ㄓㄠˋ",
+      "meaning": "映射、照射",
+      "example_sentence": "月光映照在水面上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:dc3dee2b",
+      "word": "歡躍",
+      "zhuyin": "ㄏㄨㄢ ㄩㄝˋ",
+      "meaning": "歡喜跳躍。形容非常愉悅的樣子",
+      "example_sentence": "放假了，孩子們歡躍的跑出門。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-10.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H04:c25efef2",
+      "word": "茫茫",
+      "zhuyin": "ㄇㄤˊ ㄇㄤˊ",
+      "meaning": "廣大無邊的樣子",
+      "example_sentence": "清晨起霧，湖面茫茫一片。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:2722ff37",
+      "word": "暮色",
+      "zhuyin": "ㄇㄨˋ ㄙㄜˋ",
+      "meaning": "傍晚昏暗的天色",
+      "example_sentence": "暮色中，小鳥飛回樹上。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:edfa0446",
+      "word": "祥和",
+      "zhuyin": "ㄒㄧㄤˊ ㄏㄜˊ",
+      "meaning": "良善和睦",
+      "example_sentence": "過年時，家裡很祥和。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:65b05e65",
+      "word": "晚霞",
+      "zhuyin": "ㄨㄢˇ ㄒㄧㄚˊ",
+      "meaning": "日落時出現的雲霞",
+      "example_sentence": "傍晚的晚霞紅紅的，很好看。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:f795c62b",
+      "word": "閃耀",
+      "zhuyin": "ㄕㄢˇ ㄧㄠˋ",
+      "meaning": "光亮耀眼",
+      "example_sentence": "夜空中的星星閃耀著光。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-15.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:ed4ca89c",
+      "word": "安泰",
+      "zhuyin": "ㄢ ㄊㄞˋ",
+      "meaning": "平安康泰",
+      "example_sentence": "奶奶生日，我們祝她身體安泰。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-16.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:a02c0d66",
+      "word": "凝視",
+      "zhuyin": "ㄋㄧㄥˊ ㄕˋ",
+      "meaning": "目不轉睛的看著",
+      "example_sentence": "小貓凝視著魚缸裡的魚。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson04/vocabulary/l04-17.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H04:52176b5d",
+      "word": "銀色",
+      "zhuyin": "ㄧㄣˊ ㄙㄜˋ",
+      "meaning": "像銀子般發亮的白色",
+      "example_sentence": "月光下，屋頂變成銀色。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H04:fa06ab0a",
+      "word": "人群",
+      "zhuyin": "ㄖㄣˊ ㄑㄩㄣˊ",
+      "meaning": "人類、群眾",
+      "example_sentence": "跨年夜，廣場上擠滿了人群。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H04:7b1365f6",
+      "idiom": "集思廣益",
+      "definition": "集合眾人的見解，以獲得更大的效益。",
+      "related_char": "廣",
+      "image": "idioms/集思廣益.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H04:b0d272fe",
+      "idiom": "一塵不染",
+      "definition": "形容非常乾淨，一點灰塵都沒有。",
+      "related_char": "染",
+      "image": "idioms/一塵不染.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H04:e9718246",
+      "idiom": "害群之馬",
+      "definition": "比喻危害大眾的人。",
+      "related_char": "群",
+      "image": "idioms/害群之馬.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H04:93e5a7ce",
+      "idiom": "躍然紙上",
+      "definition": "形容描繪的對象非常生動逼真。",
+      "related_char": "躍",
+      "image": "idioms/躍然紙上.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H04:100ed331",
+      "idiom": "耀武揚威",
+      "definition": "指炫耀武力，誇示威風。後用來形容人得意張揚的樣子。",
+      "related_char": "耀",
+      "image": "idioms/耀武揚威.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H04:e3ad2aa3",
+      "idiom": "否極泰來",
+      "definition": "情況由壞逐漸好轉。",
+      "related_char": "泰",
+      "image": "idioms/否極泰來.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H04:集思廣益:078a19af",
+      "idiom_id": "idiom:115BG3H04:7b1365f6",
+      "rewritten": "班上一起想點子，集思廣益，辦好同樂會。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H04:一塵不染:5898766c",
+      "idiom_id": "idiom:115BG3H04:b0d272fe",
+      "rewritten": "爸爸擦過的窗戶，乾淨得一塵不染。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H04:害群之馬:72410c83",
+      "idiom_id": "idiom:115BG3H04:e9718246",
+      "rewritten": "大家排隊，他不想當害群之馬，也乖乖排好。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H04:躍然紙上:75518fd6",
+      "idiom_id": "idiom:115BG3H04:93e5a7ce",
+      "rewritten": "他畫的小狗好像在跳，躍然紙上。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H04:耀武揚威:1802cf1c",
+      "idiom_id": "idiom:115BG3H04:100ed331",
+      "rewritten": "公雞抬頭挺胸走來走去，耀武揚威的樣子。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H04:否極泰來:8ea196ca",
+      "idiom_id": "idiom:115BG3H04:e3ad2aa3",
+      "rewritten": "阿公腳傷好了，又遇到喜事，真是否極泰來。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H04:2a0a2f43",
+      "category": "短語練習",
+      "head": "靜靜的淡水河",
+      "structure": "疊字形容詞＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "圓圓的月亮",
+        "彎彎的小路",
+        "胖胖的小貓"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H04:151686b6",
+      "category": "短語練習",
+      "head": "（形容詞）的（形容詞）的（名詞）",
+      "structure": "形容詞一＋的＋形容詞二＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "涼爽的輕柔的晚風",
+        "新鮮的香甜的西瓜",
+        "安靜的乾淨的圖書館"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H04:d4fa5e4c",
+      "category": "造句練習",
+      "head": "氣息",
+      "structure": "氣息",
+      "description": "氣味。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "海風帶來鹹鹹的氣息。",
+        "樹林裡有青草的氣息。",
+        "雨後的泥土有清新的氣息。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H04:b73eed6b",
+      "category": "造句練習",
+      "head": "茫茫",
+      "structure": "茫茫",
+      "description": "廣大無邊的樣子。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "草原茫茫，看不到盡頭。",
+        "山上霧氣茫茫，我們慢慢走。",
+        "在茫茫人群中，我緊牽著媽媽。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H04:e1973a71",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "太陽公公﹁笑瞇瞇﹂的看著小朋友。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H04:8a95657e",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "﹁圓圓的﹂蘋果，﹁圓圓的﹂橘子，擺在桌上。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H04:53cf45ef",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到的感覺仔細寫出來。",
+      "example": "﹁香噴噴、黃澄澄﹂的麵包，看了好想吃。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H04:8b9e1b7e",
+      "figure": "感嘆",
+      "note": "用「啊、呀」等語氣，說出心裡強烈的感受。",
+      "example": "﹁多麼可愛的小狗啊！﹂",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H04:1904d1e4",
+      "figure": "排比",
+      "note": "把三個以上相似的句子排在一起說。",
+      "example": "春天﹁有花香﹂，夏天﹁有蟬聲﹂，秋天﹁有落葉﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H04:9eff6e74",
+      "para_no": 1,
+      "summary": "淡水河流過廣大的田野，山裡的苔蘚和松針，把它染成柔媚的綠色。",
+      "structure_role": "沿途景色",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "沿途景色"
+    },
+    {
+      "id": "paragraph_summary:115BG3H04:47334fdc",
+      "para_no": 2,
+      "summary": "河水流到都市邊緣，看到大家快樂又努力工作，在晴空下變成歡躍的藍色。",
+      "structure_role": "沿途景色",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "沿途景色"
+    },
+    {
+      "id": "paragraph_summary:115BG3H04:8c705176",
+      "para_no": 3,
+      "summary": "暮色中，夕陽和晚霞帶來祥和，河面換上美麗的金色。",
+      "structure_role": "向晚景色",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "向晚景色"
+    },
+    {
+      "id": "paragraph_summary:115BG3H04:0b325cf2",
+      "para_no": 4,
+      "summary": "深夜裡，大家平安休息，明月靜靜凝視，把河水染成銀色。",
+      "structure_role": "向晚景色",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "向晚景色"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H04:81e6ac9f",
+    "gist": "淡水河流過田野和都市，從白天到深夜，換上綠、藍、金、銀四種顏色。",
+    "theme": "在不同的地方和時間看淡水河，會發現它各有各的美。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H04:vague",
+        "type": "vague",
+        "text": "這首詩寫了作者看到的事物，讀起來很舒服。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H04:offtopic",
+        "type": "offtopic",
+        "text": "這首詩告訴我們在河裡捕魚的方法和要帶的工具。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H04:e293c54c",
+      "stem": "淡水河流過哪些地方？請照順序說。",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "從深山流下來，經過田野和都市邊緣，最後流入大海。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:5e72d4d4",
+      "stem": "從哪些詞語可以知道作者在什麼時間看河？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "晴空是白天，暮色和晚霞是傍晚，星光和明月是夜晚。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:911bd46b",
+      "stem": "詩裡的「妳」是指誰？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "指淡水河。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:a88c4b10",
+      "stem": "在作者心裡，淡水河像怎樣的女生？找出理由。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "溫柔又安靜，例如「靜靜的」「柔媚的」這些詞。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:fd88b819",
+      "stem": "這四段有什麼相似的地方？為什麼要這樣寫？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "開頭和句子排法差不多，讀起來有節奏，像唱歌。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:e11394c1",
+      "stem": "每一段都用同樣的句子開頭，讀起來有什麼效果？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "會記得主角是淡水河，也像唱歌一樣有節奏。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H04:dbd9a6f1",
+      "stem": "作者從哪些方面來寫淡水河？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "寫流過的地方、帶來的感覺、時間和顏色。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H04:c411f1ab",
+      "char": "都",
+      "readings": [
+        {
+          "zhuyin": "ㄉㄨ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「首都」",
+          "senses": [
+            {
+              "definition": "中央政府及地方政府的所在地",
+              "examples": [
+                "首都"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄉㄡ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「都」字 ㄉㄡ 條",
+          "senses": [
+            {
+              "definition": "全部",
+              "examples": [
+                "都是"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG3H04:b974754f",
+      "char": "和",
+      "readings": [
+        {
+          "zhuyin": "ㄏㄜˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「和諧」",
+          "senses": [
+            {
+              "definition": "親睦、調諧",
+              "examples": [
+                "和諧"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄏㄢˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「和」字 ㄏㄢˋ 條（語音）",
+          "senses": [
+            {
+              "definition": "與、跟",
+              "examples": [
+                "我和你"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H04:59040ac7",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "廣",
+          "zhuyin": "ㄍㄨㄤˇ",
+          "example": "廣泛"
+        },
+        {
+          "char": "礦",
+          "zhuyin": null,
+          "example": "礦坑"
+        },
+        {
+          "char": "曠",
+          "zhuyin": null,
+          "example": "曠課"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:0700d438",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "媚",
+          "zhuyin": "ㄇㄟˋ",
+          "example": "諂媚"
+        },
+        {
+          "char": "眉",
+          "zhuyin": null,
+          "example": "眉毛"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:9a2fd108",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "群",
+          "zhuyin": "ㄑㄩㄣˊ",
+          "example": "群體"
+        },
+        {
+          "char": "裙",
+          "zhuyin": null,
+          "example": "裙子"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:02861032",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "躍",
+          "zhuyin": "ㄩㄝˋ",
+          "example": "跳躍"
+        },
+        {
+          "char": "耀",
+          "zhuyin": "ㄧㄠˋ",
+          "example": "耀眼"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:23a7763d",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "暮",
+          "zhuyin": "ㄇㄨˋ",
+          "example": "朝暮"
+        },
+        {
+          "char": "幕",
+          "zhuyin": null,
+          "example": "開幕"
+        },
+        {
+          "char": "慕",
+          "zhuyin": null,
+          "example": "羨慕"
+        },
+        {
+          "char": "募",
+          "zhuyin": null,
+          "example": "募款"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:17d5019b",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "祥",
+          "zhuyin": "ㄒㄧㄤˊ",
+          "example": "吉祥"
+        },
+        {
+          "char": "詳",
+          "zhuyin": null,
+          "example": "安詳"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:d978c4bc",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "泰",
+          "zhuyin": "ㄊㄞˋ",
+          "example": "泰然"
+        },
+        {
+          "char": "秦",
+          "zhuyin": null,
+          "example": "秦俑"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H04:f59c8934",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "銀",
+          "zhuyin": "ㄧㄣˊ",
+          "example": "銀行"
+        },
+        {
+          "char": "跟",
+          "zhuyin": null,
+          "example": "跟隨"
+        },
+        {
+          "char": "根",
+          "zhuyin": null,
+          "example": "樹根"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H04:01",
+      "passage": "淡水河流過田野時，看起來是綠色的。",
+      "stem": "淡水河流過田野時，看起來是綠色的。",
+      "question": "流過田野的河是什麼顏色？",
+      "options": [
+        "綠色",
+        "紅色",
+        "黑色"
+      ],
+      "answer": "綠色",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H04:02",
+      "passage": "在晴朗的天空下，河水變成藍色。",
+      "stem": "在晴朗的天空下，河水變成藍色。",
+      "question": "晴天時河水變成什麼顏色？",
+      "options": [
+        "藍色",
+        "紫色",
+        "白色"
+      ],
+      "answer": "藍色",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H04:03",
+      "passage": "晚上明月照著河面，河水像銀子一樣亮。",
+      "stem": "晚上明月照著河面，河水像銀子一樣亮。",
+      "question": "晚上照著河面的是什麼？",
+      "options": [
+        "月亮",
+        "路燈",
+        "太陽"
+      ],
+      "answer": "月亮",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:563bb437",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%BB%A3%E6%9F%93%E5%AA%9A%E7%B7%A3%E7%BE%A4%E5%8B%89%E6%98%A0%E8%BA%8D%E8%8C%AB%E6%9A%AE%E7%A5%A5%E8%80%80%E6%B3%B0%E5%87%9D%E9%8A%80%E8%98%9A%E9%9C%9E",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第4課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H04:01",
+      "pattern_ref": "sentence_pattern:115BG3H04:2a0a2f43",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "靜靜的淡水河",
+        "examples": [],
+        "structure": "疊字形容詞＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "how",
+          "label": "怎麼樣的",
+          "ask": "圖裡的東西看起來怎麼樣？用疊字說。"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼",
+          "ask": "圖裡是什麼？"
+        }
+      ],
+      "explain": "先用兩個一樣的字說樣子，加「的」，再說是什麼。",
+      "example": {
+        "chunks": [
+          "靜靜",
+          "的",
+          "淡水河"
+        ]
+      },
+      "bank": [
+        {
+          "text": "圓圓",
+          "role": "how"
+        },
+        {
+          "text": "高高",
+          "role": "how"
+        },
+        {
+          "text": "長長",
+          "role": "how"
+        },
+        {
+          "text": "大西瓜",
+          "role": "thing"
+        },
+        {
+          "text": "長頸鹿",
+          "role": "thing"
+        },
+        {
+          "text": "小火車",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "圓圓",
+          "的",
+          "大西瓜"
+        ],
+        [
+          "高高",
+          "的",
+          "長頸鹿"
+        ],
+        [
+          "長長",
+          "的",
+          "小火車"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "桌上放著一顆很圓的大西瓜",
+            "prompt": "one big round watermelon on a table, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H04-melon"
+          },
+          "image_hint": "看圖：西瓜是什麼形狀？",
+          "answer": [
+            "圓圓",
+            "的",
+            "大西瓜"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "圓圓的大西瓜",
+                "correct": true,
+                "feedback": "對！西瓜圓圓的。"
+              },
+              {
+                "text": "高高的長頸鹿",
+                "correct": false,
+                "feedback": "再看一次圖。西瓜圓圓的。"
+              }
+            ]
+          },
+          "scene": "西瓜圓圓的。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一隻很高的長頸鹿站在小樹旁邊",
+            "prompt": "a very tall giraffe standing next to a small tree, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H04-giraffe"
+          },
+          "image_hint": "看圖：長頸鹿和樹比起來怎麼樣？",
+          "answer": [
+            "高高",
+            "的",
+            "長頸鹿"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "高高的長頸鹿",
+                "correct": true,
+                "feedback": "對！長頸鹿高高的。"
+              },
+              {
+                "text": "長長的小火車",
+                "correct": false,
+                "feedback": "再看一次圖。長頸鹿高高的。"
+              }
+            ]
+          },
+          "scene": "長頸鹿高高的。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一列有很多節車廂的玩具火車",
+            "prompt": "a toy train with many cars forming a long line, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H04-train"
+          },
+          "image_hint": "看圖：火車有很多節，看起來怎麼樣？",
+          "answer": [
+            "長長",
+            "的",
+            "小火車"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "長長的小火車",
+                "correct": true,
+                "feedback": "對！火車長長的。"
+              },
+              {
+                "text": "圓圓的大西瓜",
+                "correct": false,
+                "feedback": "再看一次圖。火車長長的。"
+              }
+            ]
+          },
+          "scene": "火車長長的。"
+        }
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "圓圓",
+            "的",
+            "長頸鹿"
+          ],
+          "feedback": "順序對了。可是平常會說「圓圓的長頸鹿」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "圓圓",
+            "的",
+            "小火車"
+          ],
+          "feedback": "順序對了。可是平常會說「圓圓的小火車」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "高高",
+            "的",
+            "大西瓜"
+          ],
+          "feedback": "順序對了。可是平常會說「高高的大西瓜」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "高高",
+            "的",
+            "小火車"
+          ],
+          "feedback": "順序對了。可是平常會說「高高的小火車」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "長長",
+            "的",
+            "大西瓜"
+          ],
+          "feedback": "順序對了。可是平常會說「長長的大西瓜」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "長長",
+            "的",
+            "長頸鹿"
+          ],
+          "feedback": "順序對了。可是平常會說「長長的長頸鹿」嗎？想想前後配不配。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H04:own01",
+      "stem": "你看過哪一條河或哪一片海？它是什麼顏色？",
+      "answer_hint": "自由回答，例如我看過海，晴天時是藍色的。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H04:own02",
+      "stem": "如果請你幫淡水河再加一種顏色，你會選什麼？什麼時候看得到？",
+      "answer_hint": "自由回答，例如灰色，下雨天的時候。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H04",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "活動海報",
+    "situation": "車站的牆上貼著一張散步活動的海報。",
+    "title": "河邊看晚霞",
+    "passage": "星期日下午五點，在河邊步道集合。\n我們一起看金色的晚霞和祥和的暮色。\n請帶水壺，走路時不要靠近河水邊緣。",
+    "signature": "里辦公室",
+    "lesson_words": [
+      "晚霞",
+      "邊緣"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H04:q1",
+        "question": "大家要在哪裡集合？",
+        "options": [
+          "河邊步道",
+          "學校大門",
+          "菜市場"
+        ],
+        "answer": "河邊步道",
+        "explanation": "海報上寫：「在河邊步道集合。」",
+        "evidence": [
+          "河邊步道"
+        ]
+      },
+      {
+        "id": "application:115BG3H04:q2",
+        "question": "走路時要注意什麼？",
+        "options": [
+          "不要靠近河水邊緣",
+          "走在水裡",
+          "邊走邊玩球"
+        ],
+        "answer": "不要靠近河水邊緣",
+        "explanation": "海報上寫：「走路時不要靠近河水邊緣。」",
+        "evidence": [
+          "不要靠近河水邊緣"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H04:response",
+      "question": "弟弟想跑到河邊玩水，你可以說什麼？",
+      "options": [
+        "那裡很危險，我們走裡面一點。",
+        "快去，我在這裡看。",
+        "沒關係，跳下去看看。"
+      ],
+      "answer": "那裡很危險，我們走裡面一點。",
+      "explanation": "海報提醒不要靠近邊緣，看到危險要提醒別人。"
+    },
+    "write": {
+      "prompt": "用「……的……的……」寫一個短語，說說你看到的晚霞。",
+      "model": "美麗的金色的晚霞。",
+      "pattern_id": "sentence_pattern:115BG3H04:151686b6"
+    }
+  }
+}

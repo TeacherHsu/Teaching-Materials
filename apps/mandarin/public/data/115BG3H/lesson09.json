@@ -1,0 +1,1576 @@
+{
+  "lesson_id": "115BG3H09",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "生活小智慧"
+  },
+  "lesson_no": 9,
+  "title": "就愛兩兩在一起",
+  "author": "陳孟君",
+  "blurb": "猜一猜、比一比，看看各地的筷子有什麼不同，再想想要怎麼選。",
+  "characters": [
+    {
+      "char": "慣",
+      "zhuyin": "ㄍㄨㄢˋ",
+      "stroke_count": 14,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "慣例",
+        "習慣",
+        "慣性"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=慣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "較",
+      "zhuyin": "ㄐㄧㄠˋ",
+      "stroke_count": 13,
+      "radical": "車",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "計較",
+        "較勁",
+        "比較"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=較",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "圍",
+      "zhuyin": "ㄨㄟˊ",
+      "stroke_count": 12,
+      "radical": "囗",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "圍繞",
+        "圍牆",
+        "範圍"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=圍",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "餐",
+      "zhuyin": "ㄘㄢ",
+      "stroke_count": 16,
+      "radical": "食",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "餐廳",
+        "午餐",
+        "餐桌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=餐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "套",
+      "zhuyin": "ㄊㄠˋ",
+      "stroke_count": 10,
+      "radical": "大",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "配套",
+        "套用",
+        "外套"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=套",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "扁",
+      "zhuyin": "ㄅㄧㄢˇ",
+      "stroke_count": 9,
+      "radical": "戶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "扁擔",
+        "扁平"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=扁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "房",
+      "zhuyin": "ㄈㄤˊ",
+      "stroke_count": 8,
+      "radical": "戶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "房門",
+        "廚房",
+        "房屋"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=房",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "廚",
+      "zhuyin": "ㄔㄨˊ",
+      "stroke_count": 15,
+      "radical": "广",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "廚師",
+        "廚房",
+        "下廚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=廚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "煮",
+      "zhuyin": "ㄓㄨˇ",
+      "stroke_count": 12,
+      "radical": "火",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "烹煮",
+        "煮飯",
+        "煮沸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=煮",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "端",
+      "zhuyin": "ㄉㄨㄢ",
+      "stroke_count": 14,
+      "radical": "立",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "端正",
+        "端午",
+        "極端"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=端",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "免",
+      "zhuyin": "ㄇㄧㄢˇ",
+      "stroke_count": 7,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "免除",
+        "免費",
+        "避免"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=免",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "取",
+      "zhuyin": "ㄑㄩˇ",
+      "stroke_count": 8,
+      "radical": "又",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "聽取",
+        "取得",
+        "爭取"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=取",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "化",
+      "zhuyin": "ㄏㄨㄚˋ",
+      "stroke_count": 4,
+      "radical": "匕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "美化",
+        "化學",
+        "文化"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=化",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H09:4768eb2d",
+      "word": "習慣",
+      "zhuyin": "ㄒㄧˊ ㄍㄨㄢˋ",
+      "meaning": "長期養成，一時不易改變的行為模式或地方風尚",
+      "example_sentence": "睡前看一本書，是我的好習慣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:9b6a4d53",
+      "word": "比較",
+      "zhuyin": "ㄅㄧˇ ㄐㄧㄠˋ",
+      "meaning": "取兩樣以上的事物，評比較量其優劣、高下等",
+      "example_sentence": "比一比兩支鉛筆，藍色的比較長。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:f7d24c2b",
+      "word": "圍",
+      "zhuyin": "ㄨㄟˊ",
+      "meaning": "環繞、包攏困住",
+      "example_sentence": "大家圍著生日蛋糕唱歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:65af3bdc",
+      "word": "用餐",
+      "zhuyin": "ㄩㄥˋ ㄘㄢ",
+      "meaning": "吃飯、進食",
+      "example_sentence": "用餐前，我們先把手洗乾淨。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:dbe06527",
+      "word": "套餐",
+      "zhuyin": "ㄊㄠˋ ㄘㄢ",
+      "meaning": "已經配好菜色而整份出售的餐點",
+      "example_sentence": "中午我點了一份有飯和湯的套餐。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:a95992cf",
+      "word": "扁",
+      "zhuyin": "ㄅㄧㄢˇ",
+      "meaning": "寬薄、平坦的樣子",
+      "example_sentence": "這顆球沒有氣，看起來扁扁的。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:e69ea347",
+      "word": "房屋",
+      "zhuyin": "ㄈㄤˊ ㄨ",
+      "meaning": "固定在土地上可供居住或工作等的建築物。",
+      "example_sentence": "路邊有一棟紅色屋頂的房屋。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:100d8cc5",
+      "word": "廚房",
+      "zhuyin": "ㄔㄨˊ ㄈㄤˊ",
+      "meaning": "烹調食物的地方",
+      "example_sentence": "爸爸在廚房切水果。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:e0b14069",
+      "word": "煮飯",
+      "zhuyin": "ㄓㄨˇ ㄈㄢˋ",
+      "meaning": "泛指燒飯煮菜，料理餐點",
+      "example_sentence": "阿嬤煮飯時，我幫忙擺碗。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:e4bb372a",
+      "word": "端",
+      "zhuyin": "ㄉㄨㄢ",
+      "meaning": "以手平正的托、拿",
+      "example_sentence": "我小心的端著一碗熱湯。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:e79d2bee",
+      "word": "免洗筷",
+      "zhuyin": "ㄇㄧㄢˇ ㄒㄧˇ ㄎㄨㄞˋ",
+      "meaning": "只使用一次就拋棄的竹木製筷子",
+      "example_sentence": "我們自己帶餐具，就能少用免洗筷。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:b4277903",
+      "word": "取得",
+      "zhuyin": "ㄑㄩˇ ㄉㄜˊ",
+      "meaning": "拿到、獲得",
+      "example_sentence": "哥哥取得家人同意後，才出門打球。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H09:dcb61010",
+      "word": "化學",
+      "zhuyin": "ㄏㄨㄚˋ ㄒㄩㄝˊ",
+      "meaning": "研究物質的結構、性質及變化反應的一門科學",
+      "example_sentence": "清潔劑裡有化學成分，不能放進嘴巴。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H09:6e860645",
+      "idiom": "司空見慣",
+      "definition": "比喻經常看到，不足為奇。",
+      "related_char": "慣",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H09:6e620512",
+      "idiom": "錙銖必較",
+      "definition": "斤斤計較。",
+      "related_char": "較",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H09:29dc9b48",
+      "idiom": "端本正源",
+      "definition": "比喻澈底改革以解決問題。",
+      "related_char": "端",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H09:791906f6",
+      "idiom": "在所難免",
+      "definition": "無論如何很難免除、避免。",
+      "related_char": "免",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H09:8fef0949",
+      "idiom": "無理取鬧",
+      "definition": "比喻不合情理的吵鬧或故意搗亂。",
+      "related_char": "取",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H09:4f586043",
+      "idiom": "化險為夷",
+      "definition": "轉化危險為平安。",
+      "related_char": "化",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H09:司空見慣:b03fd58c",
+      "idiom_id": "idiom:115BG3H09:6e860645",
+      "rewritten": "下雨後看到蝸牛爬上牆，在鄉下是司空見慣的事。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H09:錙銖必較:a4c468aa",
+      "idiom_id": "idiom:115BG3H09:6e620512",
+      "rewritten": "分點心時，他連一小片餅乾都要錙銖必較。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H09:端本正源:27795c14",
+      "idiom_id": "idiom:115BG3H09:29dc9b48",
+      "rewritten": "教室常有螞蟻，端本正源的辦法是不留食物殘渣。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H09:在所難免:edc58db3",
+      "idiom_id": "idiom:115BG3H09:791906f6",
+      "rewritten": "剛學騎腳踏車，跌倒在所難免，多練幾次就會了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H09:無理取鬧:645be254",
+      "idiom_id": "idiom:115BG3H09:8fef0949",
+      "rewritten": "弟弟吵著要太陽晚上也出來，真是無理取鬧。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H09:化險為夷:1f4380e6",
+      "idiom_id": "idiom:115BG3H09:4f586043",
+      "rewritten": "風箏差點纏上電線，爸爸趕快收線，總算化險為夷。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H09:1ad2d24e",
+      "category": "造句練習",
+      "head": "（東西）比較（怎樣）",
+      "structure": "比較",
+      "description": "取兩樣以上的事物，評比較量其優劣、高下等。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "今天比較涼，出門要多穿一件。",
+        "這條路比較近，我們走這裡吧。",
+        "和昨天比起來，今天的作業比較少。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H09:3d5daae0",
+      "category": "造句練習",
+      "head": "一舉兩得",
+      "structure": "一舉兩得",
+      "description": "比喻一種舉動同時兼收兩利。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "走路上學能運動，又能省車錢，真是一舉兩得。",
+        "把舊盒子做成筆筒，環保又好用，一舉兩得。",
+        "陪奶奶散步能聊天又能運動，一舉兩得。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H09:7d60ed29",
+      "category": "句型練習",
+      "head": "……為了……",
+      "structure": "（什麼事），為了（達成什麼目的），（採取的行動）。",
+      "description": "先說發生什麼事，再說想達到什麼、怎麼做。",
+      "guide": "",
+      "analysis": "先說情況，再用「為了」說目的和做法。",
+      "analysis_status": "approved",
+      "examples": [
+        "天氣很熱，為了不口渴，我帶了一大壺水。",
+        "晚上看書時，為了保護眼睛，我會打開檯燈。",
+        "快要表演了，為了跳得整齊，大家每天練習。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H09:5b919218",
+      "category": "句型練習",
+      "head": "……其實……",
+      "structure": "（事物的表面情況），其實（事物的真實情況）。",
+      "description": "先說表面看起來怎樣，再說真正的情形。",
+      "guide": "",
+      "analysis": "先說看起來的樣子，再用「其實」說出真正的情況。",
+      "analysis_status": "approved",
+      "examples": [
+        "這個箱子看起來很大，其實裡面只有一雙襪子。",
+        "爸爸嘴巴說不累，其實已經很想睡了。",
+        "這顆石頭看起來很輕，其實非常重。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H09:adf18658",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "我的兩隻襪子﹁手牽手﹂躲進洗衣機。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H09:b51ffd39",
+      "figure": "設問",
+      "note": "故意用問句來說話，引起讀者注意，讓人想一想。",
+      "example": "﹁什麼東西越洗越小呢？﹂就是肥皂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H09:3be2e485",
+      "figure": "映襯",
+      "note": "把相反或不同的情況放在一起比較，讓差別更清楚。",
+      "example": "下課時，操場﹁很熱鬧﹂；上課時，操場﹁很安靜﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H09:2ead0e25",
+      "para_no": 1,
+      "summary": "用一個小謎語引出主角：每天吃飯常用的筷子。",
+      "structure_role": "總說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "總說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:151be65f",
+      "para_no": 2,
+      "summary": "接著比一比，使用習慣不同，筷子的樣子也不一樣。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:9b39365e",
+      "para_no": 3,
+      "summary": "中國人常圍著圓桌用餐，菜放得遠，所以筷子做得長。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:623904f3",
+      "para_no": 4,
+      "summary": "日本的飯菜習慣分成一人一份，就在眼前，短筷子就夠用。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:07f38544",
+      "para_no": 5,
+      "summary": "韓國傳統房子要把飯菜端進房間，扁筷子比較不會滾落。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:a7dc6ee1",
+      "para_no": 6,
+      "summary": "外帶食物時，有人拿免洗筷，有人帶環保筷，要怎麼選？",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:3e078f23",
+      "para_no": 7,
+      "summary": "免洗筷不用清洗、很方便，但是垃圾多，裡面的化學物質也讓人擔心。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:aa435eb7",
+      "para_no": 8,
+      "summary": "環保筷吃得安心又愛護地球，只是可能忘記帶，也不一定能洗。",
+      "structure_role": "分說",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "分說"
+    },
+    {
+      "id": "paragraph_summary:115BG3H09:3ab9b76d",
+      "para_no": 9,
+      "summary": "最後提醒大家，平常的小東西裡藏著不少知識。",
+      "structure_role": "總結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 9,
+      "structure_block": "總結"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H09:2a25651d",
+    "gist": "這一課說明各地吃飯的習慣不同，筷子有長的、短的和扁的。也比較免洗筷和環保筷的好處與缺點，提醒我們多觀察身邊的事物。",
+    "theme": "了解不同地方怎麼用餐，也比一比各種筷子好在哪、差在哪。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H09:vague",
+        "type": "vague",
+        "text": "課文介紹了一些生活用品，讀了可以增加知識。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H09:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼煮一桌好菜，還有各種湯的做法。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H09:7da90cbf",
+      "stem": "作者為什麼用一個小謎語當開頭？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "謎底就是要介紹的筷子，有趣又少見的開頭讓人好奇，想讀下去。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:25f1ed57",
+      "stem": "謎語說筷子又細又長、總是兩支一起，只吃菜不喝湯。這說出筷子的哪些特點？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "說出它的樣子和用途：細長、成對，可以夾菜但不能舀湯。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:ed51e5db",
+      "stem": "中式、日式、韓式的筷子，樣子有什麼不一樣？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "中式的比較長，日式的比較短，韓式的比較扁。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:0cedea2e",
+      "stem": "各地的筷子長得不一樣，主要原因是什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為吃飯的習慣和生活方式不同。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:ff366d09",
+      "stem": "中、日、韓三地的筷子，有哪裡一樣？哪裡不一樣？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "一樣的是都是吃飯用的餐具；不一樣的是外形。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:830faa43",
+      "stem": "外帶食物時，為什麼有人願意自己帶筷子？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "吃起來比較安心，還能少丟垃圾、保護環境。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H09:d43729f0",
+      "stem": "這一課在介紹筷子，課名為什麼不直接叫「筷子」？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "「兩兩在一起」說出筷子成雙使用的特點，也很有趣，讓人好奇想讀下去。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H09:b77aa029",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "慣",
+          "zhuyin": "ㄍㄨㄢˋ",
+          "example": "慣用"
+        },
+        {
+          "char": "貫",
+          "zhuyin": null,
+          "example": "貫通"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H09:8c39a15a",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "較",
+          "zhuyin": "ㄐㄧㄠˋ",
+          "example": "計較"
+        },
+        {
+          "char": "校",
+          "zhuyin": null,
+          "example": "校園"
+        },
+        {
+          "char": "咬",
+          "zhuyin": null,
+          "example": "咬字"
+        },
+        {
+          "char": "跤",
+          "zhuyin": null,
+          "example": "摔跤"
+        },
+        {
+          "char": "狡",
+          "zhuyin": null,
+          "example": "狡猾"
+        },
+        {
+          "char": "皎",
+          "zhuyin": null,
+          "example": "皎潔"
+        },
+        {
+          "char": "郊",
+          "zhuyin": null,
+          "example": "郊外"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H09:973e6304",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "圍",
+          "zhuyin": "ㄨㄟˊ",
+          "example": "包圍"
+        },
+        {
+          "char": "園",
+          "zhuyin": null,
+          "example": "公園"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H09:d4cac39a",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "端",
+          "zhuyin": "ㄉㄨㄢ",
+          "example": "開端"
+        },
+        {
+          "char": "瑞",
+          "zhuyin": null,
+          "example": "祥瑞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H09:77c7b8b5",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "免",
+          "zhuyin": "ㄇㄧㄢˇ",
+          "example": "免費"
+        },
+        {
+          "char": "兔",
+          "zhuyin": null,
+          "example": "白兔"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H09:3bc05678",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "取",
+          "zhuyin": "ㄑㄩˇ",
+          "example": "取暖"
+        },
+        {
+          "char": "耶",
+          "zhuyin": null,
+          "example": "耶誕節"
+        },
+        {
+          "char": "聆",
+          "zhuyin": null,
+          "example": "聆聽"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H09:01",
+      "passage": "中國人常圍著大圓桌吃飯，要夾遠一點的菜，所以筷子比較長。",
+      "stem": "中國人常圍著大圓桌吃飯，要夾遠一點的菜，所以筷子比較長。",
+      "question": "中式筷子為什麼比較長？",
+      "options": [
+        "為了夾到遠的菜",
+        "為了拿來敲碗",
+        "因為碗比較深"
+      ],
+      "answer": "為了夾到遠的菜",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H09:02",
+      "passage": "韓國人端菜到房間時，扁扁的筷子比較不會滾下去。",
+      "stem": "韓國人端菜到房間時，扁扁的筷子比較不會滾下去。",
+      "question": "扁筷子有什麼好處？",
+      "options": [
+        "比較不會滾落",
+        "可以用來喝湯",
+        "顏色比較漂亮"
+      ],
+      "answer": "比較不會滾落",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H09:03",
+      "passage": "自己帶環保筷，可以少製造垃圾，但是有時候會忘了帶。",
+      "stem": "自己帶環保筷，可以少製造垃圾，但是有時候會忘了帶。",
+      "question": "環保筷可能有什麼不方便？",
+      "options": [
+        "有時忘了帶出門",
+        "一次就要丟掉",
+        "沒辦法夾菜"
+      ],
+      "answer": "有時忘了帶出門",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ],
+      "8": [
+        "守",
+        "者",
+        "展",
+        "潑",
+        "談",
+        "秩",
+        "邁",
+        "疾",
+        "徐",
+        "伐",
+        "挺",
+        "胸",
+        "某",
+        "扮",
+        "造"
+      ],
+      "9": [
+        "慣",
+        "較",
+        "圍",
+        "餐",
+        "套",
+        "扁",
+        "房",
+        "廚",
+        "煮",
+        "端",
+        "免",
+        "取",
+        "化"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:cf86f187",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E6%85%A3%E8%BC%83%E5%9C%8D%E9%A4%90%E5%A5%97%E6%89%81%E6%88%BF%E5%BB%9A%E7%85%AE%E7%AB%AF%E5%85%8D%E5%8F%96%E5%8C%96",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第9課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課13個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H09:01",
+      "pattern_ref": "sentence_pattern:115BG3H09:1ad2d24e",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（東西）比較（怎樣）",
+        "examples": [],
+        "structure": "比較"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "在比哪一個東西？"
+        },
+        {
+          "fixed": "比較"
+        },
+        {
+          "role": "how",
+          "label": "怎樣",
+          "ask": "它怎麼樣？"
+        }
+      ],
+      "explain": "先說哪一個東西，再說「比較」，最後說它怎麼樣。",
+      "example": {
+        "chunks": [
+          "尺子",
+          "比較",
+          "長"
+        ]
+      },
+      "bank": [
+        {
+          "text": "尺子",
+          "role": "thing"
+        },
+        {
+          "text": "西瓜",
+          "role": "thing"
+        },
+        {
+          "text": "氣球",
+          "role": "thing"
+        },
+        {
+          "text": "長",
+          "role": "how"
+        },
+        {
+          "text": "重",
+          "role": "how"
+        },
+        {
+          "text": "輕",
+          "role": "how"
+        }
+      ],
+      "accepted": [
+        [
+          "尺子",
+          "比較",
+          "長"
+        ],
+        [
+          "尺子",
+          "比較",
+          "重"
+        ],
+        [
+          "尺子",
+          "比較",
+          "輕"
+        ],
+        [
+          "西瓜",
+          "比較",
+          "重"
+        ],
+        [
+          "西瓜",
+          "比較",
+          "輕"
+        ],
+        [
+          "氣球",
+          "比較",
+          "輕"
+        ],
+        [
+          "西瓜",
+          "比較",
+          "長"
+        ],
+        [
+          "氣球",
+          "比較",
+          "長"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "氣球",
+            "比較",
+            "重"
+          ],
+          "feedback": "順序對了。「氣球比較重」不太合理。想想這個東西的樣子和重量。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一把長尺子和一塊短橡皮擦放在一起",
+            "prompt": "a long ruler next to a short eraser on a desk, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H09-ruler"
+          },
+          "image_hint": "看圖：尺子和橡皮擦，哪裡不一樣？",
+          "answer": [
+            "尺子",
+            "比較",
+            "長"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "尺子比較長",
+                "correct": true,
+                "feedback": "對！尺子比較長。"
+              },
+              {
+                "text": "尺子比較輕",
+                "correct": false,
+                "feedback": "圖裡看得出來的是長短，不是輕重。"
+              }
+            ]
+          },
+          "scene": "尺子和橡皮擦放在一起比。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "天平兩邊放著西瓜和蘋果，西瓜那邊往下沉",
+            "prompt": "a balance scale with a watermelon on the lower side and an apple on the higher side, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H09-melon"
+          },
+          "image_hint": "看圖：秤的哪一邊往下沉？",
+          "answer": [
+            "西瓜",
+            "比較",
+            "重"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "西瓜比較重",
+                "correct": true,
+                "feedback": "對！西瓜比較重。"
+              },
+              {
+                "text": "西瓜比較輕",
+                "correct": false,
+                "feedback": "秤往下沉的那一邊比較重。"
+              }
+            ]
+          },
+          "scene": "西瓜和蘋果放在秤上比。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "翹翹板兩端放著氣球和石頭，氣球那端翹高",
+            "prompt": "a seesaw with a balloon on the raised end and a stone on the lower end, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H09-balloon"
+          },
+          "image_hint": "看圖：哪一邊翹得高高的？",
+          "answer": [
+            "氣球",
+            "比較",
+            "輕"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "氣球比較輕",
+                "correct": true,
+                "feedback": "對！氣球比較輕。"
+              },
+              {
+                "text": "氣球比較重",
+                "correct": false,
+                "feedback": "氣球那一邊翹起來，表示它比較輕。"
+              }
+            ]
+          },
+          "scene": "氣球和石頭放在翹翹板上比。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H09:own01",
+      "stem": "外出吃飯時，你想帶環保筷還是用免洗筷？為什麼？",
+      "answer_hint": "自由回答，例如：我想帶環保筷，因為垃圾比較少。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H09:own02",
+      "stem": "你家裡有什麼每天用的小東西？說說它的樣子和用途。",
+      "answer_hint": "自由回答，例如：牙刷細細長長的，有軟毛，用來刷牙。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H09",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "通知",
+    "situation": "老師發下一張戶外教學通知。",
+    "title": "戶外教學通知",
+    "passage": "星期五我們去公園野餐。\n請大家自備環保筷和水壺，用餐後把垃圾帶走。\n不用免洗筷，就能愛護環境。",
+    "signature": "班級老師",
+    "lesson_words": [
+      "用餐",
+      "免洗筷"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H09:q1",
+        "question": "野餐時要帶什麼？",
+        "options": [
+          "環保筷和水壺",
+          "免洗筷和紙杯",
+          "課本和尺"
+        ],
+        "answer": "環保筷和水壺",
+        "explanation": "通知寫：「自備環保筷和水壺」。",
+        "evidence": [
+          "環保筷和水壺"
+        ]
+      },
+      {
+        "id": "application:115BG3H09:q2",
+        "question": "用餐後垃圾要怎麼辦？",
+        "options": [
+          "帶走",
+          "留在草地上",
+          "丟進水池"
+        ],
+        "answer": "帶走",
+        "explanation": "通知寫：「用餐後把垃圾帶走」。",
+        "evidence": [
+          "帶走"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H09:response",
+      "question": "同學忘了帶筷子，很著急。你可以說哪一句？",
+      "options": [
+        "我們一起問老師有沒有可以借用的筷子。",
+        "誰叫你忘記，不理你。",
+        "你用手抓就好了。"
+      ],
+      "answer": "我們一起問老師有沒有可以借用的筷子。",
+      "explanation": "主動幫忙想辦法，是體貼的做法。"
+    },
+    "write": {
+      "prompt": "用「……，為了……，……。」說一件你會做的事。",
+      "model": "天氣很熱，為了不口渴，我帶了水壺。",
+      "pattern_id": "sentence_pattern:115BG3H09:7d60ed29"
+    }
+  }
+}

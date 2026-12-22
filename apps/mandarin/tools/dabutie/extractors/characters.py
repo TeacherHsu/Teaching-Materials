@@ -3,6 +3,7 @@
 每冊佔 3 欄，表頭第一列標冊名。"""
 from __future__ import annotations
 
+import json
 import subprocess
 from pathlib import Path
 
@@ -53,7 +54,15 @@ def pick_table_with_offset(tables: list, grade: int, term: str) -> tuple[list, i
 
 
 def extract(src_dir: Path, lesson_no: int, grade: int = 3, term: str = "上",
-            layout: dict | None = None, filename: str = "115上翰林版生字.docx") -> dict:
+            layout: dict | None = None, filename: str = "115上翰林版生字.docx",
+            override: Path | None = None, lesson_id: str = "") -> dict:
+    """override：以當年度課本「本冊生字」核對過的生字正本（JSON），有登記就只用它；
+    缺檔或缺課直接報錯，不退回大補帖舊版（三下、六下 115 版生字與 114 大補帖不同）。"""
+    if override is not None:
+        entry = json.loads(override.read_text(encoding="utf-8"))["lessons"][lesson_id]
+        return {"status": "ready", "source": f"115 課本本冊生字（{override.name}）",
+                "basic_chars": entry["習寫字"], "extended_chars": entry["認讀字"], "row": None,
+                "title": entry.get("title", "")}  # 課本換課名時填（六下第 6 課）
     folder = source_folder(src_dir, layout, "characters")
     if folder is None:
         return not_in_volume("characters", basic_chars=[], extended_chars=[])
