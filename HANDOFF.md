@@ -1,8 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-22｜Windows｜Claude Code｜狀態：🚧 115BG6H L02～06 共用插圖整合
+## 2026-12-22｜Windows｜Claude Code｜狀態：✅ 115BG6H L02～06 共用插圖整合（圖已放正本，待家中 Mac 登記）
 <!-- AUTO-RESUME: none -->
-- 範圍：`apps/mandarin/public/assets/115BG6H/lesson02～06/`、`illustration-index/115BG6H.json` 與本檔。不改課次 JSON；圖片登記由家中 Mac 接續。
+- 將六下學習單的 115 張 Codex OAuth AI 插圖放入 `apps/mandarin/public/assets/115BG6H/lesson02～06/`，每課 23 張：語詞 59、成語 38、情境 18。第 1 課沒有放（該課圖不是本次生成）。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。語詞圖號＝課次 JSON `words[]` 的順序，缺圖的號碼保留。
+- 下一步（家中 Mac）：執行 `python3 tools/dabutie/link_shared_illustrations.py --volume 115BG6H`，再跑 `mark_pending_images.py --volume 115BG6H`。Windows 已用 `--check` 預檢：可連結 97 張，問題 0 筆。沒有改課次 JSON。
+- 「捏一把冷汗」（L03）、「不為所動」「競走」（L04）不在課次 `words[]`，放語詞區會讓連結工具整批報錯，因此登記在 `story/`（L03 scene-04、L04 scene-04／05），描述有註明。
+- 115 張均為 960×960 WebP、≤300 KiB、無中繼資料；縮圖總覽已檢視，無文字、無個資。
+- 驗證：`validate_shared_illustrations.py`（215 張）、`npm run validate`、`build`＋`check-dist`／`check-assets` 通過。123 支 `test-*.mjs` 中 116 支通過；7 支失敗（situation 5 支、phrase-builder 2 支）為缺教室密碼或 Windows 路徑問題，移開本次圖檔後同樣失敗。課文外洩檢查因無密碼略過。
 
 ## 2026-12-22｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下 12 課、115BG6H 六下 9 課文字題上線（唯一來源 115 課本／教專），圖片待補（`feat/volumes-115b-g3-g6` → main）
 <!-- AUTO-RESUME: none -->
