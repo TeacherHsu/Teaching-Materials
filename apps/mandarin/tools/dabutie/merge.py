@@ -224,7 +224,8 @@ def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, exis
             if existing_entry and existing_entry.get("examples_status") in PRESERVED_STATUSES:
                 examples_status = existing_entry["examples_status"]
                 examples = existing_entry.get("examples") or []
-            head, analysis = it.get("head", ""), it.get("analysis", "")
+            # public_head／student_description：以教專為來源的冊別，另寫給學生看的標題與說明
+            head, analysis = it.get("public_head") or it.get("head", ""), it.get("analysis", "")
             extra = {}
             if kangxuan:
                 if section_name == "短語練習" and it.get("structure"):
@@ -232,16 +233,16 @@ def build_sentence_patterns(phrase_raw: dict, sp_raw: dict, lesson_id: str, exis
                 if analysis:
                     extra["analysis_status"] = "todo_rewrite"
                 analysis = ""
-                # 已改寫（draft／approved／rejected）的解析原樣保留，重跑匯入不得洗成 todo_rewrite
-                if existing_entry and existing_entry.get("analysis_status") in PRESERVED_STATUSES:
-                    analysis = existing_entry.get("analysis") or ""
-                    extra["analysis_status"] = existing_entry["analysis_status"]
+            # 已改寫（draft／approved／rejected）的解析原樣保留，重跑匯入不得洗成 todo_rewrite 或 draft
+            if not analysis and existing_entry and existing_entry.get("analysis_status") in PRESERVED_STATUSES:
+                analysis = existing_entry.get("analysis") or ""
+                extra["analysis_status"] = existing_entry["analysis_status"]
             out.append({
                 "id": pat_id,
                 "category": section_name,
                 "head": head,
                 "structure": structure,
-                "description": it.get("description", ""),
+                "description": it.get("student_description") or it.get("description", ""),
                 "guide": it.get("guide", ""),
                 "analysis": analysis,
                 **extra,
@@ -316,20 +317,24 @@ def build_rhetoric(rhetoric_raw: dict, lesson_id: str, existing_by_id: dict | No
 
 
 def build_paragraph_summary(summary_raw: dict, structure_raw: dict, lesson_id: str, existing_by_id: dict | None = None,
-                            kangxuan: bool = False):
+                            kangxuan: bool = False, para_fields: bool | None = None):
     """段落大意骨架（summary 本身待改寫）。
+
+    para_fields：輸出課文地圖要用的 paragraph_no／paragraph_span／structure_block（康軒預設開；
+    翰林三下、六下另外開，id 仍只用起始段號編）。
 
     康軒（kangxuan=True）另輸出 reading.js 課文地圖讀的整數 paragraph_no、範圍段 paragraph_span、
     區名 section 與 structure_block（結構區塊：人工對應檔提供，沒有就空字串）；
     id 以「區名｜段號｜段尾」編，避免「內容簡介／讀後心得」兩區段號重複。
     """
     existing_by_id = existing_by_id or {}
+    para_fields = kangxuan if para_fields is None else para_fields
     out = []
     role_by_para = {it["para_no"]: it["structure_role"] for it in structure_raw.get("items", []) if "para_no" in it}
     role_by_key = {(it.get("section", ""), it["para_no"]): it["structure_role"]
                    for it in structure_raw.get("items", []) if "para_no" in it}
     for p in summary_raw.get("paragraphs", []):
-        span = p.get("para_span") if kangxuan else None
+        span = p.get("para_span") if para_fields else None
         key = f"{p.get('section', '')}|{p['para_no']}|{span[1] if span else ''}" if kangxuan else str(p["para_no"])
         pid = stable_id(f"paragraph_summary:{lesson_id}", key)
         existing = _preserved(existing_by_id, pid)
@@ -342,8 +347,11 @@ def build_paragraph_summary(summary_raw: dict, structure_raw: dict, lesson_id: s
             "status": existing["status"] if existing else "todo_rewrite",
             "source": summary_raw.get("source", "dabutie:12"),
         }
-        if kangxuan:
-            entry["paragraph_no"] = p["para_no"]
+        if para_fields:
+            if summary_raw.get("parts"):  # 教專分的是「前言／故事內容／賞析」等部分，不是課文自然段
+                entry["is_part"] = True
+            else:
+                entry["paragraph_no"] = p["para_no"]
             if span:
                 entry["paragraph_span"] = span
             if p.get("section"):

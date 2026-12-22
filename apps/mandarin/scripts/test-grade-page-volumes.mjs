@@ -88,6 +88,13 @@ console.log('test-grade-page-volumes: ok');
   assert.equal(find(missing, (n) => hasClass(n, 'missing-content')).length, 1, '找不到的冊別要顯示提示，不可退回整年級');
 }
 
+// 六下只有 9 課：分組標題要寫實際的最後一課
+{
+  const index = { grades: [{ grade: 6, label: '翰林六下', volumes: [volume('115BG6H', '下', '翰林', 9)] }] };
+  const titles = find(GradePage(index, 6, '115BG6H'), (n) => hasClass(n, 'course-group__summary')).map((n) => n.textContent);
+  assert.deepEqual(titles, ['第 1～6 課6 課', '第 7～9 課3 課']);
+}
+
 // 5) 首頁：一冊一個按鈕、依學期分區；2027-01-13 起下學期在上方
 {
   const { HomePage } = await import('../src/pages/HomePage.js');

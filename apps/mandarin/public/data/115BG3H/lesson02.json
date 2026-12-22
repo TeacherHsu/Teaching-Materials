@@ -1,0 +1,1541 @@
+{
+  "lesson_id": "115BG3H02",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "人物組曲"
+  },
+  "lesson_no": 2,
+  "title": "還差一點",
+  "author": "王文華",
+  "blurb": "獻之想知道寫好字的祕訣，爸爸只指了指屋外的水缸。",
+  "characters": [
+    {
+      "char": "差",
+      "zhuyin": "ㄔㄚ",
+      "stroke_count": 10,
+      "radical": "工",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "差別",
+        "差異",
+        "落差"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=差",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "擋",
+      "zhuyin": "ㄉㄤˇ",
+      "stroke_count": 16,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "阻擋",
+        "擋住",
+        "抵擋"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=擋",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "祕",
+      "zhuyin": "ㄇㄧˋ",
+      "stroke_count": 10,
+      "radical": "示",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "祕密",
+        "神祕",
+        "祕訣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=祕",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "訣",
+      "zhuyin": "ㄐㄩㄝˊ",
+      "stroke_count": 11,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "口訣",
+        "訣竅",
+        "祕訣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=訣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "缸",
+      "zhuyin": "ㄍㄤ",
+      "stroke_count": 9,
+      "radical": "缶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "魚缸",
+        "浴缸",
+        "水缸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=缸",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "管",
+      "zhuyin": "ㄍㄨㄢˇ",
+      "stroke_count": 14,
+      "radical": "竹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "保管",
+        "管理",
+        "不管"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=管",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "豎",
+      "zhuyin": "ㄕㄨˋ",
+      "stroke_count": 15,
+      "radical": "豆",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "豎立",
+        "豎琴",
+        "橫豎"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=豎",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "埋",
+      "zhuyin": "ㄇㄞˊ",
+      "stroke_count": 10,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "埋伏",
+        "掩埋",
+        "埋首"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=埋",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "模",
+      "zhuyin": "ㄇㄛˊ",
+      "stroke_count": 15,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "模糊",
+        "模樣",
+        "規模"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=模",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "感",
+      "zhuyin": "ㄍㄢˇ",
+      "stroke_count": 13,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "感激",
+        "感覺",
+        "情感"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=感",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "奮",
+      "zhuyin": "ㄈㄣˋ",
+      "stroke_count": 16,
+      "radical": "大",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "奮鬥",
+        "興奮",
+        "奮力"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=奮",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "示",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 5,
+      "radical": "示",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "告示",
+        "示範",
+        "表示"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=示",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "範",
+      "zhuyin": "ㄈㄢˋ",
+      "stroke_count": 15,
+      "radical": "竹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "典範",
+        "範圍",
+        "示範"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=範",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "苦",
+      "zhuyin": "ㄎㄨˇ",
+      "stroke_count": 9,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "辛苦",
+        "苦惱",
+        "苦練"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=苦",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "讚",
+      "zhuyin": "ㄗㄢˋ",
+      "stroke_count": 26,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "讚賞",
+        "讚美",
+        "稱讚"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=讚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H02:247b42bc",
+      "word": "差",
+      "zhuyin": "ㄔㄚ",
+      "meaning": "欠缺、短少",
+      "example_sentence": "我只差一步就走到終點了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H02:a78c0b0e",
+      "word": "擋",
+      "zhuyin": "ㄉㄤˇ",
+      "meaning": "攔阻、抵拒",
+      "example_sentence": "大樹擋住太陽，樹下很涼快。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-03.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H02:dd49135c",
+      "word": "祕訣",
+      "zhuyin": "ㄇㄧˋ ㄐㄩㄝˊ",
+      "meaning": "關鍵、有效或巧妙的處理方法",
+      "example_sentence": "阿嬤教我煮蛋的小祕訣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-04.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:d678ccb4",
+      "word": "水缸",
+      "zhuyin": "ㄕㄨㄟˇ ㄍㄤ",
+      "meaning": "裝水的容器",
+      "example_sentence": "院子裡的水缸裝滿了雨水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-05.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+    },
+    {
+      "id": "word:115BG3H02:708781d3",
+      "word": "不管",
+      "zhuyin": "ㄅㄨˋ ㄍㄨㄢˇ",
+      "meaning": "不理會、不論",
+      "example_sentence": "不管天氣多熱，爸爸都戴帽子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H02:ff858354",
+      "word": "豎",
+      "zhuyin": "ㄕㄨˋ",
+      "meaning": "寫字時由上到下的筆畫",
+      "example_sentence": "寫「十」字時，一豎要寫直。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H02:27f1acfd",
+      "word": "埋頭",
+      "zhuyin": "ㄇㄞˊ ㄊㄡˊ",
+      "meaning": "形容專心致力於一件事",
+      "example_sentence": "哥哥埋頭拼模型，拼了很久。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-09.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:74080e7c",
+      "word": "一模一樣",
+      "zhuyin": "ㄧˋ ㄇㄛˊ ㄧˊ ㄧㄤˋ",
+      "meaning": "完全一樣，好像同一個模子印出來的",
+      "example_sentence": "這兩支鉛筆長得一模一樣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-10.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:55c8e9f1",
+      "word": "感到",
+      "zhuyin": "ㄍㄢˇ ㄉㄠˋ",
+      "meaning": "覺得",
+      "example_sentence": "收到卡片，我感到很開心。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H02:5452f747",
+      "word": "興奮",
+      "zhuyin": "ㄒㄧㄥ ㄈㄣˋ",
+      "meaning": "精神振奮，情緒激動",
+      "example_sentence": "明天要去郊遊，弟弟很興奮。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:9fa5b998",
+      "word": "示範",
+      "zhuyin": "ㄕˋ ㄈㄢˋ",
+      "meaning": "說明或展現可供大家學習的方法或典範",
+      "example_sentence": "老師先示範一次，我們再做。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-14.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:3746dc92",
+      "word": "苦練",
+      "zhuyin": "ㄎㄨˇ ㄌㄧㄢˋ",
+      "meaning": "極力、艱苦的練習",
+      "example_sentence": "她苦練跳繩，現在能連跳五十下。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-15.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:4246f658",
+      "word": "讚美",
+      "zhuyin": "ㄗㄢˋ ㄇㄟˇ",
+      "meaning": "稱揚別人的長處或美德",
+      "example_sentence": "老師讚美我把座位收得很整齊。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson02/vocabulary/l02-16.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H02:46948e50",
+      "word": "肯定",
+      "zhuyin": "ㄎㄣˇ ㄉㄧㄥˋ",
+      "meaning": "承認事物的價值",
+      "example_sentence": "得到爸爸的肯定，我更有信心。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H02:1b1743a2",
+      "idiom": "差強人意",
+      "definition": "比喻雖然不夠好，但整體上還能讓人滿意。",
+      "related_char": "差",
+      "image": "idioms/差強人意.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H02:af8e8f8e",
+      "idiom": "以管窺天",
+      "definition": "比喻見識片面而狹窄。",
+      "related_char": "管",
+      "image": "idioms/以管窺天.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H02:9806ccd8",
+      "idiom": "隱姓埋名",
+      "definition": "隱瞞姓名，不讓別人知道真實的身分。",
+      "related_char": "埋",
+      "image": "idioms/隱姓埋名.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H02:34731df6",
+      "idiom": "模稜兩可",
+      "definition": "比喻處理事情的態度含混，不表示明確的意見或主張。",
+      "related_char": "模",
+      "image": "idioms/模稜兩可.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H02:24313ad9",
+      "idiom": "奮不顧身",
+      "definition": "奮勇向前，不顧生死。",
+      "related_char": "奮",
+      "image": "idioms/奮不顧身.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H02:64fee99e",
+      "idiom": "不甘示弱",
+      "definition": "不甘心表現得比別人差。",
+      "related_char": "示",
+      "image": "idioms/不甘示弱.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H02:差強人意:ffc1fb2e",
+      "idiom_id": "idiom:115BG3H02:1b1743a2",
+      "rewritten": "這次畫得不算好，但顏色很美，差強人意。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H02:以管窺天:e575852d",
+      "idiom_id": "idiom:115BG3H02:af8e8f8e",
+      "rewritten": "只看過魚缸裡的魚，就說懂大海，真是以管窺天。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H02:隱姓埋名:8e2df299",
+      "idiom_id": "idiom:115BG3H02:9806ccd8",
+      "rewritten": "故事裡的善心人隱姓埋名，悄悄幫助別人。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H02:模稜兩可:df1f5b96",
+      "idiom_id": "idiom:115BG3H02:34731df6",
+      "rewritten": "問他要不要去，他說「都行吧」，回答模稜兩可。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H02:奮不顧身:2fb29159",
+      "idiom_id": "idiom:115BG3H02:24313ad9",
+      "rewritten": "消防員奮不顧身，衝進去救人。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H02:不甘示弱:f5c1770e",
+      "idiom_id": "idiom:115BG3H02:64fee99e",
+      "rewritten": "哥哥跳了十下，弟弟不甘示弱也跟著跳。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H02:a3fa051e",
+      "category": "短語練習",
+      "head": "寫來寫去",
+      "structure": "動詞（動作）＋來＋動詞（動作）＋去",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "跳來跳去",
+        "飛來飛去",
+        "找來找去"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:c32ff551",
+      "category": "短語練習",
+      "head": "一面牆擋在前頭",
+      "structure": "一＋量詞＋名詞（事物）＋動詞（動作）＋在＋名詞（地方）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一棵樹長在路邊",
+        "一朵雲飄在天上",
+        "一隻貓睡在椅子上"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:187561d6",
+      "category": "短語練習",
+      "head": "（誰）把那些（東西）一（個個）（做什麼）過",
+      "structure": "名詞（誰）＋把那些＋名詞（事物）＋一＋疊字量詞＋動詞（動作）＋過",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "爸爸把那些碗一個個洗過",
+        "我把那些釦子一顆顆數過",
+        "姐姐把那些鉛筆一枝枝削過"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:c88cae73",
+      "category": "造句練習",
+      "head": "一模一樣",
+      "structure": "一模一樣",
+      "description": "完全一樣，好像同一個模子印出來的。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我們兩人的書包一模一樣。",
+        "弟弟學爸爸走路，樣子一模一樣。",
+        "這兩片餅乾看起來一模一樣。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:49aca478",
+      "category": "句型練習",
+      "head": "……卻……",
+      "structure": "（做了什麼事）卻（得到意料之外的結果）。",
+      "description": "先做了一件事，後來發生的事卻讓人想不到。",
+      "guide": "",
+      "analysis": "後面發生的事和原本想的不一樣。",
+      "analysis_status": "approved",
+      "examples": [
+        "我很早起床，卻忘了帶水壺。",
+        "太陽很大，卻突然下起小雨。",
+        "哥哥找了好久，卻發現帽子戴在頭上。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:03527850",
+      "category": "句型練習",
+      "head": "為了……",
+      "structure": "為了（達到什麼目的），（誰）（怎麼做）。",
+      "description": "「為了」後面說想達到什麼，再說因此做了什麼。",
+      "guide": "",
+      "analysis": "先說想達到什麼，再說為它做了什麼。",
+      "analysis_status": "approved",
+      "examples": [
+        "為了看日出，我們很早就起床。",
+        "為了健康，爺爺每天散步。",
+        "為了買禮物，我把零錢存起來。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:d711ae1f",
+      "category": "句型練習",
+      "head": "不管……都……",
+      "structure": "不管（不一樣的條件），都（有一樣的結果）。",
+      "description": "不論遇到哪一種情況，最後的結果都一樣。",
+      "guide": "",
+      "analysis": "用「不管」列出不同情況，用「都」說出一樣的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "不管颳風還是下雨，郵差都會送信。",
+        "不管是籃球還是桌球，哥哥都想學。",
+        "不管題目難不難，我都會先試試看。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H02:9bc341c0",
+      "category": "句型練習",
+      "head": "……所以……",
+      "structure": "（什麼原因），所以（有什麼結果）。",
+      "description": "前面說原因，「所以」後面說結果。",
+      "guide": "",
+      "analysis": "前面是原因，後面是跟著發生的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "外面下雨，所以我帶了雨傘。",
+        "我昨天很早睡，所以精神很好。",
+        "地上很滑，所以大家慢慢走。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H02:927341f6",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "快樂﹁藏在﹂妹妹的笑臉裡。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H02:3062aef0",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "小鳥﹁飛呀飛﹂，飛過了屋頂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H02:853669ac",
+      "figure": "設問",
+      "note": "用問句寫出心裡的疑問，也讓讀的人一起想一想。",
+      "example": "天上為什麼有彩虹？﹁你知道嗎？﹂",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H02:19c10c24",
+      "figure": "頂真",
+      "note": "用前一句最後的詞，當下一句的開頭。",
+      "example": "山下有一條﹁小河﹂，﹁小河﹂旁有一座小橋。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H02:4b265ace",
+      "para_no": 1,
+      "summary": "獻之很認真寫字，卻覺得像被什麼擋住，一直沒進步。",
+      "structure_role": "練字起因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "練字起因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H02:85352022",
+      "para_no": 2,
+      "summary": "他問爸爸有什麼祕訣，爸爸要他寫完十八缸水。他練了兩年，媽媽說有一點樣子了。",
+      "structure_role": "練字經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "paragraph_span": [
+        2,
+        3
+      ],
+      "structure_block": "練字經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H02:cdbdfd54",
+      "para_no": 4,
+      "summary": "他埋頭再練兩年，興奮的拿給媽媽看。媽媽稱讚的那一點，卻是爸爸示範加上的。",
+      "structure_role": "練字經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "paragraph_span": [
+        4,
+        7
+      ],
+      "structure_block": "練字經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H02:13ff13b6",
+      "para_no": 8,
+      "summary": "獻之決定苦練。幾年後大家讚美他的字和爸爸一樣好，他微笑說出寫完水缸的事。",
+      "structure_role": "練字結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "paragraph_span": [
+        8,
+        9
+      ],
+      "structure_block": "練字結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H02:5baa9817",
+    "gist": "獻之想把字寫好，爸爸要他寫完十八缸水。他練了四年還是比不上，又苦練多年，字才和爸爸一樣好。",
+    "theme": "下定決心、持續練習，事情就能做成功。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H02:vague",
+        "type": "vague",
+        "text": "課文寫了父子之間發生的幾件事，讓人想一想。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H02:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹水缸的用途，還有怎麼把水缸洗乾淨。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H02:4172f23c",
+      "stem": "獻之為什麼去問爸爸練字的祕訣？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為他很努力練，卻一直沒有進步。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H02:d716b865",
+      "stem": "爸爸說的十八缸水，藏著什麼祕訣？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "祕訣就是一直練。練到把十八缸水用完，字自然會進步。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H02:ef0c1548",
+      "stem": "獻之本來不服氣，後來為什麼服氣了？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他發現媽媽稱讚的那一點是爸爸加的，知道自己還差得遠。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H02:61f2fc5d",
+      "stem": "課名「還差一點」有哪兩個意思？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "一個是「太」字下面的那一點，一個是獻之的字還比不上爸爸。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H02:9f5d5c4a",
+      "stem": "讀完前兩課，你覺得王羲之是怎樣的爸爸？舉兩個例子。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "會教又有耐心。例如答應教他寫字，也示範加上那一點。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG3H02:cc7e1335",
+      "char": "差",
+      "readings": [
+        {
+          "zhuyin": "ㄔㄚ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「差異」",
+          "senses": [
+            {
+              "definition": "因比較而產生區別、不同",
+              "examples": [
+                "差異"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄔㄞ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「郵差」",
+          "senses": [
+            {
+              "definition": "受派遣去做事的人",
+              "examples": [
+                "郵差"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG3H02:9190296e",
+      "char": "興",
+      "readings": [
+        {
+          "zhuyin": "ㄒㄧㄥ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「興盛」",
+          "senses": [
+            {
+              "definition": "昌盛、旺盛",
+              "examples": [
+                "興盛"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄒㄧㄥˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「高興」",
+          "senses": [
+            {
+              "definition": "快樂、喜悅",
+              "examples": [
+                "高興"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H02:515b5ddb",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "擋",
+          "zhuyin": "ㄉㄤˇ",
+          "example": "擋風"
+        },
+        {
+          "char": "當",
+          "zhuyin": null,
+          "example": "當年"
+        },
+        {
+          "char": "檔",
+          "zhuyin": null,
+          "example": "檔案"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H02:ed26b80f",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "訣",
+          "zhuyin": "ㄐㄩㄝˊ",
+          "example": "口訣"
+        },
+        {
+          "char": "決",
+          "zhuyin": null,
+          "example": "決定"
+        },
+        {
+          "char": "快",
+          "zhuyin": null,
+          "example": "快速"
+        },
+        {
+          "char": "缺",
+          "zhuyin": null,
+          "example": "缺乏"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H02:89500a06",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "缸",
+          "zhuyin": "ㄍㄤ",
+          "example": "水缸"
+        },
+        {
+          "char": "紅",
+          "zhuyin": null,
+          "example": "紅色"
+        },
+        {
+          "char": "虹",
+          "zhuyin": null,
+          "example": "彩虹"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H02:ff385253",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "管",
+          "zhuyin": "ㄍㄨㄢˇ",
+          "example": "管理"
+        },
+        {
+          "char": "官",
+          "zhuyin": null,
+          "example": "官員"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H02:a16e94d1",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "模",
+          "zhuyin": "ㄇㄛˊ",
+          "example": "模範"
+        },
+        {
+          "char": "漠",
+          "zhuyin": null,
+          "example": "沙漠"
+        },
+        {
+          "char": "寞",
+          "zhuyin": null,
+          "example": "寂寞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H02:01",
+      "passage": "獻之很用心寫字，可是一直沒有進步。",
+      "stem": "獻之很用心寫字，可是一直沒有進步。",
+      "question": "獻之遇到什麼問題？",
+      "options": [
+        "字沒進步",
+        "沒有紙筆",
+        "沒有時間"
+      ],
+      "answer": "字沒進步",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H02:02",
+      "passage": "爸爸指著屋外的水缸，要獻之把水寫完。",
+      "stem": "爸爸指著屋外的水缸，要獻之把水寫完。",
+      "question": "爸爸指著什麼？",
+      "options": [
+        "水缸",
+        "水井",
+        "水桶"
+      ],
+      "answer": "水缸",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H02:03",
+      "passage": "獻之練了很多年，大家都讚美他的字。",
+      "stem": "獻之練了很多年，大家都讚美他的字。",
+      "question": "大家怎麼對待他寫的字？",
+      "options": [
+        "稱讚",
+        "嫌棄",
+        "丟掉"
+      ],
+      "answer": "稱讚",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:825b984a",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%B7%AE%E6%93%8B%E7%A5%95%E8%A8%A3%E7%BC%B8%E7%AE%A1%E8%B1%8E%E5%9F%8B%E6%A8%A1%E6%84%9F%E5%A5%AE%E7%A4%BA%E7%AF%84%E8%8B%A6%E8%AE%9A",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第2課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H02:01",
+      "pattern_ref": "sentence_pattern:115BG3H02:a3fa051e",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "寫來寫去",
+        "examples": [],
+        "structure": "動詞（動作）＋來＋動詞（動作）＋去"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "圖裡在做什麼動作？"
+        },
+        {
+          "fixed": "來"
+        },
+        {
+          "copy_of": 0
+        },
+        {
+          "fixed": "去"
+        }
+      ],
+      "explain": "兩個一樣的動作，中間加「來」，最後加「去」，表示一直重複做。",
+      "example": {
+        "chunks": [
+          "寫",
+          "來",
+          "寫",
+          "去"
+        ]
+      },
+      "bank": [
+        {
+          "text": "游",
+          "role": "verb"
+        },
+        {
+          "text": "飛",
+          "role": "verb"
+        },
+        {
+          "text": "跳",
+          "role": "verb"
+        }
+      ],
+      "accepted": [
+        [
+          "游",
+          "來",
+          "游",
+          "去"
+        ],
+        [
+          "飛",
+          "來",
+          "飛",
+          "去"
+        ],
+        [
+          "跳",
+          "來",
+          "跳",
+          "去"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一條小魚在魚缸裡游過來又游過去",
+            "prompt": "a small fish swimming back and forth in a fish tank, dotted path, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H02-swim"
+          },
+          "image_hint": "看圖：小魚在做什麼？",
+          "answer": [
+            "游",
+            "來",
+            "游",
+            "去"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "游來游去",
+                "correct": true,
+                "feedback": "對！小魚在魚缸裡游來游去。"
+              },
+              {
+                "text": "飛來飛去",
+                "correct": false,
+                "feedback": "再看一次圖。小魚在魚缸裡游來游去。"
+              }
+            ]
+          },
+          "scene": "小魚在魚缸裡游來游去。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一隻蝴蝶在花叢中飛過來飛過去",
+            "prompt": "a butterfly fluttering back and forth among flowers, dotted flight path, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H02-fly"
+          },
+          "image_hint": "看圖：蝴蝶在做什麼？",
+          "answer": [
+            "飛",
+            "來",
+            "飛",
+            "去"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "飛來飛去",
+                "correct": true,
+                "feedback": "對！蝴蝶在花叢裡飛來飛去。"
+              },
+              {
+                "text": "跳來跳去",
+                "correct": false,
+                "feedback": "再看一次圖。蝴蝶在花叢裡飛來飛去。"
+              }
+            ]
+          },
+          "scene": "蝴蝶在花叢裡飛來飛去。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一隻兔子在草地上跳過來跳過去",
+            "prompt": "a rabbit hopping back and forth on grass, dotted hop arcs, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H02-jump"
+          },
+          "image_hint": "看圖：兔子在做什麼？",
+          "answer": [
+            "跳",
+            "來",
+            "跳",
+            "去"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "跳來跳去",
+                "correct": true,
+                "feedback": "對！兔子在草地上跳來跳去。"
+              },
+              {
+                "text": "游來游去",
+                "correct": false,
+                "feedback": "再看一次圖。兔子在草地上跳來跳去。"
+              }
+            ]
+          },
+          "scene": "兔子在草地上跳來跳去。"
+        }
+      ],
+      "semantic_rejects": [],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H02:9f5d5c4a",
+      "stem": "讀完前兩課，你覺得王羲之是怎樣的爸爸？舉兩個例子。",
+      "answer_hint": "會教又有耐心。例如答應教他寫字，也示範加上那一點。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問；開放題改寫後移到說說看（CF 2026-12-22 核准）",
+      "from_reading_question": "reading_question:115BG3H02:9f5d5c4a",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H02:own01",
+      "stem": "你練習什麼事，練了很多次才學會？",
+      "answer_hint": "自由回答，例如我練習綁鞋帶，試了很多次才成功。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H02",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "公告",
+    "situation": "教室後面的公布欄貼了一張新公告。",
+    "title": "跳繩練習公告",
+    "passage": "下週起，每天早上跳繩五分鐘。\n老師會先示範，請大家看清楚。\n不管跳得好不好，多練幾次就會進步。\n請穿運動鞋來學校。",
+    "signature": "體育股長",
+    "lesson_words": [
+      "示範",
+      "不管"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H02:q1",
+        "question": "什麼時候練習跳繩？",
+        "options": [
+          "每天早上",
+          "放學以後",
+          "星期日"
+        ],
+        "answer": "每天早上",
+        "explanation": "公告上寫：「每天早上跳繩五分鐘。」",
+        "evidence": [
+          "每天早上"
+        ]
+      },
+      {
+        "id": "application:115BG3H02:q2",
+        "question": "練習時要穿什麼鞋？",
+        "options": [
+          "運動鞋",
+          "拖鞋",
+          "雨鞋"
+        ],
+        "answer": "運動鞋",
+        "explanation": "公告上寫：「請穿運動鞋來學校。」",
+        "evidence": [
+          "運動鞋"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H02:response",
+      "question": "同學一直跳不過，覺得很難過，你可以說什麼？",
+      "options": [
+        "沒關係，我們一起慢慢練。",
+        "你怎麼這麼慢？",
+        "你不要跳了。"
+      ],
+      "answer": "沒關係，我們一起慢慢練。",
+      "explanation": "公告說多練就會進步，鼓勵同學能讓他願意再試。"
+    },
+    "write": {
+      "prompt": "用「……所以……」寫一句，說說你練習後的改變。",
+      "model": "我每天跳繩，所以越跳越好。",
+      "pattern_id": "sentence_pattern:115BG3H02:9bc341c0"
+    }
+  }
+}

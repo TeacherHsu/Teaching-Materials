@@ -30,3 +30,9 @@ assert.deepEqual(g6.map((n) => n.range), ['第五～十五段', '第二十一～
 assert.deepEqual(g6.map((n) => n.section), ['', '', '觀樹', '種樹']);
 
 console.log('✅ 課文地圖：區塊合併、段落範圍（含二十幾段）、子篇分開都正確');
+
+// 主旨頁的段落標號：合併段落要顯示範圍；分「部分」不是自然段的課（六下第 4 課）不寫段號
+const { summaryLabel } = await import('../src/activities/mainIdea.js');
+assert.equal(summaryLabel({ paragraph_no: 4, paragraph_span: [4, 6] }, 2), '第 4～6 段');
+assert.equal(summaryLabel({ paragraph_no: 7 }, 3), '第 7 段');
+assert.equal(summaryLabel({ para_no: 2, is_part: true }, 1), '第 2 部分');

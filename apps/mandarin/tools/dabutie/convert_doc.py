@@ -51,7 +51,16 @@ def lesson_no_of(path: Path) -> int | None:
     return int(m.group(1)) if m else None
 
 
-def convert_one(doc_path: Path, out_path: Path) -> None:
+def official_title(src: Path, layout: dict, lesson_no: int) -> str:
+    """閱讀提問檔名「…LNN…-課名」的課名；找不到回傳空字串。"""
+    folder = source_folder(src, layout, "reading_questions")
+    for p in sorted(folder.iterdir()) if folder else []:
+        if f"L{lesson_no:02d}" in p.name and "-" in p.stem and not p.name.startswith("~"):
+            return p.stem.split("-", 1)[1]
+    return ""
+
+
+def convert_one(doc_path: Path, out_path: Path, official_title: str = "") -> None:
     """開 doc → 另存 docx → 關閉（不儲存原檔），清掉 Word 產生的 ~$ 鎖定暫存檔。
     `close document 1 saving no` 比 `close` 穩定：`close` 在部分 Word 版本對
     「另存新檔後的作用中文件」判斷已儲存與否會出錯而丟例外，但檔案其實已存好；
@@ -92,10 +101,14 @@ def convert_one(doc_path: Path, out_path: Path) -> None:
         tmp.unlink()
     if not out_path.exists():
         raise RuntimeError(f"轉檔後找不到輸出檔：{out_path}（AppleScript 回報成功但檔案未產生）")
-    verify_title(doc_path, out_path)
+    verify_title(doc_path, out_path, official_title)
 
 
-def verify_title(doc_path: Path, out_path: Path) -> None:
+def _title_key(s: str) -> str:
+    return re.sub(r"[\W_]+", "", s)
+
+
+def verify_title(doc_path: Path, out_path: Path, official_title: str = "") -> None:
     """確認轉出的 docx 真的是這一課：檔名「…-課名.doc」的課名必須出現在內文。
     2026-12-09 曾發生 Word 卡住時把前一份文件存成下一課的輸出（二下第 1 課變成一下內容）。"""
     import zipfile
@@ -104,7 +117,11 @@ def verify_title(doc_path: Path, out_path: Path) -> None:
         return
     title = m.group(1)
     xml = zipfile.ZipFile(out_path).read("word/document.xml").decode("utf-8", "ignore")
-    if title not in re.sub(r"<[^>]+>", "", xml):
+    # 出版社檔名偶有錯字（三下第 12 課「跳進」、六下第 2 課「當樂師」），閱讀提問檔的正式課名也算對
+    # 比對時去掉標點與空白：間隔號有「．」「•」「‧」多種寫法（六下第 5 課），檔名也可能多一個空格（第 8 課）
+    text = _title_key(re.sub(r"<[^>]+>", "", xml))
+    keys = [k for k in (_title_key(title), _title_key(official_title)) if k]
+    if not any(k in text for k in keys):
         out_path.unlink()
         raise RuntimeError(f"轉檔結果內文找不到課名「{title}」，可能存到別份文件，已刪除 {out_path.name}；請關閉 Word 所有文件後重轉。")
 
@@ -137,7 +154,8 @@ def main():
         sys.exit(2)
 
     try:
-        docs = find_doc_files(src, get_volume(args.volume)["layout"])
+        volume = get_volume(args.volume)
+        docs = find_doc_files(src, volume["layout"])
     except SourceNotFoundError as e:
         print(f"[轉檔失敗] {e}", file=sys.stderr)
         sys.exit(2)
@@ -160,7 +178,7 @@ def main():
         if out_path.exists() and not args.force:
             skipped.append(out_path)
             continue
-        convert_one(doc_path, out_path)
+        convert_one(doc_path, out_path, official_title(src, volume["layout"], no))
         converted.append(out_path)
         print(f"轉檔完成：{doc_path.name} → {out_path}")
 

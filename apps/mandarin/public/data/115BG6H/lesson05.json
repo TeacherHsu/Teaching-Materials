@@ -1,0 +1,2171 @@
+{
+  "lesson_id": "115BG6H05",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 2,
+    "title": "童年你我他"
+  },
+  "lesson_no": 5,
+  "title": "童年•夏日•棉花糖",
+  "author": "陳幸蕙",
+  "blurb": "鳳凰木下，賣棉花糖的老人把砂糖變成一朵朵甜甜的雲。",
+  "characters": [
+    {
+      "char": "凰",
+      "zhuyin": "ㄏㄨㄤˊ",
+      "stroke_count": 11,
+      "radical": "几",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鳳凰",
+        "鳳凰木",
+        "鳳凰花"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=凰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "葵",
+      "zhuyin": "ㄎㄨㄟˊ",
+      "stroke_count": 13,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "海葵",
+        "向日葵",
+        "葵花"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=葵",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "巔",
+      "zhuyin": "ㄉㄧㄢ",
+      "stroke_count": 22,
+      "radical": "山",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "巔峰",
+        "山巔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=巔",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "盎",
+      "zhuyin": "ㄤˋ",
+      "stroke_count": 10,
+      "radical": "皿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "盎司",
+        "興味盎然",
+        "盎然"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=盎",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "梭",
+      "zhuyin": "ㄙㄨㄛ",
+      "stroke_count": 11,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "太空梭",
+        "穿梭",
+        "飛梭"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=梭",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "緯",
+      "zhuyin": "ㄨㄟˇ",
+      "stroke_count": 15,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "緯度",
+        "緯線",
+        "北緯"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=緯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "勺",
+      "zhuyin": "ㄕㄠˊ",
+      "stroke_count": 3,
+      "radical": "勹",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "勺子"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=勺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "晶",
+      "zhuyin": "ㄐㄧㄥ",
+      "stroke_count": 12,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "結晶",
+        "晶亮",
+        "晶片"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=晶",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "瑩",
+      "zhuyin": "ㄧㄥˊ",
+      "stroke_count": 15,
+      "radical": "玉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "瓊瑩",
+        "瑩潤",
+        "晶瑩"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=瑩",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "剪",
+      "zhuyin": "ㄐㄧㄢˇ",
+      "stroke_count": 11,
+      "radical": "刀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "剪輯",
+        "剪影",
+        "剪報"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=剪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "裁",
+      "zhuyin": "ㄘㄞˊ",
+      "stroke_count": 12,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "裁縫",
+        "裁員",
+        "裁判"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=裁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鋁",
+      "zhuyin": "ㄌㄩˇ",
+      "stroke_count": 15,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鋁罐",
+        "鋁箔包",
+        "鋁箔"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鋁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "防",
+      "zhuyin": "ㄈㄤˊ",
+      "stroke_count": 7,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "防空洞",
+        "防備",
+        "防疫"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=防",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鈴",
+      "zhuyin": "ㄌㄧㄥˊ",
+      "stroke_count": 13,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "警鈴",
+        "電鈴",
+        "鈴鐺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鈴",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "唷",
+      "zhuyin": "ㄧㄛ",
+      "stroke_count": 10,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "唉唷"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=唷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 課本教專生字造詞與教育部《國語辭典簡編本》（限與本課讀音相同）"
+    },
+    {
+      "char": "頰",
+      "zhuyin": "ㄐㄧㄚˊ",
+      "stroke_count": 16,
+      "radical": "頁",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "臉頰",
+        "齒頰留香",
+        "面頰"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=頰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "逝",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 11,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "消逝",
+        "流逝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=逝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H05:b204f6ba",
+      "word": "鳳凰木",
+      "zhuyin": "ㄈㄥˋ ㄏㄨㄤˊ ㄇㄨˋ",
+      "meaning": "植物名。夏季盛開，花瓣五片，焰紅色，雄蕊十枚。為極佳的行道樹及庭園樹",
+      "example_sentence": "夏天的鳳凰木開滿紅花，遠遠就看得見。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:0c538168",
+      "word": "向日葵",
+      "zhuyin": "ㄒㄧㄤˋ ㄖˋ ㄎㄨㄟˊ",
+      "meaning": "植物名。葉卵形，夏日開黃色大花，頭狀花序，花常朝向太陽，子可食，並可榨油",
+      "example_sentence": "院子裡的向日葵朝著太陽開得很燦爛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:d3be356f",
+      "word": "山巔",
+      "zhuyin": "ㄕㄢ ㄉㄧㄢ",
+      "meaning": "山的頂端",
+      "example_sentence": "天剛亮，太陽從遠方的山巔升起。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:cda13324",
+      "word": "盎然",
+      "zhuyin": "ㄤˋ ㄖㄢˊ",
+      "meaning": "充滿生動活潑的氣象",
+      "example_sentence": "春雨過後，校園裡綠意盎然。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:897d1174",
+      "word": "飛梭",
+      "zhuyin": "ㄈㄟ ㄙㄨㄛ",
+      "meaning": "飛快運動的梭子",
+      "example_sentence": "老師給我們看織布用的飛梭，它在線間穿來穿去。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:6f3f5fd7",
+      "word": "經緯",
+      "zhuyin": "ㄐㄧㄥ ㄨㄟˇ",
+      "meaning": "編織物品的直線與橫線",
+      "example_sentence": "這塊布的經緯很細密，摸起來很柔軟。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:dd5c46db",
+      "word": "勺",
+      "zhuyin": "ㄕㄠˊ",
+      "meaning": "計算勺子容裝物的單位",
+      "example_sentence": "阿嬤在湯裡加了一小勺鹽，味道剛剛好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:9c260684",
+      "word": "晶瑩",
+      "zhuyin": "ㄐㄧㄥ ㄧㄥˊ",
+      "meaning": "明亮透澈",
+      "example_sentence": "葉子上的露珠晶瑩透亮。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:51aeaddd",
+      "word": "剪裁",
+      "zhuyin": "ㄐㄧㄢˇ ㄘㄞˊ",
+      "meaning": "縫製衣服或切割紙張時，按照一定的尺寸或式樣剪開",
+      "example_sentence": "裁縫師傅照著身材剪裁布料。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:784225c4",
+      "word": "鋁",
+      "zhuyin": "ㄌㄩˇ",
+      "meaning": "化學元素。銀白色，有金屬光澤，富延展性，質地輕而不易生鏽，傳熱及導電性極佳",
+      "example_sentence": "這個鋁罐洗乾淨後要拿去回收。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:9526ac76",
+      "word": "防風",
+      "zhuyin": "ㄈㄤˊ ㄈㄥ",
+      "meaning": "擋風",
+      "example_sentence": "爸爸幫我穿上防風外套，騎車才不會冷。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:7fb2911a",
+      "word": "鈴",
+      "zhuyin": "ㄌㄧㄥˊ",
+      "meaning": "一種金屬製的中空器具，可發出清脆的響聲",
+      "example_sentence": "弟弟搖著手上的鈴，發出清脆的聲音。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:f82e4421",
+      "word": "飛逝",
+      "zhuyin": "ㄈㄟ ㄕˋ",
+      "meaning": "快速消逝",
+      "example_sentence": "快樂的時光飛逝，一下子就放學了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:a6db16ad",
+      "word": "頰",
+      "zhuyin": "ㄐㄧㄚˊ",
+      "meaning": "面部兩旁顴骨以下的部分",
+      "example_sentence": "跑完步後，妹妹的雙頰紅通通的。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H05:ca1f75ac",
+      "word": "唷",
+      "zhuyin": "ㄧㄛ",
+      "meaning": "表示驚訝或讚嘆的語氣",
+      "example_sentence": "「好大的蘿蔔唷！」弟弟驚訝的叫了起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H05:d64917ca",
+      "idiom": "鳳凰于飛",
+      "definition": "鳳凰相伴而飛。後比喻夫婦和睦。",
+      "related_char": "凰",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:233cd086",
+      "idiom": "生意盎然",
+      "definition": "形容充滿生氣，生命力旺盛。",
+      "related_char": "盎",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:6ac450a9",
+      "idiom": "歲月如梭",
+      "definition": "時光像梭子一樣快速的運轉。比喻日子消逝得很快。",
+      "related_char": "梭",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:0c031aab",
+      "idiom": "晶瑩剔透",
+      "definition": "光亮透明。",
+      "related_char": "晶",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:0d187cfe",
+      "idiom": "別出心裁",
+      "definition": "獨出巧思，與眾不同。",
+      "related_char": "裁",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:92de5331",
+      "idiom": "防微杜漸",
+      "definition": "在錯誤或災害萌發之初，就及時制止，以免它繼續發展。",
+      "related_char": "防",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:0f42f605",
+      "idiom": "齒頰留香",
+      "definition": "形容食物味道鮮美，令人回味無窮。",
+      "related_char": "頰",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H05:a84234b8",
+      "idiom": "稍縱即逝",
+      "definition": "略為輕忽或不注意便會失去。形容時間或機會容易錯失。",
+      "related_char": "逝",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H05:鳳凰于飛:4f9eee3a",
+      "idiom_id": "idiom:115BG6H05:d64917ca",
+      "rewritten": "阿姨結婚那天，大家祝新人鳳凰于飛、幸福美滿。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:生意盎然:ec3c1caa",
+      "idiom_id": "idiom:115BG6H05:233cd086",
+      "rewritten": "下過雨後，菜園裡冒出新芽，生意盎然。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:歲月如梭:6eefb5b2",
+      "idiom_id": "idiom:115BG6H05:6ac450a9",
+      "rewritten": "歲月如梭，轉眼間我們就要從小學畢業了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:晶瑩剔透:e49b57a0",
+      "idiom_id": "idiom:115BG6H05:0c031aab",
+      "rewritten": "盤裡的葡萄洗過後晶瑩剔透，看起來很好吃。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:別出心裁:a0ccdaeb",
+      "idiom_id": "idiom:115BG6H05:0d187cfe",
+      "rewritten": "姊姊用舊瓶蓋拼成畫，設計得別出心裁。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:防微杜漸:114b5ba8",
+      "idiom_id": "idiom:115BG6H05:92de5331",
+      "rewritten": "牙齒一有小黑點就去檢查，才能防微杜漸。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:齒頰留香:d4fa1c4e",
+      "idiom_id": "idiom:115BG6H05:0f42f605",
+      "rewritten": "奶奶做的桂花糕讓人齒頰留香。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H05:稍縱即逝:dc16f6ca",
+      "idiom_id": "idiom:115BG6H05:a84234b8",
+      "rewritten": "彩虹稍縱即逝，我們趕快拍下來。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H05:5656ed84",
+      "category": "短語練習",
+      "head": "一（量詞）一（量詞）（四字形容詞）的（名詞）",
+      "structure": "一＋量詞＋一＋量詞＋四字形容詞（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一片一片金黃耀眼的落葉。",
+        "一盞一盞溫暖明亮的路燈。",
+        "一顆一顆又大又甜的草莓。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:b7e801ab",
+      "category": "短語練習",
+      "head": "沒有一個（名詞）不（動詞）（名詞）",
+      "structure": "沒有一個＋名詞（人事物）＋不＋動詞（做什麼）＋名詞（人事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "沒有一個同學不期待校外教學。",
+        "沒有一個人不喜歡聽到讚美。",
+        "沒有一個觀眾不佩服選手的毅力。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:b2b829da",
+      "category": "造句練習",
+      "head": "山巔",
+      "structure": "山巔",
+      "description": "山的頂端。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "爬到山巔時，我們看見整片雲海。",
+        "遠處的山巔蓋著一層薄薄的雪。",
+        "大家約好下次再一起登上山巔看日出。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:cfba05bb",
+      "category": "造句練習",
+      "head": "攪拌",
+      "structure": "攪拌",
+      "description": "攪動、拌合。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "把蜂蜜加進溫水裡攪拌一下。",
+        "媽媽請我攪拌沙拉醬和青菜。",
+        "調顏料時要慢慢攪拌，顏色才均勻。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:b0aead41",
+      "category": "造句練習",
+      "head": "剪裁",
+      "structure": "剪裁",
+      "description": "縫製衣服或切割紙張時，按照一定的尺寸或式樣剪開。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "美勞課時，我們把色紙剪裁成星星。",
+        "這件洋裝剪裁合身，穿起來很舒服。",
+        "奶奶把舊窗簾剪裁成漂亮的桌巾。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:0641b984",
+      "category": "句型練習",
+      "head": "是……是……也是……",
+      "structure": "並列複句──是（什麼情況），是（什麼情況）， 也是（什麼情況）。",
+      "description": "用好幾種說法，介紹同一個人或同一件事。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "閱讀是休息，是學習，也是認識世界的方法。",
+        "打掃是服務，是合作，也是負責的表現。",
+        "種花是興趣，是觀察，也是耐心的練習。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H05:f0b9a8a0",
+      "category": "句型練習",
+      "head": "如果……但願……",
+      "structure": "假設複句──如果（發生一種狀況），但願（產生一種結果）。",
+      "description": "先假設一種情況，再說出心裡的願望。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "如果明天放晴，但願我們能看到滿天星星。",
+        "如果能再和老朋友見面，但願我們還有聊不完的話。",
+        "如果種子順利發芽，但願它長成一棵大樹。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H05:c3433d31",
+      "figure": "譬喻",
+      "note": "用一個相似的事物打比方，讓人更容易明白。",
+      "example": "圓圓的月亮﹁像﹂一塊剛烤好的餅乾。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H05:0417dfa6",
+      "figure": "設問",
+      "note": "故意用問句表達，引起讀者的注意和思考。",
+      "example": "﹁誰﹂看到滿天的風箏，會不想抬頭多看幾眼﹁呢﹂？",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H05:f50efdca",
+      "figure": "類疊",
+      "note": "讓同一個字、詞或句子反覆出現，增加節奏和語氣。",
+      "example": "﹁不怕﹂太陽大，﹁不怕﹂路途遠，他每天都來練球。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H05:6e56cdb7",
+      "figure": "轉化",
+      "note": "把事物寫得像人，或像另一種東西，讓畫面更生動。",
+      "example": "晚風﹁輕輕哼著歌﹂，陪我走回家。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H05:80e9f4bd",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到、摸到的感覺仔細寫出來。",
+      "example": "剛出爐的麵包﹁香噴噴﹂、﹁熱呼呼﹂，咬下去又鬆又軟。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H05:8a7298f0",
+      "para_no": 1,
+      "summary": "巷子盡頭長著一棵又大又老的鳳凰木。",
+      "structure_role": "場景描述",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "場景描述"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:234f70ba",
+      "para_no": 2,
+      "summary": "每到初夏，向日葵開花時，老人就在樹下賣棉花糖。",
+      "structure_role": "場景描述",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "場景描述"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:84a7e170",
+      "para_no": 3,
+      "summary": "孩子手裡一支支潔白的棉花糖，好像從天上停到人間的軟雲。",
+      "structure_role": "棉花糖的製作過程",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "棉花糖的製作過程"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:4b12c094",
+      "para_no": 4,
+      "summary": "老人不用織布工具，只把一勺晶瑩的砂糖倒進機器，加熱旋轉後就抽成糖絲。",
+      "structure_role": "棉花糖的製作過程",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "棉花糖的製作過程"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:46db564d",
+      "para_no": 5,
+      "summary": "看老人做糖，好像在欣賞一場有趣又充滿詩意的魔術表演。",
+      "structure_role": "棉花糖的製作過程",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "棉花糖的製作過程"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:487c5609",
+      "para_no": 6,
+      "summary": "做糖的機器其實很簡單：鋁片圍成小小舞臺，加上防風板，腳踏車後座就成了會移動的工廠。",
+      "structure_role": "棉花糖的製作過程",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "棉花糖的製作過程"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:47a28db4",
+      "para_no": 7,
+      "summary": "老人搖鈴進巷，孩子紛紛跑出來跟著他走到鳳凰木下，畫面如夢一般。",
+      "structure_role": "棉花糖的製作過程",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "棉花糖的製作過程"
+    },
+    {
+      "id": "paragraph_summary:115BG6H05:a751f0dc",
+      "para_no": 8,
+      "summary": "作者也曾是捧著糖的女孩，雖然童年早已飛逝，仍盼望回憶裡永遠有甜蜜的白雲。",
+      "structure_role": "感想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "感想"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H05:e059e36e",
+    "gist": "作者回想童年夏天在巷底鳳凰木下賣棉花糖的老人，寫出他怎樣做糖，也寫出孩子們的歡樂。",
+    "theme": "珍惜甜美的童年回憶，讓心裡一直保有那份天真和悠閒。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H05:vague",
+        "type": "vague",
+        "text": "課文寫了作者小時候的一些事情，讀起來很溫馨。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H05:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們在家裡做棉花糖的步驟，以及需要準備哪些材料。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H05:cb3ea9aa",
+      "stem": "哪一段同時出現「童年、夏天、棉花糖」三樣內容？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "第二段。裡面提到小時候、初夏的景色，還有賣棉花糖的老人。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:ba7c639b",
+      "stem": "作者在開頭先寫這三樣內容，有什麼目的？對你閱讀有幫助嗎？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "目的是交代故事的時間和場景。有幫助，一開始就知道發生了什麼事。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:9de55b77",
+      "stem": "作者從哪裡開始用「雲」代替棉花糖？後面哪些段落也寫到雲？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "從第二段說糖像蓬鬆的雲開始；第三、四、五、七、八段也提到雲。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:25b979ba",
+      "stem": "寫棉花糖時，作者為什麼常常改說成別的東西？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "只寫棉花糖想像比較少；換成雲，可以延伸出「織雲」等更多描寫。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:c306e38f",
+      "stem": "棉花糖和雲有什麼相同的地方？從文章裡找理由。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "兩者都蓬鬆、潔白、柔軟，而且輕飄飄的，若有若無。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:64d2bc27",
+      "stem": "第四、五、六段的內容有什麼相同和不同？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "相同：都在寫做棉花糖。不同：第四段寫製作過程，第五段寫觀看的感受，第六段寫機器。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:21198a24",
+      "stem": "作者為什麼覺得賣棉花糖的場景像夢一樣？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為前面用若有若無的雲寫棉花糖，孩子簇擁著老人，熱鬧得像一場嘉年華。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:00fb2408",
+      "stem": "最後一段把童年回憶比作晴空般的畫布，作者想表達什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "雖然長大了、童年過去了，仍希望心裡保有天真和美好的回憶。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H05:975f281c",
+      "stem": "課名的「童年、夏日、棉花糖」可以換順序嗎？為什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "不適合。作者先說人生的時期，再說季節，最後說到那時候買的東西。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H05:ae720c42",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "葵",
+          "zhuyin": "ㄎㄨㄟˊ",
+          "example": "海葵"
+        },
+        {
+          "char": "睽",
+          "zhuyin": null,
+          "example": "眾目睽睽"
+        },
+        {
+          "char": "揆",
+          "zhuyin": null,
+          "example": "閣揆"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:cb740a50",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "巔",
+          "zhuyin": "ㄉㄧㄢ",
+          "example": "山巔"
+        },
+        {
+          "char": "癲",
+          "zhuyin": null,
+          "example": "瘋瘋癲癲"
+        },
+        {
+          "char": "顛",
+          "zhuyin": null,
+          "example": "顛倒"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:83c16048",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "盎",
+          "zhuyin": "ㄤˋ",
+          "example": "盎司"
+        },
+        {
+          "char": "映",
+          "zhuyin": null,
+          "example": "映照"
+        },
+        {
+          "char": "殃",
+          "zhuyin": null,
+          "example": "遭殃"
+        },
+        {
+          "char": "英",
+          "zhuyin": null,
+          "example": "菁英"
+        },
+        {
+          "char": "央",
+          "zhuyin": null,
+          "example": "中央"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:869217a0",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "梭",
+          "zhuyin": "ㄙㄨㄛ",
+          "example": "穿梭"
+        },
+        {
+          "char": "俊",
+          "zhuyin": null,
+          "example": "才俊"
+        },
+        {
+          "char": "峻",
+          "zhuyin": null,
+          "example": "高峻"
+        },
+        {
+          "char": "酸",
+          "zhuyin": null,
+          "example": "辛酸"
+        },
+        {
+          "char": "痠",
+          "zhuyin": null,
+          "example": "痠軟"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:777eacf9",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "緯",
+          "zhuyin": "ㄨㄟˇ",
+          "example": "緯度"
+        },
+        {
+          "char": "圍",
+          "zhuyin": null,
+          "example": "範圍"
+        },
+        {
+          "char": "衛",
+          "zhuyin": null,
+          "example": "衛兵"
+        },
+        {
+          "char": "諱",
+          "zhuyin": null,
+          "example": "避諱"
+        },
+        {
+          "char": "違",
+          "zhuyin": null,
+          "example": "違規"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:237926f2",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "剪",
+          "zhuyin": "ㄐㄧㄢˇ",
+          "example": "剪紙"
+        },
+        {
+          "char": "煎",
+          "zhuyin": null,
+          "example": "煎熬"
+        },
+        {
+          "char": "箭",
+          "zhuyin": null,
+          "example": "箭靶"
+        },
+        {
+          "char": "前",
+          "zhuyin": null,
+          "example": "前面"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:968b0eff",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "裁",
+          "zhuyin": "ㄘㄞˊ",
+          "example": "裁縫"
+        },
+        {
+          "char": "栽",
+          "zhuyin": null,
+          "example": "栽培"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:70c66745",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "鋁",
+          "zhuyin": "ㄌㄩˇ",
+          "example": "鋁罐"
+        },
+        {
+          "char": "侶",
+          "zhuyin": null,
+          "example": "情侶"
+        },
+        {
+          "char": "莒",
+          "zhuyin": null,
+          "example": "莒光"
+        },
+        {
+          "char": "宮",
+          "zhuyin": null,
+          "example": "宮廟"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:47812554",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "防",
+          "zhuyin": "ㄈㄤˊ",
+          "example": "防止"
+        },
+        {
+          "char": "仿",
+          "zhuyin": null,
+          "example": "模仿"
+        },
+        {
+          "char": "彷",
+          "zhuyin": null,
+          "example": "彷彿"
+        },
+        {
+          "char": "妨",
+          "zhuyin": null,
+          "example": "不妨"
+        },
+        {
+          "char": "坊",
+          "zhuyin": null,
+          "example": "坊間"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H05:09edd66d",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "鈴",
+          "zhuyin": "ㄌㄧㄥˊ",
+          "example": "鈴鼓"
+        },
+        {
+          "char": "聆",
+          "zhuyin": null,
+          "example": "聆聽"
+        },
+        {
+          "char": "領",
+          "zhuyin": null,
+          "example": "領取"
+        },
+        {
+          "char": "齡",
+          "zhuyin": null,
+          "example": "年齡"
+        },
+        {
+          "char": "令",
+          "zhuyin": null,
+          "example": "時令"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H05:01",
+      "passage": "每到初夏，賣棉花糖的老人就來到鳳凰木下。",
+      "stem": "每到初夏，賣棉花糖的老人就來到鳳凰木下。",
+      "question": "老人在哪裡賣棉花糖？",
+      "options": [
+        "鳳凰木下",
+        "學校教室裡",
+        "百貨公司門口"
+      ],
+      "answer": "鳳凰木下",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H05:02",
+      "passage": "老人把一勺砂糖倒進機器，加熱旋轉後抽成糖絲。",
+      "stem": "老人把一勺砂糖倒進機器，加熱旋轉後抽成糖絲。",
+      "question": "棉花糖是用什麼做的？",
+      "options": [
+        "砂糖",
+        "麵粉",
+        "棉布"
+      ],
+      "answer": "砂糖",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H05:03",
+      "passage": "雖然童年已經飛逝，作者仍盼望回憶裡永遠有甜蜜的白雲。",
+      "stem": "雖然童年已經飛逝，作者仍盼望回憶裡永遠有甜蜜的白雲。",
+      "question": "作者希望回憶裡一直有什麼？",
+      "options": [
+        "甜蜜的白雲",
+        "新的腳踏車",
+        "很多考卷"
+      ],
+      "answer": "甜蜜的白雲",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ],
+      "4": [
+        "戎",
+        "李",
+        "劉",
+        "彙",
+        "軼",
+        "撰",
+        "雋",
+        "遣",
+        "栩",
+        "唯",
+        "濬",
+        "纍",
+        "澀",
+        "賅",
+        "敘"
+      ],
+      "5": [
+        "凰",
+        "葵",
+        "巔",
+        "盎",
+        "梭",
+        "緯",
+        "勺",
+        "晶",
+        "瑩",
+        "剪",
+        "裁",
+        "鋁",
+        "防",
+        "鈴",
+        "唷",
+        "頰",
+        "逝"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:1035123a",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%87%B0%E8%91%B5%E5%B7%94%E7%9B%8E%E6%A2%AD%E7%B7%AF%E5%8B%BA%E6%99%B6%E7%91%A9%E5%89%AA%E8%A3%81%E9%8B%81%E9%98%B2%E9%88%B4%E5%94%B7%E9%A0%B0%E9%80%9D",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第5課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H05:01",
+      "pattern_ref": "sentence_pattern:115BG6H05:5656ed84",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "一（量詞）一（量詞）（四字形容詞）的（名詞）",
+        "examples": [],
+        "structure": "一＋量詞＋一＋量詞＋四字形容詞（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "unit",
+          "label": "量詞",
+          "ask": "要用哪個量詞？"
+        },
+        {
+          "fixed": "一"
+        },
+        {
+          "copy_of": 1
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣的",
+          "ask": "它們是什麼樣子？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "東西",
+          "ask": "是什麼東西？"
+        }
+      ],
+      "explain": "用「一……一……」表示數量很多，後面用四個字形容，再接「的」和東西。",
+      "example": {
+        "chunks": [
+          "一",
+          "片",
+          "一",
+          "片",
+          "又輕又薄",
+          "的",
+          "樹葉"
+        ]
+      },
+      "bank": [
+        {
+          "text": "顆",
+          "role": "unit"
+        },
+        {
+          "text": "朵",
+          "role": "unit"
+        },
+        {
+          "text": "隻",
+          "role": "unit"
+        },
+        {
+          "text": "又圓又大",
+          "role": "adj"
+        },
+        {
+          "text": "五顏六色",
+          "role": "adj"
+        },
+        {
+          "text": "活潑可愛",
+          "role": "adj"
+        },
+        {
+          "text": "西瓜",
+          "role": "noun"
+        },
+        {
+          "text": "鮮花",
+          "role": "noun"
+        },
+        {
+          "text": "小狗",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "顆",
+          "一",
+          "顆",
+          "又圓又大",
+          "的",
+          "西瓜"
+        ],
+        [
+          "一",
+          "朵",
+          "一",
+          "朵",
+          "又圓又大",
+          "的",
+          "鮮花"
+        ],
+        [
+          "一",
+          "朵",
+          "一",
+          "朵",
+          "五顏六色",
+          "的",
+          "鮮花"
+        ],
+        [
+          "一",
+          "隻",
+          "一",
+          "隻",
+          "活潑可愛",
+          "的",
+          "小狗"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "又圓又大",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "又圓又大",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "五顏六色",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。想一想：西瓜適合用「五顏六色」來形容嗎？"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "五顏六色",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "五顏六色",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "活潑可愛",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。想一想：西瓜適合用「活潑可愛」來形容嗎？"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "活潑可愛",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "活潑可愛",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "又圓又大",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "又圓又大",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "五顏六色",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "五顏六色",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "活潑可愛",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "活潑可愛",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。想一想：鮮花適合用「活潑可愛」來形容嗎？"
+        },
+        {
+          "chunks": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "活潑可愛",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。小狗的量詞要用「隻」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "又圓又大",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "又圓又大",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "又圓又大",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。想一想：小狗適合用「又圓又大」來形容嗎？"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "五顏六色",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "五顏六色",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "五顏六色",
+            "的",
+            "小狗"
+          ],
+          "feedback": "順序對了。想一想：小狗適合用「五顏六色」來形容嗎？"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "活潑可愛",
+            "的",
+            "西瓜"
+          ],
+          "feedback": "順序對了。西瓜的量詞要用「顆」。"
+        },
+        {
+          "chunks": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "活潑可愛",
+            "的",
+            "鮮花"
+          ],
+          "feedback": "順序對了。鮮花的量詞要用「朵」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "瓜田裡有好幾個圓滾滾的大西瓜",
+            "prompt": "several big round watermelons in a field, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H05-melon"
+          },
+          "image_hint": "看圖：田裡的東西是什麼？形狀和大小呢？",
+          "answer": [
+            "一",
+            "顆",
+            "一",
+            "顆",
+            "又圓又大",
+            "的",
+            "西瓜"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一顆一顆又圓又大的西瓜",
+                "correct": true,
+                "feedback": "對！一顆一顆又圓又大的西瓜。"
+              },
+              {
+                "text": "一隻一隻又圓又大的西瓜",
+                "correct": false,
+                "feedback": "西瓜要用「顆」，不用「隻」。"
+              }
+            ]
+          },
+          "scene": "田裡躺著好多大西瓜。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "花園裡開著紅、黃、紫各色的花",
+            "prompt": "a garden full of flowers in red, yellow and purple, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H05-flowers"
+          },
+          "image_hint": "看圖：花園裡的花有幾種顏色？",
+          "answer": [
+            "一",
+            "朵",
+            "一",
+            "朵",
+            "五顏六色",
+            "的",
+            "鮮花"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一朵一朵五顏六色的鮮花",
+                "correct": true,
+                "feedback": "對！一朵一朵五顏六色的鮮花。"
+              },
+              {
+                "text": "一顆一顆五顏六色的鮮花",
+                "correct": false,
+                "feedback": "花的量詞要用「朵」。"
+              }
+            ]
+          },
+          "scene": "花園裡各種顏色的花都開了。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "幾隻小狗在草地上追著球玩",
+            "prompt": "a few playful puppies chasing a ball on grass, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H05-puppies"
+          },
+          "image_hint": "看圖：草地上的小動物在做什麼？看起來怎麼樣？",
+          "answer": [
+            "一",
+            "隻",
+            "一",
+            "隻",
+            "活潑可愛",
+            "的",
+            "小狗"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一隻一隻活潑可愛的小狗",
+                "correct": true,
+                "feedback": "對！一隻一隻活潑可愛的小狗。"
+              },
+              {
+                "text": "一朵一朵活潑可愛的小狗",
+                "correct": false,
+                "feedback": "小狗要用「隻」，「朵」是用在花和雲。"
+              }
+            ]
+          },
+          "scene": "小狗們追著球跑。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H05:own01",
+      "stem": "你最想把哪一件童年回憶畫在自己的畫布上？為什麼？",
+      "answer_hint": "自由回答，例如：我想畫和家人一起放風箏，因為那天笑得很開心。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H05:own02",
+      "stem": "你看過天上的雲像什麼？說說它的形狀和顏色。",
+      "answer_hint": "自由回答，例如：我看過像小兔子的雲，白白的，耳朵很長。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H05",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "園遊會公告",
+    "situation": "園遊會前，班級布告欄貼出一張攤位公告。",
+    "title": "棉花糖攤位公告",
+    "passage": "園遊會當天，我們班要賣棉花糖。\n機器會發熱，只有大人可以操作。\n同學負責搖鈴招呼客人，還有收票。\n攤位要搭防風板，免得糖絲亂飛。",
+    "signature": "班導師",
+    "lesson_words": [
+      "鈴",
+      "防風"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H05:q1",
+        "question": "誰可以操作棉花糖機器？",
+        "options": [
+          "只有大人",
+          "任何同學",
+          "路過的小朋友"
+        ],
+        "answer": "只有大人",
+        "explanation": "公告寫：「機器會發熱，只有大人可以操作。」",
+        "evidence": [
+          "只有大人"
+        ]
+      },
+      {
+        "id": "application:115BG6H05:q2",
+        "question": "攤位為什麼要搭防風板？",
+        "options": [
+          "避免糖絲到處飛",
+          "讓客人躲雨",
+          "方便掛書包"
+        ],
+        "answer": "避免糖絲到處飛",
+        "explanation": "公告寫：「攤位要搭防風板，免得糖絲亂飛。」",
+        "evidence": [
+          "攤位要搭防風板，免得糖絲亂飛"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H05:response",
+      "question": "弟弟想伸手摸運轉中的機器，你會怎麼說？",
+      "options": [
+        "機器很燙，我們站遠一點看。",
+        "你摸摸看有多熱。",
+        "沒關係，隨便你。"
+      ],
+      "answer": "機器很燙，我們站遠一點看。",
+      "explanation": "發熱的機器不能碰，要提醒別人注意安全。"
+    },
+    "write": {
+      "prompt": "用「如果……但願……」寫一句，說說你的一個願望。",
+      "model": "如果園遊會那天是晴天，但願攤位前排滿客人。",
+      "pattern_id": "sentence_pattern:115BG6H05:f0b9a8a0"
+    }
+  }
+}

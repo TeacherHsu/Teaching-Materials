@@ -69,6 +69,7 @@ function webpSize(buf) {
   if (kind === 'VP8L') { const b = buf.readUInt32LE(21); return [(b & 0x3fff) + 1, ((b >> 14) & 0x3fff) + 1]; }
   return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
 }
+let pendingImages = 0;
 if (process.env.SKIP_PHRASE_IMAGES !== '1') {
   for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) {
     for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
@@ -76,7 +77,11 @@ if (process.env.SKIP_PHRASE_IMAGES !== '1') {
       const imgs = [...(lesson.phrase_builders || []).flatMap((spec) => spec.rounds.map((r) => ({ spec, r }))),
         ...(lesson.picture_sentences || []).map((ps) => ({ spec: ps, r: ps }))];
       for (const { spec, r } of imgs) {
-        {
+        // 文字題先上線、圖後補（CF 2026-12-22）：待補的要留檔名與描述，畫面才有東西可讀
+        if (r.image.src === null) {
+          assert.ok(r.image.slot && r.image.alt, `${spec.id} 待補圖要有 slot 與 alt`);
+          pendingImages += 1;
+        } else {
           const file = new URL(`../public${r.image.src}`, import.meta.url).pathname;
           assert.ok(fs.existsSync(file), `${spec.id} 缺圖：${r.image.src}`);
           const buf = fs.readFileSync(file);
@@ -87,6 +92,6 @@ if (process.env.SKIP_PHRASE_IMAGES !== '1') {
       }
     }
   }
-  console.log('✅ 照樣造短語／看圖造句圖片：960×960、≤300 KiB');
+  console.log(`✅ 照樣造短語／看圖造句圖片：960×960、≤300 KiB；待補圖 ${pendingImages} 張`);
 }
 console.log(`✅ 照樣造短語：${n} 個句型，判定與官方來源檢查通過`);

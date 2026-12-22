@@ -65,10 +65,23 @@ function chunkRow(chunks, slots, { showLabels = true } = {}) {
 //   ① 認識積木：課本短語一塊一塊放聲思考，最後「換你試試」換一塊（零壓力）
 //   ② 一起想：第一張圖，每一格配一個引導問題（slots[i].ask），格子標籤看得到
 //   ③ 看圖自己想：之後的圖，不給問題與標籤（第 2 級提示再打開）
+// 圖還沒補上（rounds[].image.src 為 null）：圖框照留，用圖片描述代替圖，題目用語也不叫學生看圖。
+export function withoutPicture(text) {
+  return text
+    .replace(/看圖：/g, '讀一讀，想一想：')
+    .replace(/再看一次圖片?/g, '再讀一次')
+    .replace(/再看看圖片/g, '再讀一讀')
+    .replace(/這張圖片|這張圖/g, '這段話')
+    .replace(/圖片裡|圖裡/g, '這段話裡')
+    .replace(/和圖片/g, '和這段話');
+}
+
 const STAGES = ['認識積木', '一起想', '看圖自己想', '自己造一個'];
 
-function stageBar(active) {
-  return h('ol', { class: 'phrase-stages', 'aria-label': '照樣造短語的步驟' }, STAGES.map((name, i) => h('li', {
+function stageBar(active, spec) {
+  const pictured = (spec.rounds || []).some((r) => r.image?.src);
+  const stages = pictured ? STAGES : STAGES.map((name) => name.replace('看圖', ''));
+  return h('ol', { class: 'phrase-stages', 'aria-label': '照樣造短語的步驟' }, stages.map((name, i) => h('li', {
     class: `phrase-stages__item${i === active ? ' phrase-stages__item--now' : i < active ? ' phrase-stages__item--done' : ''}`,
     'aria-current': i === active ? 'step' : null,
   }, `${i < active ? '✓ ' : i === active ? '▶ ' : ''}${name}`)));
@@ -115,14 +128,22 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
       clear(container);
       const round = spec.rounds[roundIndex];
       const guided = roundIndex === 0;
+      const hasPicture = Boolean(round?.image?.src);
+      const pic = (text) => (hasPicture ? text : withoutPicture(text));
+      const pictureParts = () => [
+        h('div', { class: 'phrase-image phrase-image--small' }, [ImageFrame({ src: round.image?.src || null, alt: round.image?.alt || '' })]),
+        ...(!hasPicture && round.image?.alt ? [sayRow(`${round.image.alt}。`, 'phrase-scene')] : []),
+      ];
 
       if (stage === 'demo') {
         // ① 認識積木：一塊一塊放聲思考
-        container.appendChild(stageBar(0));
+        container.appendChild(stageBar(0, spec));
         const head = spec.example.chunks.join('');
-        container.appendChild(TaskBanner({ label: '認識積木：看看課本的短語怎麼一塊一塊組成' }));
+        // 示範短語出自課本才寫「課本」；本站自編的（source 寫明範例／示範自編）寫「例子」（CF 2026-12-22）
+        const from = /(範例|示範).*自編/.test(spec.source || '') ? '例子' : '課本';
+        container.appendChild(TaskBanner({ label: `認識積木：看看${from}的短語怎麼一塊一塊組成` }));
         container.appendChild(h('div', { class: 'quiz-option-row' }, [
-          h('p', { class: 'phrase-demo__head' }, `課本：${head}`),
+          h('p', { class: 'phrase-demo__head' }, `${from}：${head}`),
           SpeakButton({ text: head, label: '聽', variant: 'speak-button--option' }),
         ]));
         const lines = [];
@@ -130,7 +151,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
           const c = spec.example.chunks[i];
           if (slot.fixed) lines.push({ upto: i, text: `「${slot.fixed}」不用換，照著放。` });
           else if (slot.copy_of !== undefined) lines.push({ upto: i, text: `這一塊和前面一樣，也放「${c}」。` });
-          else lines.push({ upto: i, text: `這一塊要放「${slot.label}」，課本放的是「${c}」。` });
+          else lines.push({ upto: i, text: `這一塊要放「${slot.label}」，${from}放的是「${c}」。` });
         });
         lines.push({ upto: spec.slots.length - 1, text: `合起來就是：「${head}」。${spec.explain}` });
         let k = 0;
@@ -222,14 +243,17 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
 
       if (stage === 'build') {
         // ② 一起想（第一張圖）／③ 看圖自己想（之後的圖）
-        container.appendChild(stageBar(guided ? 1 : 2));
+        container.appendChild(stageBar(guided ? 1 : 2, spec));
         container.appendChild(TaskBanner({
-          label: guided ? '一起想：看圖，回答下面的問題，一塊一塊選積木' : '看圖自己想：組出和圖片一樣意思的短語',
+          label: hasPicture
+            ? (guided ? '一起想：看圖，回答下面的問題，一塊一塊選積木' : '看圖自己想：組出和圖片一樣意思的短語')
+            : (guided ? '一起想：讀句子，回答下面的問題，一塊一塊選積木' : '自己想：組出和句子一樣意思的短語'),
           step: spec.rounds.length > 1 ? `第 ${roundIndex + 1}／${spec.rounds.length} 題` : '',
         }));
-        const imageBox = h('div', { class: 'phrase-image phrase-image--small' }, [ImageFrame({ src: round.image?.src || null, alt: round.image?.alt || '' })]);
+        const [imageBox, ...description] = pictureParts();
         container.appendChild(imageBox);
-        const scene = round.scene || round.image?.alt || '';
+        description.forEach((el) => container.appendChild(el));
+        const scene = round.scene || (hasPicture ? round.image?.alt : '') || '';
         if (scene) container.appendChild(sayRow(scene, 'phrase-scene'));
 
         const picked = spec.slots.map((s) => s.fixed || null);
@@ -337,7 +361,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
             const phrase = picked.join('');
             say(r.kind === 'fit'
               ? `✓ 很好！「${phrase}」這樣說很合理。`
-              : `✓ 「${phrase}」也說得通！圖片裡的是「${round.answer.join('')}」，這樣說也可以。`, 'phrase-feedback--right');
+              : `✓ 「${phrase}」也說得通！${pic('圖片裡')}的是「${round.answer.join('')}」，這樣說也可以。`, 'phrase-feedback--right');
             speak(`很好！${phrase}`);
             [sayIt, check, reset, hintBtn].forEach((b) => { b.hidden = true; b.disabled = true; });
             const go = h('button', { class: 'btn btn--primary', type: 'button' }, '下一步');
@@ -345,10 +369,10 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
             feedback.appendChild(h('div', { class: 'quiz-option-row' }, [go]));
             return;
           }
-          if (r.kind === 'semantic') say(r.feedback, 'phrase-feedback--try');
+          if (r.kind === 'semantic') say(pic(r.feedback), 'phrase-feedback--try');
           else {
             showLabels = true; drawAnswer();
-            say(`位置放錯了。對照課本的例子：${spec.explain}`, 'phrase-feedback--try');
+            say(`位置放錯了。對照前面的例子：${spec.explain}`, 'phrase-feedback--try');
             feedback.appendChild(chunkRow(spec.example.chunks, spec.slots));
           }
         });
@@ -359,7 +383,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
           let text = '';
           if (hintLevel === 1) {
             imageBox.classList.add('phrase-image--focus');
-            text = round.image_hint || '再看一次圖片，圖片裡最重要的是什麼？';
+            text = pic(round.image_hint || '再看一次圖片，圖片裡最重要的是什麼？');
           } else if (hintLevel === 2) {
             showLabels = true; showAsks = true; drawAnswer(); drawAsks();
             text = `看格子上的字：${spec.slots.map((s) => `「${s.fixed || (s.copy_of !== undefined ? '同上' : s.label)}」`).join('＋')}。`;
@@ -392,7 +416,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
 
       if (stage === 'create') {
         // ④ 自己造一個：沒有圖、沒有標準答案，用學過的方法自己組一個說得通的新短語（遷移，不計分）
-        container.appendChild(stageBar(3));
+        container.appendChild(stageBar(3, spec));
         container.appendChild(TaskBanner({ label: '自己造一個：用同樣的方法，組一個你自己的短語' }));
         container.appendChild(sayRow('不變的照抄，可以換的格子換上你想到的詞，念念看通不通。'));
         const picked = spec.slots.map((x) => x.fixed || null);
@@ -432,7 +456,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
             go.addEventListener('click', finishRound);
             fb.appendChild(h('div', { class: 'quiz-option-row' }, [go]));
           } else if (r.kind === 'semantic') fb.appendChild(sayRow(r.feedback, 'phrase-feedback--try'));
-          else { fb.appendChild(sayRow(`位置放錯了。對照課本的例子：${spec.explain}`, 'phrase-feedback--try')); fb.appendChild(chunkRow(spec.example.chunks, spec.slots)); }
+          else { fb.appendChild(sayRow(`位置放錯了。對照前面的例子：${spec.explain}`, 'phrase-feedback--try')); fb.appendChild(chunkRow(spec.example.chunks, spec.slots)); }
         });
         const skip = h('button', { class: 'btn btn--ghost', type: 'button' }, '先跳過');
         skip.addEventListener('click', finishRound);
@@ -448,12 +472,12 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
         // 小確認：排得對不代表意思合理
         const c = round.check;
         if (!c) { finishRound(); return; }
-        container.appendChild(stageBar(guided ? 1 : 2));
+        container.appendChild(stageBar(guided ? 1 : 2, spec));
         container.appendChild(TaskBanner({ label: '想一想：意思合不合理？' }));
-        container.appendChild(h('div', { class: 'phrase-image phrase-image--small' }, [ImageFrame({ src: round.image?.src || null, alt: round.image?.alt || '' })]));
+        pictureParts().forEach((el) => container.appendChild(el));
         container.appendChild(h('div', { class: 'quiz-option-row' }, [
-          h('p', { class: 'quiz-stem' }, c.prompt),
-          SpeakButton({ text: c.prompt, label: '聽題目', variant: 'speak-button--option' }),
+          h('p', { class: 'quiz-stem' }, pic(c.prompt)),
+          SpeakButton({ text: pic(c.prompt), label: '聽題目', variant: 'speak-button--option' }),
         ]));
         const fb = h('div', { class: 'phrase-feedback', role: 'status', 'aria-live': 'polite' });
         const opts = h('div', { class: 'quiz-options' });
@@ -461,7 +485,7 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
           const b = h('button', { class: 'quiz-option', type: 'button' }, o.text);
           b.addEventListener('click', () => {
             clear(fb);
-            fb.appendChild(sayRow(`${o.correct ? '✓ ' : '再想想：'}${o.feedback}`, o.correct ? 'phrase-feedback--right' : 'phrase-feedback--try'));
+            fb.appendChild(sayRow(`${o.correct ? '✓ ' : '再想想：'}${pic(o.feedback)}`, o.correct ? 'phrase-feedback--right' : 'phrase-feedback--try'));
             if (o.correct) {
               opts.querySelectorAll?.('button').forEach((x) => { x.disabled = true; });
               b.classList.add('quiz-option--correct');

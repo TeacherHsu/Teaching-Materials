@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -19,7 +20,7 @@ sys.path.insert(0, str(HERE))
 from common import SourceNotFoundError, desensitize_l0, read_json, write_json  # noqa: E402
 import merge  # noqa: E402
 import source_profiles  # noqa: E402
-from volumes import DEFAULT_VOLUME, get_volume, is_kangxuan, pedia_path, source_root  # noqa: E402
+from volumes import DEFAULT_VOLUME, characters_override, get_volume, is_kangxuan, pedia_path, source_root  # noqa: E402
 from extractors import (  # noqa: E402
     characters as ex_characters,
     idioms as ex_idioms,
@@ -77,6 +78,8 @@ def validate_src(src: Path, volume: dict | None = None) -> None:
 
 def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volume: dict | None = None) -> dict:
     volume = volume or get_volume(DEFAULT_VOLUME)
+    if characters_override(volume):
+        return load_textbook_source(work, lesson_no, volume)
     validate_src(src, volume)
     if is_kangxuan(volume):
         return run_extractors_kangxuan(src, lesson_no, work, volume)
@@ -84,7 +87,8 @@ def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volu
     steps = [
         ("characters", lambda: ex_characters.extract(
             src, lesson_no, grade=volume["grade"], term=volume["term"],
-            layout=lay, filename=volume["characters_file"])),
+            layout=lay, filename=volume["characters_file"],
+            override=characters_override(volume), lesson_id=lesson_id_for(volume["code"], lesson_no))),
         ("word_meanings", lambda: ex_word_meanings.extract(src, lesson_no, layout=lay)),
         ("phrases_sentences", lambda: ex_phrases.extract(src, lesson_no, layout=lay)),
         ("sentence_patterns", lambda: ex_sentence_patterns.extract(src, lesson_no, layout=lay)),
@@ -125,6 +129,64 @@ def run_extractors(src: Path, lesson_no: int, work: Path, pedia_title: str, volu
     for key, data in raw.items():
         write_json(lesson_dir / f"{key}.json", data)
     return raw
+
+
+TEXTBOOK_SOURCE_KEYS = ("vocab_explanations", "phrases_sentences", "rhetoric", "reading_questions",
+                        "summary", "structure_map", "idioms")
+
+
+def load_textbook_source(work: Path, lesson_no: int, volume: dict) -> dict:
+    """以 115 課本／教專為唯一來源的冊別（三下、六下，CF 2026-12-22）：完全不讀 114 大補帖。
+    內容只來自 work/source-115/lessonNN.json（逐條可在 115 PDF 查到，見 check_textbook_source.py），
+    缺檔或缺欄位就中止，不退回舊來源。"""
+    path = work / "source-115" / f"lesson{lesson_no:02d}.json"
+    if not path.exists():
+        sys.exit(f"[匯入失敗] 找不到 115 來源檔：{path}")
+    source = read_json(path)
+    missing = [k for k in TEXTBOOK_SOURCE_KEYS if k not in source]
+    if missing:
+        sys.exit(f"[匯入失敗] {path} 缺欄位：{missing}")
+    raw = {k: source[k] for k in TEXTBOOK_SOURCE_KEYS}
+    raw["characters"] = ex_characters.extract(
+        None, lesson_no, grade=volume["grade"], term=volume["term"], override=characters_override(volume),
+        lesson_id=lesson_id_for(volume["code"], lesson_no))
+    # 教專的補充註解（粉紅字，非生字語詞）標 extra：留在來源檔，不進學生的語詞表
+    vocab = raw["vocab_explanations"]
+    raw["vocab_explanations"] = {**vocab, "words": [
+        # student_meaning：教專解釋容易誤會時，另寫給學生看的解釋（教師同意後才用）
+        {**w, "meaning": w["student_meaning"]} if w.get("student_meaning") else w
+        for w in vocab.get("words", []) if not w.get("extra")]}
+    # withheld：教專有收、教師決定不給學生的成語（值寫原因）
+    raw["idioms"] = {**raw["idioms"], "items": [i for i in raw["idioms"]["items"] if not i.get("withheld")]}
+    raw["word_meanings"] = {"status": "missing", "records": []}  # 前端沒用到；115 教專也沒有字義分析
+    raw["sentence_patterns"] = {"status": "missing", "items": []}  # 114 的教冊句型總表，不用
+    raw["listening"] = {"status": "missing", "items": []}  # 聽聽看是自編題
+    for it in raw["idioms"]["items"]:
+        it["sentences"] = it.get("sentences") or [""]  # 教專成語沒有例句：留一個待自編的情境句位置
+    return raw
+
+
+PARTS_OF_SPEECH = "四字形容詞|形容詞|數量詞|量詞|動詞|名詞|副詞|時間詞|方位詞"
+
+
+def pattern_head(structure: str) -> str:
+    """句型結構 → 不引課文的標題：「不管（情況），（誰）總是（結果）。」→「不管……總是……」。
+    短語以詞性標記的結構保留詞性：「動詞（動作）＋名詞（事物）」→「（動詞）（名詞）」。"""
+    if re.search(PARTS_OF_SPEECH, structure):
+        text = re.sub(rf"({PARTS_OF_SPEECH})(?:[（(︵][^）)︶]*[）)︶])?", r"<\1>", structure)
+        text = re.sub(r"[（(︵][^）)︶]*[）)︶]|[\s＋+，。？、；]", "", text)
+        return text.replace("<", "（").replace(">", "）")
+    text = re.sub(r"^[^（(︵]*複句(?:──|：)", "", structure)
+    text = re.sub(r"[（(︵][^）)︶]*[）)︶]", "…", text)
+    text = re.sub(r"[\s＋+，。？、；]", "", text)
+    return re.sub(r"…+", "……", text)
+
+
+def generalize_heads(patterns: list[dict]) -> None:
+    """句型練習的原標題是整句課文，長短語也會和課文連續 8 字相同；公開檔改用結構當標題。"""
+    for p in patterns:
+        if p["category"] == "句型練習" or re.search(r"[一-鿿]{8,}", p["head"]) or "，" in p["head"]:
+            p["head"] = pattern_head(p["structure"]) or p["structure"]
 
 
 def run_extractors_kangxuan(src: Path, lesson_no: int, work: Path, volume: dict) -> dict:
@@ -223,7 +285,7 @@ def _unit_for(raw: dict, existing: dict | None, kangxuan: bool) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", required=True, help="大補帖根目錄")
+    ap.add_argument("--src", default="", help="大補帖根目錄（以 115 教專為唯一來源的冊別不需要）")
     ap.add_argument("--lesson", required=True, type=int)
     ap.add_argument("--work", required=True)
     ap.add_argument("--out", required=True)
@@ -294,6 +356,9 @@ def main():
         raw["phrases_sentences"], raw["sentence_patterns"], lesson_id, existing_sp_by_id, kangxuan=kangxuan
     )
 
+    if characters_override(volume):
+        generalize_heads(sentence_patterns)
+
     # ---- rhetoric ----
     existing_rhetoric_by_id = merge.index_existing(existing, "rhetoric")
     rhetoric = merge.build_rhetoric(raw["rhetoric"], lesson_id, existing_rhetoric_by_id)
@@ -301,7 +366,8 @@ def main():
     # ---- paragraph_summary / main_idea ----
     existing_paragraph_by_id = merge.index_existing(existing, "paragraph_summary")
     paragraph_summary = merge.build_paragraph_summary(raw["summary"], raw["structure_map"], lesson_id, existing_paragraph_by_id,
-                                                      kangxuan=kangxuan)
+                                                      kangxuan=kangxuan,
+                                                      para_fields=kangxuan or bool(characters_override(volume)))
     main_idea = merge.build_main_idea(raw["summary"], lesson_id, (existing or {}).get("main_idea"))
 
     # ---- reading_questions ----
@@ -311,7 +377,7 @@ def main():
     # ---- polysemy（一字多義；權威字義來源 05■字義辨正，翰林 profile）----
     existing_polysemy_by_id = merge.index_existing(existing, "polysemy")
     polysemy_authority = raw["vocab_explanations"].get("polysemy_groups", []) if profile.get("polysemy_authority_source") == "vocab_explanations" else []
-    if kangxuan:
+    if kangxuan or characters_override(volume):  # 三下、六下比照 115 下學期其他冊
         polysemy = []  # D2：康軒四下一字多義本次不做，模組維持未開放（09 字義只留 work raw，供日後使用）
     else:
         polysemy = merge.build_polysemy(raw["word_meanings"], lesson_id, existing_polysemy_by_id, authority_records=polysemy_authority)

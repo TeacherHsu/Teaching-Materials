@@ -1,0 +1,1734 @@
+{
+  "lesson_id": "115BG6H03",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "用心看世界"
+  },
+  "lesson_no": 3,
+  "title": "大小剛好的鞋子",
+  "author": "褚士瑩",
+  "blurb": "從緬甸人的拖鞋和埃及的公車座位，想一想什麼才叫做常識。",
+  "characters": [
+    {
+      "char": "踝",
+      "zhuyin": "ㄏㄨㄞˊ",
+      "stroke_count": 15,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "踝骨",
+        "腳踝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=踝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "絨",
+      "zhuyin": "ㄖㄨㄥˊ",
+      "stroke_count": 12,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "絲絨",
+        "絨布",
+        "絨毛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=絨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "號",
+      "zhuyin": "ㄏㄠˋ",
+      "stroke_count": 13,
+      "radical": "虍",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "號誌",
+        "符號",
+        "號召"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=號",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "濺",
+      "zhuyin": "ㄐㄧㄢˋ",
+      "stroke_count": 18,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "濺溼",
+        "飛濺",
+        "濺了一身泥"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=濺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "襬",
+      "zhuyin": "ㄅㄞˇ",
+      "stroke_count": 21,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "衣襬",
+        "裙襬",
+        "下襬"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=襬",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "屈",
+      "zhuyin": "ㄑㄩ",
+      "stroke_count": 8,
+      "radical": "尸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "屈服",
+        "冤屈",
+        "委屈"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=屈",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嫌",
+      "zhuyin": "ㄒㄧㄢˊ",
+      "stroke_count": 13,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嫌犯",
+        "嫌棄",
+        "涉嫌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嫌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "埃",
+      "zhuyin": "ㄞ",
+      "stroke_count": 10,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "塵埃",
+        "埃及",
+        "塵埃落定"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=埃",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "攝",
+      "zhuyin": "ㄕㄜˋ",
+      "stroke_count": 21,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拍攝",
+        "攝取",
+        "攝影"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=攝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "氏",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 4,
+      "radical": "氏",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "姓氏",
+        "無名氏",
+        "攝氏"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=氏",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "倨",
+      "zhuyin": "ㄐㄩˋ",
+      "stroke_count": 10,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "倨傲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=倨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "嗤",
+      "zhuyin": "ㄔ",
+      "stroke_count": 13,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "噗嗤",
+        "嗤之以鼻"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嗤",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "欠",
+      "zhuyin": "ㄑㄧㄢˋ",
+      "stroke_count": 4,
+      "radical": "欠",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "欠繳",
+        "積欠",
+        "欠缺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=欠",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "陋",
+      "zhuyin": "ㄌㄡˋ",
+      "stroke_count": 9,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "陋習",
+        "淺陋",
+        "簡陋"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=陋",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "寡",
+      "zhuyin": "ㄍㄨㄚˇ",
+      "stroke_count": 14,
+      "radical": "宀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "寡言",
+        "寡欲",
+        "多寡"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=寡",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嗯",
+      "zhuyin": "˙ㄣ",
+      "stroke_count": 13,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嗯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專未列造詞"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H03:b305606f",
+      "word": "腳踝",
+      "zhuyin": "ㄐㄧㄠˇ ㄏㄨㄞˊ",
+      "meaning": "小腿與腳掌間，腳骨兩旁凸起的部位",
+      "example_sentence": "跑步前要轉一轉腳踝，比較不容易扭傷。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:e00943c9",
+      "word": "呢絨",
+      "zhuyin": "ㄋㄧˊ ㄖㄨㄥˊ",
+      "meaning": "用獸毛或人造毛等製成的毛織品的統稱",
+      "example_sentence": "冬天時，奶奶穿上一件呢絨外套保暖。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:4fe177b2",
+      "word": "號",
+      "zhuyin": "ㄏㄠˋ",
+      "meaning": "物品的大小等級",
+      "example_sentence": "這件衣服太大了，請幫我換小一號。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:f37feffe",
+      "word": "濺",
+      "zhuyin": "ㄐㄧㄢˋ",
+      "meaning": "液體受力而向四方飛射",
+      "example_sentence": "車子開過水窪，泥水濺到我的褲管。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:6a6d8eea",
+      "word": "下襬",
+      "zhuyin": "ㄒㄧㄚˋ ㄅㄞˇ",
+      "meaning": "上衣、長袍和裙子等的下緣部分",
+      "example_sentence": "跑步時，哥哥的衣服下襬被風吹了起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:2be85d4f",
+      "word": "委屈",
+      "zhuyin": "ㄨㄟˇ ㄑㄩ",
+      "meaning": "壓制自己的意志，以遷就他人或環境",
+      "example_sentence": "椅子不夠坐，爸爸委屈自己坐小板凳，把沙發讓給奶奶。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:5f7920f6",
+      "word": "嫌",
+      "zhuyin": "ㄒㄧㄢˊ",
+      "meaning": "厭惡、討厭",
+      "example_sentence": "爸爸不嫌麻煩，一步一步教我修腳踏車。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:0f1a029d",
+      "word": "埃及",
+      "zhuyin": "ㄞ ㄐㄧˊ",
+      "meaning": "國家名。位於非洲東北部及亞洲的西奈半島",
+      "example_sentence": "社會課時，我們看到埃及金字塔的照片。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:a3029a70",
+      "word": "攝氏",
+      "zhuyin": "ㄕㄜˋ ㄕˋ",
+      "meaning": "攝氏寒暑表的簡稱。用來表示溫度的高低",
+      "example_sentence": "今天氣溫是攝氏三十度，記得多喝水。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:d7054bcb",
+      "word": "倨傲",
+      "zhuyin": "ㄐㄩˋ ㄠˋ",
+      "meaning": "態度傲慢無禮",
+      "example_sentence": "他得獎後態度並不倨傲，還是很親切。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:30585a8c",
+      "word": "嗤之以鼻",
+      "zhuyin": "ㄔ ㄓ ㄧˇ ㄅㄧˊ",
+      "meaning": "從鼻子裡發出冷笑。表示不屑或鄙視",
+      "example_sentence": "對別人的新點子不要嗤之以鼻，先聽聽看。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:ff0a8d4c",
+      "word": "欠缺",
+      "zhuyin": "ㄑㄧㄢˋ ㄑㄩㄝ",
+      "meaning": "短少、不夠",
+      "example_sentence": "我的作品還欠缺一點顏色，看起來不夠活潑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:e7184911",
+      "word": "孤陋寡聞",
+      "zhuyin": "ㄍㄨ ㄌㄡˋ ㄍㄨㄚˇ ㄨㄣˊ",
+      "meaning": "學識淺薄，見聞不廣泛",
+      "example_sentence": "多看書、多請教別人，才不會孤陋寡聞。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H03:aa77241f",
+      "word": "嗯",
+      "zhuyin": "˙ㄣ",
+      "meaning": "表示贊同的語氣",
+      "example_sentence": "媽媽聽完我的計畫，點點頭說：「嗯，很好。」",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H03:52ad7187",
+      "idiom": "對號入座",
+      "definition": "對照票根的座位編號就座。",
+      "related_char": "號",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:c23ce076",
+      "idiom": "不屈不撓",
+      "definition": "撓，彎曲。不屈不撓形容不因為壓力或困難而屈服。",
+      "related_char": "屈",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:fa70287a",
+      "idiom": "塵埃落定",
+      "definition": "比喻事情已成定局。",
+      "related_char": "埃",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:ed4998eb",
+      "idiom": "前倨後恭",
+      "definition": "先前傲慢無禮，後又謙卑恭敬。形容待人勢利，態度轉變迅速。",
+      "related_char": "倨",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:49379bfd",
+      "idiom": "兩不相欠",
+      "definition": "互不虧欠。",
+      "related_char": "欠",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:c90f5cf7",
+      "idiom": "因陋就簡",
+      "definition": "遷就簡陋的條件來行事。",
+      "related_char": "陋",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H03:d6c58a2b",
+      "idiom": "沉默寡言",
+      "definition": "性情沉靜，很少說話。",
+      "related_char": "寡",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H03:對號入座:1695b104",
+      "idiom_id": "idiom:115BG6H03:52ad7187",
+      "rewritten": "進電影院後，請依照票上的號碼對號入座。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:不屈不撓:1668a4ce",
+      "idiom_id": "idiom:115BG6H03:c23ce076",
+      "rewritten": "他學騎腳踏車跌倒好幾次，仍不屈不撓的練習。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:塵埃落定:f28a8307",
+      "idiom_id": "idiom:115BG6H03:fa70287a",
+      "rewritten": "班長選舉開完票，結果終於塵埃落定。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:前倨後恭:2a26f645",
+      "idiom_id": "idiom:115BG6H03:ed4998eb",
+      "rewritten": "那人先是愛理不理，聽說對方是老闆，立刻前倨後恭。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:兩不相欠:b2ead040",
+      "idiom_id": "idiom:115BG6H03:49379bfd",
+      "rewritten": "上次你幫我提書包，這次我幫你，我們兩不相欠。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:因陋就簡:b6c3e98e",
+      "idiom_id": "idiom:115BG6H03:c90f5cf7",
+      "rewritten": "器材不夠時，大家因陋就簡，用紙箱當球門。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H03:沉默寡言:86fc48d3",
+      "idiom_id": "idiom:115BG6H03:d6c58a2b",
+      "rewritten": "他平時沉默寡言，談到恐龍卻說個不停。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H03:849cae5d",
+      "category": "短語練習",
+      "head": "光是用（動詞）的都覺得不（形容詞）",
+      "structure": "光是用＋動詞（動作）＋的＋都覺得＋不＋形容詞（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟說那雙溼鞋墊，光是用踩的都覺得不舒服。",
+        "這首歌的音太高了，光是用哼的都覺得不輕鬆。",
+        "這張椅子搖來搖去，光是用坐的都覺得不平穩。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:ba416a1b",
+      "category": "造句練習",
+      "head": "委屈",
+      "structure": "委屈",
+      "description": "壓制自己的意志，以遷就他人或環境。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟受了委屈，跑去向媽媽說清楚。",
+        "有話可以好好說出來，不必一直委屈自己。",
+        "他委屈自己坐在角落，把好位子讓給同學。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:be72e9bc",
+      "category": "造句練習",
+      "head": "嗤之以鼻",
+      "structure": "嗤之以鼻",
+      "description": "從鼻子裡發出冷笑。表示不屑或鄙視。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "以前他對做家事嗤之以鼻，現在卻做得很認真。",
+        "聽到沒有根據的謠言，老師嗤之以鼻。",
+        "不要對別人的興趣嗤之以鼻，那樣很傷人。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:e255e07f",
+      "category": "造句練習",
+      "head": "欠缺",
+      "structure": "欠缺",
+      "description": "短少、不夠。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "這間教室很漂亮，只是欠缺一些綠色植物。",
+        "他有想法，只是欠缺上臺的勇氣。",
+        "做蛋糕時欠缺麵粉，我們趕快去買。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:7dc519ee",
+      "category": "句型練習",
+      "head": "無論……一定……",
+      "structure": "條件複句──無論（什麼條件），一定（出現什麼結果）。",
+      "description": "不管遇到什麼情況，結果都一樣。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "無論天氣多冷，爺爺一定早起散步。",
+        "無論比賽輸贏，我們一定互相鼓勵。",
+        "無論功課多少，她一定先整理書桌。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:a613e20c",
+      "category": "句型練習",
+      "head": "雖然……但是……",
+      "structure": "轉折複句──雖然（一種狀況），但是（相反的狀況）。",
+      "description": "先說一種情況，再說和它相反的情況。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "雖然路程很遠，但是大家走得很開心。",
+        "雖然我還不太會跳繩，但是我願意練習。",
+        "雖然雨下個不停，但是室內活動照樣精彩。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H03:3cae2da6",
+      "category": "句型練習",
+      "head": "直到……才……",
+      "structure": "條件複句──直到（某種條件達成），才（有什麼結果）。",
+      "description": "要等到某件事發生，後面的結果才會出現。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "直到打開書包，我才發現忘了帶鉛筆盒。",
+        "直到老師提醒，大家才想起要關窗戶。",
+        "直到自己下廚，哥哥才知道煮飯不簡單。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H03:b7c7d989",
+      "figure": "映襯",
+      "note": "把不同或相反的事物放在一起比較，讓特點更明顯。",
+      "example": "哥哥看起來﹁高大﹂，說話的聲音卻很﹁輕柔﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H03:eb3c4747",
+      "figure": "設問",
+      "note": "故意用問句表達，引起讀者的注意和思考。",
+      "example": "天氣這麼好，﹁何必﹂整天悶在屋子裡﹁呢﹂？",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H03:3a8daa45",
+      "figure": "借代",
+      "note": "不直接說本來的名稱，改用相關的詞來代替。",
+      "example": "爺爺每天早上和一群﹁銀髮﹂朋友打太極拳。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H03:51082300",
+      "para_no": 1,
+      "summary": "下著雨的仰光街頭，行人的拖鞋讓作者回想起一件舊事。",
+      "structure_role": "舊經驗的聯想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "舊經驗的聯想"
+    },
+    {
+      "id": "paragraph_summary:115BG6H03:432c80f1",
+      "para_no": 2,
+      "summary": "作者原本覺得緬甸人缺乏常識，拖鞋總挑太小的，聽朋友解釋後才明白道理。",
+      "structure_role": "事件一：緬甸的拖鞋事件",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "事件一：緬甸的拖鞋事件"
+    },
+    {
+      "id": "paragraph_summary:115BG6H03:717701e7",
+      "para_no": 3,
+      "summary": "原來當地認為鞋長不可超過腳掌，作者因此學會欣賞別人的生活智慧。",
+      "structure_role": "事件一：緬甸的拖鞋事件",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "事件一：緬甸的拖鞋事件"
+    },
+    {
+      "id": "paragraph_summary:115BG6H03:54e7890e",
+      "para_no": 4,
+      "summary": "走過越多地方，作者越發現自己欠缺常識；埃及人搶坐別人剛坐過的位子，又讓他大開眼界。",
+      "structure_role": "事件二：埃及的公車座位事件",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "事件二：埃及的公車座位事件"
+    },
+    {
+      "id": "paragraph_summary:115BG6H03:8e5fd55d",
+      "para_no": 5,
+      "summary": "每個人心中的常識不同，不能拿自己的標準套在所有人身上。",
+      "structure_role": "影響",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "影響"
+    },
+    {
+      "id": "paragraph_summary:115BG6H03:a8107e7d",
+      "para_no": 6,
+      "summary": "在雨天穿著只蓋住腳背的緬甸拖鞋，作者覺得尺寸剛剛好。",
+      "structure_role": "影響",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "影響"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H03:568ac99b",
+    "gist": "作者從緬甸人穿小拖鞋、埃及人挑公車座位兩件事，發現各地有不同的生活智慧，不該急著用自己的常識下結論。",
+    "theme": "到不同的地方要多觀察、換個角度想，尊重彼此的文化差異。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H03:vague",
+        "type": "vague",
+        "text": "課文寫了作者在國外遇到的事情，讀起來很有意思。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H03:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹怎樣挑選舒服的鞋子，提醒我們買鞋要先試穿。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H03:a961639c",
+      "stem": "作者為什麼想起很久以前在緬甸的事？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為下雨天看到路上行人腳上的拖鞋。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H03:b0920922",
+      "stem": "作者一開始為什麼覺得緬甸人「沒常識」？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為他們買拖鞋總挑小一號，腳跟露在外面，看起來不舒服。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H03:27d085b3",
+      "stem": "作者從拖鞋這件事學到什麼？這對他在緬甸工作有什麼幫助？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他學會用當地人的角度想，不急著批評，所以更能融入那裡的生活。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H03:fe1c15a7",
+      "stem": "作者為什麼又說起在埃及讀書的經驗？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "想用另一個例子說明：走過越多地方，越發現自己不懂的事還很多。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H03:c2175ee9",
+      "stem": "聽到有人高傲的批評別人時，作者為什麼替他擔心？請舉課文的例子。",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為那可能正顯出說話的人見識不足。例如作者也曾誤會緬甸人不懂穿鞋。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H03:db613490",
+      "stem": "文章最後說鞋子大小剛好，你覺得作者想表達什麼？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "呼應題目，表示他已經能理解並接受當地的生活方式。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H03:db94a58e",
+      "char": "號",
+      "readings": [
+        {
+          "zhuyin": "ㄏㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「記號」ㄐㄧˋ ㄏㄠˋ",
+          "senses": [
+            {
+              "definition": "標誌、標記。",
+              "examples": [
+                "記號"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄏㄠˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「呼號」大聲哭喊義 ㄏㄨ ㄏㄠˊ",
+          "senses": [
+            {
+              "definition": "拉長聲音呼叫。",
+              "examples": [
+                "呼號"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H03:db39ae26",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "踝",
+          "zhuyin": "ㄏㄨㄞˊ",
+          "example": "踝骨"
+        },
+        {
+          "char": "棵",
+          "zhuyin": null,
+          "example": "一棵樹"
+        },
+        {
+          "char": "夥",
+          "zhuyin": null,
+          "example": "夥同"
+        },
+        {
+          "char": "巢",
+          "zhuyin": null,
+          "example": "巢穴"
+        },
+        {
+          "char": "課",
+          "zhuyin": null,
+          "example": "上課"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:72857180",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "絨",
+          "zhuyin": "ㄖㄨㄥˊ",
+          "example": "絨布"
+        },
+        {
+          "char": "賊",
+          "zhuyin": null,
+          "example": "盜賊"
+        },
+        {
+          "char": "戎",
+          "zhuyin": "ㄖㄨㄥˊ",
+          "example": "投筆從戎"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:059d60c2",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "襬",
+          "zhuyin": "ㄅㄞˇ",
+          "example": "衣襬"
+        },
+        {
+          "char": "擺",
+          "zhuyin": null,
+          "example": "擺動"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:4b659aaf",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "屈",
+          "zhuyin": "ㄑㄩ",
+          "example": "受屈"
+        },
+        {
+          "char": "咄",
+          "zhuyin": null,
+          "example": "咄咄逼人"
+        },
+        {
+          "char": "拙",
+          "zhuyin": "ㄓㄨㄛˊ",
+          "example": "笨拙"
+        },
+        {
+          "char": "茁",
+          "zhuyin": "ㄓㄨㄛˊ",
+          "example": "茁壯"
+        },
+        {
+          "char": "絀",
+          "zhuyin": null,
+          "example": "短絀"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:33335b51",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "嫌",
+          "zhuyin": "ㄒㄧㄢˊ",
+          "example": "嫌棄"
+        },
+        {
+          "char": "謙",
+          "zhuyin": null,
+          "example": "謙虛"
+        },
+        {
+          "char": "歉",
+          "zhuyin": null,
+          "example": "道歉"
+        },
+        {
+          "char": "賺",
+          "zhuyin": null,
+          "example": "賺錢"
+        },
+        {
+          "char": "廉",
+          "zhuyin": null,
+          "example": "低廉"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:a16e1ffd",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "埃",
+          "zhuyin": "ㄞ",
+          "example": "塵埃"
+        },
+        {
+          "char": "唉",
+          "zhuyin": null,
+          "example": "唉聲嘆氣"
+        },
+        {
+          "char": "挨",
+          "zhuyin": null,
+          "example": "挨罵"
+        },
+        {
+          "char": "矣",
+          "zhuyin": null,
+          "example": "可以為師矣"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:097b2090",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "攝",
+          "zhuyin": "ㄕㄜˋ",
+          "example": "拍攝"
+        },
+        {
+          "char": "懾",
+          "zhuyin": null,
+          "example": "震懾"
+        },
+        {
+          "char": "躡",
+          "zhuyin": null,
+          "example": "躡手躡腳"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H03:81192b25",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "倨",
+          "zhuyin": "ㄐㄩˋ",
+          "example": "前倨後恭"
+        },
+        {
+          "char": "据",
+          "zhuyin": null,
+          "example": "拮据"
+        },
+        {
+          "char": "踞",
+          "zhuyin": null,
+          "example": "高踞"
+        },
+        {
+          "char": "居",
+          "zhuyin": null,
+          "example": "定居"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H03:01",
+      "passage": "緬甸下雨時，路上行人的拖鞋讓作者想起一件往事。",
+      "stem": "緬甸下雨時，路上行人的拖鞋讓作者想起一件往事。",
+      "question": "什麼東西讓作者想起往事？",
+      "options": [
+        "行人的拖鞋",
+        "彩色雨傘",
+        "一輛公車"
+      ],
+      "answer": "行人的拖鞋",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H03:02",
+      "passage": "當地朋友解釋，在東南亞，鞋子的長度不能超過腳。",
+      "stem": "當地朋友解釋，在東南亞，鞋子的長度不能超過腳。",
+      "question": "當地人認為鞋子應該怎麼樣？",
+      "options": [
+        "不能比腳長",
+        "越大越好",
+        "一定要有鞋帶"
+      ],
+      "answer": "不能比腳長",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H03:03",
+      "passage": "在埃及的公車上，人們喜歡坐別人剛坐過的位子。",
+      "stem": "在埃及的公車上，人們喜歡坐別人剛坐過的位子。",
+      "question": "埃及乘客喜歡哪一種座位？",
+      "options": [
+        "剛有人坐過的",
+        "靠近車門的",
+        "從沒人坐過的"
+      ],
+      "answer": "剛有人坐過的",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:9ec6d999",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%B8%9D%E7%B5%A8%E8%99%9F%E6%BF%BA%E8%A5%AC%E5%B1%88%E5%AB%8C%E5%9F%83%E6%94%9D%E6%B0%8F%E5%80%A8%E5%97%A4%E6%AC%A0%E9%99%8B%E5%AF%A1%E5%97%AF",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第3課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課16個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H03:01",
+      "pattern_ref": "sentence_pattern:115BG6H03:849cae5d",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "光是用（動詞）的都覺得不（形容詞）",
+        "examples": [],
+        "structure": "光是用＋動詞（動作）＋的＋都覺得＋不＋形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "光是用"
+        },
+        {
+          "role": "verb",
+          "label": "動作",
+          "ask": "用什麼方法知道的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "fixed": "都覺得不"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣",
+          "ask": "覺得不怎麼樣？"
+        }
+      ],
+      "explain": "「光是用……的都覺得不……」表示只做一個動作、靠一種感覺，就知道不太好。",
+      "example": {
+        "chunks": [
+          "光是用",
+          "摸",
+          "的",
+          "都覺得不",
+          "平滑"
+        ]
+      },
+      "bank": [
+        {
+          "text": "瞄",
+          "role": "verb"
+        },
+        {
+          "text": "踩",
+          "role": "verb"
+        },
+        {
+          "text": "提",
+          "role": "verb"
+        },
+        {
+          "text": "整齊",
+          "role": "adj"
+        },
+        {
+          "text": "平穩",
+          "role": "adj"
+        },
+        {
+          "text": "輕鬆",
+          "role": "adj"
+        }
+      ],
+      "accepted": [
+        [
+          "光是用",
+          "瞄",
+          "的",
+          "都覺得不",
+          "整齊"
+        ],
+        [
+          "光是用",
+          "踩",
+          "的",
+          "都覺得不",
+          "平穩"
+        ],
+        [
+          "光是用",
+          "提",
+          "的",
+          "都覺得不",
+          "輕鬆"
+        ],
+        [
+          "光是用",
+          "瞄",
+          "的",
+          "都覺得不",
+          "平穩"
+        ],
+        [
+          "光是用",
+          "瞄",
+          "的",
+          "都覺得不",
+          "輕鬆"
+        ],
+        [
+          "光是用",
+          "踩",
+          "的",
+          "都覺得不",
+          "輕鬆"
+        ],
+        [
+          "光是用",
+          "提",
+          "的",
+          "都覺得不",
+          "平穩"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "光是用",
+            "踩",
+            "的",
+            "都覺得不",
+            "整齊"
+          ],
+          "feedback": "順序對了。整不整齊要用眼睛看，換成「瞄」試試。"
+        },
+        {
+          "chunks": [
+            "光是用",
+            "提",
+            "的",
+            "都覺得不",
+            "整齊"
+          ],
+          "feedback": "順序對了。整不整齊要用眼睛看，換成「瞄」試試。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "抽屜裡的文具和紙張亂成一團，小朋友皺著眉看",
+            "prompt": "a child looking at a messy desk drawer with stationery and papers jumbled, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H03-desk"
+          },
+          "image_hint": "看圖：抽屜裡的東西排得怎麼樣？",
+          "answer": [
+            "光是用",
+            "瞄",
+            "的",
+            "都覺得不",
+            "整齊"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "光是用瞄的都覺得不整齊",
+                "correct": true,
+                "feedback": "對！光是用瞄的都覺得不整齊。"
+              },
+              {
+                "text": "光是用踩的都覺得不整齊",
+                "correct": false,
+                "feedback": "抽屜亂不亂要用眼睛看，瞄一眼就知道。"
+              }
+            ]
+          },
+          "scene": "抽屜裡的東西沒有收好。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友走在搖搖晃晃的小木橋上，張開雙手保持平衡",
+            "prompt": "a child walking carefully on a small wobbly wooden plank bridge in a playground, arms spread for balance, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H03-bridge"
+          },
+          "image_hint": "看圖：腳下的木板會怎麼樣？走起來呢？",
+          "answer": [
+            "光是用",
+            "踩",
+            "的",
+            "都覺得不",
+            "平穩"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "光是用踩的都覺得不平穩",
+                "correct": true,
+                "feedback": "對！光是用踩的都覺得不平穩。"
+              },
+              {
+                "text": "光是用踩的都覺得不整齊",
+                "correct": false,
+                "feedback": "木板一直搖晃，說的是穩不穩，不是整不整齊。"
+              }
+            ]
+          },
+          "scene": "腳下的木板一直搖晃。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友用兩手提著一大袋書，身體歪向一邊，表情吃力",
+            "prompt": "a child struggling to lift a cloth tote bag full of thick books with both hands, body leaning, effortful expression, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H03-bag"
+          },
+          "image_hint": "看圖：小朋友用什麼動作拿袋子？看起來輕鬆嗎？",
+          "answer": [
+            "光是用",
+            "提",
+            "的",
+            "都覺得不",
+            "輕鬆"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "光是用提的都覺得不輕鬆",
+                "correct": true,
+                "feedback": "對！光是用提的都覺得不輕鬆。"
+              },
+              {
+                "text": "光是用踩的都覺得不輕鬆",
+                "correct": false,
+                "feedback": "圖裡的小朋友是用手提，不是用腳踩。"
+              }
+            ]
+          },
+          "scene": "袋子裡裝滿了厚厚的書。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H03:db613490",
+      "stem": "文章最後說鞋子大小剛好，你覺得作者想表達什麼？",
+      "answer_hint": "自由回答，例如：他已經懂得當地人的想法，也能接受和自己不同的習慣。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "from_reading_question": "reading_question:115BG6H03:db613490",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H03:own01",
+      "stem": "你聽過或看過哪個地方有特別的生活習慣？你覺得那裡的人為什麼會這樣做？",
+      "answer_hint": "自由回答，例如：日本人搭電車時很安靜，可能是怕吵到別人。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H03:115q6",
+      "stem": "這一課沒有描寫風景，作者把重點放在哪裡？你喜歡這種寫法嗎？",
+      "answer_hint": "自由回答，例如：重點是觀察和體會。我喜歡，因為能知道他的想法怎麼改變。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H03",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "參訪提醒",
+    "situation": "班上要去拜訪一位新住民阿姨的家，老師發了提醒單。",
+    "title": "拜訪提醒單",
+    "passage": "明天下午，我們要到阿姨家認識她故鄉的文化。\n進門前請脫鞋，並把鞋子排好。\n看到不熟悉的食物，不要嗤之以鼻。\n如果有疑問，可以有禮貌的請教。\n欠缺紙筆的同學，請先向老師借。",
+    "signature": "級任老師",
+    "lesson_words": [
+      "嗤之以鼻",
+      "欠缺"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H03:q1",
+        "question": "進門前要做什麼？",
+        "options": [
+          "脫鞋並把鞋子排好",
+          "戴上帽子",
+          "先吃點心"
+        ],
+        "answer": "脫鞋並把鞋子排好",
+        "explanation": "提醒單寫：「進門前請脫鞋，並把鞋子排好。」",
+        "evidence": [
+          "並把鞋子排好"
+        ]
+      },
+      {
+        "id": "application:115BG6H03:q2",
+        "question": "沒有帶紙筆的同學可以怎麼辦？",
+        "options": [
+          "先向老師借",
+          "向阿姨要錢買",
+          "不用做紀錄就回家"
+        ],
+        "answer": "先向老師借",
+        "explanation": "提醒單寫：「欠缺紙筆的同學，請先向老師借。」",
+        "evidence": [
+          "先向老師借"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H03:response",
+      "question": "阿姨端出你沒看過的點心，你會怎麼說？",
+      "options": [
+        "謝謝阿姨，請問這個叫什麼名字？",
+        "看起來好奇怪，我不要。",
+        "你們怎麼吃這種東西？"
+      ],
+      "answer": "謝謝阿姨，請問這個叫什麼名字？",
+      "explanation": "先道謝再請教，是尊重別人文化的好方法。"
+    },
+    "write": {
+      "prompt": "用「雖然……但是……」寫一句，說說嘗試新事物的經驗。",
+      "model": "雖然第一次吃香料飯不習慣，但是後來覺得很香。",
+      "pattern_id": "sentence_pattern:115BG6H03:a613e20c"
+    }
+  }
+}

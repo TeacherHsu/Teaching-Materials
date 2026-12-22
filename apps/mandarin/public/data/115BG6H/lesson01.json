@@ -1,0 +1,2126 @@
+{
+  "lesson_id": "115BG6H01",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "用心看世界"
+  },
+  "lesson_no": 1,
+  "title": "遊走在世界的市場裡",
+  "author": "韓良憶",
+  "blurb": "跟著作者逛一逛各國的傳統市場，看看不同地方的人怎麼過生活。",
+  "characters": [
+    {
+      "char": "遛",
+      "zhuyin": "ㄌㄧㄡˋ",
+      "stroke_count": 14,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "遛狗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=遛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "逛",
+      "zhuyin": "ㄍㄨㄤˋ",
+      "stroke_count": 11,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "閒逛",
+        "逛街",
+        "逛逛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=逛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "繫",
+      "zhuyin": "ㄐㄧˋ",
+      "stroke_count": 19,
+      "radical": "糸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "繫鞋帶"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=繫",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "陌",
+      "zhuyin": "ㄇㄛˋ",
+      "stroke_count": 9,
+      "radical": "阜",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "阡陌",
+        "陌路",
+        "陌生"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=陌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "俐",
+      "zhuyin": "ㄌㄧˋ",
+      "stroke_count": 9,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "伶俐",
+        "俐落"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=俐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "咖",
+      "zhuyin": "ㄎㄚ",
+      "stroke_count": 8,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "咖哩",
+        "咖啡因",
+        "咖啡"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=咖",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "啡",
+      "zhuyin": "ㄈㄟ",
+      "stroke_count": 11,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嗎啡",
+        "咖啡",
+        "咖啡色"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=啡",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "倚",
+      "zhuyin": "ㄧˇ",
+      "stroke_count": 10,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "倚賴",
+        "倚重",
+        "倚靠"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=倚",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "貨",
+      "zhuyin": "ㄏㄨㄛˋ",
+      "stroke_count": 11,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "送貨",
+        "貨車",
+        "貨幣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=貨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "恨",
+      "zhuyin": "ㄏㄣˋ",
+      "stroke_count": 9,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "洩恨",
+        "可恨",
+        "仇恨"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=恨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "贈",
+      "zhuyin": "ㄗㄥˋ",
+      "stroke_count": 19,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "附贈",
+        "捐贈",
+        "贈送"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=贈",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "剌",
+      "zhuyin": "ㄌㄚˋ",
+      "stroke_count": 9,
+      "radical": "刀",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "大剌剌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=剌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "豔",
+      "zhuyin": "ㄧㄢˋ",
+      "stroke_count": 28,
+      "radical": "豆",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鮮豔",
+        "豔陽",
+        "豔麗"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=豔",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "辣",
+      "zhuyin": "ㄌㄚˋ",
+      "stroke_count": 14,
+      "radical": "辛",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "辣味",
+        "辛辣",
+        "辣椒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=辣",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "椒",
+      "zhuyin": "ㄐㄧㄠ",
+      "stroke_count": 12,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "花椒",
+        "青椒",
+        "辣椒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=椒",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "襯",
+      "zhuyin": "ㄔㄣˋ",
+      "stroke_count": 22,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "襯衫",
+        "映襯",
+        "襯托"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=襯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "托",
+      "zhuyin": "ㄊㄨㄛ",
+      "stroke_count": 6,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "摩托車",
+        "烘托",
+        "托育"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=托",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "彰",
+      "zhuyin": "ㄓㄤ",
+      "stroke_count": 14,
+      "radical": "彡",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "表彰",
+        "不彰",
+        "彰化縣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=彰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "購",
+      "zhuyin": "ㄍㄡˋ",
+      "stroke_count": 17,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "訂購",
+        "購物",
+        "購買"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=購",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H01:a01db72e",
+      "word": "遛達",
+      "zhuyin": "ㄌㄧㄡˋ ˙ㄉㄚ",
+      "meaning": "閒逛、散步",
+      "example_sentence": "晚飯後，爸爸陪我到河邊遛達，順便吹吹風。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "115 教專第 6 頁標音；簡編本變體同，CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:d7625bbc",
+      "word": "逛",
+      "zhuyin": "ㄍㄨㄤˋ",
+      "meaning": "遊覽、閒步",
+      "example_sentence": "星期天，我們全家去夜市逛一逛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:f7cd0dfb",
+      "word": "繫",
+      "zhuyin": "ㄐㄧˋ",
+      "meaning": "綁、扣、結",
+      "example_sentence": "出門前，弟弟蹲下來把鞋帶繫好。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:4ef6e679",
+      "word": "陌生",
+      "zhuyin": "ㄇㄛˋ ㄕㄥ",
+      "meaning": "不認識或不熟悉的",
+      "example_sentence": "剛轉學時，四周都是陌生的面孔。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:2cc3d7bb",
+      "word": "俐落",
+      "zhuyin": "ㄌㄧˋ ㄌㄨㄛˋ",
+      "meaning": "言語或動作簡潔明快",
+      "example_sentence": "阿姨切菜的動作很俐落，一下就切好了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:0642583b",
+      "word": "咖啡",
+      "zhuyin": "ㄎㄚ ㄈㄟ",
+      "meaning": "植物名。種子為咖啡原料，焙乾後研成細末可沖泡為飲料",
+      "example_sentence": "早上爸爸泡了一杯咖啡，香味飄滿客廳。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:df6df5da",
+      "word": "倚牆",
+      "zhuyin": "ㄧˇ ㄑㄧㄤˊ",
+      "meaning": "靠著牆壁",
+      "example_sentence": "同學跑累了，倚牆站著休息一會兒。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:63279151",
+      "word": "貨色",
+      "zhuyin": "ㄏㄨㄛˋ ㄙㄜˋ",
+      "meaning": "商品的種類及質料",
+      "example_sentence": "這家店的貨色很齊全，想買的文具都找得到。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:29041675",
+      "word": "恨不得",
+      "zhuyin": "ㄏㄣˋ ㄅㄨˋ ˙ㄉㄜ",
+      "meaning": "巴不得、怨恨不能夠",
+      "example_sentence": "聽到要去校外教學，我恨不得明天快點到。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:21d98fa4",
+      "word": "分贈",
+      "zhuyin": "ㄈㄣ ㄗㄥˋ",
+      "meaning": "分送",
+      "example_sentence": "奶奶把自己種的番茄分贈給鄰居。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:5116740f",
+      "word": "大剌剌",
+      "zhuyin": "ㄉㄚˋ ㄌㄚˋ ㄌㄚˋ",
+      "meaning": "大模大樣",
+      "example_sentence": "小貓大剌剌的躺在書桌正中央睡覺。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:01a2892b",
+      "word": "豔紅",
+      "zhuyin": "ㄧㄢˋ ㄏㄨㄥˊ",
+      "meaning": "鮮豔、華麗的紅色",
+      "example_sentence": "花園裡開滿豔紅的玫瑰，非常顯眼。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:5a89b79d",
+      "word": "辣椒",
+      "zhuyin": "ㄌㄚˋ ㄐㄧㄠ",
+      "meaning": "植物名。夏日開白花，果實大多呈細長型，也有心臟形、燈籠形等",
+      "example_sentence": "媽媽炒菜時加了一點辣椒，香味更濃了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:7da6f501",
+      "word": "襯托",
+      "zhuyin": "ㄔㄣˋ ㄊㄨㄛ",
+      "meaning": "烘托，使主體明顯",
+      "example_sentence": "綠色的葉子襯托著白花，看起來更清新。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:35c00ad9",
+      "word": "相得益彰",
+      "zhuyin": "ㄒㄧㄤ ㄉㄜˊ ㄧˋ ㄓㄤ",
+      "meaning": "彼此互相烘托，更能凸顯出各自的優點",
+      "example_sentence": "好聽的音樂配上優美的舞蹈，真是相得益彰。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H01:26cb7ea9",
+      "word": "購買",
+      "zhuyin": "ㄍㄡˋ ㄇㄞˇ",
+      "meaning": "採買",
+      "example_sentence": "我存了三個月的零用錢，要購買一套故事書。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H01:a25aa28c",
+      "idiom": "視同陌路",
+      "definition": "把對方看成路人一般，與自己毫不相關。",
+      "related_char": "陌",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:155cb3c4",
+      "idiom": "伶牙俐齒",
+      "definition": "形容人口才好，能言善道。",
+      "related_char": "俐",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:2d8863fd",
+      "idiom": "不偏不倚",
+      "definition": "一點也沒有偏差。",
+      "related_char": "倚",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:1af22b04",
+      "idiom": "奇貨可居",
+      "definition": "把稀有難得的貨物囤積起來，以待高價出售。比喻持有某種事物或具有專長的人才作資本，等待時機，以牟取利益。",
+      "related_char": "貨",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:9e2d13b2",
+      "idiom": "相見恨晚",
+      "definition": "遺憾認識得太晚。形容一見如故，意氣相投。",
+      "related_char": "恨",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:803f126b",
+      "idiom": "爭奇鬥豔",
+      "definition": "爭相展現各種新奇豔麗的風貌，以引人注目。",
+      "related_char": "豔",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:87075960",
+      "idiom": "心狠手辣",
+      "definition": "心腸狠毒，手段殘忍。",
+      "related_char": "辣",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:d7b4d9c6",
+      "idiom": "烘雲托月",
+      "definition": "繪畫時渲染雲彩，用以烘托月亮。後比喻不從正面描繪，而從側面點染以烘托出所欲表現的重點。",
+      "related_char": "托",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H01:c7bfa837",
+      "idiom": "惡名昭彰",
+      "definition": "不好的名聲四處流傳，眾人皆知。",
+      "related_char": "彰",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H01:視同陌路:3a594bc3",
+      "idiom_id": "idiom:115BG6H01:a25aa28c",
+      "rewritten": "他們雖然吵了一架，卻沒有視同陌路，隔天又一起打球。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:伶牙俐齒:f44b71cf",
+      "idiom_id": "idiom:115BG6H01:155cb3c4",
+      "rewritten": "妹妹伶牙俐齒，三兩句就把事情說得清清楚楚。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:不偏不倚:f286b550",
+      "idiom_id": "idiom:115BG6H01:2d8863fd",
+      "rewritten": "他瞄準後投出沙包，不偏不倚落進圓圈中央。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:奇貨可居:232b6bef",
+      "idiom_id": "idiom:115BG6H01:1af22b04",
+      "rewritten": "他認為這張舊郵票奇貨可居，想等價錢高了再賣。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:相見恨晚:8ee20b2e",
+      "idiom_id": "idiom:115BG6H01:9e2d13b2",
+      "rewritten": "兩人都愛研究昆蟲，一聊起來就覺得相見恨晚。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:爭奇鬥豔:e39b31b7",
+      "idiom_id": "idiom:115BG6H01:803f126b",
+      "rewritten": "春天的花園裡，各色花朵爭奇鬥豔，美麗極了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:心狠手辣:6f6cb187",
+      "idiom_id": "idiom:115BG6H01:87075960",
+      "rewritten": "童話裡的反派心狠手辣，我很佩服勇敢阻止他的主角。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:烘雲托月:9f731dae",
+      "idiom_id": "idiom:115BG6H01:d7b4d9c6",
+      "rewritten": "畫家先畫深藍的夜空，用烘雲托月的方法讓月亮更亮。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H01:惡名昭彰:7a5f1f11",
+      "idiom_id": "idiom:115BG6H01:c7bfa837",
+      "rewritten": "那家黑心商店惡名昭彰，附近居民都不願意上門。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H01:30470e27",
+      "category": "短語練習",
+      "head": "既明亮又乾淨",
+      "structure": "既+ 形容詞（怎麼樣）＋又＋形容詞（怎麼樣）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "新的圖書館既寬敞又安靜。",
+        "媽媽煮的湯既清爽又好喝。",
+        "這條步道既平坦又涼快。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H01:5734a8dd",
+      "category": "造句練習",
+      "head": "林林總總",
+      "structure": "林林總總",
+      "description": "形容事物種類眾多。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "文具店裡的筆林林總總，讓我挑了好久。",
+        "博覽會上展出林林總總的發明作品。",
+        "社團的活動林林總總，大家可以自由參加。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H01:e981c028",
+      "category": "造句練習",
+      "head": "井然有序",
+      "structure": "井然有序",
+      "description": "條理分明而有秩序。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "圖書館的書排得井然有序，很容易找到。",
+        "同學排隊領午餐，隊伍井然有序。",
+        "哥哥把工具分類收好，抽屜裡井然有序。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H01:239e6e4a",
+      "category": "句型練習",
+      "head": "……固然……但是……",
+      "structure": "轉折複句──（什麼事物）固然（一種狀況），但是（另一種狀況）。",
+      "description": "先承認一件事是真的，再說出不一樣的另一面。",
+      "guide": "",
+      "analysis": "先說一件事的好處或狀況，再用「但是」轉到不同的一面。",
+      "analysis_status": "approved",
+      "examples": [
+        "搭飛機固然很快，但是票價比較高。",
+        "天分固然重要，但是每天練習更不能少。",
+        "手機固然方便，但是看太久眼睛會累。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H01:a8cc448c",
+      "category": "句型練習",
+      "head": "不同的……不同的……都有……",
+      "structure": "並列複句──不同的（什麼地方）、不同的（什麼地方），都有（共同的特色或情況）。",
+      "description": "舉出不同的地方，再說它們共有的特色。",
+      "guide": "",
+      "analysis": "舉兩個不同的地方或情況，再說出它們一樣有的特色。",
+      "analysis_status": "approved",
+      "examples": [
+        "不同的季節、不同的山林，都有迷人的風景。",
+        "不同的國家、不同的節日，都有特別的美食。",
+        "不同的公園、不同的步道，都有好玩的地方。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H01:f14fb554",
+      "figure": "映襯",
+      "note": "把不同或相反的事物放在一起比較，讓特點更明顯。",
+      "example": "別人﹁還在夢鄉﹂，妹妹卻﹁早已起床﹂練習跳繩。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H01:b2b6a045",
+      "figure": "譬喻",
+      "note": "用一個相似的事物打比方，讓人更容易明白。",
+      "example": "市場裡的水果攤﹁像﹂一盒打開的彩色筆，繽紛極了。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H01:659e0f5f",
+      "figure": "設問",
+      "note": "故意用問句表達，引起讀者的注意和思考。",
+      "example": "看到大家互相幫忙打掃，﹁這不就是合作的力量嗎？﹂",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H01:cab6f122",
+      "para_no": 1,
+      "summary": "旅行的最後一天，作者一大早就到那霸市的牧志市場走走。",
+      "structure_role": "愛逛市場的緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "愛逛市場的緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:8c2ab9eb",
+      "para_no": 2,
+      "summary": "在沖繩的三天裡，她每天早上都到市場走一走。",
+      "structure_role": "愛逛市場的緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "愛逛市場的緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:a33ad579",
+      "para_no": 3,
+      "summary": "熱鬧的市場讓她親身感受到當地人真實的日常。",
+      "structure_role": "愛逛市場的緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "愛逛市場的緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:7c64ccb0",
+      "para_no": 4,
+      "summary": "每個城市的市場都不一樣，常常帶來意想不到的新鮮感。",
+      "structure_role": "愛逛市場的緣起",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "愛逛市場的緣起"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:799d3553",
+      "para_no": 5,
+      "summary": "日本市場又亮又乾淨，貨物排得整齊，看得出日本人做事謹慎、守規矩。",
+      "structure_role": "介紹各國的市場",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "介紹各國的市場"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:f724e94e",
+      "para_no": 6,
+      "summary": "義大利的蔬果大剌剌的堆著，顏色卻搭配得好看，充滿熱鬧的美感。",
+      "structure_role": "介紹各國的市場",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "介紹各國的市場"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:4686ac9f",
+      "para_no": 7,
+      "summary": "巴黎人心平氣和的排長隊購買現烤長棍，表現對美味的堅持。",
+      "structure_role": "介紹各國的市場",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "介紹各國的市場"
+    },
+    {
+      "id": "paragraph_summary:115BG6H01:26050c6a",
+      "para_no": 8,
+      "summary": "在各地市場閒逛，讓她彷彿成了當地居民，幾乎忘記自己正在旅行。",
+      "structure_role": "總結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "總結"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H01:cc581764",
+    "gist": "作者走訪沖繩、義大利、法國等地的傳統市場，從商品擺放和人們的舉動，看見不同民族的生活風格。",
+    "theme": "旅行時走進傳統市場，可以貼近當地真實的生活，認識不同的文化特色。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H01:vague",
+        "type": "vague",
+        "text": "課文寫了作者旅行時看到的一些事，讓人很想出去走走。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H01:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹各國有名的風景名勝，還教我們怎麼安排旅行路線。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H01:3c82d301",
+      "stem": "作者出國旅遊時，為什麼特別愛逛傳統市場？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為早上的市場讓她感受到真實又有活力的日常生活。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H01:2587253f",
+      "stem": "在沖繩時，作者一共逛了幾天市場？你從哪裡看出來？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "三天。文章提到她在沖繩停留三天，每天早晨都到市場去。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H01:64dc23ee",
+      "stem": "除了直接說喜歡，文章裡還有哪些地方看得出作者逛市場很開心？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "例如她一到外地就先打聽市場在哪裡，早上也比旅伴先出門。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H01:b6859552",
+      "stem": "作者用比較的寫法表現對市場的喜愛，她拿什麼和市場比較？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "她拿風景名勝和名牌服飾店來比較，覺得市場更真實、更有趣。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H01:4f5e8522",
+      "stem": "依照作者的觀察，各國的市場有什麼相同和不同？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "相同：都能看見當地生活。不同：日本整齊乾淨，義大利色彩熱鬧，法國人排隊買麵包。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H01:30d4540f",
+      "stem": "作者為什麼覺得自己好像也住在那座城市裡？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "因為逛市場時貼近當地人的日常，看見真實的生活樣貌。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H01:c5e3ba4f",
+      "char": "繫",
+      "readings": [
+        {
+          "zhuyin": "ㄐㄧˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「繫鞋帶」義項",
+          "senses": [
+            {
+              "definition": "綁、扣、結。",
+              "examples": [
+                "繫著"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄒㄧˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「聯繫」ㄌㄧㄢˊ ㄒㄧˋ",
+          "senses": [
+            {
+              "definition": "聯綴、連接。",
+              "examples": [
+                "聯繫"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H01:7962d758",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "遛",
+          "zhuyin": "ㄌㄧㄡˋ",
+          "example": "遛狗"
+        },
+        {
+          "char": "溜",
+          "zhuyin": null,
+          "example": "溜冰"
+        },
+        {
+          "char": "餾",
+          "zhuyin": null,
+          "example": "蒸餾"
+        },
+        {
+          "char": "榴",
+          "zhuyin": null,
+          "example": "榴槤"
+        },
+        {
+          "char": "瘤",
+          "zhuyin": null,
+          "example": "毒瘤"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:1eb0c108",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "繫",
+          "zhuyin": "ㄐㄧˋ",
+          "example": "繫著"
+        },
+        {
+          "char": "擊",
+          "zhuyin": null,
+          "example": "擊掌"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:6db2ce49",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "咖",
+          "zhuyin": "ㄎㄚ",
+          "example": "咖哩"
+        },
+        {
+          "char": "枷",
+          "zhuyin": null,
+          "example": "枷鎖"
+        },
+        {
+          "char": "茄",
+          "zhuyin": null,
+          "example": "番茄"
+        },
+        {
+          "char": "賀",
+          "zhuyin": null,
+          "example": "祝賀"
+        },
+        {
+          "char": "駕",
+          "zhuyin": "ㄐㄧㄚˋ",
+          "example": "駕車"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:f9f1166b",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "啡",
+          "zhuyin": "ㄈㄟ",
+          "example": "嗎啡"
+        },
+        {
+          "char": "匪",
+          "zhuyin": null,
+          "example": "搶匪"
+        },
+        {
+          "char": "扉",
+          "zhuyin": null,
+          "example": "扉頁"
+        },
+        {
+          "char": "斐",
+          "zhuyin": null,
+          "example": "斐然成章"
+        },
+        {
+          "char": "緋",
+          "zhuyin": null,
+          "example": "緋聞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:cefa1a05",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "倚",
+          "zhuyin": "ㄧˇ",
+          "example": "倚重"
+        },
+        {
+          "char": "寄",
+          "zhuyin": null,
+          "example": "寄送"
+        },
+        {
+          "char": "綺",
+          "zhuyin": null,
+          "example": "綺麗"
+        },
+        {
+          "char": "騎",
+          "zhuyin": null,
+          "example": "騎馬"
+        },
+        {
+          "char": "畸",
+          "zhuyin": null,
+          "example": "畸形"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:814c94fb",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "貨",
+          "zhuyin": "ㄏㄨㄛˋ",
+          "example": "貨物"
+        },
+        {
+          "char": "貸",
+          "zhuyin": "ㄉㄞˋ",
+          "example": "借貸"
+        },
+        {
+          "char": "資",
+          "zhuyin": null,
+          "example": "資料"
+        },
+        {
+          "char": "賃",
+          "zhuyin": null,
+          "example": "租賃"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:5b3ee978",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "恨",
+          "zhuyin": "ㄏㄣˋ",
+          "example": "憤恨"
+        },
+        {
+          "char": "狠",
+          "zhuyin": null,
+          "example": "凶狠"
+        },
+        {
+          "char": "垠",
+          "zhuyin": null,
+          "example": "一望無垠"
+        },
+        {
+          "char": "根",
+          "zhuyin": null,
+          "example": "根基"
+        },
+        {
+          "char": "痕",
+          "zhuyin": null,
+          "example": "痕跡"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:064b0530",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "贈",
+          "zhuyin": "ㄗㄥˋ",
+          "example": "贈送"
+        },
+        {
+          "char": "僧",
+          "zhuyin": null,
+          "example": "僧侶"
+        },
+        {
+          "char": "層",
+          "zhuyin": null,
+          "example": "層次"
+        },
+        {
+          "char": "增",
+          "zhuyin": null,
+          "example": "增加"
+        },
+        {
+          "char": "憎",
+          "zhuyin": null,
+          "example": "憎恨"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:4e61a453",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "剌",
+          "zhuyin": "ㄌㄚˋ",
+          "example": "大剌剌"
+        },
+        {
+          "char": "刺",
+          "zhuyin": null,
+          "example": "諷刺"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:e9cc3877",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "豔",
+          "zhuyin": "ㄧㄢˋ",
+          "example": "明豔"
+        },
+        {
+          "char": "闔",
+          "zhuyin": null,
+          "example": "闔家"
+        },
+        {
+          "char": "瞌",
+          "zhuyin": null,
+          "example": "瞌睡"
+        },
+        {
+          "char": "嗑",
+          "zhuyin": null,
+          "example": "嗑瓜子"
+        },
+        {
+          "char": "磕",
+          "zhuyin": null,
+          "example": "磕頭"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:fdec5ef0",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "托",
+          "zhuyin": "ㄊㄨㄛ",
+          "example": "托球"
+        },
+        {
+          "char": "託",
+          "zhuyin": null,
+          "example": "寄託"
+        },
+        {
+          "char": "宅",
+          "zhuyin": null,
+          "example": "住宅"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H01:dc0bcc80",
+      "group_no": "12",
+      "chars": [
+        {
+          "char": "購",
+          "zhuyin": "ㄍㄡˋ",
+          "example": "採購"
+        },
+        {
+          "char": "構",
+          "zhuyin": null,
+          "example": "架構"
+        },
+        {
+          "char": "溝",
+          "zhuyin": null,
+          "example": "水溝"
+        },
+        {
+          "char": "講",
+          "zhuyin": null,
+          "example": "演講"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H01:01",
+      "passage": "旅行的最後一天，作者到牧志市場逛逛。",
+      "stem": "旅行的最後一天，作者到牧志市場逛逛。",
+      "question": "作者在旅行最後一天去了哪裡？",
+      "options": [
+        "傳統市場",
+        "百貨公司",
+        "美術館"
+      ],
+      "answer": "傳統市場",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H01:02",
+      "passage": "日本的市場明亮乾淨，貨品排得整整齊齊。",
+      "stem": "日本的市場明亮乾淨，貨品排得整整齊齊。",
+      "question": "日本市場給人什麼印象？",
+      "options": [
+        "整齊又乾淨",
+        "又擠又暗",
+        "商品很少"
+      ],
+      "answer": "整齊又乾淨",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H01:03",
+      "passage": "在巴黎，人們心平氣和的排隊購買剛出爐的長棍麵包。",
+      "stem": "在巴黎，人們心平氣和的排隊購買剛出爐的長棍麵包。",
+      "question": "巴黎人排隊是為了買什麼？",
+      "options": [
+        "長棍麵包",
+        "新鮮海魚",
+        "鮮花"
+      ],
+      "answer": "長棍麵包",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:e3bf7d26",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E9%81%9B%E9%80%9B%E7%B9%AB%E9%99%8C%E4%BF%90%E5%92%96%E5%95%A1%E5%80%9A%E8%B2%A8%E6%81%A8%E8%B4%88%E5%89%8C%E8%B1%94%E8%BE%A3%E6%A4%92%E8%A5%AF%E6%89%98%E5%BD%B0%E8%B3%BC",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第1課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課19個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "missing",
+      "activity": "review-words",
+      "note": "第 1 課沒有前課資料。"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H01:01",
+      "pattern_ref": "sentence_pattern:115BG6H01:30470e27",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "既明亮又乾淨",
+        "examples": [],
+        "structure": "既+ 形容詞（怎麼樣）＋又＋形容詞（怎麼樣）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "既"
+        },
+        {
+          "role": "adj",
+          "label": "一個特點",
+          "ask": "圖裡的東西怎麼樣？"
+        },
+        {
+          "fixed": "又"
+        },
+        {
+          "role": "adj",
+          "label": "另一個特點",
+          "ask": "它還有什麼特點？"
+        }
+      ],
+      "explain": "用「既……又……」把同一樣東西的兩個特點放在一起說。",
+      "example": {
+        "chunks": [
+          "既",
+          "明亮",
+          "又",
+          "乾淨"
+        ]
+      },
+      "bank": [
+        {
+          "text": "寬敞",
+          "role": "adj"
+        },
+        {
+          "text": "明亮",
+          "role": "adj"
+        },
+        {
+          "text": "熱鬧",
+          "role": "adj"
+        },
+        {
+          "text": "好玩",
+          "role": "adj"
+        },
+        {
+          "text": "柔軟",
+          "role": "adj"
+        },
+        {
+          "text": "溫暖",
+          "role": "adj"
+        }
+      ],
+      "accepted": [
+        [
+          "既",
+          "寬敞",
+          "又",
+          "明亮"
+        ],
+        [
+          "既",
+          "寬敞",
+          "又",
+          "熱鬧"
+        ],
+        [
+          "既",
+          "寬敞",
+          "又",
+          "好玩"
+        ],
+        [
+          "既",
+          "明亮",
+          "又",
+          "寬敞"
+        ],
+        [
+          "既",
+          "明亮",
+          "又",
+          "熱鬧"
+        ],
+        [
+          "既",
+          "明亮",
+          "又",
+          "溫暖"
+        ],
+        [
+          "既",
+          "熱鬧",
+          "又",
+          "寬敞"
+        ],
+        [
+          "既",
+          "熱鬧",
+          "又",
+          "明亮"
+        ],
+        [
+          "既",
+          "熱鬧",
+          "又",
+          "好玩"
+        ],
+        [
+          "既",
+          "好玩",
+          "又",
+          "寬敞"
+        ],
+        [
+          "既",
+          "好玩",
+          "又",
+          "熱鬧"
+        ],
+        [
+          "既",
+          "柔軟",
+          "又",
+          "溫暖"
+        ],
+        [
+          "既",
+          "溫暖",
+          "又",
+          "明亮"
+        ],
+        [
+          "既",
+          "溫暖",
+          "又",
+          "柔軟"
+        ],
+        [
+          "既",
+          "寬敞",
+          "又",
+          "溫暖"
+        ],
+        [
+          "既",
+          "溫暖",
+          "又",
+          "寬敞"
+        ],
+        [
+          "既",
+          "熱鬧",
+          "又",
+          "溫暖"
+        ],
+        [
+          "既",
+          "溫暖",
+          "又",
+          "熱鬧"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "既",
+            "寬敞",
+            "又",
+            "寬敞"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        },
+        {
+          "chunks": [
+            "既",
+            "寬敞",
+            "又",
+            "柔軟"
+          ],
+          "feedback": "順序對了。「寬敞」和「柔軟」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "明亮",
+            "又",
+            "明亮"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        },
+        {
+          "chunks": [
+            "既",
+            "明亮",
+            "又",
+            "好玩"
+          ],
+          "feedback": "順序對了。「明亮」和「好玩」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "明亮",
+            "又",
+            "柔軟"
+          ],
+          "feedback": "順序對了。「明亮」和「柔軟」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "熱鬧",
+            "又",
+            "熱鬧"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        },
+        {
+          "chunks": [
+            "既",
+            "熱鬧",
+            "又",
+            "柔軟"
+          ],
+          "feedback": "順序對了。「熱鬧」和「柔軟」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "好玩",
+            "又",
+            "明亮"
+          ],
+          "feedback": "順序對了。「好玩」和「明亮」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "好玩",
+            "又",
+            "好玩"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        },
+        {
+          "chunks": [
+            "既",
+            "好玩",
+            "又",
+            "柔軟"
+          ],
+          "feedback": "順序對了。「好玩」和「柔軟」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "好玩",
+            "又",
+            "溫暖"
+          ],
+          "feedback": "順序對了。「好玩」和「溫暖」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "柔軟",
+            "又",
+            "寬敞"
+          ],
+          "feedback": "順序對了。「柔軟」和「寬敞」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "柔軟",
+            "又",
+            "明亮"
+          ],
+          "feedback": "順序對了。「柔軟」和「明亮」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "柔軟",
+            "又",
+            "熱鬧"
+          ],
+          "feedback": "順序對了。「柔軟」和「熱鬧」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "柔軟",
+            "又",
+            "好玩"
+          ],
+          "feedback": "順序對了。「柔軟」和「好玩」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "柔軟",
+            "又",
+            "柔軟"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        },
+        {
+          "chunks": [
+            "既",
+            "溫暖",
+            "又",
+            "好玩"
+          ],
+          "feedback": "順序對了。「溫暖」和「好玩」很難同時形容同一樣東西，換一個試試。"
+        },
+        {
+          "chunks": [
+            "既",
+            "溫暖",
+            "又",
+            "溫暖"
+          ],
+          "feedback": "順序對了。兩格要用不同的詞，說出兩個特點。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一間很大的教室，陽光從大窗戶照進來",
+            "prompt": "a large spacious classroom with sunlight coming through big windows, a few desks, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H01-room"
+          },
+          "image_hint": "看圖：教室很大嗎？光線怎麼樣？",
+          "answer": [
+            "既",
+            "寬敞",
+            "又",
+            "明亮"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "既寬敞又明亮",
+                "correct": true,
+                "feedback": "對！既寬敞又明亮。"
+              },
+              {
+                "text": "既柔軟又明亮",
+                "correct": false,
+                "feedback": "教室摸起來不會是柔軟的。"
+              }
+            ]
+          },
+          "scene": "教室很大，陽光也很充足。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "夜市裡很多人，小朋友開心的玩套圈圈",
+            "prompt": "a lively night market with many people, a child happily playing a ring toss game, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H01-market"
+          },
+          "image_hint": "看圖：夜市的人多不多？玩起來怎麼樣？",
+          "answer": [
+            "既",
+            "熱鬧",
+            "又",
+            "好玩"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "既熱鬧又好玩",
+                "correct": true,
+                "feedback": "對！既熱鬧又好玩。"
+              },
+              {
+                "text": "既柔軟又熱鬧",
+                "correct": false,
+                "feedback": "夜市不能用「柔軟」來形容。"
+              }
+            ]
+          },
+          "scene": "夜市人很多，遊戲也很有趣。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友蓋著蓬鬆的棉被，露出舒服的笑容",
+            "prompt": "a child smiling comfortably under a fluffy thick quilt in bed, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H01-quilt"
+          },
+          "image_hint": "看圖：小朋友蓋著棉被，摸起來、感覺起來怎麼樣？",
+          "answer": [
+            "既",
+            "柔軟",
+            "又",
+            "溫暖"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "既柔軟又溫暖",
+                "correct": true,
+                "feedback": "對！既柔軟又溫暖。"
+              },
+              {
+                "text": "既寬敞又柔軟",
+                "correct": false,
+                "feedback": "「寬敞」是形容空間很大，不適合形容棉被。"
+              }
+            ]
+          },
+          "scene": "棉被軟軟的，蓋起來很暖。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H01:own01",
+      "stem": "如果你帶外國朋友逛臺灣的市場，你會介紹什麼？為什麼？",
+      "answer_hint": "自由回答，例如：我會介紹水果攤，因為有很多當季水果，顏色很漂亮。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H01:own02",
+      "stem": "你逛過哪一個市場或商店？那裡的什麼景象讓你印象深刻？",
+      "answer_hint": "自由回答，例如：我逛過早市，老闆俐落的切水果，讓我印象深刻。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H01:own03",
+      "stem": "很多遊記寫風景名勝，這一課寫傳統市場。你覺得有什麼不一樣？",
+      "answer_hint": "自由回答，例如：寫市場可以看到當地人每天怎麼生活。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "converted_to_choice": false,
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H01",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "市集公告",
+    "situation": "社區公布欄貼了一張假日小市集的公告。",
+    "title": "假日小市集",
+    "passage": "本週六早上八點，活動中心前舉辦小市集。\n歡迎大家來逛一逛，購買小農種的蔬菜。\n攤位上還有自製辣椒醬，每人可以試吃一小口。\n請自備購物袋，逛完把垃圾帶走。",
+    "signature": "社區發展協會",
+    "lesson_words": [
+      "逛",
+      "購買",
+      "辣椒"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H01:q1",
+        "question": "小市集在什麼時候、什麼地方舉行？",
+        "options": [
+          "本週六早上八點，在活動中心前",
+          "本週日晚上，在學校操場",
+          "本週五中午，在公園門口"
+        ],
+        "answer": "本週六早上八點，在活動中心前",
+        "explanation": "公告寫：「本週六早上八點，活動中心前舉辦小市集。」",
+        "evidence": [
+          "本週六早上八點"
+        ]
+      },
+      {
+        "id": "application:115BG6H01:q2",
+        "question": "去市集要自己帶什麼？",
+        "options": [
+          "購物袋",
+          "桌子",
+          "雨鞋"
+        ],
+        "answer": "購物袋",
+        "explanation": "公告寫：「請自備購物袋」。",
+        "evidence": [
+          "購物袋"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H01:response",
+      "question": "你想試吃辣椒醬，但是怕辣，你會怎麼說？",
+      "options": [
+        "請問可以先給我一點點嗎？我怕太辣。",
+        "我要整罐吃完，快點拿給我。",
+        "這個一定很難吃，我才不要。"
+      ],
+      "answer": "請問可以先給我一點點嗎？我怕太辣。",
+      "explanation": "有禮貌的說出需要，老闆就知道怎麼幫你。"
+    },
+    "write": {
+      "prompt": "用「既……又……」寫一句，形容你喜歡的一個地方。",
+      "model": "學校的操場既寬敞又漂亮。",
+      "pattern_id": "sentence_pattern:115BG6H01:30470e27"
+    }
+  }
+}

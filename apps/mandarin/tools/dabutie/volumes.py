@@ -104,6 +104,21 @@ LAYOUT_KANGXUAN_LOWER = {
     "lesson_text": ("03.國語4下課文word檔",),
 }
 
+# 三下（115BG3H）、六下（115BG6H）：外層同三上有「1.備課資料」，但子資料夾命名不同。
+# 2026-12-22 依 ~/mandarin-work/<冊別>/raw/大補帖-114 實際資料夾逐項核對。
+LAYOUT_G3_LOWER = {
+    **LAYOUT_G3_UPPER,
+    "word_meanings": ("06字義分析",),
+    "structure_map": ("13課文結構表", "PDF檔"),
+}
+LAYOUT_G6_LOWER = {
+    **LAYOUT_G3_UPPER,
+    "word_meanings": ("06字義分析",),
+    "phrases_sentences": ("08各課短語句型練習",),  # 只有 .doc，沒有 PDF 子資料夾
+    "sentence_patterns": ("09句型總表",),
+    "listening": None,  # 六下大補帖沒有聆聽練習
+}
+
 VOLUMES: dict[str, dict] = {
     "115AG3H": {
         "publisher": "翰林", "grade": 3, "term": "上", "label": "翰林三上",
@@ -125,6 +140,20 @@ VOLUMES: dict[str, dict] = {
         "characters_file": "114上下翰林版生字.doc",
         "pedia": "~/mandarin-work/115BG2H/char-reference.json",  # build_char_reference.py 產生
     },
+    "115BG3H": {
+        "publisher": "翰林", "grade": 3, "term": "下", "label": "翰林三下",
+        "lessons": 12, "layout": LAYOUT_G3_LOWER,
+        "characters_file": "114上下翰林版生字.doc",
+        "characters_textbook": "~/mandarin-work/115BG3H/characters-115.json",  # 115 課本生字，優先於 114 大補帖
+        "pedia": "~/mandarin-work/115BG3H/char-reference.json",  # build_char_reference.py 產生
+    },
+    "115BG6H": {
+        "publisher": "翰林", "grade": 6, "term": "下", "label": "翰林六下",
+        "lessons": 9, "layout": LAYOUT_G6_LOWER,
+        "characters_file": "114上下翰林版生字.doc",
+        "characters_textbook": "~/mandarin-work/115BG6H/characters-115.json",  # 115 課本生字，優先於 114 大補帖
+        "pedia": "~/mandarin-work/115BG6H/char-reference.json",  # build_char_reference.py 產生
+    },
     "115BG4K": {
         "publisher": "康軒", "grade": 4, "term": "下", "label": "康軒四下",
         "lessons": 12, "layout": LAYOUT_KANGXUAN_LOWER, "format": "kangxuan",
@@ -144,6 +173,12 @@ def pedia_path(volume: dict) -> Optional[Path]:
     if not name:
         return None
     return Path(name).expanduser() if name.startswith("~") else PEDIA_DIR / name
+
+
+def characters_override(volume: dict) -> Optional[Path]:
+    """當年度課本生字正本的路徑；沒有登記課本生字正本的冊別回傳 None。"""
+    name = volume.get("characters_textbook")
+    return Path(name).expanduser() if name else None
 
 
 def is_kangxuan(volume: dict) -> bool:

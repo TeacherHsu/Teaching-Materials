@@ -1,0 +1,2109 @@
+{
+  "lesson_id": "115BG6H02",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "用心看世界"
+  },
+  "lesson_no": 2,
+  "title": "到不來梅當個樂師吧",
+  "author": "謝哲青",
+  "blurb": "走一趟德國的不來梅，聽聽四隻動物組成樂隊的有趣故事。",
+  "characters": [
+    {
+      "char": "疆",
+      "zhuyin": "ㄐㄧㄤ",
+      "stroke_count": 19,
+      "radical": "田",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "疆土",
+        "疆界",
+        "邊疆"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=疆",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "港",
+      "zhuyin": "ㄍㄤˇ",
+      "stroke_count": 12,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "港都",
+        "漁港",
+        "港口"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=港",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "摒",
+      "zhuyin": "ㄅㄧㄥˋ",
+      "stroke_count": 12,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "摒棄",
+        "摒除"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=摒",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "諺",
+      "zhuyin": "ㄧㄢˋ",
+      "stroke_count": 16,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "諺語",
+        "古諺",
+        "俗諺"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=諺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "罐",
+      "zhuyin": "ㄍㄨㄢˋ",
+      "stroke_count": 24,
+      "radical": "缶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "易開罐",
+        "鐵罐",
+        "罐頭"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=罐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "驢",
+      "zhuyin": "ㄌㄩˊ",
+      "stroke_count": 26,
+      "radical": "馬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "黔驢技窮",
+        "驢子",
+        "毛驢"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=驢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "馱",
+      "zhuyin": "ㄊㄨㄛˊ",
+      "stroke_count": 13,
+      "radical": "馬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "馱運"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=馱",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 課本教專生字造詞與教育部《國語辭典簡編本》（限與本課讀音相同）"
+    },
+    {
+      "char": "衰",
+      "zhuyin": "ㄕㄨㄞ",
+      "stroke_count": 10,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "衰落",
+        "衰敗",
+        "衰退"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=衰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "盜",
+      "zhuyin": "ㄉㄠˋ",
+      "stroke_count": 12,
+      "radical": "皿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "盜取",
+        "海盜",
+        "盜獵"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=盜",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "頤",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 16,
+      "radical": "頁",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "頤養",
+        "頤指氣使"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=頤",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "怖",
+      "zhuyin": "ㄅㄨˋ",
+      "stroke_count": 8,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "可怖",
+        "恐怖",
+        "恐怖片"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=怖",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嘶",
+      "zhuyin": "ㄙ",
+      "stroke_count": 15,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嘶吼",
+        "嘶喊",
+        "嘶啞"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嘶",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "啞",
+      "zhuyin": "ㄧㄚˇ",
+      "stroke_count": 11,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "聾啞",
+        "啞劇",
+        "沙啞"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=啞",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嗓",
+      "zhuyin": "ㄙㄤˇ",
+      "stroke_count": 13,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嗓門",
+        "倒嗓",
+        "嗓音"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嗓",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嚥",
+      "zhuyin": "ㄧㄢˋ",
+      "stroke_count": 19,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "吞嚥",
+        "狼吞虎嚥",
+        "嚥下"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嚥",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "爪",
+      "zhuyin": "ㄓㄨㄚˇ",
+      "stroke_count": 4,
+      "radical": "爪",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "爪子"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=爪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "大腦與語言實驗室生字表（依常用度取前三項，限與本課讀音相同；不足時以本課語詞補足）"
+    },
+    {
+      "char": "梁",
+      "zhuyin": "ㄌㄧㄤˊ",
+      "stroke_count": 11,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鼻梁",
+        "脊梁",
+        "梁柱"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=梁",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "惦",
+      "zhuyin": "ㄉㄧㄢˋ",
+      "stroke_count": 11,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "惦念",
+        "惦記"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=惦",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H02:6f9ee00f",
+      "word": "邊疆",
+      "zhuyin": "ㄅㄧㄢ ㄐㄧㄤ",
+      "meaning": "邊境附近的區域",
+      "example_sentence": "古時候有些士兵離開家鄉，到遙遠的邊疆守衛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:d03c218f",
+      "word": "港口",
+      "zhuyin": "ㄍㄤˇ ㄎㄡˇ",
+      "meaning": "在河、海岸邊設置碼頭，便於船隻停泊、乘客上下和貨物裝卸的地方",
+      "example_sentence": "清晨的港口停著好幾艘漁船。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:f266823a",
+      "word": "摒除",
+      "zhuyin": "ㄅㄧㄥˋ ㄔㄨˊ",
+      "meaning": "排除",
+      "example_sentence": "考試前，我先摒除雜念，專心看題目。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:2d2f2566",
+      "word": "俗諺",
+      "zhuyin": "ㄙㄨˊ ㄧㄢˋ",
+      "meaning": "民間流傳，具有說理、勸誡等作用的通俗話語",
+      "example_sentence": "俗諺說：「早起的鳥兒有蟲吃。」",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:d845d6ef",
+      "word": "罐子",
+      "zhuyin": "ㄍㄨㄢˋ ˙ㄗ",
+      "meaning": "用來裝盛物品的筒狀容器",
+      "example_sentence": "媽媽把餅乾裝進罐子裡，才不會變軟。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:73eac0b0",
+      "word": "驢子",
+      "zhuyin": "ㄌㄩˊ ˙ㄗ",
+      "meaning": "哺乳動物。外形像馬而體形較小，耳朵較長，毛多為灰色、褐色，尾部像牛尾。性溫馴，能負物及供坐騎",
+      "example_sentence": "這頭驢子幫主人把蔬菜運到市場。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:689c2533",
+      "word": "馱",
+      "zhuyin": "ㄊㄨㄛˊ",
+      "meaning": "背負、背載",
+      "example_sentence": "小馬馱著兩袋米，慢慢走上山坡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:c3c08f32",
+      "word": "衰老",
+      "zhuyin": "ㄕㄨㄞ ㄌㄠˇ",
+      "meaning": "體貌老化，精力耗損",
+      "example_sentence": "家裡的老狗漸漸衰老，走路比以前慢了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:8be24179",
+      "word": "強盜",
+      "zhuyin": "ㄑㄧㄤˊ ㄉㄠˋ",
+      "meaning": "用暴力強奪他人財物的人",
+      "example_sentence": "故事中的強盜嚇得丟下東西就逃走了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:cb2848c6",
+      "word": "大快朵頤",
+      "zhuyin": "ㄉㄚˋ ㄎㄨㄞˋ ㄉㄨㄛˇ ㄧˊ",
+      "meaning": "指愉快的咀嚼食物的樣子",
+      "example_sentence": "運動會結束後，大家圍著披薩大快朵頤。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:e73ae3e0",
+      "word": "恐怖",
+      "zhuyin": "ㄎㄨㄥˇ ㄅㄨˋ",
+      "meaning": "可怕、害怕",
+      "example_sentence": "弟弟覺得打雷聲很恐怖，趕快靠到媽媽身邊。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:d1c40bc3",
+      "word": "嘶啞",
+      "zhuyin": "ㄙ ㄧㄚˇ",
+      "meaning": "聲音低沉沙啞",
+      "example_sentence": "我幫班上加油太用力，聲音都嘶啞了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:247a459d",
+      "word": "嗓音",
+      "zhuyin": "ㄙㄤˇ ㄧㄣ",
+      "meaning": "喉嚨所發出的聲音",
+      "example_sentence": "她的嗓音清亮，很適合朗讀詩歌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:8c71bb23",
+      "word": "狼吞虎嚥",
+      "zhuyin": "ㄌㄤˊ ㄊㄨㄣ ㄏㄨˇ ㄧㄢˋ",
+      "meaning": "形容吃東西又猛又急",
+      "example_sentence": "吃飯不要狼吞虎嚥，慢慢嚼才好消化。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:c91e9f71",
+      "word": "爪子",
+      "zhuyin": "ㄓㄨㄚˇ ˙ㄗ",
+      "meaning": "動物的尖甲腳趾",
+      "example_sentence": "小貓伸出爪子，輕輕撥動毛線球。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:71329300",
+      "word": "梁上",
+      "zhuyin": "ㄌㄧㄤˊ ㄕㄤˋ",
+      "meaning": "支撐屋頂的橫木上面",
+      "example_sentence": "燕子在屋子的梁上築了一個小巢。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H02:442f64d6",
+      "word": "惦記",
+      "zhuyin": "ㄉㄧㄢˋ ㄐㄧˋ",
+      "meaning": "思念、掛念",
+      "example_sentence": "姊姊到外地讀書，我每天都惦記著她。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H02:ca8f109b",
+      "idiom": "萬壽無疆",
+      "definition": "疆，界限。萬壽無疆為祝人健康長壽的頌語。",
+      "related_char": "疆",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:cd32bb92",
+      "idiom": "黔驢技窮",
+      "definition": "比喻人拙劣的技能已經用完，再也無計可施了。",
+      "related_char": "驢",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:a669a51e",
+      "idiom": "未老先衰",
+      "definition": "還不到老年，體力精神就已衰頹。",
+      "related_char": "衰",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:560e7d87",
+      "idiom": "掩耳盜鈴",
+      "definition": "掩住耳朵去偷鈴。比喻自欺欺人。",
+      "related_char": "盜",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:bcdc4fa9",
+      "idiom": "頤指氣使",
+      "definition": "形容指使別人時的傲慢模樣。",
+      "related_char": "頤",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:19ba8064",
+      "idiom": "聲嘶力竭",
+      "definition": "聲音嘶啞，力氣用盡。形容因喊叫過度而精疲力盡的樣子。",
+      "related_char": "嘶",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:6e80cefb",
+      "idiom": "啞口無言",
+      "definition": "遭人質問或駁斥時沉默不語或無言以對。",
+      "related_char": "啞",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:d4f08505",
+      "idiom": "細嚼慢嚥",
+      "definition": "把食物嚼碎，再慢慢的吞下去。",
+      "related_char": "嚥",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H02:f44386df",
+      "idiom": "餘音繞梁",
+      "definition": "餘音環繞屋梁旋轉不去。形容音樂美妙感人，餘味不絕。",
+      "related_char": "梁",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H02:萬壽無疆:36cacb88",
+      "idiom_id": "idiom:115BG6H02:ca8f109b",
+      "rewritten": "爺爺八十大壽，我們祝他身體健康、萬壽無疆。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:黔驢技窮:9d6ae848",
+      "idiom_id": "idiom:115BG6H02:cd32bb92",
+      "rewritten": "他的魔術只會那一招，再表演下去就黔驢技窮了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:未老先衰:fc536434",
+      "idiom_id": "idiom:115BG6H02:a669a51e",
+      "rewritten": "哥哥常熬夜又不運動，媽媽擔心他未老先衰。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:掩耳盜鈴:a9573779",
+      "idiom_id": "idiom:115BG6H02:560e7d87",
+      "rewritten": "以為閉上眼睛功課就會消失，根本是掩耳盜鈴。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:頤指氣使:725c668f",
+      "idiom_id": "idiom:115BG6H02:bcdc4fa9",
+      "rewritten": "當小組長要好好商量，不可以對組員頤指氣使。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:聲嘶力竭:fcc1da40",
+      "idiom_id": "idiom:115BG6H02:19ba8064",
+      "rewritten": "接力賽時，啦啦隊喊得聲嘶力竭，替選手打氣。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:啞口無言:be8bf1f6",
+      "idiom_id": "idiom:115BG6H02:6e80cefb",
+      "rewritten": "弟弟說沒吃蛋糕，被發現嘴角有奶油，就啞口無言了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:細嚼慢嚥:85f562f8",
+      "idiom_id": "idiom:115BG6H02:d4f08505",
+      "rewritten": "醫生提醒我吃飯要細嚼慢嚥，胃才不會太累。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H02:餘音繞梁:c4a13c88",
+      "idiom_id": "idiom:115BG6H02:f44386df",
+      "rewritten": "合唱團的歌聲太動人，結束後彷彿餘音繞梁。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H02:1a76c137",
+      "category": "短語練習",
+      "head": "（動詞）（四字形容詞）的（名詞）",
+      "structure": "動詞（動作）+ 四字形容詞（怎麼樣）+ 的+ 名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "聆聽叮叮咚咚的琴聲。",
+        "欣賞花花綠綠的風景。",
+        "觀看熱熱鬧鬧的表演。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:38c06b37",
+      "category": "短語練習",
+      "head": "（名詞）與（名詞）交會的（名詞）",
+      "structure": "名詞（事物）＋與＋名詞（事物）＋交會的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "陽光與海風交會的沙灘。",
+        "傳統與現代交會的街道。",
+        "歌聲與掌聲交會的夜晚。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:3eea6b1e",
+      "category": "造句練習",
+      "head": "驕傲",
+      "structure": "驕傲",
+      "description": "（1）傲慢自大。（2）自豪。也指感到自豪的人或事物。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "妹妹第一次自己騎腳踏車，臉上滿是驕傲。",
+        "我們班得到整潔獎，大家都覺得很驕傲。",
+        "就算考得好也不要驕傲，還是要繼續努力。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:415c3e94",
+      "category": "造句練習",
+      "head": "安身立命",
+      "structure": "安身立命",
+      "description": "生活有著落，精神上有所寄託。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "叔叔學會修車的本領，找到安身立命的工作。",
+        "這座小鎮讓許多新來的人找到安身立命的地方。",
+        "他喜歡教書，把學校當成安身立命的地方。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:99f2aeba",
+      "category": "造句練習",
+      "head": "家喻戶曉",
+      "structure": "家喻戶曉",
+      "description": "家家戶戶都知道，形容事情或名聲傳布極廣。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "媽祖遶境是臺灣家喻戶曉的民俗活動。",
+        "這首兒歌家喻戶曉，大家都會哼幾句。",
+        "垃圾分類要做到家喻戶曉，需要大家宣導。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:b8d3a60d",
+      "category": "造句練習",
+      "head": "惦記",
+      "structure": "惦記",
+      "description": "思念、掛念。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "出門旅行時，姊姊一直惦記著家裡的小魚。",
+        "畢業很久了，老師還惦記著我們。",
+        "外婆惦記著我的感冒，打電話來關心。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:53285292",
+      "category": "句型練習",
+      "head": "所有……都可以……",
+      "structure": "條件複句──所有（符合條件的事物），都可以（做什麼事）。",
+      "description": "只要符合條件，每一個都能這樣做。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "所有借書證有效的人，都可以到圖書館借書。",
+        "所有完成報名的同學，都可以參加闖關活動。",
+        "所有乾淨的紙類，都可以放進回收箱。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:05fe0dae",
+      "category": "句型練習",
+      "head": "只要……就……",
+      "structure": "條件複句──只要（什麼條件），就（產生什麼結果）。",
+      "description": "做到前面的條件，後面的結果就會出現。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "只要天氣放晴，我們就能去操場打球。",
+        "只要每天讀一點，詞彙就會慢慢增加。",
+        "只要大家合作，教室很快就能打掃乾淨。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H02:adf9f057",
+      "category": "句型練習",
+      "head": "……是……還是……",
+      "structure": "選擇複句──（什麼事），是（第一種情況）， 還是（第二種情況）？",
+      "description": "提出兩種可能，想一想是哪一種。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "週末你是想去爬山，還是去看展覽？",
+        "這道題目是要用加法，還是減法？",
+        "遇到難題時，你是馬上問人，還是先自己想一想？"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H02:b29c0ca5",
+      "figure": "映襯",
+      "note": "把不同或相反的事物放在一起比較，讓特點更明顯。",
+      "example": "操場上﹁鑼鼓喧天﹂，圖書館裡卻﹁安安靜靜﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:868edfe5",
+      "figure": "類疊",
+      "note": "讓同一個字、詞或句子反覆出現，增加節奏和語氣。",
+      "example": "﹁一朵朵﹂小花在風中點頭，好像在打招呼。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:912e1063",
+      "figure": "轉化",
+      "note": "把事物寫得像人，或像另一種東西，讓畫面更生動。",
+      "example": "清晨的鬧鐘﹁催促﹂著我趕快起床。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:4b6624d3",
+      "figure": "頂真",
+      "note": "用前一句結尾的詞當下一句開頭，讀起來一句接一句。",
+      "example": "山下有一座﹁小鎮﹂，﹁小鎮﹂裡有一條熱鬧的老街。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:68a82bd8",
+      "figure": "誇飾",
+      "note": "故意說得比實際誇張，讓感受更強烈。",
+      "example": "奶奶種的西瓜大得﹁全校的人都吃不完﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:d4174c83",
+      "figure": "摹寫",
+      "note": "把看到、聽到、聞到、摸到的感覺仔細寫出來。",
+      "example": "公雞﹁喔喔喔﹂的叫聲，把整個村子喚醒了。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H02:a276180a",
+      "figure": "排比",
+      "note": "把三個以上結構相似的句子排在一起，加強語氣。",
+      "example": "圖書館﹁是安靜的教室，是知識的寶庫，是大家的好朋友﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H02:448cf305",
+      "para_no": 1,
+      "summary": "格林兄弟和他們整理的童話，讓德國人感到驕傲。",
+      "structure_role": "童話與城市連結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "童話與城市連結"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:3879beb1",
+      "para_no": 2,
+      "summary": "愛聽故事的作者沿著童話大道，走到夢想與現實相遇的港口城市不來梅。",
+      "structure_role": "童話與城市連結",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "童話與城市連結"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:7efd8389",
+      "para_no": 3,
+      "summary": "港口城市不來梅容易找到工作，還流傳一句諷刺人的俗諺，說誰都能來這裡當樂師。",
+      "structure_role": "城市的背景",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "城市的背景"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:3975047e",
+      "para_no": 4,
+      "summary": "市政廳旁立著四隻動物疊羅漢的塑像，作者介紹它的位置和樣子。",
+      "structure_role": "城市的背景",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "城市的背景"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:edf7f79e",
+      "para_no": 5,
+      "summary": "驢子老得不能工作，農夫不想再養牠，牠就決定到不來梅當樂師。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:18873cd2",
+      "para_no": 6,
+      "summary": "驢子路上邀請老狗、老貓和公雞同行，牠們用歌聲嚇跑強盜，飽餐一頓。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:493ccb22",
+      "para_no": 7,
+      "summary": "四隻動物合力趕走回來查看的強盜，從此在小屋過著開心的日子。",
+      "structure_role": "故事內容",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "故事內容"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:cffe0069",
+      "para_no": 8,
+      "summary": "故事收進格林童話後廣為流傳，不來梅人還為動物們立了塑像。",
+      "structure_role": "作者的感想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "作者的感想"
+    },
+    {
+      "id": "paragraph_summary:115BG6H02:413c99cd",
+      "para_no": 9,
+      "summary": "作者認為只要別忘記最初的純真，日子也能像童話一樣美好。",
+      "structure_role": "作者的感想",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 9,
+      "structure_block": "作者的感想"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H02:2882c119",
+    "gist": "作者到不來梅旅行，介紹這座城市和四隻動物組樂隊的童話，並想一想童話和現實生活的關係。",
+    "theme": "不忘記原本的純真，日子就能像童話的結局，過得美好又快樂。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H02:vague",
+        "type": "vague",
+        "text": "課文寫了一次旅行和一個故事，讀起來很有趣。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H02:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹德國有哪些樂器，還教我們怎麼成為一位樂師。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H02:8aaab434",
+      "stem": "故事為什麼這麼吸引作者？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "因為故事能帶他認識高低起伏、充滿變化的世界。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H02:ffc991bc",
+      "stem": "不來梅在德國的哪裡？你是怎麼知道的？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "在德國西北邊，是一座港口城市。可以從文章的介紹和路線圖看出來。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H02:89b6910f",
+      "stem": "「到不來梅當樂師」這句話帶有嘲笑的意思，嘲笑的是誰？為什麼？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "嘲笑城裡有錢的商人。有人覺得他們不懂欣賞，隨便演奏也能拿到錢。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H02:71bb8e60",
+      "stem": "四隻動物唱歌好聽嗎？從哪裡看得出來？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "不好聽。屋裡的強盜聽到後嚇得逃跑，可見聲音很嚇人。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H02:333621f5",
+      "stem": "作者為什麼會懷疑童話是不是全是編出來的？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "動物會唱歌很像虛構，可是城裡又真的立了牠們的塑像，讓人想探究。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H02:feebeb5d",
+      "char": "啞",
+      "readings": [
+        {
+          "zhuyin": "ㄧㄚˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「沙啞」ㄕㄚ ㄧㄚˇ",
+          "senses": [
+            {
+              "definition": "聲音低沉不圓潤。",
+              "examples": [
+                "沙啞"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄧㄚ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「啞啞學語」",
+          "senses": [
+            {
+              "definition": "形容小兒學說話的聲音。",
+              "examples": [
+                "啞啞學語"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H02:6589d42b",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "疆",
+          "zhuyin": "ㄐㄧㄤ",
+          "example": "疆界"
+        },
+        {
+          "char": "僵",
+          "zhuyin": null,
+          "example": "僵持"
+        },
+        {
+          "char": "薑",
+          "zhuyin": null,
+          "example": "生薑"
+        },
+        {
+          "char": "殭",
+          "zhuyin": null,
+          "example": "殭屍"
+        },
+        {
+          "char": "韁",
+          "zhuyin": null,
+          "example": "韁繩"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:4ce5809d",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "港",
+          "zhuyin": "ㄍㄤˇ",
+          "example": "港灣"
+        },
+        {
+          "char": "巷",
+          "zhuyin": null,
+          "example": "巷口"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:027a37d7",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "諺",
+          "zhuyin": "ㄧㄢˋ",
+          "example": "諺語"
+        },
+        {
+          "char": "顏",
+          "zhuyin": null,
+          "example": "顏色"
+        },
+        {
+          "char": "彥",
+          "zhuyin": null,
+          "example": "邦彥"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:06816946",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "罐",
+          "zhuyin": "ㄍㄨㄢˋ",
+          "example": "鐵罐"
+        },
+        {
+          "char": "勸",
+          "zhuyin": null,
+          "example": "勸告"
+        },
+        {
+          "char": "灌",
+          "zhuyin": null,
+          "example": "灌溉"
+        },
+        {
+          "char": "觀",
+          "zhuyin": null,
+          "example": "觀念"
+        },
+        {
+          "char": "權",
+          "zhuyin": null,
+          "example": "權力"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:a36e33ec",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "驢",
+          "zhuyin": "ㄌㄩˊ",
+          "example": "驢子"
+        },
+        {
+          "char": "爐",
+          "zhuyin": null,
+          "example": "火爐"
+        },
+        {
+          "char": "蘆",
+          "zhuyin": null,
+          "example": "蘆筍"
+        },
+        {
+          "char": "廬",
+          "zhuyin": null,
+          "example": "茅廬"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:c8645796",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "衰",
+          "zhuyin": "ㄕㄨㄞ",
+          "example": "衰退"
+        },
+        {
+          "char": "衷",
+          "zhuyin": "ㄓㄨㄥ",
+          "example": "由衷"
+        },
+        {
+          "char": "哀",
+          "zhuyin": null,
+          "example": "悲哀"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:44cd4ef4",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "嘶",
+          "zhuyin": "ㄙ",
+          "example": "嘶吼"
+        },
+        {
+          "char": "撕",
+          "zhuyin": null,
+          "example": "撕裂"
+        },
+        {
+          "char": "廝",
+          "zhuyin": null,
+          "example": "廝守"
+        },
+        {
+          "char": "斯",
+          "zhuyin": null,
+          "example": "斯文"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:1650fafe",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "嗓",
+          "zhuyin": "ㄙㄤˇ",
+          "example": "嗓子"
+        },
+        {
+          "char": "桑",
+          "zhuyin": null,
+          "example": "桑樹"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:8d711321",
+      "group_no": "10",
+      "chars": [
+        {
+          "char": "爪",
+          "zhuyin": "ㄓㄨㄚˇ",
+          "example": "爪子"
+        },
+        {
+          "char": "抓",
+          "zhuyin": null,
+          "example": "抓癢"
+        },
+        {
+          "char": "爬",
+          "zhuyin": null,
+          "example": "爬牆"
+        },
+        {
+          "char": "瓜",
+          "zhuyin": null,
+          "example": "瓜熟蒂落"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H02:6fc71024",
+      "group_no": "11",
+      "chars": [
+        {
+          "char": "梁",
+          "zhuyin": "ㄌㄧㄤˊ",
+          "example": "棟梁"
+        },
+        {
+          "char": "染",
+          "zhuyin": null,
+          "example": "染色"
+        },
+        {
+          "char": "柒",
+          "zhuyin": null,
+          "example": "柒拾元"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H02:01",
+      "passage": "愛聽故事的作者，沿著童話大道來到不來梅。",
+      "stem": "愛聽故事的作者，沿著童話大道來到不來梅。",
+      "question": "作者沿著哪一條路來到不來梅？",
+      "options": [
+        "童話大道",
+        "海邊小路",
+        "高速公路"
+      ],
+      "answer": "童話大道",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H02:02",
+      "passage": "驢子老了，不能再幫農夫工作，牠決定到不來梅當樂師。",
+      "stem": "驢子老了，不能再幫農夫工作，牠決定到不來梅當樂師。",
+      "question": "驢子想去不來梅做什麼？",
+      "options": [
+        "當樂師",
+        "當廚師",
+        "看醫生"
+      ],
+      "answer": "當樂師",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    },
+    {
+      "id": "listening:115BG6H02:03",
+      "passage": "四隻動物合力嚇跑強盜，從此在小屋快樂生活。",
+      "stem": "四隻動物合力嚇跑強盜，從此在小屋快樂生活。",
+      "question": "最後住進小屋的是誰？",
+      "options": [
+        "四隻動物",
+        "一群強盜",
+        "一位農夫"
+      ],
+      "answer": "四隻動物",
+      "status": "approved",
+      "source": "original（教師自撰）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:35f2de94",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%96%86%E6%B8%AF%E6%91%92%E8%AB%BA%E7%BD%90%E9%A9%A2%E9%A6%B1%E8%A1%B0%E7%9B%9C%E9%A0%A4%E6%80%96%E5%98%B6%E5%95%9E%E5%97%93%E5%9A%A5%E7%88%AA%E6%A2%81%E6%83%A6",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第2課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課18個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H02:01",
+      "pattern_ref": "sentence_pattern:115BG6H02:1a76c137",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "（動詞）（四字形容詞）的（名詞）",
+        "examples": [],
+        "structure": "動詞（動作）+ 四字形容詞（怎麼樣）+ 的+ 名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "動作",
+          "ask": "你在做什麼？"
+        },
+        {
+          "role": "adj",
+          "label": "怎麼樣的",
+          "ask": "它是什麼樣子或聲音？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "noun",
+          "label": "事物",
+          "ask": "對象是什麼？"
+        }
+      ],
+      "explain": "先說動作，再用四個字形容，後面接「的」和事物。",
+      "example": {
+        "chunks": [
+          "欣賞",
+          "熱熱鬧鬧",
+          "的",
+          "表演"
+        ]
+      },
+      "bank": [
+        {
+          "text": "欣賞",
+          "role": "verb"
+        },
+        {
+          "text": "聆聽",
+          "role": "verb"
+        },
+        {
+          "text": "觀看",
+          "role": "verb"
+        },
+        {
+          "text": "熱熱鬧鬧",
+          "role": "adj"
+        },
+        {
+          "text": "花花綠綠",
+          "role": "adj"
+        },
+        {
+          "text": "叮叮咚咚",
+          "role": "adj"
+        },
+        {
+          "text": "表演",
+          "role": "noun"
+        },
+        {
+          "text": "風景",
+          "role": "noun"
+        },
+        {
+          "text": "琴聲",
+          "role": "noun"
+        }
+      ],
+      "accepted": [
+        [
+          "欣賞",
+          "熱熱鬧鬧",
+          "的",
+          "表演"
+        ],
+        [
+          "欣賞",
+          "花花綠綠",
+          "的",
+          "風景"
+        ],
+        [
+          "欣賞",
+          "叮叮咚咚",
+          "的",
+          "琴聲"
+        ],
+        [
+          "聆聽",
+          "熱熱鬧鬧",
+          "的",
+          "表演"
+        ],
+        [
+          "聆聽",
+          "叮叮咚咚",
+          "的",
+          "表演"
+        ],
+        [
+          "聆聽",
+          "叮叮咚咚",
+          "的",
+          "琴聲"
+        ],
+        [
+          "觀看",
+          "熱熱鬧鬧",
+          "的",
+          "表演"
+        ],
+        [
+          "觀看",
+          "花花綠綠",
+          "的",
+          "風景"
+        ],
+        [
+          "欣賞",
+          "叮叮咚咚",
+          "的",
+          "表演"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "欣賞",
+            "熱熱鬧鬧",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。想一想：風景會是「熱熱鬧鬧」的嗎？"
+        },
+        {
+          "chunks": [
+            "欣賞",
+            "熱熱鬧鬧",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。想一想：琴聲會是「熱熱鬧鬧」的嗎？"
+        },
+        {
+          "chunks": [
+            "欣賞",
+            "花花綠綠",
+            "的",
+            "表演"
+          ],
+          "feedback": "順序對了。想一想：表演會是「花花綠綠」的嗎？"
+        },
+        {
+          "chunks": [
+            "欣賞",
+            "花花綠綠",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。想一想：琴聲會是「花花綠綠」的嗎？"
+        },
+        {
+          "chunks": [
+            "欣賞",
+            "叮叮咚咚",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。「叮叮咚咚」是聲音，不適合形容風景。"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "熱熱鬧鬧",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。風景要用眼睛看，不太用「聆聽」。"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "熱熱鬧鬧",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。想一想：琴聲會是「熱熱鬧鬧」的嗎？"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "花花綠綠",
+            "的",
+            "表演"
+          ],
+          "feedback": "順序對了。「花花綠綠」是眼睛看到的顏色，耳朵聽不到，換個詞試試。"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "花花綠綠",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。風景要用眼睛看，不太用「聆聽」。"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "花花綠綠",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。想一想：琴聲會是「花花綠綠」的嗎？"
+        },
+        {
+          "chunks": [
+            "聆聽",
+            "叮叮咚咚",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。「叮叮咚咚」是聲音，不適合形容風景。"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "熱熱鬧鬧",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。想一想：風景會是「熱熱鬧鬧」的嗎？"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "熱熱鬧鬧",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。琴聲用耳朵聽，不能用「觀看」。"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "花花綠綠",
+            "的",
+            "表演"
+          ],
+          "feedback": "順序對了。想一想：表演會是「花花綠綠」的嗎？"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "花花綠綠",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。琴聲用耳朵聽，不能用「觀看」。"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "叮叮咚咚",
+            "的",
+            "表演"
+          ],
+          "feedback": "順序對了。「叮叮咚咚」是聲音，要用耳朵聽，換成「聆聽」試試。"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "叮叮咚咚",
+            "的",
+            "風景"
+          ],
+          "feedback": "順序對了。「叮叮咚咚」是聲音，不適合形容風景。"
+        },
+        {
+          "chunks": [
+            "觀看",
+            "叮叮咚咚",
+            "的",
+            "琴聲"
+          ],
+          "feedback": "順序對了。琴聲用耳朵聽，不能用「觀看」。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友看著臺上很多人打鼓跳舞",
+            "prompt": "children watching a lively stage performance with drummers and dancers, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H02-show"
+          },
+          "image_hint": "看圖：小朋友在看什麼？場面熱不熱鬧？",
+          "answer": [
+            "觀看",
+            "熱熱鬧鬧",
+            "的",
+            "表演"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "觀看熱熱鬧鬧的表演",
+                "correct": true,
+                "feedback": "對！觀看熱熱鬧鬧的表演。"
+              },
+              {
+                "text": "觀看叮叮咚咚的表演",
+                "correct": false,
+                "feedback": "圖裡是又打鼓又跳舞的熱鬧場面，用「熱熱鬧鬧」更合適。"
+              }
+            ]
+          },
+          "scene": "臺上的表演很熱鬧。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "女孩站在開滿各色花朵的山坡上",
+            "prompt": "a girl enjoying a hillside covered with flowers of many colors, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H02-flower"
+          },
+          "image_hint": "看圖：山坡上有很多顏色，她在欣賞什麼？",
+          "answer": [
+            "欣賞",
+            "花花綠綠",
+            "的",
+            "風景"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "欣賞花花綠綠的風景",
+                "correct": true,
+                "feedback": "對！欣賞花花綠綠的風景。"
+              },
+              {
+                "text": "聆聽花花綠綠的風景",
+                "correct": false,
+                "feedback": "風景用眼睛看，要說「欣賞」。"
+              }
+            ]
+          },
+          "scene": "山坡上的花色彩很多。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "男孩閉著眼睛聽姊姊彈鋼琴",
+            "prompt": "a boy with closed eyes listening to his older sister playing the piano, music notes floating, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG6H02-piano"
+          },
+          "image_hint": "看圖：耳朵聽到了什麼聲音？",
+          "answer": [
+            "聆聽",
+            "叮叮咚咚",
+            "的",
+            "琴聲"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "聆聽叮叮咚咚的琴聲",
+                "correct": true,
+                "feedback": "對！聆聽叮叮咚咚的琴聲。"
+              },
+              {
+                "text": "觀看叮叮咚咚的琴聲",
+                "correct": false,
+                "feedback": "琴聲是用耳朵聽的。"
+              }
+            ]
+          },
+          "scene": "姊姊彈琴，弟弟專心聽。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H02:own01",
+      "stem": "你聽過哪一個故事，讓你很想到故事發生的地方看一看？",
+      "answer_hint": "自由回答，例如：我聽過小美人魚的故事，所以想去海邊看看。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H02:c5e778a2",
+      "stem": "請用一個詞形容四隻動物的遭遇，並說出課文裡的理由。",
+      "answer_hint": "自由回答，例如：幸運。因為牠們只是唱歌，就嚇走強盜、有了新家。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H02:35b79a7a",
+      "stem": "請用一個詞形容故事裡強盜的遭遇，並說出課文裡的理由。",
+      "answer_hint": "自由回答，例如：倒楣。因為他們還沒弄清楚狀況，就嚇得丟下小屋逃走。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問（開放題改寫）；CF 2026-12-22 核准",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H02",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "活動邀請",
+    "situation": "班上準備舉辦說故事時間，黑板旁貼了邀請單。",
+    "title": "故事分享會",
+    "passage": "星期五下午，我們要舉辦故事分享會。\n請選一個家喻戶曉的故事，練習三分鐘。\n可以自己做面具，扮成驢子或其他角色。\n說話時不用大喊，以免嗓音嘶啞。",
+    "signature": "班長",
+    "lesson_words": [
+      "驢子",
+      "嗓音",
+      "嘶啞"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H02:q1",
+        "question": "分享會要準備什麼故事？",
+        "options": [
+          "大家都很熟悉的故事",
+          "自己昨晚的夢",
+          "一篇新聞報導"
+        ],
+        "answer": "大家都很熟悉的故事",
+        "explanation": "邀請單寫：「請選一個家喻戶曉的故事」。",
+        "evidence": [
+          "的故事"
+        ]
+      },
+      {
+        "id": "application:115BG6H02:q2",
+        "question": "為什麼說話時不用大喊？",
+        "options": [
+          "怕聲音變得嘶啞",
+          "怕吵醒小狗",
+          "怕面具掉下來"
+        ],
+        "answer": "怕聲音變得嘶啞",
+        "explanation": "邀請單寫：「以免嗓音嘶啞」。",
+        "evidence": [
+          "以免嗓音嘶啞"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H02:response",
+      "question": "同學上臺忘詞，很緊張。你可以說哪一句？",
+      "options": [
+        "沒關係，慢慢想，我們等你。",
+        "快一點啦，大家都在等。",
+        "這麼簡單也會忘記喔？"
+      ],
+      "answer": "沒關係，慢慢想，我們等你。",
+      "explanation": "鼓勵的話能讓同學安心，更有勇氣說下去。"
+    },
+    "write": {
+      "prompt": "用「只要……就……」寫一句，說說怎樣可以把故事說好。",
+      "model": "只要多練習幾次，我說故事就不會緊張。",
+      "pattern_id": "sentence_pattern:115BG6H02:05fe0dae"
+    }
+  }
+}

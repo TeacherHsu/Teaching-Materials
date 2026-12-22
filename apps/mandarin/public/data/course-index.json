@@ -558,7 +558,7 @@
     },
     {
       "grade": 3,
-      "label": "翰林三上",
+      "label": "翰林三上、翰林三下",
       "volumes": [
         {
           "code": "115AG3H",
@@ -735,6 +735,92 @@
                   "title": "課文偵探密室",
                   "description": "找線索、排事件、解機關，用證據破案（1 人或小組；單課／跨課）",
                   "url": "../Chinese/Review-Games/detective.html?g=G3A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "115BG3H",
+          "publisher": "翰林",
+          "term": "下",
+          "label": "115 學年下學期",
+          "units": [
+            {
+              "no": 1,
+              "title": "三下國語課程",
+              "lessons": [
+                {
+                  "lesson_id": "115BG3H01",
+                  "lesson_no": 1,
+                  "title": "拔不起來的筆",
+                  "data": "data/115BG3H/lesson01.json"
+                },
+                {
+                  "lesson_id": "115BG3H02",
+                  "lesson_no": 2,
+                  "title": "還差一點",
+                  "data": "data/115BG3H/lesson02.json"
+                },
+                {
+                  "lesson_id": "115BG3H03",
+                  "lesson_no": 3,
+                  "title": "用膝蓋跳舞的女孩",
+                  "data": "data/115BG3H/lesson03.json"
+                },
+                {
+                  "lesson_id": "115BG3H04",
+                  "lesson_no": 4,
+                  "title": "靜靜的淡水河",
+                  "data": "data/115BG3H/lesson04.json"
+                },
+                {
+                  "lesson_id": "115BG3H05",
+                  "lesson_no": 5,
+                  "title": "茶鄉鹿谷",
+                  "data": "data/115BG3H/lesson05.json"
+                },
+                {
+                  "lesson_id": "115BG3H06",
+                  "lesson_no": 6,
+                  "title": "月世界之旅",
+                  "data": "data/115BG3H/lesson06.json"
+                },
+                {
+                  "lesson_id": "115BG3H07",
+                  "lesson_no": 7,
+                  "title": "做泡菜",
+                  "data": "data/115BG3H/lesson07.json"
+                },
+                {
+                  "lesson_id": "115BG3H08",
+                  "lesson_no": 8,
+                  "title": "行人的守護者",
+                  "data": "data/115BG3H/lesson08.json"
+                },
+                {
+                  "lesson_id": "115BG3H09",
+                  "lesson_no": 9,
+                  "title": "就愛兩兩在一起",
+                  "data": "data/115BG3H/lesson09.json"
+                },
+                {
+                  "lesson_id": "115BG3H10",
+                  "lesson_no": 10,
+                  "title": "飛行員和小王子",
+                  "data": "data/115BG3H/lesson10.json"
+                },
+                {
+                  "lesson_id": "115BG3H11",
+                  "lesson_no": 11,
+                  "title": "畫龍點睛",
+                  "data": "data/115BG3H/lesson11.json"
+                },
+                {
+                  "lesson_id": "115BG3H12",
+                  "lesson_no": 12,
+                  "title": "掉進一個兔子洞",
+                  "data": "data/115BG3H/lesson12.json"
                 }
               ]
             }
@@ -1060,7 +1146,7 @@
     },
     {
       "grade": 6,
-      "label": "翰林六上",
+      "label": "翰林六上、翰林六下",
       "volumes": [
         {
           "code": "115AG6H",
@@ -1237,6 +1323,74 @@
                   "title": "課文偵探密室",
                   "description": "找線索、排事件、解機關，用證據破案（1 人或小組；單課／跨課）",
                   "url": "../Chinese/Review-Games/detective.html?g=G6A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "115BG6H",
+          "publisher": "翰林",
+          "term": "下",
+          "label": "115 學年下學期",
+          "units": [
+            {
+              "no": 1,
+              "title": "六下國語課程",
+              "lessons": [
+                {
+                  "lesson_id": "115BG6H01",
+                  "lesson_no": 1,
+                  "title": "遊走在世界的市場裡",
+                  "data": "data/115BG6H/lesson01.json"
+                },
+                {
+                  "lesson_id": "115BG6H02",
+                  "lesson_no": 2,
+                  "title": "到不來梅當個樂師吧",
+                  "data": "data/115BG6H/lesson02.json"
+                },
+                {
+                  "lesson_id": "115BG6H03",
+                  "lesson_no": 3,
+                  "title": "大小剛好的鞋子",
+                  "data": "data/115BG6H/lesson03.json"
+                },
+                {
+                  "lesson_id": "115BG6H04",
+                  "lesson_no": 4,
+                  "title": "王戎辨苦李",
+                  "data": "data/115BG6H/lesson04.json"
+                },
+                {
+                  "lesson_id": "115BG6H05",
+                  "lesson_no": 5,
+                  "title": "童年•夏日•棉花糖",
+                  "data": "data/115BG6H/lesson05.json"
+                },
+                {
+                  "lesson_id": "115BG6H06",
+                  "lesson_no": 6,
+                  "title": "會發光的約定",
+                  "data": "data/115BG6H/lesson06.json"
+                },
+                {
+                  "lesson_id": "115BG6H07",
+                  "lesson_no": 7,
+                  "title": "你為何而學",
+                  "data": "data/115BG6H/lesson07.json"
+                },
+                {
+                  "lesson_id": "115BG6H08",
+                  "lesson_no": 8,
+                  "title": "我的武俠大夢",
+                  "data": "data/115BG6H/lesson08.json"
+                },
+                {
+                  "lesson_id": "115BG6H09",
+                  "lesson_no": 9,
+                  "title": "雛鳥試飛",
+                  "data": "data/115BG6H/lesson09.json"
                 }
               ]
             }

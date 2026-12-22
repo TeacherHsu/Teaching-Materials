@@ -59,7 +59,7 @@ def _apply_upsert(lesson_key: str, lesson: dict, rewrites: list[dict], fields: l
             if f in rw:
                 item[f] = rw[f]
         item["status"] = "draft"
-        item.setdefault("source", "original:draft（教師自撰，無對應大補帖來源）")
+        item.setdefault("source", "original:draft（自編聽力題）")
         applied += 1
     return applied
 

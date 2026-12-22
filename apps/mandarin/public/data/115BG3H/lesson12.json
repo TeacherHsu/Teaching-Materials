@@ -1,0 +1,1896 @@
+{
+  "lesson_id": "115BG3H12",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 4,
+    "title": "奇幻故事屋"
+  },
+  "lesson_no": 12,
+  "title": "掉進一個兔子洞",
+  "author": "林芳萍",
+  "blurb": "跟著愛麗絲跳進洞裡，看看變大變小的奇幻冒險。",
+  "characters": [
+    {
+      "char": "夏",
+      "zhuyin": "ㄒㄧㄚˋ",
+      "stroke_count": 10,
+      "radical": "夊",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "夏令營",
+        "夏天",
+        "夏日"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=夏",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "午",
+      "zhuyin": "ㄨˇ",
+      "stroke_count": 4,
+      "radical": "十",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "午睡",
+        "午後",
+        "下午"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=午",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "聊",
+      "zhuyin": "ㄌㄧㄠˊ",
+      "stroke_count": 11,
+      "radical": "耳",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "閒聊",
+        "聊天",
+        "無聊"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=聊",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "幻",
+      "zhuyin": "ㄏㄨㄢˋ",
+      "stroke_count": 4,
+      "radical": "幺",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "變幻",
+        "幻想",
+        "奇幻"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=幻",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "糕",
+      "zhuyin": "ㄍㄠ",
+      "stroke_count": 16,
+      "radical": "米",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "年糕",
+        "糕點",
+        "蛋糕"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=糕",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "跌",
+      "zhuyin": "ㄉㄧㄝˊ",
+      "stroke_count": 12,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "跌落",
+        "跌倒",
+        "下跌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=跌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "央",
+      "zhuyin": "ㄧㄤ",
+      "stroke_count": 5,
+      "radical": "大",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "央求",
+        "中央",
+        "中央山脈"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=央",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "咦",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 9,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "咦"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=咦",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "槌",
+      "zhuyin": "ㄔㄨㄟˊ",
+      "stroke_count": 14,
+      "radical": "木",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "棒槌",
+        "槌子",
+        "木槌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=槌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "賽",
+      "zhuyin": "ㄙㄞˋ",
+      "stroke_count": 17,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "比賽",
+        "賽事",
+        "賽跑"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=賽",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "牌",
+      "zhuyin": "ㄆㄞˊ",
+      "stroke_count": 12,
+      "radical": "片",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "冒牌",
+        "牌子",
+        "金牌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=牌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "后",
+      "zhuyin": "ㄏㄡˋ",
+      "stroke_count": 6,
+      "radical": "口",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "影后",
+        "皇后",
+        "王后"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=后",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "脾",
+      "zhuyin": "ㄆㄧˊ",
+      "stroke_count": 12,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "脾臟",
+        "脾氣",
+        "發脾氣"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=脾",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "夢",
+      "zhuyin": "ㄇㄥˋ",
+      "stroke_count": 14,
+      "radical": "夕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "白日夢",
+        "夢想",
+        "圓夢"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=夢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "兵",
+      "zhuyin": "ㄅㄧㄥ",
+      "stroke_count": 7,
+      "radical": "八",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "兵器",
+        "兵法",
+        "士兵"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=兵",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H12:af11105d",
+      "word": "夏天",
+      "zhuyin": "ㄒㄧㄚˋ ㄊㄧㄢ",
+      "meaning": "一年四季中的第二個季節",
+      "example_sentence": "夏天很熱，我喜歡吃西瓜。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:dc11344f",
+      "word": "午後",
+      "zhuyin": "ㄨˇ ㄏㄡˋ",
+      "meaning": "正午以後",
+      "example_sentence": "午後的陽光照進教室，暖暖的。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:1b0b7390",
+      "word": "無聊",
+      "zhuyin": "ㄨˊ ㄌㄧㄠˊ",
+      "meaning": "煩悶、精神空虛，沒有依賴寄託",
+      "example_sentence": "下雨天不能出去玩，弟弟覺得好無聊。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:b98befad",
+      "word": "奇幻",
+      "zhuyin": "ㄑㄧˊ ㄏㄨㄢˋ",
+      "meaning": "非常神奇，好像夢幻一般",
+      "example_sentence": "這部卡通裡有會說話的樹，很奇幻。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:48e32086",
+      "word": "蛋糕",
+      "zhuyin": "ㄉㄢˋ ㄍㄠ",
+      "meaning": "用雞蛋、麵粉、糖、香料等和勻烘烤製成的糕點。",
+      "example_sentence": "生日那天，我們一起分蛋糕。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:d11b6526",
+      "word": "跌",
+      "zhuyin": "ㄉㄧㄝˊ",
+      "meaning": "失足摔倒",
+      "example_sentence": "妹妹走太快，差一點跌一跤。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:272d5363",
+      "word": "中央",
+      "zhuyin": "ㄓㄨㄥ ㄧㄤ",
+      "meaning": "中間或中心地方",
+      "example_sentence": "老師把花瓶放在桌子中央。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:5b0e5590",
+      "word": "咦",
+      "zhuyin": "ㄧˊ",
+      "meaning": "嘆詞。表示驚訝、疑問的語氣",
+      "example_sentence": "咦，我的橡皮擦怎麼跑到這裡了？",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:8f48f5b0",
+      "word": "槌球賽",
+      "zhuyin": "ㄔㄨㄟˊ ㄑㄧㄡˊ ㄙㄞˋ",
+      "meaning": "一種球類運動。用木槌擊球，使球按順序搥進場中所設置的球門，以最後擊中終點柱算進球得分",
+      "example_sentence": "假日公園有槌球賽，爺爺也去參加。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:ed18ed33",
+      "word": "紙牌",
+      "zhuyin": "ㄓˇ ㄆㄞˊ",
+      "meaning": "紙製的娛樂用品",
+      "example_sentence": "吃完飯，我們全家一起玩紙牌。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:71680fa5",
+      "word": "王后",
+      "zhuyin": "ㄨㄤˊ ㄏㄡˋ",
+      "meaning": "國王的妻子",
+      "example_sentence": "故事裡的王后戴著一頂金色皇冠。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:f577d8ec",
+      "word": "脾氣",
+      "zhuyin": "ㄆㄧˊ ㄑㄧˋ",
+      "meaning": "人的性情、習性",
+      "example_sentence": "哥哥的脾氣很好，很少大聲說話。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:b3434b51",
+      "word": "夢",
+      "zhuyin": "ㄇㄥˋ",
+      "meaning": "睡眠時因腦部的意識活動，而引起的幻覺、幻象",
+      "example_sentence": "昨天晚上我做了一個飛上天的夢。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H12:f40e7681",
+      "word": "士兵",
+      "zhuyin": "ㄕˋ ㄅㄧㄥ",
+      "meaning": "軍隊中基層的戰士",
+      "example_sentence": "城門口的士兵站得很直。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H12:063d2aa7",
+      "idiom": "民不聊生",
+      "definition": "形容百姓生活非常困苦。",
+      "related_char": "聊",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H12:b4079e95",
+      "idiom": "變幻莫測",
+      "definition": "變化多端，不可預測。",
+      "related_char": "幻",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H12:b3818ef8",
+      "idiom": "金字招牌",
+      "definition": "商店用金粉塗寫的招牌。比喻良好的信譽。",
+      "related_char": "牌",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H12:27397b66",
+      "idiom": "沁人心脾",
+      "definition": "滲透到人的心肝脾臟。形容感受深刻，清新舒適的感受直抵心田。",
+      "related_char": "脾",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H12:0519dc25",
+      "idiom": "夢寐以求",
+      "definition": "形容願望強烈、迫切。",
+      "related_char": "夢",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H12:63e8396e",
+      "idiom": "兵荒馬亂",
+      "definition": "形容戰爭所造成的混亂景象。",
+      "related_char": "兵",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H12:民不聊生:43355ae9",
+      "idiom_id": "idiom:115BG3H12:063d2aa7",
+      "rewritten": "很久以前鬧旱災，田裡沒有收成，百姓民不聊生。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H12:變幻莫測:440c2f85",
+      "idiom_id": "idiom:115BG3H12:b4079e95",
+      "rewritten": "山上的天氣變幻莫測，一下出太陽，一下又起霧。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H12:金字招牌:3bf85ba3",
+      "idiom_id": "idiom:115BG3H12:b3818ef8",
+      "rewritten": "這家麵包店用料實在，是街上的金字招牌。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H12:沁人心脾:e0204077",
+      "idiom_id": "idiom:115BG3H12:27397b66",
+      "rewritten": "清晨走進樹林，花香沁人心脾，讓人好舒服。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H12:夢寐以求:f3be6f85",
+      "idiom_id": "idiom:115BG3H12:0519dc25",
+      "rewritten": "我終於騎上夢寐以求的腳踏車，開心極了。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H12:兵荒馬亂:673ffdec",
+      "idiom_id": "idiom:115BG3H12:63e8396e",
+      "rewritten": "故事裡兵荒馬亂，一家人仍然互相照顧。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H12:141d7bd3",
+      "category": "短語練習",
+      "head": "一喝身體就變小",
+      "structure": "一＋動詞（動作）＋名詞（事物）＋就＋動詞（發生變化）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一吹氣球就變大",
+        "一按電燈就變亮",
+        "一澆水花就抬頭"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H12:4af5e619",
+      "category": "造句練習",
+      "head": "奇幻",
+      "structure": "奇幻",
+      "description": "非常神奇，好像夢幻一般。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "故事裡有一座會飛的奇幻城堡。",
+        "燈光一閃一閃，舞臺看起來很奇幻。",
+        "睡前聽了奇幻故事，我夢見會唱歌的魚。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H12:c5d925f0",
+      "category": "造句練習",
+      "head": "永遠",
+      "structure": "永遠",
+      "description": "時間副詞「永遠」連接兩個分句，表示上面情況導致永遠的結果。",
+      "guide": "",
+      "analysis": "先寫一樣特別的東西，再用「永遠」說出一直不變的結果。",
+      "analysis_status": "approved",
+      "examples": [
+        "一臺壞掉的鬧鐘，鈴聲永遠響個不停。",
+        "一籃神奇的麵包，大家永遠吃不完。",
+        "一棵會長糖果的樹，樹下永遠很熱鬧。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H12:b02dfd81",
+      "figure": "轉化",
+      "note": "把東西寫得像人一樣，或寫成另一種樣子。",
+      "example": "窗簾被風一吹，﹁開心的跳起舞﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H12:52950579",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "星星在天上﹁一閃一閃﹂的眨眼睛。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H12:4cf9fbd9",
+      "figure": "譬喻",
+      "note": "用相似的東西來比方，讓人更容易懂。",
+      "example": "蓬蓬的白雲﹁像棉花糖﹂一樣軟。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H12:529a7c6a",
+      "figure": "設問",
+      "note": "故意用問句來說話，引起讀者注意，讓人想一想。",
+      "example": "﹁是誰敲了門呢？﹂原來是送信的叔叔。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H12:b8970971",
+      "para_no": 1,
+      "summary": "夏天午後正無聊，一隻會說話又看錶的兔子跑過，愛麗絲好奇的跟著跳進洞裡。",
+      "structure_role": "起因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "起因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:ea243fe7",
+      "para_no": 2,
+      "summary": "她照著字條喝了飲料、吃了蛋糕，身體一下縮小，一下又長高。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:026b9e97",
+      "para_no": 3,
+      "summary": "長高的她哭了起來，淚水積成水池，多多鳥和其他動物也跌進去。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:b2e268fa",
+      "para_no": 4,
+      "summary": "她抬頭看見一隻愛笑的貓坐在樹上，身體不見了，笑聲還在。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:98411bec",
+      "para_no": 5,
+      "summary": "接著有永遠停在六點的下午茶，還有用紅鶴和刺蝟玩的槌球賽。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:4dbe276c",
+      "para_no": 6,
+      "summary": "到了紙牌王國，脾氣很壞的王后說，不聽話的人都要受罰。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 6,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H12:f8e4244a",
+      "para_no": 7,
+      "summary": "紙牌士兵追過來時她伸手一推，才發現只是落葉，原來這趟經歷是一場夢。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H12:1abb8712",
+    "gist": "愛麗絲跟著一隻會說話的兔子掉進洞中，遇到許多奇幻的事，最後醒來，才知道剛才只是在做夢。",
+    "theme": "跟著愛麗絲走進夢裡的奇幻世界。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H12:vague",
+        "type": "vague",
+        "text": "課文寫了一個小女孩遇到的事，讀起來很新鮮。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H12:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹怎麼做蛋糕和下午茶，還教我們怎麼招待客人。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H12:393e2ec6",
+      "stem": "愛麗絲是在什麼時候、跟著誰、從哪裡到了奇幻世界？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "夏天的午後，跟著一隻兔子，從兔子洞進去。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H12:2eeac4b8",
+      "stem": "愛麗絲在奇幻世界遇到哪些事？請說出兩、三件。",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "例如：身體變大變小、看到消失的貓、參加下午茶和槌球賽。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H12:409d5b31",
+      "stem": "眼淚池是怎麼出現的？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "愛麗絲身體變大後哭了，眼淚很多，就積成水池。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H12:92d3332d",
+      "stem": "這個故事有可能真的發生嗎？說出你的理由。",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "自由回答，例如：是夢境，因為現實中人不會忽大忽小。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H12:0867371e",
+      "stem": "哪些地方讓你知道，兔子洞裡和我們的世界不一樣？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "例如：兔子會看錶說話、身體變大變小、貓消失卻聽得到笑聲。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H12:e1dde451",
+      "stem": "如果你也掉進兔子洞，你想遇到什麼神奇的事？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：遇到會唱歌的大樹，摘下來的葉子變成餅乾。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H12:90fb4d1f",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "午",
+          "zhuyin": "ㄨˇ",
+          "example": "下午"
+        },
+        {
+          "char": "年",
+          "zhuyin": null,
+          "example": "年代"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:7ed62c3b",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "聊",
+          "zhuyin": "ㄌㄧㄠˊ",
+          "example": "聊天"
+        },
+        {
+          "char": "柳",
+          "zhuyin": null,
+          "example": "柳橙"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:a3725c5a",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "幻",
+          "zhuyin": "ㄏㄨㄢˋ",
+          "example": "幻影"
+        },
+        {
+          "char": "幼",
+          "zhuyin": null,
+          "example": "幼小"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:39392925",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "跌",
+          "zhuyin": "ㄉㄧㄝˊ",
+          "example": "跌倒"
+        },
+        {
+          "char": "秩",
+          "zhuyin": "ㄓˋ",
+          "example": "秩序"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:2be344f7",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "央",
+          "zhuyin": "ㄧㄤ",
+          "example": "央求"
+        },
+        {
+          "char": "映",
+          "zhuyin": "ㄧㄥˋ",
+          "example": "映照"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:34fe9e68",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "賽",
+          "zhuyin": "ㄙㄞˋ",
+          "example": "比賽"
+        },
+        {
+          "char": "塞",
+          "zhuyin": null,
+          "example": "要塞"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:549f6274",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "牌",
+          "zhuyin": "ㄆㄞˊ",
+          "example": "車牌"
+        },
+        {
+          "char": "脾",
+          "zhuyin": "ㄆㄧˊ",
+          "example": "脾氣"
+        },
+        {
+          "char": "啤",
+          "zhuyin": null,
+          "example": "啤酒"
+        },
+        {
+          "char": "碑",
+          "zhuyin": null,
+          "example": "口碑"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H12:e6ecf0c9",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "兵",
+          "zhuyin": "ㄅㄧㄥ",
+          "example": "兵器"
+        },
+        {
+          "char": "丘",
+          "zhuyin": "ㄑㄧㄡ",
+          "example": "土丘"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H12:01",
+      "passage": "夏天午後，愛麗絲覺得很無聊，忽然看見一隻兔子邊說話邊看錶。",
+      "stem": "夏天午後，愛麗絲覺得很無聊，忽然看見一隻兔子邊說話邊看錶。",
+      "question": "兔子一邊說話，一邊做什麼？",
+      "options": [
+        "看手錶",
+        "吃蛋糕",
+        "睡午覺"
+      ],
+      "answer": "看手錶",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H12:02",
+      "passage": "愛麗絲喝了瓶子裡的東西，身體變小；吃了蛋糕，又變大了。",
+      "stem": "愛麗絲喝了瓶子裡的東西，身體變小；吃了蛋糕，又變大了。",
+      "question": "愛麗絲吃了蛋糕後怎麼樣？",
+      "options": [
+        "身體變大",
+        "身體變小",
+        "立刻睡著"
+      ],
+      "answer": "身體變大",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H12:03",
+      "passage": "最後愛麗絲醒過來，看見飄下來的落葉，知道剛才只是一場夢。",
+      "stem": "最後愛麗絲醒過來，看見飄下來的落葉，知道剛才只是一場夢。",
+      "question": "最後愛麗絲發現什麼？",
+      "options": [
+        "剛才是一場夢",
+        "兔子住在樹上",
+        "王后送她禮物"
+      ],
+      "answer": "剛才是一場夢",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ],
+      "8": [
+        "守",
+        "者",
+        "展",
+        "潑",
+        "談",
+        "秩",
+        "邁",
+        "疾",
+        "徐",
+        "伐",
+        "挺",
+        "胸",
+        "某",
+        "扮",
+        "造"
+      ],
+      "9": [
+        "慣",
+        "較",
+        "圍",
+        "餐",
+        "套",
+        "扁",
+        "房",
+        "廚",
+        "煮",
+        "端",
+        "免",
+        "取",
+        "化"
+      ],
+      "10": [
+        "無",
+        "際",
+        "幅",
+        "帽",
+        "圖",
+        "蛇",
+        "鯨",
+        "瞪",
+        "呆",
+        "揮",
+        "寵",
+        "既",
+        "胃",
+        "瞧",
+        "拇"
+      ],
+      "11": [
+        "維",
+        "肖",
+        "佛",
+        "寺",
+        "梁",
+        "尚",
+        "困",
+        "鷹",
+        "邀",
+        "逼",
+        "孫",
+        "追",
+        "相",
+        "朗",
+        "蹤",
+        "糞"
+      ],
+      "12": [
+        "夏",
+        "午",
+        "聊",
+        "幻",
+        "糕",
+        "跌",
+        "央",
+        "咦",
+        "槌",
+        "賽",
+        "牌",
+        "后",
+        "脾",
+        "夢",
+        "兵"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:95dfae6c",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E5%A4%8F%E5%8D%88%E8%81%8A%E5%B9%BB%E7%B3%95%E8%B7%8C%E5%A4%AE%E5%92%A6%E6%A7%8C%E8%B3%BD%E7%89%8C%E5%90%8E%E8%84%BE%E5%A4%A2%E5%85%B5",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第12課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H12:01",
+      "pattern_ref": "sentence_pattern:115BG3H12:141d7bd3",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "一喝身體就變小",
+        "examples": [],
+        "structure": "一＋動詞（動作）＋名詞（事物）＋就＋動詞（發生變化）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "一"
+        },
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "做了什麼動作？"
+        },
+        {
+          "role": "thing",
+          "label": "什麼東西",
+          "ask": "哪一個東西會改變？"
+        },
+        {
+          "fixed": "就"
+        },
+        {
+          "role": "change",
+          "label": "變怎樣",
+          "ask": "結果變成怎樣？"
+        }
+      ],
+      "explain": "先說「一」加動作，再說會改變的東西，最後用「就」說出變化。",
+      "example": {
+        "chunks": [
+          "一",
+          "喝",
+          "身體",
+          "就",
+          "變小"
+        ]
+      },
+      "bank": [
+        {
+          "text": "喝",
+          "role": "verb"
+        },
+        {
+          "text": "吹",
+          "role": "verb"
+        },
+        {
+          "text": "按",
+          "role": "verb"
+        },
+        {
+          "text": "身體",
+          "role": "thing"
+        },
+        {
+          "text": "氣球",
+          "role": "thing"
+        },
+        {
+          "text": "電燈",
+          "role": "thing"
+        },
+        {
+          "text": "變小",
+          "role": "change"
+        },
+        {
+          "text": "變大",
+          "role": "change"
+        },
+        {
+          "text": "變亮",
+          "role": "change"
+        }
+      ],
+      "accepted": [
+        [
+          "一",
+          "喝",
+          "身體",
+          "就",
+          "變小"
+        ],
+        [
+          "一",
+          "喝",
+          "身體",
+          "就",
+          "變大"
+        ],
+        [
+          "一",
+          "吹",
+          "氣球",
+          "就",
+          "變大"
+        ],
+        [
+          "一",
+          "按",
+          "電燈",
+          "就",
+          "變亮"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "身體",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一喝身體就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "氣球",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一喝氣球就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "氣球",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一喝氣球就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "氣球",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一喝氣球就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "電燈",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一喝電燈就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "電燈",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一喝電燈就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "喝",
+            "電燈",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一喝電燈就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "身體",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一吹身體就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "身體",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一吹身體就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "身體",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一吹身體就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "氣球",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一吹氣球就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "氣球",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一吹氣球就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "電燈",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一吹電燈就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "電燈",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一吹電燈就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "吹",
+            "電燈",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一吹電燈就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "身體",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一按身體就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "身體",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一按身體就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "身體",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一按身體就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "氣球",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一按氣球就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "氣球",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一按氣球就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "氣球",
+            "就",
+            "變亮"
+          ],
+          "feedback": "順序對了。「一按氣球就變亮」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "電燈",
+            "就",
+            "變小"
+          ],
+          "feedback": "順序對了。「一按電燈就變小」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        },
+        {
+          "chunks": [
+            "一",
+            "按",
+            "電燈",
+            "就",
+            "變大"
+          ],
+          "feedback": "順序對了。「一按電燈就變大」搭配起來怪怪的。想想這個動作能不能讓東西變成那樣。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "童話裡的小女孩喝下飲料後變得很小",
+            "prompt": "a storybook girl drinking from a small bottle and becoming tiny next to a table leg, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H12-shrink"
+          },
+          "image_hint": "看圖：喝了以後，身體怎麼了？",
+          "answer": [
+            "一",
+            "喝",
+            "身體",
+            "就",
+            "變小"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一喝身體就變小",
+                "correct": true,
+                "feedback": "對！一喝身體就變小。"
+              },
+              {
+                "text": "一吹氣球就變大",
+                "correct": false,
+                "feedback": "圖裡沒有氣球，是女孩喝了飲料變小。"
+              }
+            ]
+          },
+          "scene": "童話裡神奇的飲料。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友用力吹氣球，氣球鼓起來",
+            "prompt": "a child blowing up a balloon that is getting bigger, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H12-balloon"
+          },
+          "image_hint": "看圖：他對氣球做什麼？氣球怎麼了？",
+          "answer": [
+            "一",
+            "吹",
+            "氣球",
+            "就",
+            "變大"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一吹氣球就變大",
+                "correct": true,
+                "feedback": "對！一吹氣球就變大。"
+              },
+              {
+                "text": "一按電燈就變亮",
+                "correct": false,
+                "feedback": "圖裡是在吹氣球，沒有按開關。"
+              }
+            ]
+          },
+          "scene": "氣球越吹越鼓。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友按下牆上的開關，電燈亮起來",
+            "prompt": "a child pressing a wall switch and a lamp lighting up, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H12-light"
+          },
+          "image_hint": "看圖：按下開關後，電燈怎麼了？",
+          "answer": [
+            "一",
+            "按",
+            "電燈",
+            "就",
+            "變亮"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "一按電燈就變亮",
+                "correct": true,
+                "feedback": "對！一按電燈就變亮。"
+              },
+              {
+                "text": "一吹氣球就變大",
+                "correct": false,
+                "feedback": "圖裡是按開關讓燈亮起來。"
+              }
+            ]
+          },
+          "scene": "手指按下開關。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H12:own01",
+      "stem": "如果你喝了會讓身體變小的飲料，你想去哪裡看看？",
+      "answer_hint": "自由回答，例如：我想鑽進花園，看看螞蟻的家。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H12:own02",
+      "stem": "你做過最有趣的夢是什麼？和大家說一說。",
+      "answer_hint": "自由回答，例如：我夢見自己在雲上散步，醒來還想再睡一次。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H12",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "活動通知",
+    "situation": "班上要演故事，你收到一張通知。",
+    "title": "故事劇場",
+    "passage": "下週二午後，我們在教室演兔子洞的故事。\n演王后的人請做紙皇冠，演士兵的人請準備紙牌背心。\n記得不要在走道奔跑，才不會跌倒。",
+    "signature": "班長",
+    "lesson_words": [
+      "午後",
+      "王后",
+      "士兵"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H12:q1",
+        "question": "故事劇場什麼時候演出？",
+        "options": [
+          "下週二午後",
+          "今天早上",
+          "星期天晚上"
+        ],
+        "answer": "下週二午後",
+        "explanation": "通知寫：「下週二午後」。",
+        "evidence": [
+          "下週二午後"
+        ]
+      },
+      {
+        "id": "application:115BG3H12:q2",
+        "question": "演王后的人要做什麼？",
+        "options": [
+          "紙皇冠",
+          "紙牌背心",
+          "風箏"
+        ],
+        "answer": "紙皇冠",
+        "explanation": "通知寫：「演王后的人請做紙皇冠」。",
+        "evidence": [
+          "紙皇冠"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H12:response",
+      "question": "同學演戲時忘了臺詞。你可以怎麼做？",
+      "options": [
+        "小聲提醒他，陪他繼續演。",
+        "大聲笑他。",
+        "自己走下臺不演了。"
+      ],
+      "answer": "小聲提醒他，陪他繼續演。",
+      "explanation": "安靜的幫忙提醒，同學比較不緊張。"
+    },
+    "write": {
+      "prompt": "用「永遠」寫一句奇幻的句子。",
+      "model": "一個神奇的水壺，裡面的果汁永遠喝不完。",
+      "pattern_id": "sentence_pattern:115BG3H12:c5d925f0"
+    }
+  }
+}

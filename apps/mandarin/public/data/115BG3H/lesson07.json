@@ -1,0 +1,1694 @@
+{
+  "lesson_id": "115BG3H07",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "生活小智慧"
+  },
+  "lesson_no": 7,
+  "title": "做泡菜",
+  "author": "謝鴻文",
+  "blurb": "跟著小新認識泡菜的做法和好處，也看看媽媽怎麼用幽默的話提醒孩子。",
+  "characters": [
+    {
+      "char": "罐",
+      "zhuyin": "ㄍㄨㄢˋ",
+      "stroke_count": 24,
+      "radical": "缶",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鐵罐",
+        "罐頭",
+        "罐子"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=罐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "醃",
+      "zhuyin": "ㄧㄢ",
+      "stroke_count": 15,
+      "radical": "酉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "醃製",
+        "醃漬",
+        "醃肉"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=醃",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "漬",
+      "zhuyin": "ㄗˋ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "油漬",
+        "醃漬",
+        "水漬"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=漬",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "疑",
+      "zhuyin": "ㄧˊ",
+      "stroke_count": 14,
+      "radical": "疋",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "遲疑",
+        "疑惑",
+        "質疑"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=疑",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "惑",
+      "zhuyin": "ㄏㄨㄛˋ",
+      "stroke_count": 12,
+      "radical": "心",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "困惑",
+        "疑惑",
+        "誘惑"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=惑",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "產",
+      "zhuyin": "ㄔㄢˇ",
+      "stroke_count": 11,
+      "radical": "生",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "產品",
+        "產生",
+        "生產"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=產",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "適",
+      "zhuyin": "ㄕˋ",
+      "stroke_count": 15,
+      "radical": "辵",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "適中",
+        "適合",
+        "舒適"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=適",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "益",
+      "zhuyin": "ㄧˋ",
+      "stroke_count": 10,
+      "radical": "皿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "利益",
+        "益智",
+        "權益"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=益",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "腸",
+      "zhuyin": "ㄔㄤˊ",
+      "stroke_count": 13,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "羊腸小徑",
+        "腸胃",
+        "香腸"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=腸",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "裝",
+      "zhuyin": "ㄓㄨㄤ",
+      "stroke_count": 13,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "裝飾",
+        "裝置",
+        "服裝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=裝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "封",
+      "zhuyin": "ㄈㄥ",
+      "stroke_count": 9,
+      "radical": "寸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "封閉",
+        "封面",
+        "信封"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=封",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "厲",
+      "zhuyin": "ㄌㄧˋ",
+      "stroke_count": 15,
+      "radical": "厂",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "再接再厲",
+        "厲害",
+        "嚴厲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=厲",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "騙",
+      "zhuyin": "ㄆㄧㄢˋ",
+      "stroke_count": 19,
+      "radical": "馬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "騙局",
+        "騙人",
+        "詐騙"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=騙",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "承",
+      "zhuyin": "ㄔㄥˊ",
+      "stroke_count": 8,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "承諾",
+        "傳承",
+        "承認"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=承",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "貪",
+      "zhuyin": "ㄊㄢ",
+      "stroke_count": 11,
+      "radical": "貝",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "貪圖",
+        "貪吃",
+        "貪心"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=貪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "菌",
+      "zhuyin": "ㄐㄩㄣˋ",
+      "stroke_count": 12,
+      "radical": "艸",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "細菌",
+        "菌絲",
+        "病菌"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=菌",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "偷",
+      "zhuyin": "ㄊㄡ",
+      "stroke_count": 11,
+      "radical": "人",
+      "type": "認讀字",
+      "level": "challenge",
+      "examples": [
+        "偷懶",
+        "小偷"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=偷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H07:1292bf53",
+      "word": "罐",
+      "zhuyin": "ㄍㄨㄢˋ",
+      "meaning": "用陶或金屬製成，可供盛物、汲水或烹煮用的容器",
+      "example_sentence": "餅乾吃完了，空罐可以拿來放彩色筆。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:2b0780f6",
+      "word": "醃漬",
+      "zhuyin": "ㄧㄢ ㄗˋ",
+      "meaning": "用鹽、糖、醬或各種佐料浸泡食物的調理方法",
+      "example_sentence": "阿嬤用鹽醃漬小黃瓜，做成一道小菜。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:108ae58a",
+      "word": "疑惑",
+      "zhuyin": "ㄧˊ ㄏㄨㄛˋ",
+      "meaning": "懷疑、不明白",
+      "example_sentence": "看到冰箱裡少了一盒布丁，我很疑惑。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:846efe5a",
+      "word": "產生",
+      "zhuyin": "ㄔㄢˇ ㄕㄥ",
+      "meaning": "出現、發生",
+      "example_sentence": "天氣太熱，冰棒拿出來就會產生水珠。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:b5cb2d24",
+      "word": "菌",
+      "zhuyin": "ㄐㄩㄣˋ",
+      "meaning": "單細胞的低等生物。無法自體製造養分，多營腐生或寄生",
+      "example_sentence": "泡菜裡的好菌，能幫助腸道消化。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:52b622f7",
+      "word": "適量",
+      "zhuyin": "ㄕˋ ㄌㄧㄤˋ",
+      "meaning": "數量恰當",
+      "example_sentence": "每天喝適量的水，身體比較舒服。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:59b00fc7",
+      "word": "有益",
+      "zhuyin": "ㄧㄡˇ ㄧˋ",
+      "meaning": "有幫助",
+      "example_sentence": "多吃青菜對身體很有益。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:a9f09cd8",
+      "word": "腸道",
+      "zhuyin": "ㄔㄤˊ ㄉㄠˋ",
+      "meaning": "腹腔消化器官之一。由小腸及大腸構成。小腸連接胃，負責消化工作。大腸接在小腸之下，負責吸收水分及排除消化後的廢物。",
+      "example_sentence": "蔬菜和水果能讓腸道更健康。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:6027088e",
+      "word": "裝",
+      "zhuyin": "ㄓㄨㄤ",
+      "meaning": "包裹，將東西放進器物內",
+      "example_sentence": "我幫媽媽把水果裝進盒子裡。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:ca359466",
+      "word": "封",
+      "zhuyin": "ㄈㄥ",
+      "meaning": "密合、黏合",
+      "example_sentence": "老師把考卷放進紙袋，再封起來。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:59e46672",
+      "word": "偷",
+      "zhuyin": "ㄊㄡ",
+      "meaning": "暗地裡，不讓人發現",
+      "example_sentence": "弟弟忍不住偷看生日禮物。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:ca449009",
+      "word": "厲害",
+      "zhuyin": "ㄌㄧˋ ㄏㄞˋ",
+      "meaning": "高強",
+      "example_sentence": "妹妹會自己綁鞋帶，真厲害！",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:dc02e99b",
+      "word": "騙",
+      "zhuyin": "ㄆㄧㄢˋ",
+      "meaning": "用謊話或耍手段讓人吃虧、上當",
+      "example_sentence": "弟弟想騙我說糖果不見了，我一看就知道。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:9ede3564",
+      "word": "承認",
+      "zhuyin": "ㄔㄥˊ ㄖㄣˋ",
+      "meaning": "供認、招認",
+      "example_sentence": "打翻水杯後，我趕快向老師承認。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H07:53032103",
+      "word": "貪吃",
+      "zhuyin": "ㄊㄢ ㄔ",
+      "meaning": "特別愛吃，指嘴饞，吃不夠",
+      "example_sentence": "貪吃的小狗一直看著桌上的肉。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H07:ba7f99a3",
+      "idiom": "將信將疑",
+      "definition": "有點相信，又有點疑惑。形容對事情的真假，無法明確判斷。",
+      "related_char": "疑",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H07:7bd79370",
+      "idiom": "適可而止",
+      "definition": "指事情做到恰到好處就該停止。",
+      "related_char": "適",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H07:b2e8c898",
+      "idiom": "多多益善",
+      "definition": "愈多愈好。",
+      "related_char": "益",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H07:5cdad5cd",
+      "idiom": "鐵石心腸",
+      "definition": "形容人意志堅定，不為感情所動。",
+      "related_char": "腸",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H07:4a5a224f",
+      "idiom": "故步自封",
+      "definition": "比喻墨守成規，不知變通。",
+      "related_char": "封",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG3H07:9835ca6c",
+      "idiom": "再接再厲",
+      "definition": "比喻勇往直前，不因挫折而懈怠。",
+      "related_char": "厲",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H07:將信將疑:6b377409",
+      "idiom_id": "idiom:115BG3H07:ba7f99a3",
+      "rewritten": "弟弟說他看見白色的蝸牛，我聽了將信將疑。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H07:適可而止:e64973c1",
+      "idiom_id": "idiom:115BG3H07:7bd79370",
+      "rewritten": "蛋糕雖然好吃，也要適可而止，才不會肚子痛。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H07:多多益善:1a3075d0",
+      "idiom_id": "idiom:115BG3H07:b2e8c898",
+      "rewritten": "教室的圖書角歡迎捐書，好看的書多多益善。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H07:鐵石心腸:af332c76",
+      "idiom_id": "idiom:115BG3H07:5cdad5cd",
+      "rewritten": "為了大家的安全，守衛鐵石心腸，怎麼求情都不放行。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H07:故步自封:aef03ff6",
+      "idiom_id": "idiom:115BG3H07:4a5a224f",
+      "rewritten": "這位廚師不願故步自封，常常試做新的菜色。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H07:再接再厲:80f1d4a7",
+      "idiom_id": "idiom:115BG3H07:9835ca6c",
+      "rewritten": "這次跳繩比賽沒得名，我會再接再厲，繼續練習。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H07:513a86b9",
+      "category": "短語練習",
+      "head": "忍不住（動作）了（多少）",
+      "structure": "忍不住＋動詞（動作）＋了＋（次數／時間）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "忍不住笑了一聲",
+        "忍不住看了三眼",
+        "忍不住摸了兩下"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H07:faa49e88",
+      "category": "造句練習",
+      "head": "疑惑",
+      "structure": "疑惑",
+      "description": "懷疑、不明白。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "明明關了燈，燈卻亮著，我很疑惑。",
+        "弟弟看著空空的餅乾盒，一臉疑惑。",
+        "這題我算了兩次答案不同，心裡很疑惑。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H07:3af6dc90",
+      "category": "造句練習",
+      "head": "心裡有數",
+      "structure": "心裡有數",
+      "description": "心中清楚明白。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "誰最常幫忙擦黑板，老師心裡有數。",
+        "這次考得好不好，我自己心裡有數。",
+        "弟弟藏了什麼禮物，媽媽早就心裡有數。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H07:437bfa5b",
+      "category": "造句練習",
+      "head": "承認",
+      "structure": "承認",
+      "description": "供認、招認。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我承認忘了帶作業，下次會記得。",
+        "哥哥承認是他把玩具弄亂的。",
+        "妹妹紅著臉承認自己喝了那杯果汁。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H07:c0969f44",
+      "category": "句型練習",
+      "head": "過去……直到……才……",
+      "structure": "過去，（原本的看法）。直到（關鍵的影響），才（看法有了改變）。",
+      "description": "先說以前怎麼想，再說遇到什麼事才改變想法。",
+      "guide": "",
+      "analysis": "用「過去」和「直到……才……」說出看法怎麼改變。",
+      "analysis_status": "approved",
+      "examples": [
+        "過去，我怕吃苦瓜。直到嘗了一口，才知道很爽口。",
+        "過去，弟弟很怕游泳。直到教練陪他練習，才敢下水。",
+        "過去，我覺得衣服難摺。直到媽媽教我，才學會了。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H07:27c0d03e",
+      "category": "句型練習",
+      "head": "這是……也是……",
+      "structure": "這是（說法一），也是（說法二）。",
+      "description": "用兩種說法，介紹同一件事。",
+      "guide": "",
+      "analysis": "用「也是」把同一件事的兩種說法接起來。",
+      "analysis_status": "approved",
+      "examples": [
+        "這是整理房間的方法，也是找東西的好辦法。",
+        "這是每天走路的好處，也是我喜歡散步的原因。",
+        "這是爸爸的興趣，也是我們全家的快樂時光。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H07:c5f6ffc1",
+      "figure": "設問",
+      "note": "故意用問句來說話，引起讀者注意，讓人想一想。",
+      "example": "﹁鉛筆盒跑到哪裡去了呢？﹂原來它躲在書包底下。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H07:ad90c026",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "我﹁一邊﹂聽故事，﹁一邊﹂摺紙花。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H07:d4a6c6e0",
+      "figure": "映襯",
+      "note": "把相反或不同的情況放在一起比較，讓差別更清楚。",
+      "example": "以前我﹁最怕﹂喝牛奶，現在我﹁最愛﹂喝牛奶。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H07:122e4d07",
+      "figure": "誇飾",
+      "note": "故意說得比實際誇張，讓感受更強烈。",
+      "example": "烤番薯太香了，﹁整條街都聞得到﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H07:bbaf03bb",
+      "figure": "倒反",
+      "note": "說出的話和心裡真正的意思相反，常帶有幽默感。",
+      "example": "弟弟把牙膏擠得到處都是，媽媽笑說：「﹁你真會幫忙！﹂」",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H07:c23d9cbb",
+      "para_no": 1,
+      "summary": "媽媽收集空瓶子準備做泡菜，小新很疑惑，忍不住問：醃的東西不是不好嗎？",
+      "structure_role": "起因",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "起因"
+    },
+    {
+      "id": "paragraph_summary:115BG3H07:83cd97b8",
+      "para_no": 2,
+      "summary": "媽媽告訴他，泡菜發酵時會產生好菌，適量的吃，對腸道有幫助。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H07:5e5faf9b",
+      "para_no": 3,
+      "summary": "多出來的大白菜做成泡菜，才不會浪費。媽媽把菜裝好封起來，等它入味。",
+      "structure_role": "經過",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "經過"
+    },
+    {
+      "id": "paragraph_summary:115BG3H07:5b5ac36d",
+      "para_no": 4,
+      "summary": "隔天有一罐被打開了，媽媽故意笑說家裡的小貓很會開蓋子，小新只好承認是自己吃的。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "結果"
+    },
+    {
+      "id": "paragraph_summary:115BG3H07:d26be622",
+      "para_no": 5,
+      "summary": "媽媽一點也不生氣，輕聲告訴貪吃的小新，好吃的東西也要有節制。",
+      "structure_role": "結果",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "結果"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H07:63e3ee6c",
+    "gist": "小新本來擔心吃醃的東西不健康，聽了媽媽說明，才認識泡菜的好處和由來。後來他嘴饞吃了泡菜，媽媽溫和的提醒他別吃過量。",
+    "theme": "認識泡菜是怎麼做的，又是怎麼來的。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H07:vague",
+        "type": "vague",
+        "text": "課文寫了一件家裡的小事，讀起來很有趣。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H07:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼養一隻小貓，還有怎麼餵牠吃東西。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H07:1f5f7c41",
+      "stem": "小新看到做好的泡菜後，接下來可能做了什麼事？你從哪裡看出來？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "他很想吃，後來自己打開罐子嘗了幾口，因為有一罐被打開了。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H07:f9aac646",
+      "stem": "為什麼說做泡菜可以愛惜食物、保護環境？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "蔬菜太多吃不完時，醃起來能放比較久，不會丟掉。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H07:78ca6d29",
+      "stem": "媽媽為什麼說小新是「貪吃的小貓」？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為小新偷吃了不少泡菜，媽媽一看就發現泡菜變少了。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H07:b83cbf1e",
+      "stem": "把課文裡的說法整理起來，泡菜有哪些好處？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "味道好，可以放比較久、不浪費食物又環保，適量吃還對腸道有幫助。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H07:f9bac800",
+      "stem": "小新對泡菜的想法，一開始和後來有什麼不同？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "一開始覺得醃的東西對身體不好，後來覺得好吃又想吃。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H07:80185526",
+      "stem": "讀完這一課，你學到哪一個生活上的好點子？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如：吃不完的菜可以想辦法保存，好吃的東西也不要吃過量。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H07:0c35ca48",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "漬",
+          "zhuyin": "ㄗˋ",
+          "example": "油漬"
+        },
+        {
+          "char": "責",
+          "zhuyin": null,
+          "example": "責任"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H07:c5e6df9c",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "凝",
+          "zhuyin": "ㄋㄧㄥˊ",
+          "example": "凝結"
+        },
+        {
+          "char": "擬",
+          "zhuyin": null,
+          "example": "擬人"
+        },
+        {
+          "char": "礙",
+          "zhuyin": null,
+          "example": "阻礙"
+        },
+        {
+          "char": "疑",
+          "zhuyin": "ㄧˊ",
+          "example": "懷疑"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H07:e867916e",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "適",
+          "zhuyin": "ㄕˋ",
+          "example": "合適"
+        },
+        {
+          "char": "滴",
+          "zhuyin": null,
+          "example": "滴管"
+        },
+        {
+          "char": "摘",
+          "zhuyin": "ㄓㄞ",
+          "example": "摘取"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H07:786eac8d",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "益",
+          "zhuyin": "ㄧˋ",
+          "example": "獲益"
+        },
+        {
+          "char": "溢",
+          "zhuyin": null,
+          "example": "滿溢"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H07:5122563a",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "腸",
+          "zhuyin": "ㄔㄤˊ",
+          "example": "心腸"
+        },
+        {
+          "char": "暢",
+          "zhuyin": null,
+          "example": "舒暢"
+        },
+        {
+          "char": "場",
+          "zhuyin": null,
+          "example": "操場"
+        },
+        {
+          "char": "揚",
+          "zhuyin": null,
+          "example": "飛揚"
+        },
+        {
+          "char": "楊",
+          "zhuyin": null,
+          "example": "楊桃"
+        },
+        {
+          "char": "陽",
+          "zhuyin": null,
+          "example": "太陽"
+        },
+        {
+          "char": "湯",
+          "zhuyin": null,
+          "example": "濃湯"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H07:29f6b70d",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "厲",
+          "zhuyin": "ㄌㄧˋ",
+          "example": "嚴厲"
+        },
+        {
+          "char": "勵",
+          "zhuyin": null,
+          "example": "獎勵"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H07:01",
+      "passage": "小新看見媽媽拿出很多空瓶子，原來她要做泡菜，小新覺得很奇怪。",
+      "stem": "小新看見媽媽拿出很多空瓶子，原來她要做泡菜，小新覺得很奇怪。",
+      "question": "媽媽拿出空瓶子要做什麼？",
+      "options": [
+        "做泡菜",
+        "種小花",
+        "養小魚"
+      ],
+      "answer": "做泡菜",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H07:02",
+      "passage": "媽媽說，把吃不完的大白菜做成泡菜，就不會浪費食物。",
+      "stem": "媽媽說，把吃不完的大白菜做成泡菜，就不會浪費食物。",
+      "question": "為什麼把大白菜做成泡菜？",
+      "options": [
+        "因為不想浪費食物",
+        "因為空瓶子太多了",
+        "因為小新不喜歡吃飯"
+      ],
+      "answer": "因為不想浪費食物",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    },
+    {
+      "id": "listening:115BG3H07:03",
+      "passage": "小新偷偷吃了泡菜，後來向媽媽承認，媽媽笑著提醒他不要吃太多。",
+      "stem": "小新偷偷吃了泡菜，後來向媽媽承認，媽媽笑著提醒他不要吃太多。",
+      "question": "媽媽聽到小新承認後，怎麼做？",
+      "options": [
+        "提醒他別吃太多",
+        "大聲罵他",
+        "把泡菜都丟掉"
+      ],
+      "answer": "提醒他別吃太多",
+      "status": "approved",
+      "source": "original（教師自撰聽力題）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ],
+      "4": [
+        "廣",
+        "染",
+        "媚",
+        "緣",
+        "群",
+        "勉",
+        "映",
+        "躍",
+        "茫",
+        "暮",
+        "祥",
+        "耀",
+        "泰",
+        "凝",
+        "銀",
+        "蘚",
+        "霞"
+      ],
+      "5": [
+        "茶",
+        "量",
+        "霧",
+        "觀",
+        "程",
+        "摘",
+        "晒",
+        "酵",
+        "揉",
+        "乾",
+        "燥",
+        "烘",
+        "焙",
+        "講",
+        "嘆"
+      ],
+      "6": [
+        "境",
+        "湖",
+        "懷",
+        "戶",
+        "育",
+        "訪",
+        "丘",
+        "並",
+        "灰",
+        "濃",
+        "嗝",
+        "漿",
+        "噴",
+        "蹦",
+        "集"
+      ],
+      "7": [
+        "罐",
+        "醃",
+        "漬",
+        "疑",
+        "惑",
+        "產",
+        "適",
+        "益",
+        "腸",
+        "裝",
+        "封",
+        "厲",
+        "騙",
+        "承",
+        "貪",
+        "菌",
+        "偷"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:defa6103",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%BD%90%E9%86%83%E6%BC%AC%E7%96%91%E6%83%91%E7%94%A2%E9%81%A9%E7%9B%8A%E8%85%B8%E8%A3%9D%E5%B0%81%E5%8E%B2%E9%A8%99%E6%89%BF%E8%B2%AA%E8%8F%8C%E5%81%B7",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・三年級・第7課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H07:01",
+      "pattern_ref": "sentence_pattern:115BG3H07:513a86b9",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習的結構；範例、詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "忍不住（動作）了（多少）",
+        "examples": [],
+        "structure": "忍不住＋動詞（動作）了＋（次數／時間）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "忍不住"
+        },
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "他忍不住做什麼？"
+        },
+        {
+          "fixed": "了"
+        },
+        {
+          "role": "amount",
+          "label": "多少",
+          "ask": "做了多少？"
+        }
+      ],
+      "explain": "先說「忍不住」，再說做什麼動作，加上「了」，最後說做了多少。",
+      "example": {
+        "chunks": [
+          "忍不住",
+          "笑",
+          "了",
+          "一聲"
+        ]
+      },
+      "bank": [
+        {
+          "text": "笑",
+          "role": "verb"
+        },
+        {
+          "text": "看",
+          "role": "verb"
+        },
+        {
+          "text": "喝",
+          "role": "verb"
+        },
+        {
+          "text": "一聲",
+          "role": "amount"
+        },
+        {
+          "text": "三眼",
+          "role": "amount"
+        },
+        {
+          "text": "兩口",
+          "role": "amount"
+        }
+      ],
+      "accepted": [
+        [
+          "忍不住",
+          "笑",
+          "了",
+          "一聲"
+        ],
+        [
+          "忍不住",
+          "看",
+          "了",
+          "三眼"
+        ],
+        [
+          "忍不住",
+          "喝",
+          "了",
+          "兩口"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "忍不住",
+            "笑",
+            "了",
+            "三眼"
+          ],
+          "feedback": "順序對了。「忍不住笑了三眼」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        },
+        {
+          "chunks": [
+            "忍不住",
+            "笑",
+            "了",
+            "兩口"
+          ],
+          "feedback": "順序對了。「忍不住笑了兩口」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        },
+        {
+          "chunks": [
+            "忍不住",
+            "看",
+            "了",
+            "一聲"
+          ],
+          "feedback": "順序對了。「忍不住看了一聲」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        },
+        {
+          "chunks": [
+            "忍不住",
+            "看",
+            "了",
+            "兩口"
+          ],
+          "feedback": "順序對了。「忍不住看了兩口」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        },
+        {
+          "chunks": [
+            "忍不住",
+            "喝",
+            "了",
+            "一聲"
+          ],
+          "feedback": "順序對了。「忍不住喝了一聲」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        },
+        {
+          "chunks": [
+            "忍不住",
+            "喝",
+            "了",
+            "三眼"
+          ],
+          "feedback": "順序對了。「忍不住喝了三眼」搭配起來怪怪的。想一想：笑會發出聲，看要用眼，喝要用口。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友一直回頭看桌上包好的禮物",
+            "prompt": "a child glancing back again and again at a wrapped gift box on a table, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H07-peek"
+          },
+          "image_hint": "看圖：他的眼睛一直往哪裡瞧？",
+          "answer": [
+            "忍不住",
+            "看",
+            "了",
+            "三眼"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "忍不住看了三眼",
+                "correct": true,
+                "feedback": "對！忍不住看了三眼。"
+              },
+              {
+                "text": "忍不住喝了兩口",
+                "correct": false,
+                "feedback": "圖裡的小朋友沒有在喝東西，他在看禮物。"
+              }
+            ]
+          },
+          "scene": "禮物還沒打開，他一看再看。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個口渴的小朋友捧著果汁杯喝",
+            "prompt": "a thirsty child holding a glass of fruit juice and drinking, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H07-drink"
+          },
+          "image_hint": "看圖：果汁好香，他做了什麼？",
+          "answer": [
+            "忍不住",
+            "喝",
+            "了",
+            "兩口"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "忍不住喝了兩口",
+                "correct": true,
+                "feedback": "對！忍不住喝了兩口。"
+              },
+              {
+                "text": "忍不住看了三眼",
+                "correct": false,
+                "feedback": "圖裡的小朋友已經把果汁喝進嘴裡了。"
+              }
+            ]
+          },
+          "scene": "果汁太香了，他先喝起來。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友看到小狗戴著帽子，笑了出來",
+            "prompt": "a child laughing at a puppy wearing a tiny hat, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG3H07-laugh"
+          },
+          "image_hint": "看圖：看到小狗的樣子，他有什麼反應？",
+          "answer": [
+            "忍不住",
+            "笑",
+            "了",
+            "一聲"
+          ],
+          "adapted": false,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "忍不住笑了一聲",
+                "correct": true,
+                "feedback": "對！忍不住笑了一聲。"
+              },
+              {
+                "text": "忍不住看了三眼",
+                "correct": false,
+                "feedback": "圖裡最清楚的是他張嘴笑出聲。"
+              }
+            ]
+          },
+          "scene": "小狗戴帽子好好笑。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H07:own01",
+      "stem": "小新偷偷吃了泡菜，如果你是媽媽，你會怎麼跟他說？",
+      "answer_hint": "自由回答，例如：我會笑著告訴他想吃可以先問我，而且不要一次吃太多。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H07:own02",
+      "stem": "家裡或學校吃不完的食物，可以怎麼做才不會浪費？",
+      "answer_hint": "自由回答，例如：放進冰箱下一餐再吃，或是一次不要煮太多。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬，CF 2026-12-22 核准；自編內容）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H07",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "便條",
+    "situation": "放學回家，你在冰箱上看到一張便條。",
+    "title": "冰箱上的便條",
+    "passage": "我做了一罐泡菜，放在冰箱下層。\n要等三天才能入味，請先不要打開。\n想吃的時候告訴我，每次吃適量就好。",
+    "signature": "媽媽",
+    "lesson_words": [
+      "罐",
+      "適量"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H07:q1",
+        "question": "泡菜放在哪裡？",
+        "options": [
+          "冰箱下層",
+          "餐桌上面",
+          "書包裡面"
+        ],
+        "answer": "冰箱下層",
+        "explanation": "便條寫：「放在冰箱下層」。",
+        "evidence": [
+          "冰箱下層"
+        ]
+      },
+      {
+        "id": "application:115BG3H07:q2",
+        "question": "泡菜要等幾天才能入味？",
+        "options": [
+          "三天",
+          "一天",
+          "十天"
+        ],
+        "answer": "三天",
+        "explanation": "便條寫：「要等三天才能入味」。",
+        "evidence": [
+          "三天"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H07:response",
+      "question": "你打開冰箱，很想馬上吃泡菜。你可以怎麼說？",
+      "options": [
+        "媽媽，泡菜可以吃的時候，請告訴我。",
+        "我現在就偷偷吃掉。",
+        "我把整罐都拿去吃。"
+      ],
+      "answer": "媽媽，泡菜可以吃的時候，請告訴我。",
+      "explanation": "先問大人，也不要一次吃太多。",
+      "evidence": [
+        "吃的時候"
+      ]
+    },
+    "write": {
+      "prompt": "用「過去……直到……才……」說說你對一種食物的想法。",
+      "model": "過去，我不敢吃青椒。直到嘗了一口，才知道很好吃。",
+      "pattern_id": "sentence_pattern:115BG3H07:c0969f44"
+    }
+  }
+}

@@ -7,7 +7,7 @@ import { ImageFrame } from './ImageFrame.js';
  * @param {object} word
  */
 export function VocabularyCard(word) {
-  const { word: text, meaning, image } = word;
+  const { word: text, meaning, image, image_pending: imagePending } = word;
   const safeMeaning = meaning || '（意思待補）';
   let showingMeaning = false;
   // 翻面用真正的 <button>；外框不再是 role=button（裡面還有喇叭，巢狀互動元件讀屏會混亂）
@@ -19,7 +19,8 @@ export function VocabularyCard(word) {
     {
       class: 'vocabulary-card',
     },
-    [image ? ImageFrame({ src: image, alt: '' }) : null, term, speakSlot],
+    // 待補圖（image_pending）：先留圖框，圖補上後自動換成圖片
+    [image || imagePending ? ImageFrame({ src: image, alt: image ? '' : text }) : null, term, speakSlot],
   );
 
   function renderState() {

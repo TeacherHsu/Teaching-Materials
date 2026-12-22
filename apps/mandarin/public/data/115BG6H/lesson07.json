@@ -1,0 +1,1958 @@
+{
+  "lesson_id": "115BG6H07",
+  "volume": {
+    "code": "115BG6H",
+    "publisher": "翰林",
+    "grade": 6,
+    "term": "下"
+  },
+  "unit": {
+    "no": 3,
+    "title": "成長與祝福"
+  },
+  "lesson_no": 7,
+  "title": "你為何而學",
+  "author": "劉軒",
+  "blurb": "一場給畢業生的演講，帶我們想一想：我為什麼要學習？",
+  "characters": [
+    {
+      "char": "畢",
+      "zhuyin": "ㄅㄧˋ",
+      "stroke_count": 11,
+      "radical": "田",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "畢竟",
+        "畢生",
+        "畢業"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=畢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "驅",
+      "zhuyin": "ㄑㄩ",
+      "stroke_count": 21,
+      "radical": "馬",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "驅趕",
+        "先驅",
+        "驅逐"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=驅",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "衷",
+      "zhuyin": "ㄓㄨㄥ",
+      "stroke_count": 10,
+      "radical": "衣",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "熱衷",
+        "苦衷",
+        "衷心"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=衷",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "滯",
+      "zhuyin": "ㄓˋ",
+      "stroke_count": 14,
+      "radical": "水",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "滯留",
+        "滯銷",
+        "停滯"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=滯",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "崗",
+      "zhuyin": "ㄍㄤˇ",
+      "stroke_count": 11,
+      "radical": "山",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "崗哨",
+        "站崗",
+        "崗位"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=崗",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "秉",
+      "zhuyin": "ㄅㄧㄥˇ",
+      "stroke_count": 8,
+      "radical": "禾",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "秉公",
+        "秉性",
+        "秉持"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=秉",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "俱",
+      "zhuyin": "ㄐㄩˋ",
+      "stroke_count": 10,
+      "radical": "人",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "兩敗俱傷",
+        "面面俱到",
+        "俱全"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=俱",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "誕",
+      "zhuyin": "ㄉㄢˋ",
+      "stroke_count": 15,
+      "radical": "言",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "誕辰",
+        "怪誕",
+        "誕生"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=誕",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "嬰",
+      "zhuyin": "ㄧㄥ",
+      "stroke_count": 17,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "嬰孩",
+        "育嬰",
+        "嬰兒"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=嬰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "旺",
+      "zhuyin": "ㄨㄤˋ",
+      "stroke_count": 8,
+      "radical": "日",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "興旺",
+        "旺季",
+        "旺盛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=旺",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "鑰",
+      "zhuyin": "ㄧㄠˋ",
+      "stroke_count": 25,
+      "radical": "金",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鎖鑰",
+        "鑰匙",
+        "鑰匙圈"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=鑰",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "匙",
+      "zhuyin": "˙ㄕ",
+      "stroke_count": 11,
+      "radical": "匕",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "鎖匙",
+        "鑰匙"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=匙",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "挫",
+      "zhuyin": "ㄘㄨㄛˋ",
+      "stroke_count": 10,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "受挫",
+        "挫敗",
+        "挫折"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=挫",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "蔽",
+      "zhuyin": "ㄅㄧˋ",
+      "stroke_count": 15,
+      "radical": "艸",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "遮蔽",
+        "屏蔽",
+        "蒙蔽"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=蔽",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "域",
+      "zhuyin": "ㄩˋ",
+      "stroke_count": 11,
+      "radical": "土",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "區域",
+        "疆域",
+        "領域"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=域",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "掘",
+      "zhuyin": "ㄐㄩㄝˊ",
+      "stroke_count": 11,
+      "radical": "手",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "掘取",
+        "採掘",
+        "發掘"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=掘",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "釐",
+      "zhuyin": "ㄌㄧˊ",
+      "stroke_count": 18,
+      "radical": "里",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "釐定",
+        "釐米",
+        "釐清"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=釐",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG6H07:e4db061e",
+      "word": "畢業",
+      "zhuyin": "ㄅㄧˋ ㄧㄝˋ",
+      "meaning": "在學校或訓練班修完規定的課程",
+      "example_sentence": "哥哥國小畢業那天，和老師合照留念。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:9097d35e",
+      "word": "驅使",
+      "zhuyin": "ㄑㄩ ㄕˇ",
+      "meaning": "策動、促使",
+      "example_sentence": "好奇心驅使他打開百科全書找答案。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:478a4147",
+      "word": "由衷",
+      "zhuyin": "ㄧㄡˊ ㄓㄨㄥ",
+      "meaning": "出於本心、真心誠意",
+      "example_sentence": "看到同學熱心幫忙，我由衷的向他道謝。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:ea8ae2f2",
+      "word": "停滯",
+      "zhuyin": "ㄊㄧㄥˊ ㄓˋ",
+      "meaning": "停止不動",
+      "example_sentence": "因為連日下雨，公園的整修工程停滯了。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:4e268d47",
+      "word": "崗位",
+      "zhuyin": "ㄍㄤˇ ㄨㄟˋ",
+      "meaning": "職責、本分",
+      "example_sentence": "導護志工每天在崗位上，守護我們過馬路。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:caac2016",
+      "word": "秉持",
+      "zhuyin": "ㄅㄧㄥˇ ㄔˊ",
+      "meaning": "操持、執守",
+      "example_sentence": "裁判秉持公平的原則，判定比賽結果。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:4aa22b4c",
+      "word": "與生俱來",
+      "zhuyin": "ㄩˇ ㄕㄥ ㄐㄩˋ ㄌㄞˊ",
+      "meaning": "一生下來就具備的",
+      "example_sentence": "弟弟好像有與生俱來的節奏感，聽到音樂就打拍子。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:0131f31c",
+      "word": "誕生",
+      "zhuyin": "ㄉㄢˋ ㄕㄥ",
+      "meaning": "出生",
+      "example_sentence": "小貓誕生後，貓媽媽細心的照顧牠們。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:31c272fd",
+      "word": "嬰兒",
+      "zhuyin": "ㄧㄥ ㄦˊ",
+      "meaning": "初生的幼兒",
+      "example_sentence": "嬰兒睡著了，大家說話都放輕聲音。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:24616934",
+      "word": "旺盛",
+      "zhuyin": "ㄨㄤˋ ㄕㄥˋ",
+      "meaning": "興旺繁盛",
+      "example_sentence": "陽臺上的植物照到陽光，長得很旺盛。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:d19f1b21",
+      "word": "鑰匙",
+      "zhuyin": "ㄧㄠˋ ˙ㄕ",
+      "meaning": "開鎖的器物",
+      "example_sentence": "出門前，媽媽提醒我把鑰匙收進書包。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:12eaeb49",
+      "word": "挫折",
+      "zhuyin": "ㄘㄨㄛˋ ㄓㄜˊ",
+      "meaning": "事情進行不順利或遭遇失敗",
+      "example_sentence": "遇到挫折時，我先休息一下，再試一次。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:f08091ce",
+      "word": "掩蔽",
+      "zhuyin": "ㄧㄢˇ ㄅㄧˋ",
+      "meaning": "掩藏遮蔽",
+      "example_sentence": "小壁虎躲在樹葉下，用葉子掩蔽自己。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:274f5497",
+      "word": "領域",
+      "zhuyin": "ㄌㄧㄥˇ ㄩˋ",
+      "meaning": "事物的範圍",
+      "example_sentence": "在畫畫這個領域，她學到了很多新技巧。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:376e4431",
+      "word": "發掘",
+      "zhuyin": "ㄈㄚ ㄐㄩㄝˊ",
+      "meaning": "發現、引出",
+      "example_sentence": "參加社團活動，讓我發掘自己的興趣。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG6H07:d588c64e",
+      "word": "釐清",
+      "zhuyin": "ㄌㄧˊ ㄑㄧㄥ",
+      "meaning": "整理劃清",
+      "example_sentence": "老師畫出圖表，幫我們釐清事情的先後。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG6H07:1a43e82a",
+      "idiom": "原形畢露",
+      "definition": "畢，全部。原形畢露指原本的形貌、面目完全暴露出來。",
+      "related_char": "畢",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:bc18b6d6",
+      "idiom": "並駕齊驅",
+      "definition": "比喻雙方實力相當，不分上下。",
+      "related_char": "驅",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:cce27b56",
+      "idiom": "言不由衷",
+      "definition": "嘴巴說的和心裡想的不一樣。",
+      "related_char": "衷",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:16a50515",
+      "idiom": "秉公無私",
+      "definition": "做事態度憑據公理而無私心。",
+      "related_char": "秉",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:1598a2ba",
+      "idiom": "萬念俱灰",
+      "definition": "所有的念頭、打算都化成了灰。比喻非常失意消極。",
+      "related_char": "俱",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:0a04ceea",
+      "idiom": "荒誕不經",
+      "definition": "荒唐而不近情理。",
+      "related_char": "誕",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:abcf290f",
+      "idiom": "衣不蔽體",
+      "definition": "衣服破爛短少，遮蔽不住身體。形容極為窮困。",
+      "related_char": "蔽",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    },
+    {
+      "id": "idiom:115BG6H07:d937d0b7",
+      "idiom": "臨渴掘井",
+      "definition": "口渴的時候，才想挖井取水。比喻事到臨頭才想辦法解決，為時已晚。",
+      "related_char": "掘",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_pending": true
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG6H07:原形畢露:5bddb7e7",
+      "idiom_id": "idiom:115BG6H07:1a43e82a",
+      "rewritten": "西遊故事裡，妖怪被照妖鏡一照，馬上原形畢露。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:並駕齊驅:5616d862",
+      "idiom_id": "idiom:115BG6H07:bc18b6d6",
+      "rewritten": "兩位跑者速度差不多，一路並駕齊驅衝向終點。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:言不由衷:b8835b18",
+      "idiom_id": "idiom:115BG6H07:cce27b56",
+      "rewritten": "他嘴上說不想參加，眼睛卻一直看，看來是言不由衷。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:秉公無私:38dcfdfa",
+      "idiom_id": "idiom:115BG6H07:16a50515",
+      "rewritten": "班長分配打掃工作秉公無私，對好朋友也不例外。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:萬念俱灰:c6b971eb",
+      "idiom_id": "idiom:115BG6H07:1598a2ba",
+      "rewritten": "比賽失利讓他一度萬念俱灰，在教練鼓勵下又重新練習。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:荒誕不經:681a78a7",
+      "idiom_id": "idiom:115BG6H07:0a04ceea",
+      "rewritten": "弟弟說襪子半夜會自己跳舞，這種荒誕不經的話沒人相信。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:衣不蔽體:bda476e5",
+      "idiom_id": "idiom:115BG6H07:abcf290f",
+      "rewritten": "故事裡的旅人衣不蔽體，好心的村民送他衣服和外套。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG6H07:臨渴掘井:16e703c5",
+      "idiom_id": "idiom:115BG6H07:d937d0b7",
+      "rewritten": "考試前一晚才開始讀書，就像臨渴掘井，常常來不及。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG6H07:2fa23865",
+      "category": "短語練習",
+      "head": "（動詞）一（量詞）（形容詞）的四字（名詞）",
+      "structure": "動詞（動作）＋一＋量詞＋形容詞（怎麼樣）＋的＋四字名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "觀賞一場精彩的魔術表演。",
+        "完成一項有趣的科學實驗。",
+        "聆聽一首動聽的校園歌曲。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:9577f832",
+      "category": "短語練習",
+      "head": "足夠開闊的視野",
+      "structure": "足夠＋形容詞（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "足夠寬敞的活動空間。",
+        "足夠明亮的燈光。",
+        "足夠柔軟的枕頭。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:44a603b8",
+      "category": "造句練習",
+      "head": "由衷",
+      "structure": "由衷",
+      "description": "出於本心、真心誠意。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "我由衷的喜歡奶奶煮的南瓜湯。",
+        "看到夥伴完成挑戰，大家由衷的為他鼓掌。",
+        "收到親手做的卡片，老師露出由衷的笑容。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:6626e86d",
+      "category": "造句練習",
+      "head": "與生俱來",
+      "structure": "與生俱來",
+      "description": "一生下來就具備的。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "貓咪有與生俱來的好平衡感，能走過細細的欄杆。",
+        "她好像有與生俱來的好歌喉，一開口就很好聽。",
+        "好奇是許多孩子與生俱來的特點。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:ac8e8d37",
+      "category": "造句練習",
+      "head": "領域",
+      "structure": "領域",
+      "description": "（1）國家主權所及的區域，包括陸、海、空三方面。（2）事物的範圍。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "這位阿姨在烘焙領域很有經驗。",
+        "機器人已經用在醫療、交通等許多領域。",
+        "他喜歡觀察昆蟲，想在這個領域多學一點。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:89720447",
+      "category": "句型練習",
+      "head": "哪怕……也……",
+      "structure": "假設複句──哪怕（有什麼條件），也（做什麼事）。",
+      "description": "就算遇到困難的情況，還是會去做。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "哪怕跑在最後，我也要跑完全程。",
+        "哪怕工作再忙，爸爸也會陪我吃晚餐。",
+        "哪怕練習很多次，她也不覺得麻煩。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:23b0a816",
+      "category": "句型練習",
+      "head": "不僅……更……",
+      "structure": "遞進複句──不僅（怎麼樣），更（怎麼樣）。",
+      "description": "先說一件事，再說更進一步的事。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "閱讀不僅能增加知識，更能讓心情放鬆。",
+        "他不僅把自己的位子掃乾淨，更主動幫忙倒垃圾。",
+        "運動不僅讓身體健康，更讓我交到好朋友。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG6H07:0edebc9e",
+      "category": "句型練習",
+      "head": "只要……都……",
+      "structure": "條件複句──只要（什麼條件），都（出現什麼結果）。",
+      "description": "有了前面的條件，就會出現後面的結果。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "只要肯開口問，老師都願意教我們。",
+        "只要每天練習，跳繩的次數都能慢慢增加。",
+        "只要大家合作，再大的教室都能打掃乾淨。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG6H07:83165542",
+      "figure": "譬喻",
+      "note": "用一個相似的事物打比方，讓人更容易明白。",
+      "example": "好書﹁就像一扇窗﹂，讓我看見外面的世界。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H07:6fa5bad4",
+      "figure": "設問",
+      "note": "故意用問句表達，引起讀者的注意和思考。",
+      "example": "﹁只有在教室才能學習嗎？﹂不，廚房和公園也能學。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H07:c36aa20a",
+      "figure": "轉化",
+      "note": "把事物寫得像人，或像另一種東西，讓畫面更生動。",
+      "example": "我把﹁好奇心裝進背包﹂，走到哪裡都帶著它找答案。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H07:af68a412",
+      "figure": "頂真",
+      "note": "用前一句結尾的詞當下一句開頭，讀起來一句接一句。",
+      "example": "我喜歡﹁閱讀﹂，﹁閱讀﹂讓我認識好多新事物。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG6H07:f7f49b01",
+      "figure": "引用",
+      "note": "借用別人的話、成語或故事，讓意思更清楚有力。",
+      "example": "俗話說﹁活到老，學到老﹂，爺爺七十歲還在學畫畫。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG6H07:f5e19011",
+      "para_no": 1,
+      "summary": "作者問大家為何而學：心裡有想學的動力，它會驅使我們一直往前走。",
+      "structure_role": "開場",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "開場"
+    },
+    {
+      "id": "paragraph_summary:115BG6H07:375bbb69",
+      "para_no": 2,
+      "summary": "知識一直更新，學習不能停滯；要學會自己學，也學會解決問題。",
+      "structure_role": "學習的目的",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "paragraph_span": [
+        2,
+        3
+      ],
+      "structure_block": "學習的目的"
+    },
+    {
+      "id": "paragraph_summary:115BG6H07:1171a776",
+      "para_no": 4,
+      "summary": "想當終身學習者，就要秉持好奇心，遇到問題不要只懂一點就停下來。",
+      "structure_role": "保持好奇心",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "paragraph_span": [
+        4,
+        6
+      ],
+      "structure_block": "保持好奇心"
+    },
+    {
+      "id": "paragraph_summary:115BG6H07:8301481e",
+      "para_no": 7,
+      "summary": "從學習中發掘樂趣，並和別人分享，就更有力氣學下去。",
+      "structure_role": "學習的樂趣",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 7,
+      "structure_block": "學習的樂趣"
+    },
+    {
+      "id": "paragraph_summary:115BG6H07:85978203",
+      "para_no": 8,
+      "summary": "最後，作者祝福快要畢業的同學，國中生活順利又充實。",
+      "structure_role": "結語",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 8,
+      "structure_block": "結語"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG6H07:0d492312",
+    "gist": "作者藉著一場演講，鼓勵即將畢業的學生找到學習動力，保持好奇心，享受一輩子學習的樂趣。",
+    "theme": "學習是為了讓自己會自學、會解決問題，好奇心和樂趣能讓人一直學下去。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG6H07:vague",
+        "type": "vague",
+        "text": "作者在畢業前說了很多話，希望大家以後都過得很好。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG6H07:offtopic",
+        "type": "offtopic",
+        "text": "課文介紹物理學家費曼的一生，還有他做過哪些實驗。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG6H07:af021287",
+      "stem": "這是一篇演講稿，作者可能在對誰說話？從哪裡知道？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "對快畢業的小學六年級學生；他向校長、老師和同學問好，也提到畢業。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:368274ad",
+      "stem": "如果開頭的幾個問題改成直接叮嚀，聽起來會有什麼不同？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "可能像在說教，比較無聊；用問句能讓聽的人跟著思考。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:601e7e20",
+      "stem": "離開學校以後，還需要學習嗎？為什麼？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "需要。知識會一直更新，工作和生活也會遇到新問題。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:3995784d",
+      "stem": "作者為什麼把好奇心比作打開新世界的鑰匙？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "因為好奇心讓人想探索，會帶我們認識以前不知道的事。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:5d36654a",
+      "stem": "人為什麼會變得「差不多就好」？這樣對學習有什麼影響？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "長大後煩惱和壓力變多，好奇心變少；只看表面，就學得不深入。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:f960f660",
+      "stem": "作者引用費曼的話有什麼作用？如果刪掉會怎樣？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "名人的話讓觀點更有說服力；刪掉後，只剩作者自己的說法。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG6H07:f58ddaf8",
+      "stem": "這場演講對快畢業的你有幫助嗎？請說說理由。",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如：有幫助，它讓我想一想自己想學什麼。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [
+    {
+      "id": "polyphone:115BG6H07:47c69c2f",
+      "char": "崗",
+      "readings": [
+        {
+          "zhuyin": "ㄍㄤˇ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫「站崗」",
+          "senses": [
+            {
+              "definition": "守衛、值勤時的處所",
+              "examples": [
+                "站崗"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄍㄤ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本「崗」ㄍㄤ音項（例詞花崗石）",
+          "senses": [
+            {
+              "definition": "同「岡」",
+              "examples": [
+                "花崗岩"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "polyphone:115BG6H07:99c083e9",
+      "char": "匙",
+      "readings": [
+        {
+          "zhuyin": "˙ㄕ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫「鑰匙」",
+          "senses": [
+            {
+              "definition": "開鎖的器物",
+              "examples": [
+                "鑰匙"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄔˊ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞庫「茶匙」",
+          "senses": [
+            {
+              "definition": "舀取流質物體的飲食用具",
+              "examples": [
+                "茶匙"
+              ],
+              "origin": "簡編本"
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG6H07:c1f45cae",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "嫗",
+          "zhuyin": null,
+          "example": "老嫗"
+        },
+        {
+          "char": "嶇",
+          "zhuyin": null,
+          "example": "崎嶇"
+        },
+        {
+          "char": "樞",
+          "zhuyin": null,
+          "example": "中樞"
+        },
+        {
+          "char": "軀",
+          "zhuyin": null,
+          "example": "身軀"
+        },
+        {
+          "char": "驅",
+          "zhuyin": "ㄑㄩ",
+          "example": "驅逐"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:30588c88",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "哀",
+          "zhuyin": null,
+          "example": "哀求"
+        },
+        {
+          "char": "衰",
+          "zhuyin": "ㄕㄨㄞ",
+          "example": "衰微"
+        },
+        {
+          "char": "衷",
+          "zhuyin": "ㄓㄨㄥ",
+          "example": "苦衷"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:21246eac",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "綱",
+          "zhuyin": null,
+          "example": "大綱"
+        },
+        {
+          "char": "鋼",
+          "zhuyin": null,
+          "example": "百鍊成鋼"
+        },
+        {
+          "char": "剛",
+          "zhuyin": null,
+          "example": "剛強"
+        },
+        {
+          "char": "崗",
+          "zhuyin": "ㄍㄤˇ",
+          "example": "崗哨"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:7cacc8f7",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "具",
+          "zhuyin": null,
+          "example": "具備"
+        },
+        {
+          "char": "俱",
+          "zhuyin": "ㄐㄩˋ",
+          "example": "兩敗俱傷"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:a9c608de",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "延",
+          "zhuyin": null,
+          "example": "延長"
+        },
+        {
+          "char": "蜒",
+          "zhuyin": null,
+          "example": "蜿蜒"
+        },
+        {
+          "char": "筵",
+          "zhuyin": null,
+          "example": "筵席"
+        },
+        {
+          "char": "涎",
+          "zhuyin": null,
+          "example": "垂涎三尺"
+        },
+        {
+          "char": "誕",
+          "zhuyin": "ㄉㄢˋ",
+          "example": "荒誕"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:54ff8e79",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "堤",
+          "zhuyin": null,
+          "example": "堤防"
+        },
+        {
+          "char": "提",
+          "zhuyin": null,
+          "example": "提醒"
+        },
+        {
+          "char": "題",
+          "zhuyin": null,
+          "example": "謎題"
+        },
+        {
+          "char": "匙",
+          "zhuyin": "˙ㄕ",
+          "example": "鑰匙"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:e4909499",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "敝",
+          "zhuyin": null,
+          "example": "凋敝"
+        },
+        {
+          "char": "斃",
+          "zhuyin": null,
+          "example": "斃命"
+        },
+        {
+          "char": "弊",
+          "zhuyin": null,
+          "example": "作弊"
+        },
+        {
+          "char": "幣",
+          "zhuyin": null,
+          "example": "硬幣"
+        },
+        {
+          "char": "蔽",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "遮蔽"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:1c44f4a4",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "屈",
+          "zhuyin": "ㄑㄩ",
+          "example": "委屈"
+        },
+        {
+          "char": "倔",
+          "zhuyin": null,
+          "example": "倔強"
+        },
+        {
+          "char": "崛",
+          "zhuyin": null,
+          "example": "崛起"
+        },
+        {
+          "char": "掘",
+          "zhuyin": "ㄐㄩㄝˊ",
+          "example": "掘井"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG6H07:ce7306f8",
+      "group_no": "9",
+      "chars": [
+        {
+          "char": "犛",
+          "zhuyin": null,
+          "example": "犛牛"
+        },
+        {
+          "char": "釐",
+          "zhuyin": "ㄌㄧˊ",
+          "example": "釐米"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG6H07:01",
+      "passage": "知識一直在更新，離開學校以後也要繼續學習。",
+      "stem": "知識一直在更新，離開學校以後也要繼續學習。",
+      "question": "離開學校以後，要怎麼做？",
+      "options": [
+        "不再看書",
+        "繼續學習",
+        "忘掉知識"
+      ],
+      "answer": "繼續學習",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H07:02",
+      "passage": "作者希望同學永遠保持好奇心，多多探索不知道的事。",
+      "stem": "作者希望同學永遠保持好奇心，多多探索不知道的事。",
+      "question": "作者希望同學保持什麼？",
+      "options": [
+        "舊習慣",
+        "壞心情",
+        "好奇心"
+      ],
+      "answer": "好奇心",
+      "status": "approved",
+      "source": "original（本站自編）"
+    },
+    {
+      "id": "listening:115BG6H07:03",
+      "passage": "最後，作者祝福即將畢業的同學，國中生活順利又快樂。",
+      "stem": "最後，作者祝福即將畢業的同學，國中生活順利又快樂。",
+      "question": "作者祝福同學什麼時候的生活順利？",
+      "options": [
+        "國中生活",
+        "幼兒園生活",
+        "退休生活"
+      ],
+      "answer": "國中生活",
+      "status": "approved",
+      "source": "original（本站自編）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "遛",
+        "逛",
+        "繫",
+        "陌",
+        "俐",
+        "咖",
+        "啡",
+        "倚",
+        "貨",
+        "恨",
+        "贈",
+        "剌",
+        "豔",
+        "辣",
+        "椒",
+        "襯",
+        "托",
+        "彰",
+        "購"
+      ],
+      "2": [
+        "疆",
+        "港",
+        "摒",
+        "諺",
+        "罐",
+        "驢",
+        "馱",
+        "衰",
+        "盜",
+        "頤",
+        "怖",
+        "嘶",
+        "啞",
+        "嗓",
+        "嚥",
+        "爪",
+        "梁",
+        "惦"
+      ],
+      "3": [
+        "踝",
+        "絨",
+        "號",
+        "濺",
+        "襬",
+        "屈",
+        "嫌",
+        "埃",
+        "攝",
+        "氏",
+        "倨",
+        "嗤",
+        "欠",
+        "陋",
+        "寡",
+        "嗯"
+      ],
+      "4": [
+        "戎",
+        "李",
+        "劉",
+        "彙",
+        "軼",
+        "撰",
+        "雋",
+        "遣",
+        "栩",
+        "唯",
+        "濬",
+        "纍",
+        "澀",
+        "賅",
+        "敘"
+      ],
+      "5": [
+        "凰",
+        "葵",
+        "巔",
+        "盎",
+        "梭",
+        "緯",
+        "勺",
+        "晶",
+        "瑩",
+        "剪",
+        "裁",
+        "鋁",
+        "防",
+        "鈴",
+        "唷",
+        "頰",
+        "逝"
+      ],
+      "6": [
+        "仆",
+        "傾",
+        "溯",
+        "飢",
+        "刊",
+        "斤",
+        "貸",
+        "基",
+        "宣",
+        "抑",
+        "濟",
+        "歧",
+        "凌",
+        "績",
+        "緒",
+        "侷",
+        "燃"
+      ],
+      "7": [
+        "畢",
+        "驅",
+        "衷",
+        "滯",
+        "崗",
+        "秉",
+        "俱",
+        "誕",
+        "嬰",
+        "旺",
+        "鑰",
+        "匙",
+        "挫",
+        "蔽",
+        "域",
+        "掘",
+        "釐"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:8b95ff2f",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E7%95%A2%E9%A9%85%E8%A1%B7%E6%BB%AF%E5%B4%97%E7%A7%89%E4%BF%B1%E8%AA%95%E5%AC%B0%E6%97%BA%E9%91%B0%E5%8C%99%E6%8C%AB%E8%94%BD%E5%9F%9F%E6%8E%98%E9%87%90",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・6年級・第7課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課17個生字"
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "available",
+      "activity": "polyphones"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "available",
+      "activity": "rhetoric-quiz"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG6H07:01",
+      "pattern_ref": "sentence_pattern:115BG6H07:9577f832",
+      "status": "approved",
+      "source": "115BG6H／翰林六下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "足夠開闊的視野",
+        "examples": [],
+        "structure": "足夠＋形容詞（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "fixed": "足夠"
+        },
+        {
+          "role": "state",
+          "label": "怎麼樣",
+          "ask": "它是怎麼樣的？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼",
+          "ask": "說的是什麼？"
+        }
+      ],
+      "explain": "「足夠」後面接形容詞，再接「的」和名詞。形容詞要能形容那個名詞。",
+      "example": {
+        "chunks": [
+          "足夠",
+          "開闊",
+          "的",
+          "視野"
+        ]
+      },
+      "bank": [
+        {
+          "text": "寬敞",
+          "role": "state"
+        },
+        {
+          "text": "明亮",
+          "role": "state"
+        },
+        {
+          "text": "柔軟",
+          "role": "state"
+        },
+        {
+          "text": "教室",
+          "role": "thing"
+        },
+        {
+          "text": "燈光",
+          "role": "thing"
+        },
+        {
+          "text": "枕頭",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "足夠",
+          "寬敞",
+          "的",
+          "教室"
+        ],
+        [
+          "足夠",
+          "明亮",
+          "的",
+          "教室"
+        ],
+        [
+          "足夠",
+          "明亮",
+          "的",
+          "燈光"
+        ],
+        [
+          "足夠",
+          "柔軟",
+          "的",
+          "枕頭"
+        ]
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "足夠",
+            "寬敞",
+            "的",
+            "燈光"
+          ],
+          "feedback": "順序對了。「寬敞」是說空間很大，不能用來說燈光。"
+        },
+        {
+          "chunks": [
+            "足夠",
+            "寬敞",
+            "的",
+            "枕頭"
+          ],
+          "feedback": "順序對了。「寬敞」是說空間很大，不能用來說枕頭。"
+        },
+        {
+          "chunks": [
+            "足夠",
+            "明亮",
+            "的",
+            "枕頭"
+          ],
+          "feedback": "順序對了。「明亮」是說光線充足，不能用來說枕頭。"
+        },
+        {
+          "chunks": [
+            "足夠",
+            "柔軟",
+            "的",
+            "教室"
+          ],
+          "feedback": "順序對了。「柔軟」是摸起來的感覺，不能用來說教室。"
+        },
+        {
+          "chunks": [
+            "足夠",
+            "柔軟",
+            "的",
+            "燈光"
+          ],
+          "feedback": "順序對了。「柔軟」是摸起來的感覺，燈光摸不到，換一個試試。"
+        }
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一間很大的教室，桌椅之間有很多走路的空間",
+            "prompt": "a large spacious classroom with wide aisles between desks, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H07-room"
+          },
+          "image_hint": "看圖：這間教室大不大？走起來擠嗎？",
+          "answer": [
+            "足夠",
+            "寬敞",
+            "的",
+            "教室"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "足夠寬敞的教室",
+                "correct": true,
+                "feedback": "對！足夠寬敞的教室。"
+              },
+              {
+                "text": "足夠柔軟的教室",
+                "correct": false,
+                "feedback": "「柔軟」是摸起來的感覺，教室很大要用「寬敞」。"
+              }
+            ]
+          },
+          "scene": "教室很大，走路不會擠。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "書桌上的檯燈亮亮的，照著打開的書本",
+            "prompt": "a bright desk lamp lighting up an open book on a desk, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H07-lamp"
+          },
+          "image_hint": "看圖：檯燈照出來的光怎麼樣？",
+          "answer": [
+            "足夠",
+            "明亮",
+            "的",
+            "燈光"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "足夠明亮的燈光",
+                "correct": true,
+                "feedback": "對！足夠明亮的燈光。"
+              },
+              {
+                "text": "足夠寬敞的燈光",
+                "correct": false,
+                "feedback": "「寬敞」是說空間很大，燈光要用「明亮」。"
+              }
+            ]
+          },
+          "scene": "檯燈把書本照得很清楚。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "小朋友抱著蓬鬆的枕頭，臉頰陷進枕頭裡，笑得很舒服",
+            "prompt": "a child hugging a big fluffy soft pillow, cheek sinking into it, smiling comfortably, white background, soft low-saturation colors, one clear subject, no text",
+            "layout": "square-native",
+            "slot": "115BG6H07-pillow"
+          },
+          "image_hint": "看圖：小朋友抱著什麼？摸起來怎麼樣？",
+          "answer": [
+            "足夠",
+            "柔軟",
+            "的",
+            "枕頭"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "足夠柔軟的枕頭",
+                "correct": true,
+                "feedback": "對！足夠柔軟的枕頭。"
+              },
+              {
+                "text": "足夠明亮的枕頭",
+                "correct": false,
+                "feedback": "「明亮」是說光線充足，枕頭要用「柔軟」。"
+              }
+            ]
+          },
+          "scene": "枕頭軟軟的，抱起來很舒服。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG6H07:f58ddaf8",
+      "stem": "聽完這場演講，哪一個提醒對你最有幫助？為什麼？",
+      "answer_hint": "自由回答，例如：保持好奇心，因為上國中會遇到很多新科目。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "converted_to_choice": false,
+      "from_reading_question": "reading_question:115BG6H07:f58ddaf8",
+      "source": "115 教專閱讀理解提問的開放題，改寫後移到說說看（CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG6H07:own01",
+      "stem": "最近有什麼事讓你很好奇？你想怎麼找到答案？",
+      "answer_hint": "自由回答，例如：想知道麵包為什麼會膨脹，可以查書、問大人或做實驗。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "converted_to_choice": false,
+      "source": "original（自編生活連結題，CF 2026-12-22 核准）",
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG6H07",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "邀請函",
+    "situation": "你從老師手上拿到一張社團成果展的邀請函。",
+    "title": "好奇心成果展",
+    "passage": "親愛的同學：\n科學社要舉辦成果展，歡迎你來發掘生活中的趣味。\n時間是星期五下午兩點，地點在自然教室。\n現場有小實驗，只要秉持好奇心，人人都能動手試。\n想參加的人，請在星期三前向班長登記。",
+    "signature": "科學社敬邀",
+    "lesson_words": [
+      "發掘",
+      "秉持"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG6H07:q1",
+        "question": "成果展在哪裡舉行？",
+        "options": [
+          "自然教室",
+          "音樂教室",
+          "操場"
+        ],
+        "answer": "自然教室",
+        "explanation": "邀請函上寫：「地點在自然教室」。",
+        "evidence": [
+          "自然教室"
+        ]
+      },
+      {
+        "id": "application:115BG6H07:q2",
+        "question": "想參加的人要做什麼？",
+        "options": [
+          "星期三前向班長登記",
+          "星期五直接回家",
+          "帶午餐到操場"
+        ],
+        "answer": "星期三前向班長登記",
+        "explanation": "邀請函上寫：「請在星期三前向班長登記」。",
+        "evidence": [
+          "星期三前向班長登記"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG6H07:response",
+      "question": "朋友說：「實驗好難，我一定做不好。」你可以回哪一句？",
+      "options": [
+        "沒關係，我們一起試試看！",
+        "對啊，你不要去了。",
+        "做不好會很丟臉喔。"
+      ],
+      "answer": "沒關係，我們一起試試看！",
+      "explanation": "一起嘗試和鼓勵，能讓朋友更有勇氣學習。"
+    },
+    "write": {
+      "prompt": "用「只要……都……」寫一句鼓勵自己的話。",
+      "model": "只要願意多問一句，我都能學到新東西。",
+      "pattern_id": "sentence_pattern:115BG6H07:0edebc9e"
+    }
+  }
+}

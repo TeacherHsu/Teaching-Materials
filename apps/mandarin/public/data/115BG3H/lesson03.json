@@ -1,0 +1,1784 @@
+{
+  "lesson_id": "115BG3H03",
+  "volume": {
+    "code": "115BG3H",
+    "publisher": "翰林",
+    "grade": 3,
+    "term": "下"
+  },
+  "unit": {
+    "no": 1,
+    "title": "人物組曲"
+  },
+  "lesson_no": 3,
+  "title": "用膝蓋跳舞的女孩",
+  "author": "陳靜婷",
+  "blurb": "認識郭韋齊，看她怎麼用膝蓋跳舞、用腕骨彈琴。",
+  "characters": [
+    {
+      "char": "膝",
+      "zhuyin": "ㄒㄧ",
+      "stroke_count": 15,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "護膝",
+        "膝蓋",
+        "促膝"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=膝",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "姿",
+      "zhuyin": "ㄗ",
+      "stroke_count": 9,
+      "radical": "女",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "姿態",
+        "姿勢",
+        "舞姿"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=姿",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "病",
+      "zhuyin": "ㄅㄧㄥˋ",
+      "stroke_count": 10,
+      "radical": "疒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "病人",
+        "病毒",
+        "疾病"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=病",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "引",
+      "zhuyin": "ㄧㄣˇ",
+      "stroke_count": 4,
+      "radical": "弓",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "引起",
+        "引導",
+        "吸引"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=引",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "克",
+      "zhuyin": "ㄎㄜˋ",
+      "stroke_count": 7,
+      "radical": "儿",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "麥克風",
+        "克服",
+        "公克"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=克",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "肢",
+      "zhuyin": "ㄓ",
+      "stroke_count": 8,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "肢體",
+        "四肢",
+        "義肢"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=肢",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "截",
+      "zhuyin": "ㄐㄧㄝˊ",
+      "stroke_count": 14,
+      "radical": "戈",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "截止",
+        "截稿",
+        "攔截"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=截",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "臂",
+      "zhuyin": "ㄅㄧˋ",
+      "stroke_count": 17,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "臂章",
+        "手臂",
+        "臂膀"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=臂",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "跪",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "stroke_count": 13,
+      "radical": "足",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "跪拜",
+        "跪下",
+        "下跪"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=跪",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "琴",
+      "zhuyin": "ㄑㄧㄣˊ",
+      "stroke_count": 12,
+      "radical": "玉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "琴弦",
+        "琴聲",
+        "鋼琴"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=琴",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "腕",
+      "zhuyin": "ㄨㄢˋ",
+      "stroke_count": 12,
+      "radical": "肉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "手腕"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=腕",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "骨",
+      "zhuyin": "ㄍㄨˇ",
+      "stroke_count": 10,
+      "radical": "骨",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "骨折",
+        "筋骨",
+        "骨骼"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=骨",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "敲",
+      "zhuyin": "ㄑㄧㄠ",
+      "stroke_count": 14,
+      "radical": "攴",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "敲門",
+        "敲打",
+        "推敲"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=敲",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "痛",
+      "zhuyin": "ㄊㄨㄥˋ",
+      "stroke_count": 12,
+      "radical": "疒",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "痛哭",
+        "痛苦",
+        "疼痛"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=痛",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    },
+    {
+      "char": "環",
+      "zhuyin": "ㄏㄨㄢˊ",
+      "stroke_count": 17,
+      "radical": "玉",
+      "type": "習寫字",
+      "level": "basic",
+      "examples": [
+        "拉環",
+        "環境",
+        "循環"
+      ],
+      "image": null,
+      "audio_override": null,
+      "pedia_url": "https://pedia.cloud.edu.tw/Entry/Detail?title=環",
+      "source": "115 課本本冊生字（characters-115.json）",
+      "status": "ready",
+      "examples_source": "115 教專造詞；不足以常用詞補"
+    }
+  ],
+  "words": [
+    {
+      "id": "word:115BG3H03:c99bf696",
+      "word": "膝蓋",
+      "zhuyin": "ㄒㄧ ㄍㄞˋ",
+      "meaning": "大腿與小腿相連處的外部關節",
+      "example_sentence": "我跌倒了，膝蓋有點紅。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-01.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:21c7d33d",
+      "word": "舞姿",
+      "zhuyin": "ㄨˇ ㄗ",
+      "meaning": "跳舞時的姿態",
+      "example_sentence": "白鶴在水邊跳舞，舞姿很美。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-02.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:46b20da3",
+      "word": "生病",
+      "zhuyin": "ㄕㄥ ㄅㄧㄥˋ",
+      "meaning": "得病",
+      "example_sentence": "弟弟生病了，媽媽陪他看醫生。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:5cb89085",
+      "word": "引發",
+      "zhuyin": "ㄧㄣˇ ㄈㄚ",
+      "meaning": "引起、造成",
+      "example_sentence": "這本書引發我對星星的好奇。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:05261651",
+      "word": "休克",
+      "zhuyin": "ㄒㄧㄡ ㄎㄜˋ",
+      "meaning": "指末梢循環急性衰竭的情況",
+      "example_sentence": "有人休克時，要趕快打電話求救。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:46c6b6e9",
+      "word": "四肢",
+      "zhuyin": "ㄙˋ ㄓ",
+      "meaning": "人體雙手雙腳的總稱",
+      "example_sentence": "游泳時，四肢都要一起動。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-07.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:8d703530",
+      "word": "截斷",
+      "zhuyin": "ㄐㄧㄝˊ ㄉㄨㄢˋ",
+      "meaning": "切斷、割斷",
+      "example_sentence": "叔叔用鋸子把木頭截斷。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:6a494905",
+      "word": "手臂",
+      "zhuyin": "ㄕㄡˇ ㄅㄧˋ",
+      "meaning": "手腕以上到肩胛的部分",
+      "example_sentence": "我的手臂抱著一顆大西瓜。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-09.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:444b5097",
+      "word": "跪",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "meaning": "兩膝彎曲，並讓膝蓋著地",
+      "example_sentence": "我跪在地板上擦桌腳。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:788700f4",
+      "word": "彈琴",
+      "zhuyin": "ㄊㄢˊ ㄑㄧㄣˊ",
+      "meaning": "撥弄琴弦、鍵盤，發出樂音",
+      "example_sentence": "姐姐每天晚上練習彈琴。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-11.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本各字釋義依本課詞義判讀（逐字組合），CF 2026-12-22 同意採用"
+    },
+    {
+      "id": "word:115BG3H03:250967a2",
+      "word": "腕骨",
+      "zhuyin": "ㄨㄢˋ ㄍㄨˇ",
+      "meaning": "手骨的一部分，在下臂骨及掌骨之間",
+      "example_sentence": "我摸摸手腕，摸到硬硬的腕骨。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-12.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:6770056d",
+      "word": "敲",
+      "zhuyin": "ㄑㄧㄠ",
+      "meaning": "叩、擊打",
+      "example_sentence": "進房間以前，要先敲門。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:209477de",
+      "word": "疼痛",
+      "zhuyin": "ㄊㄥˊ ㄊㄨㄥˋ",
+      "meaning": "痛",
+      "example_sentence": "牙齒疼痛時，要告訴大人。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-14.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    },
+    {
+      "id": "word:115BG3H03:cd9503f7",
+      "word": "環臺",
+      "zhuyin": "ㄏㄨㄢˊ ㄊㄞˊ",
+      "meaning": "環繞臺灣四周",
+      "example_sentence": "叔叔騎腳踏車環臺，看了很多風景。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": null,
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "image_pending": true
+    },
+    {
+      "id": "word:115BG3H03:771cd8c5",
+      "word": "克服",
+      "zhuyin": "ㄎㄜˋ ㄈㄨˊ",
+      "meaning": "制服、解決困難",
+      "example_sentence": "她多練幾次，克服了怕水的困難。",
+      "example_status": "approved",
+      "level": "basic",
+      "image": "/assets/115BG3H/lesson03/vocabulary/l03-16.webp",
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字",
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+    }
+  ],
+  "word_meanings": [],
+  "sentences": [
+    {
+      "pattern": "TODO",
+      "examples": [],
+      "blanks": [],
+      "level": "basic",
+      "status": "todo",
+      "source": "missing: 沿用 v1 欄位，v2 改用 sentence_patterns[]"
+    }
+  ],
+  "idioms": [
+    {
+      "id": "idiom:115BG3H03:aa01d61f",
+      "idiom": "同病相憐",
+      "definition": "有同樣不幸遭遇的人互相同情。",
+      "related_char": "病",
+      "image": "idioms/同病相憐.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H03:ba80d498",
+      "idiom": "引人入勝",
+      "definition": "引領人進入美麗奇妙的境地。",
+      "related_char": "引",
+      "image": "idioms/引人入勝.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H03:f8cdcaac",
+      "idiom": "克勤克儉",
+      "definition": "既能勤勞又能節儉。",
+      "related_char": "克",
+      "image": "idioms/克勤克儉.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H03:0e0bfb31",
+      "idiom": "對牛彈琴",
+      "definition": "比喻對不懂道理的人講道理，彼此無法溝通。",
+      "related_char": "琴",
+      "image": "idioms/對牛彈琴.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H03:7b4352fb",
+      "idiom": "三頭六臂",
+      "definition": "比喻人本領大，力強可畏。",
+      "related_char": "臂",
+      "image": "idioms/三頭六臂.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    },
+    {
+      "id": "idiom:115BG3H03:55b1183a",
+      "idiom": "脫胎換骨",
+      "definition": "比喻澈底改變。",
+      "related_char": "骨",
+      "image": "idioms/脫胎換骨.webp",
+      "status": "ready",
+      "source": "115 教專 成語",
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
+    }
+  ],
+  "idiom_sentences": [
+    {
+      "id": "idiom_sentence:115BG3H03:同病相憐:9bd8098c",
+      "idiom_id": "idiom:115BG3H03:aa01d61f",
+      "rewritten": "我們都感冒了，同病相憐，一起多喝水。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H03:引人入勝:363586eb",
+      "idiom_id": "idiom:115BG3H03:ba80d498",
+      "rewritten": "這個故事引人入勝，我看到忘了時間。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H03:克勤克儉:a4dbd0ca",
+      "idiom_id": "idiom:115BG3H03:f8cdcaac",
+      "rewritten": "奶奶克勤克儉，認真工作也很省錢。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H03:對牛彈琴:8b78c99e",
+      "idiom_id": "idiom:115BG3H03:0e0bfb31",
+      "rewritten": "跟還不會說話的娃娃講數學，像對牛彈琴。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H03:三頭六臂:485ce8fd",
+      "idiom_id": "idiom:115BG3H03:7b4352fb",
+      "rewritten": "爸爸一邊煮飯、一邊洗碗，還幫我找書包，好像有三頭六臂。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    },
+    {
+      "id": "idiom_sentence:115BG3H03:脫胎換骨:e952e52c",
+      "idiom_id": "idiom:115BG3H03:55b1183a",
+      "rewritten": "哥哥以前怕上臺，苦練後脫胎換骨，說話又清楚又大方。",
+      "status": "approved",
+      "source": "115 教專 成語"
+    }
+  ],
+  "sentence_patterns": [
+    {
+      "id": "sentence_pattern:115BG3H03:35e7dcde",
+      "category": "短語練習",
+      "head": "感動得說不出話",
+      "structure": "形容詞（情緒）＋得＋動詞（動作）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "高興得拍起手來",
+        "難過得掉下眼淚",
+        "害羞得低下頭來"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H03:f64ae806",
+      "category": "短語練習",
+      "head": "跳出美妙的舞姿",
+      "structure": "動詞（動作）＋出＋形容詞（怎麼樣）＋的＋名詞（事物）",
+      "description": "",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "畫出美麗的彩虹",
+        "唱出好聽的歌曲",
+        "寫出有趣的日記"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H03:21be028f",
+      "category": "造句練習",
+      "head": "自得其樂",
+      "structure": "自得其樂",
+      "description": "自己能體會其中的樂趣。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "弟弟一個人玩積木，自得其樂。",
+        "爺爺在院子種花，自得其樂。",
+        "妹妹和小狗玩球，自得其樂。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H03:3d83ef1f",
+      "category": "造句練習",
+      "head": "引發",
+      "structure": "引發",
+      "description": "引起、造成。",
+      "guide": "",
+      "analysis": "",
+      "examples": [
+        "一張舊照片引發大家的回憶。",
+        "哥哥的笑話引發全班大笑。",
+        "天氣變冷，容易引發感冒。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H03:ff3553a4",
+      "category": "句型練習",
+      "head": "……沒有……卻能……",
+      "structure": "（誰）沒有（什麼），卻能（做出什麼動作／事）。",
+      "description": "少了某樣東西，還是能做到很難的事。",
+      "guide": "",
+      "analysis": "前面說缺少什麼，後面說還是做得到。",
+      "analysis_status": "approved",
+      "examples": [
+        "小鳥沒有手，卻能蓋好鳥窩。",
+        "爺爺沒有尺，卻能畫出直線。",
+        "弟弟沒有稿子，卻能說完故事。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    },
+    {
+      "id": "sentence_pattern:115BG3H03:062b445c",
+      "category": "句型練習",
+      "head": "為了……只好……",
+      "structure": "為了（什麼目的），（誰）只好（做什麼事）。",
+      "description": "先說想做到的事，再說只剩下哪一種做法。",
+      "guide": "",
+      "analysis": "先說想達到的事，再說不得不用的辦法。",
+      "analysis_status": "approved",
+      "examples": [
+        "為了趕上公車，我只好跑快一點。",
+        "為了保護喉嚨，老師只好小聲說話。",
+        "為了讓腳傷好起來，他只好休息。"
+      ],
+      "examples_status": "approved",
+      "status": "ready",
+      "source": "115 教專 短語、造句、句型"
+    }
+  ],
+  "rhetoric": [
+    {
+      "id": "rhetoric:115BG3H03:ba9ed3c5",
+      "figure": "類疊",
+      "note": "同樣的字詞或句子反覆出現，讀起來有節奏，語氣也更強。",
+      "example": "下雨了，﹁滴答滴答﹂，雨點打在屋頂上。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    },
+    {
+      "id": "rhetoric:115BG3H03:88c8be76",
+      "figure": "映襯",
+      "note": "把相反或不同的情況放在一起比較，讓差別更清楚。",
+      "example": "螞蟻的身體﹁很小﹂，力氣卻﹁很大﹂。",
+      "status": "approved",
+      "source": "115 教專 修辭"
+    }
+  ],
+  "paragraph_summary": [
+    {
+      "id": "paragraph_summary:115BG3H03:74ce581b",
+      "para_no": 1,
+      "summary": "全家看了韋齊的表演很感動。她沒有手掌和腳掌，卻能跳舞、彈琴。",
+      "structure_role": "背景說明",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 1,
+      "structure_block": "背景說明"
+    },
+    {
+      "id": "paragraph_summary:115BG3H03:98e74174",
+      "para_no": 2,
+      "summary": "七歲時她生病引發休克，四肢被截斷。她重新學習，慢慢能自己生活。",
+      "structure_role": "奮鬥經歷",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 2,
+      "structure_block": "奮鬥經歷"
+    },
+    {
+      "id": "paragraph_summary:115BG3H03:2ebdfa91",
+      "para_no": 3,
+      "summary": "她忘不了跳舞和彈琴的快樂，忍著疼痛，用膝蓋和腕骨重新練習。",
+      "structure_role": "奮鬥經歷",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 3,
+      "structure_block": "奮鬥經歷"
+    },
+    {
+      "id": "paragraph_summary:115BG3H03:ea3abd2a",
+      "para_no": 4,
+      "summary": "長大後，她繼續挑戰自己，爬上玉山、騎車環臺，還游過日月潭。",
+      "structure_role": "奮鬥經歷",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 4,
+      "structure_block": "奮鬥經歷"
+    },
+    {
+      "id": "paragraph_summary:115BG3H03:3bff3541",
+      "para_no": 5,
+      "summary": "作者喜歡韋齊的故事，想學她克服困難，做自己喜歡的事。",
+      "structure_role": "感想讚嘆",
+      "status": "approved",
+      "source": "115 教專 主旨、大意、段落大意",
+      "paragraph_no": 5,
+      "structure_block": "感想讚嘆"
+    }
+  ],
+  "main_idea": {
+    "id": "main_idea:115BG3H03:0498168c",
+    "gist": "郭韋齊小時候因病失去四肢。她不怕辛苦，重新學習，完成很多事情，讓人佩服。",
+    "theme": "遇到困難也不放棄，用積極的態度過生活。",
+    "status": "approved",
+    "source": "115 教專 主旨、大意、段落大意",
+    "distractors": [
+      {
+        "id": "main_idea_distractor:115BG3H03:vague",
+        "type": "vague",
+        "text": "課文寫了一個女孩的事，讀起來很有感覺。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      },
+      {
+        "id": "main_idea_distractor:115BG3H03:offtopic",
+        "type": "offtopic",
+        "text": "課文教我們怎麼跳舞，還有表演前要怎麼化妝。",
+        "status": "approved",
+        "approved_by": "CF",
+        "approved_on": "2026-12-22"
+      }
+    ]
+  },
+  "reading_questions": [
+    {
+      "id": "reading_question:115BG3H03:db565dd6",
+      "stem": "郭韋齊的身體和大部分人有什麼不同？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "她沒有手掌和腳掌，四肢被截斷過。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:5a40daeb",
+      "stem": "生病以後，韋齊的生活為什麼全都不一樣了？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "她沒有了手掌和腳掌，吃飯、走路、寫字都要從頭練習。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:447214ee",
+      "stem": "作者為什麼看了韋齊的故事很感動？",
+      "strategy_tag": "推論訊息",
+      "answer_hint": "她沒有手掌和腳掌，還能跳舞、彈琴，而且不放棄。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:e07c0288",
+      "stem": "韋齊做過哪些挑戰自己的事？",
+      "strategy_tag": "提取訊息",
+      "answer_hint": "爬玉山、騎單車環臺、游過日月潭，也學跳舞和彈琴。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:bba03f6a",
+      "stem": "你覺得韋齊是怎樣的人？和作者的看法一樣嗎？",
+      "strategy_tag": "詮釋整合",
+      "answer_hint": "自由回答，例如很勇敢。她做了很多困難的事，值得學習。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:4a95e90f",
+      "stem": "把王獻之和郭韋齊比一比，兩人哪裡像、哪裡不像？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "相同是都肯一直練習。不同是獻之練寫字，韋齊要先克服身體的不方便。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    },
+    {
+      "id": "reading_question:115BG3H03:2e825cab",
+      "stem": "你最喜歡韋齊哪一個優點？",
+      "strategy_tag": "比較評估",
+      "answer_hint": "自由回答，例如不怕辛苦，因為練舞很痛她還繼續。",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問"
+    }
+  ],
+  "polysemy": [],
+  "polysemy_senses": [],
+  "polyphones": [],
+  "lookalikes": [
+    {
+      "id": "lookalike:115BG3H03:1dab3b07",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "姿",
+          "zhuyin": "ㄗ",
+          "example": "姿態"
+        },
+        {
+          "char": "婆",
+          "zhuyin": null,
+          "example": "外婆"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:d6403eb9",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "肢",
+          "zhuyin": "ㄓ",
+          "example": "肢體"
+        },
+        {
+          "char": "枝",
+          "zhuyin": null,
+          "example": "樹枝"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:e57d9080",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "臂",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "臂彎"
+        },
+        {
+          "char": "壁",
+          "zhuyin": "ㄅㄧˋ",
+          "example": "牆壁"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:fb144462",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "跪",
+          "zhuyin": "ㄍㄨㄟˋ",
+          "example": "跪下"
+        },
+        {
+          "char": "脆",
+          "zhuyin": null,
+          "example": "乾脆"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:a7afb0e5",
+      "group_no": "5",
+      "chars": [
+        {
+          "char": "琴",
+          "zhuyin": "ㄑㄧㄣˊ",
+          "example": "鋼琴"
+        },
+        {
+          "char": "瑟",
+          "zhuyin": null,
+          "example": "瑟瑟發抖"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:281d3255",
+      "group_no": "6",
+      "chars": [
+        {
+          "char": "腕",
+          "zhuyin": "ㄨㄢˋ",
+          "example": "手腕"
+        },
+        {
+          "char": "碗",
+          "zhuyin": null,
+          "example": "碗盤"
+        },
+        {
+          "char": "婉",
+          "zhuyin": null,
+          "example": "婉轉"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:326f1d4a",
+      "group_no": "7",
+      "chars": [
+        {
+          "char": "痛",
+          "zhuyin": "ㄊㄨㄥˋ",
+          "example": "痛苦"
+        },
+        {
+          "char": "桶",
+          "zhuyin": null,
+          "example": "木桶"
+        },
+        {
+          "char": "通",
+          "zhuyin": null,
+          "example": "交通"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    },
+    {
+      "id": "lookalike:115BG3H03:faf043ce",
+      "group_no": "8",
+      "chars": [
+        {
+          "char": "環",
+          "zhuyin": "ㄏㄨㄢˊ",
+          "example": "環境"
+        },
+        {
+          "char": "還",
+          "zhuyin": null,
+          "example": "歸還"
+        }
+      ],
+      "status": "ready",
+      "source": "115 教專 語詞解釋、形似字、多音字"
+    }
+  ],
+  "listening": [
+    {
+      "id": "listening:115BG3H03:01",
+      "passage": "姐姐沒有腳，卻能在舞臺上跳舞。",
+      "stem": "姐姐沒有腳，卻能在舞臺上跳舞。",
+      "question": "這位姐姐在舞臺上做什麼？",
+      "options": [
+        "跳舞",
+        "畫畫",
+        "做菜"
+      ],
+      "answer": "跳舞",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H03:02",
+      "passage": "韋齊沒有手掌，她用手臂夾著碗吃飯。",
+      "stem": "韋齊沒有手掌，她用手臂夾著碗吃飯。",
+      "question": "韋齊用什麼夾著碗？",
+      "options": [
+        "兩隻手臂",
+        "兩枝筷子",
+        "一條毛巾"
+      ],
+      "answer": "兩隻手臂",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    },
+    {
+      "id": "listening:115BG3H03:03",
+      "passage": "韋齊長大後登上了玉山，也游泳橫渡日月潭。",
+      "stem": "韋齊長大後登上了玉山，也游泳橫渡日月潭。",
+      "question": "韋齊爬上哪一座山？",
+      "options": [
+        "玉山",
+        "阿里山",
+        "陽明山"
+      ],
+      "answer": "玉山",
+      "status": "approved",
+      "source": "original（本站自編，CF 2026-12-22 核准）"
+    }
+  ],
+  "review_words": {
+    "by_lesson": {
+      "1": [
+        "拔",
+        "潔",
+        "牆",
+        "壁",
+        "往",
+        "究",
+        "楚",
+        "練",
+        "肯",
+        "願",
+        "即",
+        "約",
+        "仍",
+        "牢",
+        "勁",
+        "膽",
+        "罰",
+        "棄"
+      ],
+      "2": [
+        "差",
+        "擋",
+        "祕",
+        "訣",
+        "缸",
+        "管",
+        "豎",
+        "埋",
+        "模",
+        "感",
+        "奮",
+        "示",
+        "範",
+        "苦",
+        "讚"
+      ],
+      "3": [
+        "膝",
+        "姿",
+        "病",
+        "引",
+        "克",
+        "肢",
+        "截",
+        "臂",
+        "跪",
+        "琴",
+        "腕",
+        "骨",
+        "敲",
+        "痛",
+        "環"
+      ]
+    }
+  },
+  "extensions": [
+    {
+      "id": "ext:0958037b",
+      "status": "approved",
+      "url": "https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&words=%E8%86%9D%E5%A7%BF%E7%97%85%E5%BC%95%E5%85%8B%E8%82%A2%E6%88%AA%E8%87%82%E8%B7%AA%E7%90%B4%E8%85%95%E9%AA%A8%E6%95%B2%E7%97%9B%E7%92%B0",
+      "title": "筆順練習(雄筆順)",
+      "provider": "雄::gsyan 筆順練習選單",
+      "type": "reading",
+      "module": "characters",
+      "version_note": "115 下・翰林・3年級・第3課",
+      "login_required": false,
+      "checked_at": "2026-12-22",
+      "note": "已帶入本課15個生字",
+      "compact": true
+    }
+  ],
+  "modules": {
+    "characters": {
+      "label": "認識生字",
+      "status": "available",
+      "activity": "character-cards"
+    },
+    "vocabulary": {
+      "label": "學會語詞",
+      "status": "available",
+      "activity": "vocabulary-cards"
+    },
+    "reading": {
+      "label": "讀懂課文",
+      "status": "available",
+      "activity": "reading"
+    },
+    "sentence_practice": {
+      "label": "練習句子",
+      "status": "available",
+      "activity": "sentence-practice"
+    },
+    "application": {
+      "label": "我會應用",
+      "status": "available",
+      "activity": "application"
+    },
+    "idiom_builder": {
+      "label": "生字變成語",
+      "status": "available",
+      "activity": "idiom-builder"
+    },
+    "polysemy": {
+      "label": "一字多義",
+      "status": "missing",
+      "activity": "polysemy-quiz",
+      "note": "教材審核中（僅 0 筆，未達門檻 3）"
+    },
+    "polyphones": {
+      "label": "一字多音",
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+    },
+    "lookalikes": {
+      "label": "形似字",
+      "status": "available",
+      "activity": "lookalikes"
+    },
+    "structure_map": {
+      "label": "課文地圖",
+      "status": "available",
+      "activity": "structure-map"
+    },
+    "listening": {
+      "label": "聽聽看",
+      "status": "available",
+      "activity": "listening-quiz"
+    },
+    "rhetoric": {
+      "label": "修辭小偵探",
+      "status": "missing",
+      "activity": "rhetoric-quiz",
+      "note": "教材審核中（僅 2 筆，未達門檻 3）"
+    },
+    "review": {
+      "label": "舊字新詞",
+      "status": "available",
+      "activity": "review-words"
+    },
+    "phrase_builder": {
+      "label": "照樣造短語"
+    }
+  },
+  "phrase_builders": [
+    {
+      "id": "phrase-builder:115BG3H03:01",
+      "pattern_ref": "sentence_pattern:115BG3H03:f64ae806",
+      "status": "approved",
+      "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
+      "official": {
+        "head": "跳出美妙的舞姿",
+        "examples": [],
+        "structure": "動詞（動作）＋出＋形容詞（怎麼樣）＋的＋名詞（事物）"
+      },
+      "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
+      "slots": [
+        {
+          "role": "verb",
+          "label": "做什麼",
+          "ask": "圖裡的人在做什麼？"
+        },
+        {
+          "fixed": "出"
+        },
+        {
+          "role": "how",
+          "label": "怎麼樣的",
+          "ask": "做出來的東西怎麼樣？"
+        },
+        {
+          "fixed": "的"
+        },
+        {
+          "role": "thing",
+          "label": "什麼",
+          "ask": "做出了什麼？"
+        }
+      ],
+      "explain": "先說動作加「出」，再說樣子加「的」，最後說做出了什麼。",
+      "example": {
+        "chunks": [
+          "跳",
+          "出",
+          "美妙",
+          "的",
+          "舞姿"
+        ]
+      },
+      "bank": [
+        {
+          "text": "彈",
+          "role": "verb"
+        },
+        {
+          "text": "畫",
+          "role": "verb"
+        },
+        {
+          "text": "唱",
+          "role": "verb"
+        },
+        {
+          "text": "好聽",
+          "role": "how"
+        },
+        {
+          "text": "漂亮",
+          "role": "how"
+        },
+        {
+          "text": "可愛",
+          "role": "how"
+        },
+        {
+          "text": "樂曲",
+          "role": "thing"
+        },
+        {
+          "text": "花朵",
+          "role": "thing"
+        },
+        {
+          "text": "歌聲",
+          "role": "thing"
+        }
+      ],
+      "accepted": [
+        [
+          "彈",
+          "出",
+          "好聽",
+          "的",
+          "樂曲"
+        ],
+        [
+          "畫",
+          "出",
+          "漂亮",
+          "的",
+          "花朵"
+        ],
+        [
+          "畫",
+          "出",
+          "可愛",
+          "的",
+          "花朵"
+        ],
+        [
+          "唱",
+          "出",
+          "好聽",
+          "的",
+          "歌聲"
+        ],
+        [
+          "唱",
+          "出",
+          "可愛",
+          "的",
+          "歌聲"
+        ],
+        [
+          "唱",
+          "出",
+          "好聽",
+          "的",
+          "樂曲"
+        ]
+      ],
+      "rounds": [
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友彈鋼琴，音符飄出來",
+            "prompt": "a child playing the piano with musical notes floating out, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H03-piano"
+          },
+          "image_hint": "看圖：他在彈什麼？聽起來怎麼樣？",
+          "answer": [
+            "彈",
+            "出",
+            "好聽",
+            "的",
+            "樂曲"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "彈出好聽的樂曲",
+                "correct": true,
+                "feedback": "對！琴聲很好聽，他彈出樂曲。"
+              },
+              {
+                "text": "畫出漂亮的花朵",
+                "correct": false,
+                "feedback": "再看一次圖。琴聲很好聽，他彈出樂曲。"
+              }
+            ]
+          },
+          "scene": "琴聲很好聽，他彈出樂曲。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友在紙上畫彩色的花",
+            "prompt": "a child painting colorful flowers on paper, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H03-paint"
+          },
+          "image_hint": "看圖：紙上畫了什麼？",
+          "answer": [
+            "畫",
+            "出",
+            "漂亮",
+            "的",
+            "花朵"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "畫出漂亮的花朵",
+                "correct": true,
+                "feedback": "對！他畫的花很漂亮。"
+              },
+              {
+                "text": "唱出好聽的歌聲",
+                "correct": false,
+                "feedback": "再看一次圖。他畫的花很漂亮。"
+              }
+            ]
+          },
+          "scene": "他畫的花很漂亮。"
+        },
+        {
+          "image": {
+            "src": null,
+            "alt": "一個小朋友拿著麥克風唱歌，大家微笑著聽",
+            "prompt": "a child singing into a microphone while others listen and smile, white background, soft low-saturation colors, no text",
+            "layout": "square-native",
+            "slot": "115BG3H03-sing"
+          },
+          "image_hint": "看圖：她在做什麼？大家喜歡嗎？",
+          "answer": [
+            "唱",
+            "出",
+            "好聽",
+            "的",
+            "歌聲"
+          ],
+          "adapted": true,
+          "check": {
+            "prompt": "哪一個比較適合這張圖片？",
+            "options": [
+              {
+                "text": "唱出好聽的歌聲",
+                "correct": true,
+                "feedback": "對！她唱歌很好聽。"
+              },
+              {
+                "text": "彈出好聽的樂曲",
+                "correct": false,
+                "feedback": "再看一次圖。她唱歌很好聽。"
+              }
+            ]
+          },
+          "scene": "她唱歌很好聽。"
+        }
+      ],
+      "semantic_rejects": [
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "好聽",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出好聽的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "好聽",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出好聽的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "漂亮",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出漂亮的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "漂亮",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出漂亮的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "漂亮",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出漂亮的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "可愛",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出可愛的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "可愛",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出可愛的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "彈",
+            "出",
+            "可愛",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「彈出可愛的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "好聽",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出好聽的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "好聽",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出好聽的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "好聽",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出好聽的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "漂亮",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出漂亮的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "漂亮",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出漂亮的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "可愛",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出可愛的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "畫",
+            "出",
+            "可愛",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「畫出可愛的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "好聽",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出好聽的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "漂亮",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出漂亮的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "漂亮",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出漂亮的花朵」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "漂亮",
+            "的",
+            "歌聲"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出漂亮的歌聲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "可愛",
+            "的",
+            "樂曲"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出可愛的樂曲」嗎？想想前後配不配。"
+        },
+        {
+          "chunks": [
+            "唱",
+            "出",
+            "可愛",
+            "的",
+            "花朵"
+          ],
+          "feedback": "順序對了。可是平常會說「唱出可愛的花朵」嗎？想想前後配不配。"
+        }
+      ],
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "discussion_questions": [
+    {
+      "id": "discussion_question:115BG3H03:bba03f6a",
+      "stem": "你覺得韋齊是怎樣的人？和作者的看法一樣嗎？",
+      "answer_hint": "自由回答，例如很勇敢。她做了很多困難的事，值得學習。",
+      "strategy_tag": "詮釋整合",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問；開放題改寫後移到說說看（CF 2026-12-22 核准）",
+      "from_reading_question": "reading_question:115BG3H03:bba03f6a",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H03:2e825cab",
+      "stem": "你最喜歡韋齊哪一個優點？",
+      "answer_hint": "自由回答，例如不怕辛苦，因為練舞很痛她還繼續。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "115 教專 閱讀理解提問；開放題改寫後移到說說看（CF 2026-12-22 核准）",
+      "from_reading_question": "reading_question:115BG3H03:2e825cab",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    },
+    {
+      "id": "discussion_question:115BG3H03:own01",
+      "stem": "遇到做不好的事時，你可以用什麼方法讓自己繼續試？",
+      "answer_hint": "自由回答，例如先休息一下，再請人教我，分成小步驟練習。",
+      "strategy_tag": "比較評估",
+      "status": "approved",
+      "source": "original（2026-12-22 Claude 草擬的生活連結題，CF 2026-12-22 核准）",
+      "converted_to_choice": false,
+      "approved_by": "CF",
+      "approved_at": "2026-12-22"
+    }
+  ],
+  "application": {
+    "id": "application:115BG3H03",
+    "status": "approved",
+    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "approved_by": "CF",
+    "approved_on": "2026-12-22",
+    "kind": "邀請卡",
+    "situation": "你收到一張社區寄來的邀請卡。",
+    "title": "舞蹈表演邀請卡",
+    "passage": "星期六下午兩點，社區活動中心有表演。\n表演的人努力克服困難，坐著輪椅跳舞，舞姿很美。\n看表演時請安靜，結束後請拍手。",
+    "signature": "社區辦公室",
+    "lesson_words": [
+      "舞姿",
+      "克服"
+    ],
+    "questions": [
+      {
+        "id": "application:115BG3H03:q1",
+        "question": "表演在哪裡舉行？",
+        "options": [
+          "社區活動中心",
+          "學校操場",
+          "火車站"
+        ],
+        "answer": "社區活動中心",
+        "explanation": "邀請卡上寫：「社區活動中心有表演。」",
+        "evidence": [
+          "社區活動中心"
+        ]
+      },
+      {
+        "id": "application:115BG3H03:q2",
+        "question": "看表演時要怎麼做？",
+        "options": [
+          "保持安靜",
+          "大聲聊天",
+          "到處跑"
+        ],
+        "answer": "保持安靜",
+        "explanation": "邀請卡上寫：「看表演時請安靜。」",
+        "evidence": [
+          "安靜"
+        ]
+      }
+    ],
+    "response": {
+      "id": "application:115BG3H03:response",
+      "question": "表演結束後，你遇到表演的人，可以說哪一句？",
+      "options": [
+        "你跳得好棒，我很喜歡！",
+        "你為什麼坐輪椅？好奇怪。",
+        "我要走了，不好看。"
+      ],
+      "answer": "你跳得好棒，我很喜歡！",
+      "explanation": "真心稱讚別人的努力，對方會很開心，也是尊重。"
+    },
+    "write": {
+      "prompt": "用「……沒有……卻能……」寫一句。",
+      "model": "魚沒有腳，卻能游得很快。",
+      "pattern_id": "sentence_pattern:115BG3H03:ff3553a4"
+    }
+  }
+}
