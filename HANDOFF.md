@@ -1,11 +1,11 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-23｜家中 Mac｜Claude Code｜狀態：⏸ 115B 五冊內容審查完成，待 CF 核准（分支 `feat/115b-content-review-20261223`，未推送、未上線）
+## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 115B 五冊內容審查完成，CF 2026-12-24 核准，已合併 main
 <!-- AUTO-RESUME: none -->
 - 57 課逐課審查，對照表與取捨見 `apps/mandarin/docs/review/2026-12-23-115b-content-review.md`。
 - 一下、二下「一字多音」補上 20 課：`tools/polyphone_sets.py`（重新匯入課次後要重跑）。同義詞互斥在 `src/utils/synonyms.js`。
 - 另含二上第 1～12 課一字多音例詞亂碼修正（獨立 commit）。
-- CF 核准後：把 `待CF核准` 換成 `CF`、`2026-12-23 審查稿` 換成核准日（`tools/application-tasks/`、`tools/word-meaning-overrides/`、`public/data/115B*`），跑測試後合併 main。
+- 核准欄位已改為 `CF`／`2026-12-24`。
 - 注意：例句、提問、大意的私有改寫檔（`~/mandarin-work/<冊別>/rewrites/`）未同步；匯入器會保留已核准內容，但從空白重建會拿到舊句。二下第 12 課「姑娘」在來源檔是「姑」，重新匯入要再改。
 
 ## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 翰林三下、六下的寵物餵食、朗讀打怪、形似字跑酷上線（`feat/115b-g3-g6-games` → main）
