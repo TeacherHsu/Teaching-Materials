@@ -1,8 +1,14 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-23｜雲端｜Claude Code｜狀態：🚧 施工中：115B 復古風複習遊戲（新增 `Chinese/Retro-Arcade/`，會改 `apps/mandarin/public/data/course-index.json` 115B 各冊 `reviews`）
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 115B 復古街機兩款上線：敲冰找錯字（字音字形）、句型搭橋（成對關聯詞）（→ main）
 <!-- AUTO-RESUME: none -->
-- 請勿同時修改上述範圍。
+- CF 2026-12-23：參考紅白機經典遊戲的玩法類型，只在玩法真的幫得上該能力時做，不仿造、不為遊戲而遊戲。新資料夾 `Chinese/Retro-Arcade/`（README 有玩法與設計理由）。角色、像素圖、音效都是程式畫的原創，不載入圖片與外部資源。
+- 敲冰找錯字：一排冰塊是一個語詞、有一個錯字；先敲掉錯字，再從形似字選回正字。題目沿用形似字跑酷已審的錯字（只收差一個字的），115B 十組都有（`?g=G1B`～`G6B2`）。
+- 句型搭橋：句子挖掉成對關聯詞成兩個斷口，選對一組才搭得起橋。來源是課次 `sentence_patterns` 的「句型練習」已核准例句；單一關聯詞句型不出（好幾個詞都讀得通）；干擾項依句子關係分家族排除。只有三下以上六組，一下、二下的課本句型是整句仿寫，不開。
+- 文意理解沒有做：動作類玩法只能當外包裝，對讀懂意思沒幫助（理由寫在 README）。
+- 兩款都不計時、選項 2／3／4 跟支持程度、錯一次給提示、錯兩次揭曉、錯題隔 3 題再出、只用台灣國語語音、尊重減少動態。入口加在 `course-index.json` 115B 各冊 `reviews`（共 16 筆）。
+- **課次資料或形似字跑酷重產後**，要重跑 `python3 Chinese/Retro-Arcade/tools/build_data.py` 並 `--check`。
+- 驗證：`build_data.py --check` 10 組 ✅、`node --test Chinese/Retro-Arcade/tests/` 16 項、validate、build、check-dist／check-assets、工作流完整性通過；`test-*.mjs` 123 支中 3 支 situation 測試因雲端沒有教室密碼失敗（與本次無關，先前紀錄相同）。jsdom 自動把兩款各組完整玩完一局，主控台無錯誤。**雲端沒有可用的瀏覽器，畫面在推送後用正式網站看；iPad、投影與語音實機未測。**
 
 ## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 翰林三下、六下的寵物餵食、朗讀打怪、形似字跑酷上線（`feat/115b-g3-g6-games` → main）
 <!-- AUTO-RESUME: none -->

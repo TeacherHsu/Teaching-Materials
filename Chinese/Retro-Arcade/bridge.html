@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>句型搭橋｜國語課文樂園</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="arcade.css?v=20261224a">
+  <style>
+    .sentence { font-size: 1.45rem; font-weight: 800; line-height: 2.4; padding: 6px 4px; background: #fff; border: 3px solid var(--line); }
+    .gap { display: inline-flex; align-items: center; justify-content: center; min-width: 3.2em; min-height: 1.7em; margin: 0 4px; padding: 0 6px; vertical-align: middle;
+      border: 3px dashed var(--brick-2); background: repeating-linear-gradient(90deg, #f3e6c8 0 8px, #fff8e7 8px 16px); color: var(--ink); line-height: 1.4; }
+    .gap.try { border-style: solid; border-color: var(--bad); background: var(--bad-soft); color: #5b2a24; }
+    .gap.fill { border-style: solid; border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+    .stones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+    .stone { min-height: 72px; padding: 8px 12px; font-size: 1.35rem; font-weight: 900; color: #fff; cursor: pointer;
+      background: linear-gradient(var(--brick) 0 70%, var(--brick-2) 70%); border: 4px solid var(--line); box-shadow: 4px 4px 0 #0d1020; text-shadow: 2px 2px 0 #5a2a10; }
+    .stone.no { background: var(--bad-soft); color: #5b2a24; text-shadow: none; border-style: dashed; border-color: var(--bad); cursor: not-allowed; }
+    .stone.answer { background: var(--learn-soft); color: var(--learn); text-shadow: none; border-color: var(--learn); }
+    .stone.yes { background: var(--ok-soft); color: var(--ok); text-shadow: none; border-color: var(--ok); }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="px-btn back" id="back" href="../../mandarin/">← 回年級頁</a>
+    <h1 id="title">句型搭橋</h1>
+    <div id="toggles"></div>
+  </header>
+  <main id="app">
+    <div class="scene" aria-hidden="true">
+      <canvas id="scene"></canvas>
+      <div class="hud"><span id="count">第 0 座橋</span><span id="lesson"></span></div>
+    </div>
+    <section class="px-panel card">
+      <div class="task"><span class="txt" id="task">選一組關聯詞，放進兩個空格，把橋搭起來！</span><span id="taskSpeak"></span></div>
+      <div class="sentence" id="sentence"></div>
+      <div class="stones" id="stones"></div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+      <div class="row next" id="next"></div>
+    </section>
+  </main>
+  <script src="arcade-core.js?v=20261224a"></script>
+  <script src="arcade-ui.js?v=20261224a"></script>
+  <script src="bridge.js?v=20261224a"></script>
+</body>
+</html>
