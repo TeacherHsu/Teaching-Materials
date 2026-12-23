@@ -213,7 +213,7 @@ test('overlay 清理不釋放 View 共用紋理，獨有資源去重釋放', () 
 });
 
 test('美術視圖不呼叫遊戲的 Math.random', () => {
-  for (const file of ['scene3d.js', 'detective3d.js']) {
+  for (const file of ['scene3d.js']) {
     const code = fs.readFileSync(require('node:path').join(__dirname, '..', file), 'utf8');
     assert.doesNotMatch(code, /Math\.random\s*\(/, file);
   }

@@ -258,7 +258,10 @@ python3 Chinese/Review-Games/tools/check_data.py   # 全部 ✅ 才算過
 - 2026-12-10 補：**康軒四下**（115BG4K）一樣先做三款，代號 `G4B`（第 1～6 課）、`G4B2`（第 7～12 課），網址 `?g=G4B`、`?g=G4B2`，跑酷 `Chinese/Shape-Run-G4B/`、`Shape-Run-G4B2/`。`build_data.py` 的 `SETS` 與 `build_shape_run.py` 的 `GRADES` 已各加兩筆；入口寫在 `course-index.json` 的 115BG4K `reviews`（兩組各三項，`register_course_index.py` 重跑會保留人工維護的 `reviews`）。課次資料的語詞讀音補齊後，`zhuyin-supplement.json` 不再需要 115BG4K 的補充條目（已移除，`build_data.py` 無缺讀音警告）。跑酷 `EXCLUDE_WORD` 另剔人名、地名等不宜換字出題的詞（江秀真、海倫‧凱勒、四川、三峽、太空總署）；改課次資料後照上面流程重跑兩支 build 並 `--check`。
 
 - 2026-12-23 補（CF 指定）：**翰林三下、六下**同樣做三款，代號 `G3B`／`G3B2`、`G6B`（第 1～6 課）／`G6B2`（第 7～9 課，六下只有 9 課）。至此 115B 五冊都有這三款。跑酷錯字逐題看過，`EXCLUDE_WRONG` 新增通用寫法（溜達、佚聞、追根究底、死心蹋地、唯妙維肖）與真詞（年後、巷口、分層、騎牆、染上等）。
-### 課文偵探密室（第六款，2026-10-16 加入）
+- 2026-12-23 補（CF 指定）：**復古街機兩款**（`Chinese/Retro-Arcade/`，說明見該資料夾 README）：敲冰找錯字（字音字形，115B 十組都有）、句型搭橋（成對關聯詞，三下以上六組）。只參考經典遊戲的玩法類型，不仿造名稱、角色、美術；文意理解不做動作類玩法。題庫由 `Chinese/Retro-Arcade/tools/build_data.py` 從形似字跑酷 DATA 與課次 `sentence_patterns` 產生，**跑酷或課次資料重產後要一起重跑**並 `--check`、`node --test Chinese/Retro-Arcade/tests/`。入口寫在 `course-index.json` 各 115B 冊 `reviews`。
+- 2026-12-23 補（CF 指定）：**課文偵探密室移除**（程式、資料、測試、年級頁 9 筆入口、遊戲大廳卡片都刪除；最後版本在 commit 706d086，要找回用 git 歷史）。**115 上學期各冊也加入敲冰找錯字與句型搭橋**（`Chinese/Retro-Arcade/`，上學期代號同綜合複習 `G1A`～`G6A2`）。下方密室一節只是歷史紀錄。
+
+### 課文偵探密室（第六款，2026-10-16 加入；2026-12-23 已移除，以下為歷史紀錄）
 
 - 檔案：`detective.html`（頁面）、`detective.js`（流程與介面）、`detective-core.js`（純邏輯：組局、檢查答案、解鎖、提示、紀錄）、`detective3d.js`（Three.js r128 房間；減少動態／WebGL 失敗改 2D 平面圖）、`detective.css`。網址 `detective.html?g=G1A`。
 - 關卡資料 `data/detective-G*.js` 由 `tools/build_detective.py` 從課次資料產生，**不可手改**；每課一間密室，只用 ready／approved 欄位：段落大意（線索卡＋事件排序）、形似字（國字保險箱，簡編本剔除換字仍成詞）、語詞意思（語詞鑰匙）、句型例句／短語積木（詞塊打字機：依句型槽位判斷，合理的另一種排法也接受）、閱讀理解題（證詞比對、原因推理）、主旨＋已核准干擾敘述（最終推理；干擾敘述也當「可疑紙條」）。偵探故事、物件名稱是遊戲包裝，畫面標示「不是課文內容」。

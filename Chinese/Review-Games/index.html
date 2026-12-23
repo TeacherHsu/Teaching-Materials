@@ -31,22 +31,24 @@
       snakes: `<svg viewBox="0 0 160 90" aria-hidden="true">${[0,1,2].map((r) => [0,1,2,3,4,5].map((c) => `<rect x="${8+c*24}" y="${6+r*27}" width="22" height="25" rx="4" fill="${(r+c)%2?'#fff':'#fff1c2'}" stroke="#e8d9c4"/>`).join('')).join('')}<line x1="30" y1="72" x2="60" y2="18" stroke="#8a5a2b" stroke-width="4"/><line x1="40" y1="76" x2="70" y2="22" stroke="#8a5a2b" stroke-width="4"/><path d="M128 18 q-20 20 -10 30 t-24 26" stroke="#2f8a4c" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="128" cy="18" r="6" fill="#2f8a4c"/></svg>`,
       dobble: `<svg viewBox="0 0 160 90" aria-hidden="true"><circle cx="44" cy="45" r="38" fill="#fff" stroke="#a84b17" stroke-width="4"/><circle cx="116" cy="45" r="38" fill="#fff" stroke="#3b82c4" stroke-width="4"/><g font-size="13" font-weight="900" text-anchor="middle" fill="#2b1d12"><text x="44" y="32">等待</text><text x="30" y="56">固定</text><text x="58" y="62">整理</text><text x="116" y="32">機器</text><text x="102" y="56">固定</text><text x="130" y="62">梨花</text></g><rect x="14" y="44" width="32" height="17" rx="4" fill="none" stroke="#1f8a4c" stroke-width="2.5"/><rect x="86" y="44" width="32" height="17" rx="4" fill="none" stroke="#1f8a4c" stroke-width="2.5"/></svg>`,
       bingo: `<svg viewBox="0 0 160 90" aria-hidden="true">${[0,1,2].map((r) => [0,1,2].map((c) => `<rect x="${44+c*25}" y="${6+r*27}" width="23" height="25" rx="4" fill="${r===c?'#a84b17':'#fffaf3'}" stroke="#e8d9c4"/>`).join('')).join('')}<line x1="48" y1="10" x2="112" y2="82" stroke="#1f8a4c" stroke-width="4" stroke-linecap="round"/></svg>`,
-      detective: `<svg viewBox="0 0 160 90" aria-hidden="true"><rect width="160" height="90" fill="#f3e2c7"/><path d="M0 60 L160 60 L160 90 L0 90Z" fill="#c99a68"/><rect x="18" y="18" width="30" height="42" fill="#8a5a2b"/><rect x="98" y="16" width="24" height="44" rx="2" fill="#c98b55"/><circle cx="117" cy="40" r="2.5" fill="#f6d16a"/><rect x="58" y="40" width="26" height="26" rx="3" fill="#5b6573"/><circle cx="71" cy="53" r="6" fill="#f6d16a"/><circle cx="138" cy="66" r="11" fill="none" stroke="#2b1d12" stroke-width="4"/><line x1="130" y1="74" x2="122" y2="84" stroke="#2b1d12" stroke-width="5"/></svg>`,
+      ice: `<svg viewBox="0 0 160 90" aria-hidden="true"><rect width="160" height="90" fill="#7ec8f0"/><g fill="#d6f1ff" stroke="#12384f" stroke-width="3"><rect x="34" y="40" width="40" height="40"/><rect x="86" y="40" width="40" height="40"/></g><g font-size="26" font-weight="900" text-anchor="middle" fill="#12384f"><text x="54" y="70">手</text><text x="106" y="70">壁</text></g><path d="M118 10 l14 14 M126 8 l10 10" stroke="#8a5a2b" stroke-width="5"/><rect x="128" y="2" width="18" height="10" fill="#9aa5b1"/></svg>`,
+      bridge: `<svg viewBox="0 0 160 90" aria-hidden="true"><rect width="160" height="90" fill="#7ec8f0"/><rect y="68" width="160" height="22" fill="#3b82c4"/><rect width="46" y="52" height="38" fill="#7b5a3c"/><rect x="114" width="46" y="52" height="38" fill="#7b5a3c"/><rect width="46" y="50" height="4" fill="#3fa45b"/><rect x="114" width="46" y="50" height="4" fill="#3fa45b"/><rect x="46" y="50" width="34" height="6" fill="#c8743f"/><rect x="80" y="50" width="34" height="6" fill="#c8743f"/><rect x="22" y="30" width="10" height="20" fill="#3b6fb6"/><rect x="21" y="22" width="12" height="9" fill="#f2c14e"/></svg>`,
       run: `<svg viewBox="0 0 160 90" aria-hidden="true"><rect width="160" height="90" fill="#241a33"/><path d="M60 90 L76 20 L84 20 L100 90 Z" fill="#3b2d4f"/><path d="M20 90 L72 20 L76 20 L50 90 Z" fill="#33284a"/><path d="M110 90 L84 20 L88 20 L140 90 Z" fill="#33284a"/><rect x="62" y="40" width="36" height="16" rx="5" fill="#fff4d0"/><text x="80" y="52" text-anchor="middle" font-size="11" font-weight="900" fill="#1f0e00">形似字</text><circle cx="80" cy="76" r="8" fill="#f6ad37"/></svg>`,
     };
     const RUN_GRADES = ['G1A', 'G2A', 'G2A2', 'G3A', 'G3A2', 'G4A', 'G4A2', 'G6A', 'G6A2'];
-    // 偵探密室的關卡資料是整冊一份（12 課都在 G2A、G3A…），第 7～12 課這一組直接連過去
-    const DETECTIVE_OF = { G2A2: 'G2A', G3A2: 'G3A', G4A2: 'G4A', G6A2: 'G6A' };
+    // 句型搭橋只開在有成對關聯詞句型的組（題庫見 Chinese/Retro-Arcade/data/）
+    const BRIDGE_GRADES = ['G2A', 'G3A', 'G3A2', 'G4A', 'G4A2', 'G6A', 'G6A2'];
     // 順序和課文樂園年級頁的複習區一致：朗讀兩款（Read-Aloud）、跑酷，再來才是桌遊。
     const GAMES = [
       { href: (g) => `../Read-Aloud/pet.html?g=${g}`, thumb: 'pet', title: '寵物餵食', desc: '大聲念生字和語詞，餵肉肉給寵物蛋，能量滿了就破蛋。', who: '1 人；要用麥克風' },
       { href: (g) => `../Read-Aloud/monster.html?g=${g}`, thumb: 'monster', title: '朗讀打怪', desc: '大聲念生字和語詞，用聲波趕跑怪物，最後挑戰大魔王。', who: '1 人；要用麥克風' },
       { href: (g) => `../Shape-Run-${g}/`, only: RUN_GRADES, thumb: 'run', title: '形似字跑酷', desc: '只吃用字正確的語詞，閃開錯別字。', who: '1 人' },
+      { href: (g) => `../Retro-Arcade/ice.html?g=${g}`, only: RUN_GRADES, thumb: 'ice', title: '敲冰找錯字', desc: '聽語詞、看注音，敲掉寫錯的字，再補上正確的字。', who: '1 人；不限時' },
+      { href: (g) => `../Retro-Arcade/bridge.html?g=${g}`, only: BRIDGE_GRADES, thumb: 'bridge', title: '句型搭橋', desc: '選對一組關聯詞放進句子，把橋搭起來。', who: '1 人；不限時' },
       { file: 'monopoly.html', thumb: 'monopoly', title: '課文大富翁', desc: '答對題目就能買下課次的地。', who: '2～4 隊' },
       { file: 'snakes.html', thumb: 'snakes', title: '語文蛇梯棋', desc: '先答題再擲骰，答對就能爬梯子、躲開蛇。', who: '1 人或分隊' },
       { file: 'dobble.html', thumb: 'dobble', title: '語詞哆寶', desc: '找出兩張卡一樣的語詞，再選出它的意思；可雙人對戰。', who: '1 人或雙人' },
       { file: 'bingo.html', thumb: 'bingo', title: '語詞賓果', desc: '聽意思，點語詞，連成一條線就賓果！', who: '1 人或分隊' },
-      { href: (g) => `detective.html?g=${DETECTIVE_OF[g] || g}`, thumb: 'detective', title: '課文偵探密室', desc: '找線索、排事件、解機關，用證據破案逃出密室。', who: '1 人或小組' },
     ];
     const GRADE_LINKS = [['G1A', '一上'], ['G2A', '二上 1～6'], ['G2A2', '二上 7～12'], ['G3A', '三上 1～6'], ['G3A2', '三上 7～12'], ['G4A', '四上 1～6'], ['G4A2', '四上 7～12'], ['G6A', '六上 1～6'], ['G6A2', '六上 7～12']];
     loadBank().then((bank) => {
@@ -63,7 +65,7 @@
         h('div', { class: 'games' }, games.map((x) => {
           const card = h('a', { class: 'gcard', href: x.href ? x.href(g) : `${x.file}?g=${g}` }, [h('h2', {}, x.title), h('p', {}, x.desc), h('span', { class: 'who' }, x.who)]);
           // 縮圖：升級後的實際遊戲畫面（img/hub/*.webp）；跑酷維持原本深色 SVG（決策 e：跑酷保留原風格）。
-          if (x.thumb === 'run') card.insertAdjacentHTML('afterbegin', THUMB[x.thumb]);
+          if (['run', 'ice', 'bridge'].includes(x.thumb)) card.insertAdjacentHTML('afterbegin', THUMB[x.thumb]);  // 跑酷與復古街機用 SVG，其他用升級後的截圖
           else card.prepend(h('img', { class: 'thumb', src: `img/hub/${x.thumb}.webp?v=1`, alt: '', width: '960', height: '600', loading: 'lazy', decoding: 'async' }));
           return card;
         })),

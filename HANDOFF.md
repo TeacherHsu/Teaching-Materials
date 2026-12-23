@@ -6,7 +6,32 @@
 - 一下、二下「一字多音」補上 20 課：`tools/polyphone_sets.py`（重新匯入課次後要重跑）。同義詞互斥在 `src/utils/synonyms.js`。
 - 另含二上第 1～12 課一字多音例詞亂碼修正（獨立 commit）。
 - 核准欄位已改為 `CF`／`2026-12-24`。
+- 合併後重產復古街機題庫 `G3B2`、`G4B`、`G6B2`（例句改寫連帶更新），快取參數升到 `20261224e`。
 - 注意：例句、提問、大意的私有改寫檔（`~/mandarin-work/<冊別>/rewrites/`）未同步；匯入器會保留已核准內容，但從空白重建會拿到舊句。二下第 12 課「姑娘」在來源檔是「姑」，重新匯入要再改。
+
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 上學期各冊加入敲冰找錯字、句型搭橋；移除課文偵探密室（→ main）
+<!-- AUTO-RESUME: none -->
+- CF 2026-12-23 指示。敲冰找錯字加到上學期 9 組（`G1A`～`G6A2`），句型搭橋加到 7 組（一上沒有成對關聯詞；二上 7～12 題目不足 4 題不開）。下學期二下 7～12 因為改從例句找關聯詞，現在也有句型搭橋（4 題）。
+- 句型題產生器改進：名稱沒有「……」時從例句找關聯詞、至少兩句一致才採用；兩個空格相鄰不出；「的、在、是」短語不出；讓步（即使）併入轉折家族；只借已學過的冊當干擾項。下學期既有句型題隨之小幅變動。
+- **課文偵探密室已刪除**：`detective*.html/js/css`、`detective-core.js`、`detective2*`、`detective3d.js`、`data/detective-*.js`、`tools/build_detective.py`、`tools/qa/play-detective*.js`、4 支 detective 測試、`img/hub/detective.webp`、`DETECTIVE-REDESIGN.md`（共 24 檔）。年級頁 9 筆入口、遊戲大廳卡片移除；`p0-visual` 只留蛇梯與題庫基線兩項、`scene3d` 測試與 QA fixture 去掉密室部分、`p0-baseline.json` 移除密室條目。最後版本在 commit 706d086。
+- 驗證：Review-Games 7 支測試全過（大富翁、蛇梯、哆寶、賓果、3D 元件）、`check_data.py` 全 ✅；Retro-Arcade 23 項、`build_data.py --check` 19 組 ✅；validate、build、check-dist 見本次推送紀錄。
+
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 復古街機兩款：語音口語化、答錯畫面回饋（→ main）
+<!-- AUTO-RESUME: none -->
+- CF 回饋：指導語音太死板重複、要更有獎勵；答錯要有對應畫面（敲冰被冰塊砸到、過橋掛在懸崖邊）。
+- 台詞改口語、每種情況多句抽籤輪替；說明只在第一題念。答對有彩紙、歡呼姿勢、連對 3／5／8 題特別誇獎。答錯：敲冰掉冰塊砸頭；搭橋裂橋板一踩就斷、掛在懸崖邊再爬回來。細節見 `Chinese/Retro-Arcade/README.md`「語音與回饋」。
+- 只改 `Chinese/Retro-Arcade/` 的 js／css／README 與測試，題庫沒變。
+- 驗證：`node --test Chinese/Retro-Arcade/tests/` 21 項、`build_data.py --check` 10 組 ✅；jsdom 各組完整玩一局含答錯，無錯誤。推送後正式網站看畫面；iPad 與台灣國語語音實機未測。
+
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 115B 復古街機兩款上線：敲冰找錯字（字音字形）、句型搭橋（成對關聯詞）（→ main）
+<!-- AUTO-RESUME: none -->
+- CF 2026-12-23：參考紅白機經典遊戲的玩法類型，只在玩法真的幫得上該能力時做，不仿造、不為遊戲而遊戲。新資料夾 `Chinese/Retro-Arcade/`（README 有玩法與設計理由）。角色、像素圖、音效都是程式畫的原創，不載入圖片與外部資源。
+- 敲冰找錯字：一排冰塊是一個語詞、有一個錯字；先敲掉錯字，再從形似字選回正字。題目沿用形似字跑酷已審的錯字（只收差一個字的），115B 十組都有（`?g=G1B`～`G6B2`）。
+- 句型搭橋：句子挖掉成對關聯詞成兩個斷口，選對一組才搭得起橋。來源是課次 `sentence_patterns` 的「句型練習」已核准例句；單一關聯詞句型不出（好幾個詞都讀得通）；干擾項依句子關係分家族排除。只有三下以上六組，一下、二下的課本句型是整句仿寫，不開。
+- 文意理解沒有做：動作類玩法只能當外包裝，對讀懂意思沒幫助（理由寫在 README）。
+- 兩款都不計時、選項 2／3／4 跟支持程度、錯一次給提示、錯兩次揭曉、錯題隔 3 題再出、只用台灣國語語音、尊重減少動態。入口加在 `course-index.json` 115B 各冊 `reviews`（共 16 筆）。
+- **課次資料或形似字跑酷重產後**，要重跑 `python3 Chinese/Retro-Arcade/tools/build_data.py` 並 `--check`。
+- 驗證：`build_data.py --check` 10 組 ✅、`node --test Chinese/Retro-Arcade/tests/` 16 項、validate、build、check-dist／check-assets、工作流完整性通過；`test-*.mjs` 123 支中 3 支 situation 測試因雲端沒有教室密碼失敗（與本次無關，先前紀錄相同）。jsdom 自動把兩款各組完整玩完一局，主控台無錯誤。**雲端沒有可用的瀏覽器，畫面在推送後用正式網站看；iPad、投影與語音實機未測。**
 
 ## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 翰林三下、六下的寵物餵食、朗讀打怪、形似字跑酷上線（`feat/115b-g3-g6-games` → main）
 <!-- AUTO-RESUME: none -->

@@ -1,6 +1,6 @@
 # 綜合複習遊戲
 
-國語課文樂園各年級「第1～N課綜合複習」用的遊戲：課文大富翁、語文蛇梯棋、語詞哆寶、語詞賓果、形似字跑酷、課文偵探密室（五個年級都有）。網址 `?g=G1A|G2A|G3A|G4A|G6A|G2A2|G3A2|G4A2|G6A2`（代號加 `2`＝該冊第 7～12 課；六上 2026-11-13、二三四上 2026-11-14 加入）。
+國語課文樂園各年級「第1～N課綜合複習」用的遊戲：課文大富翁、語文蛇梯棋、語詞哆寶、語詞賓果、形似字跑酷（五個年級都有）。課文偵探密室已在 2026-12-23 依 CF 指示移除（程式與資料見 git 歷史，最後版本在 commit 706d086）；遊戲大廳改列敲冰找錯字、句型搭橋（`Chinese/Retro-Arcade/`）。網址 `?g=G1A|G2A|G3A|G4A|G6A|G2A2|G3A2|G4A2|G6A2`（代號加 `2`＝該冊第 7～12 課；六上 2026-11-13、二三四上 2026-11-14 加入）。
 
 ## 更新題庫（課次資料改過之後）
 
@@ -11,7 +11,6 @@ python3 Chinese/Review-Games/tools/build_shape_run.py          # 形似字跑酷
 python3 Chinese/Review-Games/tools/build_shape_run.py --check  # 全部 ✅ 才能 commit
 ```
 
-偵探密室：`python3 Chinese/Review-Games/tools/build_detective.py` 後跑 `node --test Chinese/Review-Games/tests/detective.test.cjs`。
 
 `data/*.js` 是產物，不要手改。完整規則見 `apps/mandarin/docs/optimization-workflow.md` 的「綜合複習遊戲」一節；設計依據見 `REVIEW-codex.md`。
 
@@ -22,11 +21,10 @@ python3 Chinese/Review-Games/tools/build_shape_run.py --check  # 全部 ✅ 才�
 | 檔案 | 用途 | 使用者 |
 |---|---|---|
 | `vendor/three-r128/` | Three.js r128 與用到的 examples，放進 repo，斷網也能載入 | 全部 3D |
-| `rg3d-kit.js` | 共用玩具元件庫：材質、燈光、圓角幾何、接觸陰影、四隊角色、骰子、stage 生命週期、畫面設定列 | 大富翁、蛇梯、密室 |
+| `rg3d-kit.js` | 共用玩具元件庫：材質、燈光、圓角幾何、接觸陰影、四隊角色、骰子、stage 生命週期、畫面設定列 | 大富翁、蛇梯 |
 | `scene3d-monopoly.js` | 大富翁黃金樣板（`RG3DMonopoly.mount`） | monopoly.html |
 | `scene3d-snakes.js` | 蛇梯（`RG3DSnakes.mount`） | snakes.html |
 | `scene3d.js` | 舊版共用 3D；**凍結**，只剩賓果、哆寶的 3D 背景在用 | bingo、dobble |
-| `detective3d.js` | 密室剖面微縮屋，六個主題、探索鏡頭、兩種標記模式 | detective、detective2 |
 | `common.css` `:root` | 設計 token（`--surface-*`、`--action`、`--team-*`、`--dur-*` 等） | 全部 |
 
 規則：

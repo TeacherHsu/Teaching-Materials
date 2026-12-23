@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>敲冰找錯字｜國語課文樂園</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="arcade.css?v=20261224e">
+  <style>
+    .word-zy { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; font-weight: 800; color: var(--ice-ink); }
+    .word-zy .zy { letter-spacing: .15em; }
+    .blocks { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .ice { position: relative; width: 88px; min-height: 104px; padding: 6px 4px 22px; background: linear-gradient(var(--ice) 0 60%, var(--ice-2) 60%);
+      border: 4px solid var(--ice-ink); box-shadow: 4px 4px 0 #0d1020; color: var(--ice-ink); font-size: 2.6rem; font-weight: 900; line-height: 1.2; cursor: pointer; }
+    .ice .syl { position: absolute; left: 0; right: 0; bottom: 2px; font-size: .9rem; font-weight: 800; letter-spacing: .05em; }
+    .ice.right { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); cursor: default; }
+    .ice.right::after { content: '寫對了'; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--ok); color: #fff; font-size: .7rem; padding: 0 6px; white-space: nowrap; }
+    .ice.target { border-style: dashed; border-color: var(--learn); background: var(--learn-soft); }
+    .ice.target::after { content: '就是這個'; position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--learn); color: #fff; font-size: .7rem; padding: 0 6px; white-space: nowrap; }
+    .ice.broken { background: repeating-linear-gradient(45deg, #fff 0 6px, var(--ice) 6px 12px); color: transparent; border-style: dashed; cursor: default; }
+    .ice.broken::before { content: '？'; position: absolute; inset: 6px 0 auto; color: var(--ice-ink); }
+    .ice.fixed { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); cursor: default; }
+    .ice.fixed::before { content: none; }
+    .cands { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .cand { width: 96px; height: 96px; font-size: 2.8rem; font-weight: 900; background: #fff; border: 4px solid var(--line); box-shadow: 4px 4px 0 #0d1020; cursor: pointer; color: var(--ink); }
+    .cand.no { background: var(--bad-soft); border-color: var(--bad); border-style: dashed; color: #5b2a24; cursor: not-allowed; }
+    .cand.answer { background: var(--learn-soft); border-color: var(--learn); }
+    .cand.yes { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+    @media (max-width: 520px) { .ice { width: 72px; min-height: 92px; font-size: 2.2rem; } .cand { width: 84px; height: 84px; font-size: 2.4rem; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="px-btn back" id="back" href="../../mandarin/">← 回年級頁</a>
+    <h1 id="title">敲冰找錯字</h1>
+    <div id="toggles"></div>
+  </header>
+  <main id="app">
+    <div class="scene" aria-hidden="true">
+      <canvas id="scene"></canvas>
+      <div class="hud"><span id="floor">第 0 層</span><span id="lesson"></span></div>
+    </div>
+    <section class="px-panel card" aria-live="off">
+      <div class="word-zy" id="wordZy"></div>
+      <div class="task"><span class="txt" id="task"></span><span id="taskSpeak"></span></div>
+      <div class="blocks" id="blocks"></div>
+      <div class="cands" id="cands" hidden></div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+      <div class="row next" id="next"></div>
+    </section>
+  </main>
+  <script src="arcade-core.js?v=20261224e"></script>
+  <script src="arcade-ui.js?v=20261224e"></script>
+  <script src="ice.js?v=20261224e"></script>
+</body>
+</html>
