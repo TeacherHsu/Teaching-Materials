@@ -26,8 +26,8 @@
       ctx.fillRect(x, y, 2, H - y);
     }
     const cam = Math.max(0, level - 2);                 // 鏡頭跟著往上捲
-    const floorY = (f) => Math.round(88 - (f - cam) * 22);
-    for (let f = Math.max(0, Math.floor(cam) - 1); f <= cam + 5; f++) {
+    const floorY = (f) => Math.round(88 - (f - cam) * 26);   // 層距 26，角色頭不會碰到上一層
+    for (let f = Math.max(0, Math.floor(cam) - 1); f <= cam + 4; f++) {
       const y = floorY(f);
       if (y < -8 || y > H + 8 || f > goal) continue;
       const fixed = f <= done;
