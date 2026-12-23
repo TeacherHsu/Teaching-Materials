@@ -257,6 +257,7 @@ python3 Chinese/Review-Games/tools/check_data.py   # 全部 ✅ 才算過
 - 2026-12-09 補（CF 指定）：**一下、二下**先做寵物餵食、朗讀打怪、形似字跑酷三款，代號 `G1B`／`G1B2`／`G2B`／`G2B2`（第 1～6、7～12 課）。下學期代號用 `B`，Read-Aloud `SETS` 的 `taught_before` 讓一下的造詞可用一上學過的字。棋盤類四款與偵探密室尚未做，所以 `common.js`、`check_data.py`、遊戲大廳 `index.html` 都還沒有 B 冊；年級頁入口寫在 `course-index.json` 該冊 `reviews`。
 - 2026-12-10 補：**康軒四下**（115BG4K）一樣先做三款，代號 `G4B`（第 1～6 課）、`G4B2`（第 7～12 課），網址 `?g=G4B`、`?g=G4B2`，跑酷 `Chinese/Shape-Run-G4B/`、`Shape-Run-G4B2/`。`build_data.py` 的 `SETS` 與 `build_shape_run.py` 的 `GRADES` 已各加兩筆；入口寫在 `course-index.json` 的 115BG4K `reviews`（兩組各三項，`register_course_index.py` 重跑會保留人工維護的 `reviews`）。課次資料的語詞讀音補齊後，`zhuyin-supplement.json` 不再需要 115BG4K 的補充條目（已移除，`build_data.py` 無缺讀音警告）。跑酷 `EXCLUDE_WORD` 另剔人名、地名等不宜換字出題的詞（江秀真、海倫‧凱勒、四川、三峽、太空總署）；改課次資料後照上面流程重跑兩支 build 並 `--check`。
 
+- 2026-12-23 補（CF 指定）：**翰林三下、六下**同樣做三款，代號 `G3B`／`G3B2`、`G6B`（第 1～6 課）／`G6B2`（第 7～9 課，六下只有 9 課）。至此 115B 五冊都有這三款。跑酷錯字逐題看過，`EXCLUDE_WRONG` 新增通用寫法（溜達、佚聞、追根究底、死心蹋地、唯妙維肖）與真詞（年後、巷口、分層、騎牆、染上等）。
 ### 課文偵探密室（第六款，2026-10-16 加入）
 
 - 檔案：`detective.html`（頁面）、`detective.js`（流程與介面）、`detective-core.js`（純邏輯：組局、檢查答案、解鎖、提示、紀錄）、`detective3d.js`（Three.js r128 房間；減少動態／WebGL 失敗改 2D 平面圖）、`detective.css`。網址 `detective.html?g=G1A`。
