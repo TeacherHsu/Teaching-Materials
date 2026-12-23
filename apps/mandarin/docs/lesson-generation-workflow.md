@@ -65,7 +65,8 @@ CF 2026-12-22 裁定：114 大補帖內容不正確，這兩冊一律依 115 課
 - 來源檔的特別欄位：`extra`＝課本紅字補充註解，不進學生語詞表；`student_description`＝給學生看的句型說明（教專說明多是教師語氣，且含「複句」時網站會換成固定句）；`public_head`＝短語的公開標題；`student_meaning`＝教師同意的學生版語詞解釋；成語的 `withheld`＝教專有收但教師決定不出題（值寫原因）。
 - 不做的欄位：字義分析（`word_meanings`）、教冊句型總表——只有 114 有，網站也用不到。
 - 課文比對：`check_source_overlap.py` 對這兩冊讀 115 PDF（需要 `pdftotext`）。
-- 三下第 1～6 課已有共用插圖，依 `public/illustration-index/115BG3H.json` 登記，不重畫。
+- 三下第 1～6 課、六下第 1～9 課已有共用插圖，依 `public/illustration-index/<冊別>.json` 登記，不重畫：`tools/dabutie/link_shared_illustrations.py --volume <冊>`，再跑 `mark_pending_images.py`。重建腳本會自動做這兩步。
+- 別冊已有同詞同義的圖就沿用，不複製也不重畫：登記在 `tools/dabutie/reused_illustrations.json`，JSON 路徑寫 `/assets/<來源冊>/...`。沿用前先看圖，確認符合本課詞義。
 
 ### 康軒下學期（115BG4K，四下）
 

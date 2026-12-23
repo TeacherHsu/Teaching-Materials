@@ -501,11 +501,10 @@
       "example_sentence": "妹妹會自己綁鞋帶，真厲害！",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG4K/lesson03/vocabulary/l03-06.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG3H07:dc02e99b",
@@ -577,20 +576,22 @@
       "idiom": "適可而止",
       "definition": "指事情做到恰到好處就該停止。",
       "related_char": "適",
-      "image": null,
+      "image": "/assets/115AG3H/lesson04/idioms/04_適可而止-fit.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     },
     {
       "id": "idiom:115BG3H07:b2e8c898",
       "idiom": "多多益善",
       "definition": "愈多愈好。",
       "related_char": "益",
-      "image": null,
+      "image": "/assets/115AG1H/lesson04/idioms/04_多多益善.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     },
     {
       "id": "idiom:115BG3H07:5cdad5cd",
@@ -607,20 +608,22 @@
       "idiom": "故步自封",
       "definition": "比喻墨守成規，不知變通。",
       "related_char": "封",
-      "image": null,
+      "image": "/assets/115BG4K/lesson05/idioms/故步自封.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     },
     {
       "id": "idiom:115BG3H07:9835ca6c",
       "idiom": "再接再厲",
       "definition": "比喻勇往直前，不因挫折而懈怠。",
       "related_char": "厲",
-      "image": null,
+      "image": "/assets/115BG1H/lesson05/idioms/再接再厲.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     }
   ],
   "idiom_sentences": [

@@ -49,8 +49,11 @@ for (const volume of fs.readdirSync(dataRoot, { withFileTypes: true })) {
         missing += 1;
         continue;
       }
-      assert.match(idiom.image, /^idioms\/[^/]+\.webp$/u, `${dataFile}: ${idiom.idiom} 圖片路徑不符合 WebP 契約`);
-      const asset = path.join(assetsRoot, volume.name, `lesson${String(lesson.lesson_no).padStart(2, '0')}`, idiom.image);
+      assert.match(idiom.image, /^(?:idioms|\/assets\/[^/]+\/lesson\d{2}\/idioms)\/[^/]+\.webp$/u, `${dataFile}: ${idiom.idiom} 圖片路徑不符合 WebP 契約`);
+      // "/assets/..." 是沿用別冊的同一張圖，其餘相對於本課資料夾
+      const asset = idiom.image.startsWith('/')
+        ? path.join(appRoot, 'public', idiom.image)
+        : path.join(assetsRoot, volume.name, `lesson${String(lesson.lesson_no).padStart(2, '0')}`, idiom.image);
       assert.ok(fs.existsSync(asset), `${dataFile}: 找不到成語「${idiom.idiom}」圖片 ${idiom.image}`);
       const bytes = fs.statSync(asset).size;
       assert.ok(bytes <= MAX_BYTES, `${asset}: 超過 300 KiB（${bytes} bytes）`);

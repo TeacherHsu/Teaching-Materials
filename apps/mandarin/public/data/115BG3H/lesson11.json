@@ -384,11 +384,10 @@
       "example_sentence": "清晨，和尚拿著掃把在院子裡掃落葉。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115AG4K/lesson09/vocabulary/l09-03.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG3H11:a9bfc9a4",
@@ -544,10 +543,11 @@
       "idiom": "餘音繞梁",
       "definition": "形容歌聲或音樂美妙感人，餘味不絕。",
       "related_char": "梁",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/idioms/餘音繞梁.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     },
     {
       "id": "idiom:115BG3H11:f5fea3f6",
@@ -574,20 +574,22 @@
       "idiom": "另眼相看",
       "definition": "以特別的眼光或態度相待，以示重視或歧視。",
       "related_char": "相",
-      "image": null,
+      "image": "/assets/115AG3H/lesson06/idioms/06_另眼相看-fit.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     },
     {
       "id": "idiom:115BG3H11:1ea34526",
       "idiom": "豁然開朗",
       "definition": "形容心境忽然變得開闊暢快，也用於形容突然領悟到某個道理。",
       "related_char": "朗",
-      "image": null,
+      "image": "/assets/115AG4K/lesson06/idioms/03_豁然開朗-fit.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     }
   ],
   "idiom_sentences": [

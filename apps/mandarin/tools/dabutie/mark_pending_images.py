@@ -2,7 +2,8 @@
 """文字題先上線、圖片後補：把還沒有圖檔的位置標成「待補圖」；圖檔補上後重跑就會接回。
 
 - 語詞 words[]：沒有 image → image_pending: true（語詞卡保留圖框）
-- 成語 idioms[]：圖檔不存在 → image: null、image_pending: true；圖檔在 → 接回 idioms/<成語>.webp
+- 成語 idioms[]：圖檔不存在 → image: null、image_pending: true；圖檔在 → 接回 idioms/<成語>.webp；
+  /assets/ 開頭的是沿用別冊的圖，照原路徑檢查
 - 照樣造短語 rounds[].image：圖檔不存在 → src: null、slot: <檔名>（畫面改顯示圖片描述）；圖檔在 → 接回 src
 可重複執行。用法：python3 tools/dabutie/mark_pending_images.py --volume 115BG3H [--list]
 """
@@ -26,7 +27,7 @@ def mark(lesson: dict, public: Path) -> dict[str, list[str]]:
     for it in lesson.get("idioms") or []:
         it.pop("image_pending", None)
         ref = it.get("image") or f"idioms/{it['idiom']}.webp"
-        if (base / ref).exists():
+        if (public / ref.lstrip("/") if ref.startswith("/") else base / ref).exists():
             it["image"] = ref
             it.setdefault("image_layout", "square-contain")
         else:

@@ -28,3 +28,13 @@ def test_missing_then_restored(tmp_path):
     assert mark(lesson, tmp_path)["成語"] == []
     assert lesson["idioms"][0]["image"] == "idioms/甲乙丙丁.webp" and "image_pending" not in lesson["idioms"][0]
     assert img["src"] == "/assets/phrases/X01-a.webp" and "slot" not in img
+
+
+def test_keeps_idiom_image_reused_from_another_volume(tmp_path):
+    lesson = copy.deepcopy(LESSON)
+    ref = "/assets/Y/lesson02/idioms/甲乙丙丁.webp"
+    lesson["idioms"][0]["image"] = ref
+    (tmp_path / ref[1:]).parent.mkdir(parents=True)
+    (tmp_path / ref[1:]).write_bytes(b"x")
+    assert mark(lesson, tmp_path)["成語"] == []
+    assert lesson["idioms"][0]["image"] == ref

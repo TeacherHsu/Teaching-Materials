@@ -33,6 +33,12 @@ export function pickDistractors(all, excludeId, n, getLabel = (item) => item.id,
  * 第一關：把生字拖進成語的空格（成語定義卡＋插圖，插圖若缺圖不塌陷）。
  * 只用 idioms[]（定義原文照登，status:"ready"，不需審核），任何時候都可上線。
  */
+// 一般成語圖相對於本課資料夾；"/assets/..." 是沿用別冊的圖，交給 ImageFrame 接回 BASE_URL。
+function idiomImageSrc(image, assetBase) {
+  if (!image) return null;
+  return image.startsWith('/') ? image : `${assetBase}${image}`;
+}
+
 function buildRound1(idioms, assetBase) {
   const usable = idioms.filter((idm) => idm.related_char && idm.idiom.includes(idm.related_char));
   const items = shuffle(usable)
@@ -65,7 +71,7 @@ function buildRound1(idioms, assetBase) {
       }
       const spoken = idm.idiom.split(idm.related_char).join('什麼');
       const context = h('div', { class: 'idiom-builder__card' }, [
-        ImageFrame({ src: idm.image ? `${assetBase}${idm.image}` : null, alt: `「${idm.idiom}」插圖` }),
+        ImageFrame({ src: idiomImageSrc(idm.image, assetBase), alt: `「${idm.idiom}」插圖` }),
         h('p', { class: 'quiz-stem idiom-builder__idiom-line' }, lineChildren),
         // 空格念成「什麼」，不洩漏答案字
         h('div', { class: 'quiz-option-row' }, [

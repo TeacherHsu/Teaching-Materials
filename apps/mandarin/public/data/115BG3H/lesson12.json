@@ -350,11 +350,10 @@
       "example_sentence": "這部卡通裡有會說話的樹，很奇幻。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115AG4K/lesson10/vocabulary/l10-01.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG3H12:48e32086",
@@ -564,10 +563,11 @@
       "idiom": "兵荒馬亂",
       "definition": "形容戰爭所造成的混亂景象。",
       "related_char": "兵",
-      "image": null,
+      "image": "/assets/115BG4K/lesson07/idioms/兵荒馬亂.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "reused-illustration"
     }
   ],
   "idiom_sentences": [

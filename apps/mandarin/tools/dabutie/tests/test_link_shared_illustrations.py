@@ -45,3 +45,18 @@ def test_errors_leave_files_untouched(tmp_path):
 def test_unknown_word_is_an_error(tmp_path):
     _public(tmp_path, name="丙")
     assert "不在課次裡" in link("V", tmp_path, True)[1][0]
+
+
+def test_reuses_image_from_another_volume(tmp_path):
+    data = _public(tmp_path)
+    lesson = json.loads(data.read_text(encoding="utf-8"))
+    lesson["words"].append({"word": "丁", "image": None})
+    lesson["idioms"].append({"idiom": "戊"})
+    data.write_text(json.dumps(lesson), encoding="utf-8")
+    old = "assets/V/lesson01/idioms/乙.webp"
+    reused = {"V": {"lesson01": {"vocabulary": {"丁": old}, "idioms": {"戊": old}}}}
+    assert link("V", tmp_path, True, reused) == (4, [])
+    d = json.loads(data.read_text(encoding="utf-8"))
+    assert d["words"][1]["image"] == d["idioms"][1]["image"] == "/" + old
+    for bad in ({"丁": "assets/none.webp"}, {"丙": old}, {"甲": old}):
+        assert len(link("V", tmp_path, True, {"V": {"lesson01": {"vocabulary": bad}}})[1]) == 1
