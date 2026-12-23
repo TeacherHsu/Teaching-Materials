@@ -1,5 +1,7 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-23｜Windows｜Claude Code｜狀態：🚧 施工中：115BG6H L01 共用插圖（只動 assets/115BG6H/lesson01 與 illustration-index/115BG6H.json）
+
 ## 2026-12-23｜Windows｜Claude Code｜狀態：✅ 115BG6H L07～09 共用插圖整合（圖已放正本，待家中 Mac 登記）
 <!-- AUTO-RESUME: none -->
 - 將六下學習單的 67 張 AI 插圖放入 `apps/mandarin/public/assets/115BG6H/lesson07～09/`（L07、L08 各 22 張，L09 23 張）：語詞 36、成語 22、情境 9。其中 61 張由 Codex OAuth 生成，6 張由 Antigravity 生成（L07 鑰匙、崗位；L08 職業；L09 光芒、啾啾、漲潮）。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。
