@@ -78,6 +78,11 @@ main { max-width: 900px; margin: 0 auto; padding: 12px; display: grid; gap: 12px
 @keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.12); } 100% { transform: scale(1); } }
 @keyframes nudge { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 .pop { animation: pop .35s ease-out 1; }
+/* 答對彩紙：方形像素塊往外噴一次 */
+.px-bit { position: fixed; z-index: 30; width: 10px; height: 10px; pointer-events: none; border: 2px solid #0d1020;
+  animation: bit .85s cubic-bezier(.2,.7,.4,1) 1 forwards; }
+@keyframes bit { 0% { transform: translate(-50%, -50%); opacity: 1; } 100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy) + 40px)); opacity: 0; } }
+.streak { background: var(--gold) !important; color: var(--ink) !important; }
 .nudge { animation: nudge .3s 1; }
 
 @media (max-width: 520px) {

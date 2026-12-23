@@ -71,6 +71,9 @@
     crack: () => { tone(220, 0.06, 'square'); tone(140, 0.08, 'square', 0.05); },
     good: () => { [523, 659, 784].forEach((f, i) => tone(f, 0.09, 'square', i * 0.08)); },
     miss: () => tone(196, 0.14, 'triangle'),
+    bonk: () => { tone(330, 0.06, 'square'); tone(165, 0.16, 'triangle', 0.06); },
+    fall: () => { [392, 330, 262, 196].forEach((f, i) => tone(f, 0.08, 'triangle', i * 0.07)); },
+    streak: (n) => { [523, 659, 784, 1046, 1318].slice(0, Math.min(5, 2 + n)).forEach((f, i) => tone(f, 0.1, 'square', i * 0.07)); },
     win: () => { [523, 659, 784, 1046].forEach((f, i) => tone(f, 0.12, 'square', i * 0.1)); },
   };
 
@@ -82,9 +85,10 @@
   };
   if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   const canSpeak = () => !!voice;
-  const speak = (text) => {
+  // queue：接在前一句後面念，不打斷（例：先誇獎，再念整句）
+  const speak = (text, { queue = false } = {}) => {
     if (!voice || !text) return;
-    speechSynthesis.cancel();
+    if (!queue) speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text.replace(/……/g, '，').replace(/＿+/g, '什麼'));
     u.lang = 'zh-TW'; u.voice = voice; u.rate = 0.85;
     speechSynthesis.speak(u);
@@ -99,6 +103,43 @@
     setTimeout(() => { if (!canSpeak()) el.hidden = false; }, 1500);
     return el;
   };
+
+  // ---------- 口語台詞：同一種情況有好幾句，像抽籤一樣輪完一輪才重來，不會一直聽到同一句 ----------
+  const bags = new Map();
+  function line(list, vars = {}) {
+    let bag = bags.get(list);
+    if (!bag || !bag.length) {
+      const last = bag && bag.last;
+      bag = list.map((_, i) => i).sort(() => Math.random() - 0.5);
+      if (bag.length > 1 && bag[bag.length - 1] === last) bag.unshift(bag.pop());  // 新一輪第一句不跟上一句重複
+      bags.set(list, bag);
+    }
+    const i = bag.pop();
+    bag.last = i;
+    return list[i].replace(/\{(\w+)\}/g, (_, k) => (k in vars ? vars[k] : ''));
+  }
+  // 連續一次答對的次數越多，誇得越大聲（第 3、5、8 題特別慶祝）
+  const STREAK = { 3: '連續 3 題一次就對，手感來了！', 5: '連續 5 題都一次對，超強的啦！', 8: '連續 8 題全對，你根本是高手！' };
+
+  // ---------- 答對的像素彩紙：一次噴完就消失，不循環；關掉動畫就不出現 ----------
+  function burst(el, big = false) {
+    if (calm() || !el) return;
+    const r = el.getBoundingClientRect();
+    const colors = ['#f2c14e', '#e8833a', '#3fa45b', '#3b82c4', '#d9534f', '#ffffff'];
+    const n = big ? 22 : 12;
+    for (let k = 0; k < n; k++) {
+      const p = document.createElement('i');
+      p.className = 'px-bit';
+      const ang = (Math.PI * 2 * k) / n + Math.random() * 0.4;
+      const dist = (big ? 90 : 60) + Math.random() * 40;
+      p.style.cssText = `left:${r.left + r.width / 2}px;top:${r.top + r.height / 2}px;background:${colors[k % colors.length]};` +
+        `--dx:${Math.round(Math.cos(ang) * dist)}px;--dy:${Math.round(Math.sin(ang) * dist - 20)}px`;
+      document.body.append(p);
+      setTimeout(() => p.remove(), 900);
+    }
+  }
+  // 靜止停一下（減少動態時也要讓學生看到這個姿勢，所以不跟 calm 歸零）
+  const hold = (ms) => new Promise((r) => setTimeout(r, ms));
 
   // ---------- 像素圖 ----------
   // 每張圖是一組字串，一個字元一個像素；'.' 透明。角色都是本站自己畫的。
@@ -123,6 +164,44 @@
       '...KTTTTTTTTKSB.',
       '...KTtTTTTtTKK..',
       '...KSTTTTTTK....',
+      '....KTTTTTTK....',
+      '....KttKKttK....',
+      '....KNNK.KNNK...',
+      '....KKKK.KKKK...',
+    ],
+    // 被冰塊砸到：眼睛變小點、嘴巴張開，鎚子掉了
+    climberHurt: [
+      '......KKKK......',
+      '.....KOOOOK.....',
+      '....KOOOOOOK....',
+      '....KWWWWWWK....',
+      '....KSSSSSSK....',
+      '....KSKSSKSK....',
+      '....KSSKKSSK....',
+      '.....KSKKSK.....',
+      '....KTTTTTTK....',
+      '...KTTTTTTTTK...',
+      '..KSTtTTTTtTSK..',
+      '...KTTTTTTTTK...',
+      '....KTTTTTTK....',
+      '....KttKKttK....',
+      '....KNNK.KNNK...',
+      '....KKKK.KKKK...',
+    ],
+    // 答對歡呼：鎚子舉高、另一隻手也舉起來
+    climberCheer: [
+      '.............KK.',
+      '......KKKK..KGGK',
+      '.....KOOOOK.KGGK',
+      '....KOOOOOOK.BK.',
+      '....KWWWWWWK.B..',
+      '....KSSSSSSK.B..',
+      '....KSESSESK.B..',
+      '....KSKKKKSK.B..',
+      '.KS..KSSSSK..S..',
+      '..KSKTTTTTTKSK..',
+      '...KTTTTTTTTK...',
+      '...KTtTTTTtTK...',
       '....KTTTTTTK....',
       '....KttKKttK....',
       '....KNNK.KNNK...',
@@ -164,6 +243,44 @@
       '.....KNNNNK.....',
       '.....KNNKNK.....',
       '.....KKK.KK.....',
+    ],
+    // 掛在懸崖邊：兩手抓著崖頂，腳懸空
+    walkerHang: [
+      '.KK........KK...',
+      '.KSK......KSK...',
+      '..KSK....KSK....',
+      '...KKYYYYKK.....',
+      '...KYYLYYYK.....',
+      '..KKyyyyyyKK....',
+      '...KSSSSSSK.....',
+      '...KSKSSKSK.....',
+      '...KSSKKSSK.....',
+      '....KUUUUK......',
+      '...KPUUUUUK.....',
+      '...KPUuUUUK.....',
+      '....KUUUUK......',
+      '....KNKKNK......',
+      '...KNK..KNK.....',
+      '...KK....KK.....',
+    ],
+    // 過橋歡呼：兩手舉高
+    walkerCheer: [
+      '................',
+      '..KS..KKKK..SK..',
+      '..KS.KYYYYK.SK..',
+      '..KSKYYLYYYKSK..',
+      '...KKyyyyyyKK...',
+      '....KSSSSSSK....',
+      '....KSESSESK....',
+      '....KSSKKSSK....',
+      '.....KSSSSK.....',
+      '...KPKUUUUK.....',
+      '...KPKUUUUUK....',
+      '...KPKUuUUUK....',
+      '....KKUUUUK.....',
+      '....KNNKKNNK....',
+      '...KNNK..KNNK...',
+      '...KKK....KKK...',
     ],
     star: [
       '.......K........',
@@ -321,7 +438,7 @@
     $('app').inert = true;
     document.body.append(panel);
     panel.querySelector('button').focus();
-    speak(`${title}。${stats.line()}`);
+    speak(`${title}！自己答對 ${s.independent} 題，看提示答對 ${s.helped} 題，一起學了 ${s.learned} 題。`);
   }
 
   // 頁首：標題、回年級頁連結（回到該冊）
@@ -335,5 +452,5 @@
     $('app').replaceChildren(h('div', { class: 'px-panel' }, [h('p', {}, msg), h('a', { class: 'px-btn', href: '../../mandarin/' }, '回課文樂園')]));
   }
 
-  window.ArcadeUI = { h, $, code, loadBank, range, store, calm, sleep, sfx, speak, stopSpeak, speakBtn, canSpeak, drawSprite, stage, tween, toggles, commonToggles, setup, finish, header, fail, PALETTE };
+  window.ArcadeUI = { h, $, code, loadBank, range, store, calm, sleep, hold, sfx, speak, line, STREAK, burst, stopSpeak, speakBtn, canSpeak, drawSprite, stage, tween, toggles, commonToggles, setup, finish, header, fail, PALETTE };
 })();

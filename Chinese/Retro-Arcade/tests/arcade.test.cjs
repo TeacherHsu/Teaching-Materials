@@ -145,3 +145,64 @@ test('觸控目標：按鈕與冰塊、橋板最小 56px 以上', () => {
   assert.match(read('ice.html'), /\.cand \{ width: 96px; height: 96px;/);
   assert.match(read('bridge.html'), /\.stone \{ min-height: 72px;/);
 });
+
+// 2026-12-23 CF 回饋：語音口語化、不重複；答錯要有對應畫面（敲冰被冰塊砸到、過橋掛在懸崖邊）
+const phraseLists = (file) => {
+  const src = read(file);
+  const block = src.slice(src.indexOf('const L = {'), src.indexOf('};', src.indexOf('const L = {')));
+  return [...block.matchAll(/^\s+(\w+): \[(.*)\],?$/gm)].map((m) => [m[1], [...m[2].matchAll(/'([^']+)'/g)].map((x) => x[1])]);
+};
+for (const file of ['ice.js', 'bridge.js']) {
+  test(`${file}：台詞每種情況至少兩句可以輪流（說明只有一句、只在第一題念）`, () => {
+    const lists = phraseLists(file);
+    assert.ok(lists.length >= 6);
+    for (const [key, ls] of lists) {
+      if (key === 'intro') { assert.equal(ls.length, 1); continue; }
+      assert.ok(ls.length >= 2, `${file} ${key} 只有 ${ls.length} 句`);
+      assert.equal(new Set(ls).size, ls.length, `${file} ${key} 有重複的句子`);
+    }
+    for (const key of ['prompt', 'good']) assert.ok(lists.find(([k]) => k === key)[1].length >= 4, `${file} ${key} 要至少 4 句`);
+    assert.match(read(file), /firstAsk \? /);
+  });
+}
+test('台詞抽籤：一輪內每句都會出現一次，不連續重複', () => {
+  const ctx = { window: { ArcadeCore: C, matchMedia: () => ({ matches: false }), addEventListener() {} }, document: { body: { classList: { contains: () => false } } }, setTimeout, Math, Map, Promise, Object };
+  ctx.window.window = ctx.window;
+  vm.runInNewContext(read('arcade-ui.js').replace("if ('speechSynthesis' in window)", 'if (false)'), ctx);
+  const U = ctx.window.ArcadeUI;
+  const list = ['甲{w}', '乙{w}', '丙{w}', '丁{w}'];
+  let prev = null;
+  for (let round = 0; round < 20; round++) {
+    const seen = new Set();
+    for (let k = 0; k < list.length; k++) {
+      const s = U.line(list, { w: '！' });
+      assert.ok(s.endsWith('！'));
+      assert.notEqual(s, prev);
+      prev = s; seen.add(s);
+    }
+    assert.equal(seen.size, list.length);
+  }
+});
+test('答錯的畫面：敲冰被冰塊砸到（暈眩姿勢），搭橋掛在懸崖邊再爬回來；像素圖每列都是 16 格', () => {
+  const ui = read('arcade-ui.js');
+  for (const name of ['climberHurt', 'climberCheer', 'walkerHang', 'walkerCheer']) {
+    const block = ui.slice(ui.indexOf(`${name}: [`), ui.indexOf('],', ui.indexOf(`${name}: [`)));
+    const rows = [...block.matchAll(/'([^']*)'/g)].map((m) => m[1]);
+    assert.equal(rows.length, 16, name);
+    assert.ok(rows.every((r) => r.length === 16), name);
+  }
+  const ice = read('ice.js'), bridge = read('bridge.js');
+  assert.match(ice, /async function bonk\(\)[\s\S]*climberHurt[\s\S]*U\.hold\(/);
+  assert.equal((ice.match(/await bonk\(\)/g) || []).length, 2, '找錯字、選正字答錯都會被砸到');
+  assert.match(bridge, /async function teeter\(\)[\s\S]*walkerHang[\s\S]*U\.hold\(/);
+  assert.match(bridge, /renderSentence\(q, pieces, 'try'\);[\s\S]*await teeter\(\);/);
+  // 減少動態時也停在受傷／掛著的姿勢：hold 不跟 calm 歸零
+  assert.match(ui, /const hold = \(ms\) => new Promise\(\(r\) => setTimeout\(r, ms\)\);/);
+});
+test('答對獎勵：彩紙只噴一次、關掉動畫就不噴；連續答對 3、5、8 題有特別的誇獎與音效', () => {
+  const ui = read('arcade-ui.js'), css = read('arcade.css');
+  assert.match(ui, /function burst\(el, big = false\) \{\s*if \(calm\(\) \|\| !el\) return;/);
+  assert.match(css, /animation: bit [^;]* 1 forwards/);
+  assert.match(ui, /const STREAK = \{ 3: [^}]+5: [^}]+8: /);
+  for (const f of ['ice.js', 'bridge.js']) assert.match(read(f), /U\.sfx\.streak\(streak\)/);
+});
