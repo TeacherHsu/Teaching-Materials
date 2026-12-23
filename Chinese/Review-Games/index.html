@@ -65,7 +65,7 @@
         h('div', { class: 'games' }, games.map((x) => {
           const card = h('a', { class: 'gcard', href: x.href ? x.href(g) : `${x.file}?g=${g}` }, [h('h2', {}, x.title), h('p', {}, x.desc), h('span', { class: 'who' }, x.who)]);
           // 縮圖：升級後的實際遊戲畫面（img/hub/*.webp）；跑酷維持原本深色 SVG（決策 e：跑酷保留原風格）。
-          if (THUMB[x.thumb]) card.insertAdjacentHTML('afterbegin', THUMB[x.thumb]);
+          if (['run', 'ice', 'bridge'].includes(x.thumb)) card.insertAdjacentHTML('afterbegin', THUMB[x.thumb]);  // 跑酷與復古街機用 SVG，其他用升級後的截圖
           else card.prepend(h('img', { class: 'thumb', src: `img/hub/${x.thumb}.webp?v=1`, alt: '', width: '960', height: '600', loading: 'lazy', decoding: 'async' }));
           return card;
         })),
