@@ -1,5 +1,13 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-23｜Windows｜Claude Code｜狀態：✅ 115BG6H L07～09 共用插圖整合（圖已放正本，待家中 Mac 登記）
+<!-- AUTO-RESUME: none -->
+- 將六下學習單的 67 張 AI 插圖放入 `apps/mandarin/public/assets/115BG6H/lesson07～09/`（L07、L08 各 22 張，L09 23 張）：語詞 36、成語 22、情境 9。其中 61 張由 Codex OAuth 生成，6 張由 Antigravity 生成（L07 鑰匙、崗位；L08 職業；L09 光芒、啾啾、漲潮）。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。
+- L07「並駕齊驅」沿用 `115BG3H/lesson06/idioms/`、L08「出版」沿用 `115BG4K/lesson05/vocabulary/l05-02.webp`，沒有重複放入。
+- 下一步（家中 Mac）：在 `apps/mandarin/` 執行 `python3 tools/dabutie/link_shared_illustrations.py --volume 115BG6H`，再跑 `mark_pending_images.py --volume 115BG6H`。Windows 已用 `--check` 預檢：L02～09 可連結 155 張，問題 0 筆。沒有改課次 JSON。
+- 67 張均為 960×960 WebP、≤300 KiB、無中繼資料；逐張檢視過，無文字、無個資。
+- 驗證：`validate_shared_illustrations.py`（282 張）、`npm run validate`、`build`、`check-dist`／`check-assets` 通過。課文外洩檢查因無密碼略過；這次沒有跑 `test-*.mjs`。
+
 ## 2026-12-22｜Windows｜Claude Code｜狀態：✅ 115BG6H L02～06 共用插圖整合（圖已放正本，待家中 Mac 登記）
 <!-- AUTO-RESUME: none -->
 - 將六下學習單的 115 張 Codex OAuth AI 插圖放入 `apps/mandarin/public/assets/115BG6H/lesson02～06/`，每課 23 張：語詞 59、成語 38、情境 18。第 1 課沒有放（該課圖不是本次生成）。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。語詞圖號＝課次 JSON `words[]` 的順序，缺圖的號碼保留。

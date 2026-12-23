@@ -527,6 +527,310 @@
           "description": "學生向站務人員展示購票說明，移工在旁稱讚"
         }
       }
+    },
+    {
+      "lesson": "lesson07",
+      "vocabulary": {
+        "停滯": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-04.webp",
+          "sha256": "f545302e93a41b374fe2778ef4113a5c4918d74948f70237b93e14a8fc5d4694"
+        },
+        "嬰兒": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-09.webp",
+          "sha256": "eca550a07ef81fc1eefa156555c29f3c0e1617dcf60494cab7d35a0390d7ed75"
+        },
+        "崗位": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-05.webp",
+          "sha256": "5ae56752161b2c073fb91fd4a969d9e4541cb47739d593d8ed2768a8bcf233e3"
+        },
+        "挫折": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-12.webp",
+          "sha256": "eb1ddae1fbf02f0e222c9a752d537c568c7b97d04ba027fe4db5f3a32c4cb323"
+        },
+        "掩蔽": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-13.webp",
+          "sha256": "274df5902244daab87ca8fd58dbc105bb3b0752726d5273f7aa2594fcea29000"
+        },
+        "旺盛": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-10.webp",
+          "sha256": "2621a40d897e934800ff5384dc7aadc4d3a5816c6edc1541c9cb566d086d7817"
+        },
+        "由衷": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-03.webp",
+          "sha256": "1b5e65762ecf8cc13940404ecac1e5afe663cc04f7456288651e955adfaa064b"
+        },
+        "畢業": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-01.webp",
+          "sha256": "f10f2b23259dc803b30d20fc2730ad44f073c96ca01d55721c9321ceed610ed6"
+        },
+        "發掘": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-15.webp",
+          "sha256": "e0617263076399ca5231b2d01e4d737a59c666b5e024000290efe303e877a6d0"
+        },
+        "釐清": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-16.webp",
+          "sha256": "36f248e036bbc6c52a0a8e2c82d3bf5a81cf345b70d3331527b3ffda0824d0f1"
+        },
+        "鑰匙": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-11.webp",
+          "sha256": "01d65cc837107dc522c6ace4becea53f8f0088a060e9dff01e3b06404692af84"
+        },
+        "驅使": {
+          "image": "assets/115BG6H/lesson07/vocabulary/l07-02.webp",
+          "sha256": "27ab4d2bfe9490a9d89b1bfdf83a2429e1091cc28c6347c244e8ea8788d98228"
+        }
+      },
+      "idioms": {
+        "原形畢露": {
+          "image": "assets/115BG6H/lesson07/idioms/原形畢露.webp",
+          "sha256": "98e2bbc6aa7fe8e9891752e7f4be2151ba4310b41119d0a5700ea8c7a43335f1"
+        },
+        "秉公無私": {
+          "image": "assets/115BG6H/lesson07/idioms/秉公無私.webp",
+          "sha256": "f63b481ca042917bcbae6ea4dc53489e29ce46bff759b2ec637a9cdb14132347"
+        },
+        "臨渴掘井": {
+          "image": "assets/115BG6H/lesson07/idioms/臨渴掘井.webp",
+          "sha256": "0253e836b1278835a79a47e26a3eb4aac234a7618691de96436044e1b766a4ba"
+        },
+        "荒誕不經": {
+          "image": "assets/115BG6H/lesson07/idioms/荒誕不經.webp",
+          "sha256": "9ee1da68ff8550c226596dbf830c4ac53ff461b45e2b13dfcf077cf9631752f4"
+        },
+        "萬念俱灰": {
+          "image": "assets/115BG6H/lesson07/idioms/萬念俱灰.webp",
+          "sha256": "a32a3204a7a3eb430686b59d7494cc0059bbb379626bb97a726f36acec63f7c5"
+        },
+        "衣不蔽體": {
+          "image": "assets/115BG6H/lesson07/idioms/衣不蔽體.webp",
+          "sha256": "58013b82078655418c4027dbf6165d38cdb6155ccb369b1560e088589f3ebcd1"
+        },
+        "言不由衷": {
+          "image": "assets/115BG6H/lesson07/idioms/言不由衷.webp",
+          "sha256": "e07bc4b9f1b3e014daf3a117240c40e1075f00557fb72ef04acf9ca650a73c19"
+        }
+      },
+      "story": {
+        "課文圖1": {
+          "image": "assets/115BG6H/lesson07/story/scene-01.webp",
+          "sha256": "6fb0c80535373699959dca7dbf4efc1ec8d4023486c9b64a11b40753979beb04",
+          "description": "講者站在講臺後，對三個小學生演講"
+        },
+        "課文圖2": {
+          "image": "assets/115BG6H/lesson07/story/scene-02.webp",
+          "sha256": "f14d7b1f09e1507db7a9d2e944882c37fa90a69723680c17e331b556c00903d5",
+          "description": "小嬰兒好奇的伸手摸地球儀"
+        },
+        "課文圖3": {
+          "image": "assets/115BG6H/lesson07/story/scene-03.webp",
+          "sha256": "c33bdafc87a5dc99595732b669d1ca1bdeeff3cf2a92653bfe75e2adb8bd05b2",
+          "description": "孩子用金色大鑰匙打開一扇發光的門"
+        }
+      }
+    },
+    {
+      "lesson": "lesson08",
+      "vocabulary": {
+        "啼笑皆非": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-06.webp",
+          "sha256": "538d2449f50f042c65559cdd3b2e8f9520758af9dc967f453cd536cb374c4e99"
+        },
+        "懵懂": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-17.webp",
+          "sha256": "17b21bada1f4830ca711ec2cdef977ac913718da9d944d9849b6ac64d0bf1f95"
+        },
+        "抉擇": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-07.webp",
+          "sha256": "a288530f61e09feca970208ba6b4e3fe2636ff54a7dc0c63050a46cfe662d0b0"
+        },
+        "步驟": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-18.webp",
+          "sha256": "ed6e47cb626034be66d155065e704e56f8fdcadd607edfee22f9e863bcf4d6b7"
+        },
+        "稿子": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-10.webp",
+          "sha256": "d46fe9dba91bc2e7d313c35b758558457556e4def1680afdf5408b129b21eb96"
+        },
+        "職業": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-03.webp",
+          "sha256": "a03b2f1f633e6ce0ef9356ffdb9b25ea6b95fb8936f9dbebd4724c76ab4b83a8"
+        },
+        "苛求": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-08.webp",
+          "sha256": "0d6c1aadc7285398ee9b1391107adcc44e23d8abc12e9651547c131340160055"
+        },
+        "茁壯": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-16.webp",
+          "sha256": "c4d8245503b89489099a0c7a03e207f8ef6d83bd87d97d55af5ee9cf20d5661a"
+        },
+        "詫異": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-05.webp",
+          "sha256": "a3fee210fe542464d12032ab6394edb31bb7e8167bb1306dc4921c847a2b808c"
+        },
+        "豬": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-04.webp",
+          "sha256": "2ef4f3a0384781fed1f05cd495f91e6bd43a75e1005d9fbc49d748fddf15b85c"
+        },
+        "追根究柢": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-15.webp",
+          "sha256": "5d964be586adad44de40f65fa426bb827b77d268e909449506e4731c0d818ef0"
+        },
+        "鍛鍊": {
+          "image": "assets/115BG6H/lesson08/vocabulary/l08-13.webp",
+          "sha256": "5b7c2ee62b61e4a3a890abb5f2418b8f4ea2814cbc95eefdb391da6477ba73f5"
+        }
+      },
+      "idioms": {
+        "一塌糊塗": {
+          "image": "assets/115BG6H/lesson08/idioms/一塌糊塗.webp",
+          "sha256": "439235d1916f46ebbf6e0932d9425d99b0b93b792955738439d4178eef3fab4a"
+        },
+        "啼飢號寒": {
+          "image": "assets/115BG6H/lesson08/idioms/啼飢號寒.webp",
+          "sha256": "ec0a16cb4f515a986e5c40a3a849a2bcf43ea7e20a2c1e85d4bc79b0087f5ba5"
+        },
+        "根深柢固": {
+          "image": "assets/115BG6H/lesson08/idioms/根深柢固.webp",
+          "sha256": "f04b5bf3df92a0d57d604d349078d5cd06760307bc51f2c79a0e5f2f1516998f"
+        },
+        "狂風驟雨": {
+          "image": "assets/115BG6H/lesson08/idioms/狂風驟雨.webp",
+          "sha256": "9139dee789402122d76a35ea3358eba94f701c57a0677b02115bbda946cac104"
+        },
+        "盡忠職守": {
+          "image": "assets/115BG6H/lesson08/idioms/盡忠職守.webp",
+          "sha256": "e7179caaa03d5685509ca9dc6989a8d6c7d423a51b8424045d6b25e16cf243e7"
+        },
+        "言近旨遠": {
+          "image": "assets/115BG6H/lesson08/idioms/言近旨遠.webp",
+          "sha256": "d1675d0c7fa00816f6d3893418fa38d096179a55f5de242f463a27fac0b62e35"
+        },
+        "駕鶴西歸": {
+          "image": "assets/115BG6H/lesson08/idioms/駕鶴西歸.webp",
+          "sha256": "b34af438c68fe96906e3b9ab36b19bd66aa67dd7b7158fb3595f5763583827bc"
+        }
+      },
+      "story": {
+        "課文圖1": {
+          "image": "assets/115BG6H/lesson08/story/scene-01.webp",
+          "sha256": "2fae8003344be56835fc23f82a7f7bbfbd26bd05959b6cdfa289274a19557a3a",
+          "description": "男孩坐在書桌前寫作文，想像自己是一隻豬"
+        },
+        "課文圖2": {
+          "image": "assets/115BG6H/lesson08/story/scene-02.webp",
+          "sha256": "15965bdc102ccb54cd08ed28e2eb42754e21b2d24d60dc87327013a33585c803",
+          "description": "男孩偷偷在筆記本上寫武俠小說"
+        },
+        "課文圖3": {
+          "image": "assets/115BG6H/lesson08/story/scene-03.webp",
+          "sha256": "b4eae84aa08bf8393026f67d79153cbdfd7c361bce1641506ae08d923d2eef11",
+          "description": "長大後的主角捧著一疊古書微笑"
+        }
+      }
+    },
+    {
+      "lesson": "lesson09",
+      "vocabulary": {
+        "光芒": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-03.webp",
+          "sha256": "0bb71727f89b3c5bb9b591f890eff1428b9aedf1d923cdabee3ce1a186a79405"
+        },
+        "啾啾": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-04.webp",
+          "sha256": "86ace04218c19986f2b3c458b9254e73bc4b22db3cee4e7278081d78f5d6a84d"
+        },
+        "嘹亮": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-10.webp",
+          "sha256": "460de3ca3325f06b3d1c982717d34cae89ddd704318fdef2409cb36a790cd38d"
+        },
+        "波濤": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-12.webp",
+          "sha256": "5fb9be0bcff838ecdec4ad687d78b24cb491cf1df221321a34ff85d45d3afe02"
+        },
+        "海鷗": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-09.webp",
+          "sha256": "43854a770c5d7cad609c7621c22bddf53909531534f20b335da16c6c88ed7376"
+        },
+        "漲潮": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-08.webp",
+          "sha256": "193eb5926eb9c8c718bb732f077852ed61fda9a0c9ac818217e605bb66a9c253"
+        },
+        "畏懼": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-16.webp",
+          "sha256": "e353ef15c32bfe60a621f9641dee36a0d2f16adf15a89622411b08a33ed7e4d3"
+        },
+        "稚嫩": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-15.webp",
+          "sha256": "b93be448de97ed67916d7ddad044e09287cdb77bcb199a0c84cd8e716800f23d"
+        },
+        "胸膛": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-02.webp",
+          "sha256": "ba90fe103cb72c710db606d582ff6c4a154dfbfc2296fb321ba0084efd0ca2bc"
+        },
+        "襲擊": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-13.webp",
+          "sha256": "f06d21e392650a04df3844fcef94092465162b4377b3a1e641ee70db2793a266"
+        },
+        "陷阱": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-14.webp",
+          "sha256": "465fd5f69e104d3510036ccf0252e0ff5ab7f807f0833e799f618c953b5f928a"
+        },
+        "雛鳥": {
+          "image": "assets/115BG6H/lesson09/vocabulary/l09-01.webp",
+          "sha256": "e637c8a85c2e8d312d95cee4438778574f6c1fbb4e469f3b47fd4bc61b820d77"
+        }
+      },
+      "idioms": {
+        "凶神惡煞": {
+          "image": "assets/115BG6H/lesson09/idioms/凶神惡煞.webp",
+          "sha256": "d811f65b5b1dcadeeebded8a2470a1b7b62e53788c7ae896f9d44b714766cc08"
+        },
+        "初露鋒芒": {
+          "image": "assets/115BG6H/lesson09/idioms/初露鋒芒.webp",
+          "sha256": "56db9c3b5516ce2a8ffc97ee65514b9af40f9b00a5cbc7d9ca2a8642dcea942a"
+        },
+        "勤能補拙": {
+          "image": "assets/115BG6H/lesson09/idioms/勤能補拙.webp",
+          "sha256": "809dbb0718ebcdd4470e2f6d53276dbd03df56283f60213a89cc14844998d3a4"
+        },
+        "水漲船高": {
+          "image": "assets/115BG6H/lesson09/idioms/水漲船高.webp",
+          "sha256": "3b32351db1ba3c8eb685df8a885b8267ca37fe2a3823964a065ea2c537dc4eb3"
+        },
+        "滔天大罪": {
+          "image": "assets/115BG6H/lesson09/idioms/滔天大罪.webp",
+          "sha256": "8eafed5ed9778c3a8d3d80698f45ef9779b81ad88a16908592f40794ee9295ec"
+        },
+        "畏首畏尾": {
+          "image": "assets/115BG6H/lesson09/idioms/畏首畏尾.webp",
+          "sha256": "56c2c9723c3a50b0dfaf7ccec69d77181a4ddbfb689fdb3e827124afe0f3c6d0"
+        },
+        "衝鋒陷陣": {
+          "image": "assets/115BG6H/lesson09/idioms/衝鋒陷陣.webp",
+          "sha256": "68769b1c9b8ba7c2e1e16bcd9765f9ec265725a7282360fcefd220d24eb4beba"
+        },
+        "驚濤駭浪": {
+          "image": "assets/115BG6H/lesson09/idioms/驚濤駭浪.webp",
+          "sha256": "de44bef8568a6ab2866db2a86529690b1bab78a7c06356c43e1633bc04b52cff"
+        }
+      },
+      "story": {
+        "課文圖1": {
+          "image": "assets/115BG6H/lesson09/story/scene-01.webp",
+          "sha256": "df866313b96290075b16fc474828aff6c81c01c3de4d70aeae3685aaec1afd84",
+          "description": "幼鳥站在海邊的珊瑚岩石上，張開翅膀準備試飛"
+        },
+        "課文圖2": {
+          "image": "assets/115BG6H/lesson09/story/scene-02.webp",
+          "sha256": "042be65e3adb0e43f082c2f1dd79c9b2c47c28423eed319d5df94da30e3aa37b",
+          "description": "海鷗和白頭翁在空中飛，幼鳥抬頭看著"
+        },
+        "課文圖3": {
+          "image": "assets/115BG6H/lesson09/story/scene-03.webp",
+          "sha256": "f586966dafe23c36409bdffd0d58a0afe81d890bd30081c931def947a61baa42",
+          "description": "羽翼豐滿的鳥兒展翅飛越海浪"
+        }
+      }
     }
   ]
 }
