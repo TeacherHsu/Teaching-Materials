@@ -1,5 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 上學期各冊加入敲冰找錯字、句型搭橋；移除課文偵探密室（→ main）
+<!-- AUTO-RESUME: none -->
+- CF 2026-12-23 指示。敲冰找錯字加到上學期 9 組（`G1A`～`G6A2`），句型搭橋加到 7 組（一上沒有成對關聯詞；二上 7～12 題目不足 4 題不開）。下學期二下 7～12 因為改從例句找關聯詞，現在也有句型搭橋（4 題）。
+- 句型題產生器改進：名稱沒有「……」時從例句找關聯詞、至少兩句一致才採用；兩個空格相鄰不出；「的、在、是」短語不出；讓步（即使）併入轉折家族；只借已學過的冊當干擾項。下學期既有句型題隨之小幅變動。
+- **課文偵探密室已刪除**：`detective*.html/js/css`、`detective-core.js`、`detective2*`、`detective3d.js`、`data/detective-*.js`、`tools/build_detective.py`、`tools/qa/play-detective*.js`、4 支 detective 測試、`img/hub/detective.webp`、`DETECTIVE-REDESIGN.md`（共 24 檔）。年級頁 9 筆入口、遊戲大廳卡片移除；`p0-visual` 只留蛇梯與題庫基線兩項、`scene3d` 測試與 QA fixture 去掉密室部分、`p0-baseline.json` 移除密室條目。最後版本在 commit 706d086。
+- 驗證：Review-Games 7 支測試全過（大富翁、蛇梯、哆寶、賓果、3D 元件）、`check_data.py` 全 ✅；Retro-Arcade 23 項、`build_data.py --check` 19 組 ✅；validate、build、check-dist 見本次推送紀錄。
+
 ## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 復古街機兩款：語音口語化、答錯畫面回饋（→ main）
 <!-- AUTO-RESUME: none -->
 - CF 回饋：指導語音太死板重複、要更有獎勵；答錯要有對應畫面（敲冰被冰塊砸到、過橋掛在懸崖邊）。

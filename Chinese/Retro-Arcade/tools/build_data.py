@@ -28,6 +28,15 @@ MIN_PATTERN = 4   # 句型題少於這個數量的組不開句型搭橋
 
 # 代號: (冊別, 年級名, 年級數字, 版本, 課次)
 SETS = {
+    'G1A': ('115AG1H', '一上', 1, '翰林', range(1, 8)),
+    'G2A': ('115AG2H', '二上', 2, '翰林', range(1, 7)),
+    'G2A2': ('115AG2H', '二上', 2, '翰林', range(7, 13)),
+    'G3A': ('115AG3H', '三上', 3, '翰林', range(1, 7)),
+    'G3A2': ('115AG3H', '三上', 3, '翰林', range(7, 13)),
+    'G4A': ('115AG4K', '四上', 4, '康軒', range(1, 7)),
+    'G4A2': ('115AG4K', '四上', 4, '康軒', range(7, 13)),
+    'G6A': ('115AG6H', '六上', 6, '翰林', range(1, 7)),
+    'G6A2': ('115AG6H', '六上', 6, '翰林', range(7, 13)),
     'G1B': ('115BG1H', '一下', 1, '翰林', range(1, 7)),
     'G1B2': ('115BG1H', '一下', 1, '翰林', range(7, 13)),
     'G2B': ('115BG2H', '二下', 2, '翰林', range(1, 7)),
@@ -40,37 +49,44 @@ SETS = {
     'G6B2': ('115BG6H', '六下', 6, '翰林', range(7, 10)),   # 六下只有 9 課
 }
 
-# 句型題：沒有「……」的句型（一下、二下的課文原句），從這份關聯詞清單找出要挖空的詞。
-# 長的詞放前面，避免「的時候」被拆成「時候」。
+# 句型題：句型名稱沒有「……」時（課文原句，或「轉折複句」這類說明），改從例句裡找關聯詞。
+# 長的詞放前面，避免「還是」被拆成「還」、「也許」被拆成「也」。單字詞只收這幾個常見關聯詞。
 CONNECTOR_WORDS = [
-    '的時候', '越來越', '一邊', '一面', '如果', '假如', '要是', '因為', '所以', '雖然', '但是', '可是',
-    '為了', '只好', '只要', '只有', '不但', '而且', '不管', '無論', '即使', '就算', '終於', '經過',
-    '有的', '先', '再', '才', '就', '像', '一樣', '比', '更', '當',
+    '另一方面', '的時候', '一會兒', '一方面', '不只是', '越來越', '卻會像', '是一種',
+    '一邊', '一面', '如果', '假如', '要是', '若是', '也許', '因為', '所以', '雖然', '但是', '可是',
+    '為了', '只好', '只要', '只有', '不但', '不僅', '不只', '而且', '而是', '不是', '不管', '無論', '不論',
+    '即使', '就算', '終於', '經過', '有的', '有時', '還是', '或是', '除了', '甚至', '其實', '竟然', '沒想到',
+    '以為', '立刻', '接著', '然後', '最後', '由於', '因此', '於是', '既然', '不像', '更是', '一定',
+    '卻', '就', '才', '也', '都', '還', '又', '先', '再', '既',
 ]
+# 這些是短語結構用字，不是關聯詞（例：「在……的……」「是……不……的」），這類句型不出
+NOT_CONNECTOR = {'的', '在', '是', '不', '了', '有', '讓'}
 # 同一種關係的關聯詞常常可以互換（例：「就算……也……」和「不管……都……」放進同一句都通），
 # 所以依「句子關係」分家族：正解用到的家族，其他句型都不能當干擾項，避免兩個答案都對。
 # 寧可分得粗、干擾項少一點，也不要出現兩個都能用的選項。
 FAMILIES = [
     # 條件、假設、時間條件
-    {'如果', '假如', '要是', '假使', '倘若', '若是', '萬一', '只要', '只有', '一旦', '既然', '凡是', '所有', '一', '當', '直到', '等到', '但願',
+    {'如果', '假如', '要是', '假使', '倘若', '若是', '萬一', '只要', '只有', '一旦', '既然', '凡是', '所有', '一', '當', '直到', '等到', '但願', '若', '也許',
      '因為', '由於'},   # 「因為……所以……」和「如果……就……」放進同一句常常都通，所以也算同一家族
     # 讓步、無條件
     {'即使', '就算', '哪怕', '縱使', '即便', '不管', '無論', '不論', '儘管'},
     # 轉折、意外
-    {'雖然', '固然', '但是', '可是', '不過', '然而', '卻', '但', '反而', '沒想到', '竟然', '其實', '以為', '卻能'},
+    {'雖然', '固然', '但是', '可是', '不過', '然而', '卻', '但', '反而', '沒想到', '竟然', '其實', '以為', '卻能',
+     '即使', '就算', '哪怕', '縱使', '即便', '儘管'},   # 「雖然……可是……」和「即使……也……」放進同一句常常都通
     # 因果、目的
     {'因為', '由於', '所以', '因此', '於是', '因而', '為了', '只好', '便'},
     # 承接結果的副詞
     {'就', '便', '才', '一定', '必定', '都', '都可以', '總是', '也', '還', '還可以', '終於'},
     # 並列、遞進
     {'不但', '不僅', '不只', '不單', '不光', '而且', '並且', '還', '更', '甚至', '連', '除了', '既', '又', '也',
-     '一邊', '一面', '這是', '也是', '有的', '同時'},
+     '一邊', '一面', '這是', '也是', '有的', '同時', '一會兒', '有時', '一方面', '另一方面',
+     '不只是', '而是', '不是', '是一種', '更是', '不像', '卻會像'},
     # 選擇
     {'是', '還是', '或是', '或者'},
     # 比喻、比較
     {'像', '好像', '彷彿', '如同', '一樣', '似的', '般', '比'},
     # 先後順序
-    {'先', '首先', '再', '然後', '接著', '最後', '經過'},
+    {'先', '首先', '再', '然後', '接著', '最後', '經過', '終於', '立刻'},
 ]
 # 句型種類（六下 structure 開頭「轉折複句──」）轉成白話提示；不提關聯詞本身。
 KIND_HINT = {
@@ -146,20 +162,25 @@ def strip_punct(s):
 
 
 def pieces_of(head):
-    """回傳 (關聯詞清單, 開頭是否有「……」)。"""
+    """回傳 (關聯詞清單, 開頭是否有「……」)；名稱沒有「……」時回傳空清單，改從例句找。"""
     if '……' in head:
         parts = [strip_punct(p) for p in head.split('……')]
         return [p for p in parts if p], head.startswith('……')
+    return [], False
+
+
+def detect(sentence):
+    """從例句依序找出關聯詞（長的詞優先）。"""
     found, i = [], 0
-    while i < len(head):
+    while i < len(sentence):
         for c in CONNECTOR_WORDS:
-            if head.startswith(c, i):
+            if sentence.startswith(c, i):
                 found.append(c)
                 i += len(c)
                 break
         else:
             i += 1
-    return found, False
+    return found
 
 
 def split_sentence(sentence, pieces):
@@ -173,6 +194,8 @@ def split_sentence(sentence, pieces):
             return None
         if j > i:
             segs.append(sentence[i:j])
+        elif segs and segs[-1] is None:
+            return None   # 兩個空格黏在一起（例：可是都），學生看不出要放幾個詞
         segs.append(None)
         i = j + len(p)
     if i < len(sentence):
@@ -220,12 +243,23 @@ def volume_patterns(volume):
             if not ok(p) or p.get('category') != '句型練習' or p.get('examples_status', 'approved') not in OK:
                 continue
             pieces, lead = pieces_of(p['head'])
+            exs = p.get('examples') or []
+            if '……' not in p['head']:
+                # 名稱沒有「……」：每個例句各找一次關聯詞，至少兩個例句找到「同一組」才採用，
+                # 找得不一致（可能把一般用字當成關聯詞）就整個句型不出
+                found = [tuple(detect(ex)) for ex in exs]
+                common = max(set(found), key=found.count) if found else ()
+                if found.count(common) < 2:
+                    continue
+                pieces = list(common)
+                exs = [ex for ex, f in zip(exs, found) if f == common]
+                lead = bool(exs) and not exs[0].startswith(pieces[0]) if pieces else False
             # 只出成對的關聯詞（例：雖然……但是……）。只有一個關聯詞的句型（……所以……、……甚至……）
             # 放在句中，好幾個詞都讀得通，會有兩個答案都對的問題，所以不出。
-            if len(pieces) < 2:
+            if len(pieces) < 2 or any(x in NOT_CONNECTOR for x in pieces):
                 continue
             examples = []
-            for ex in p.get('examples') or []:
+            for ex in exs:
                 segs = split_sentence(ex, pieces)
                 if segs:
                     examples.append({'sentence': ex, 'segs': segs})
@@ -243,10 +277,12 @@ def volume_patterns(volume):
 
 def build_pattern(volume, grade, lessons, rng):
     pats = volume_patterns(volume)
-    # 干擾項不夠時，借同年級以下其他冊的句型（例：四下借三下），不借更高年級學生沒學過的
+    # 干擾項不夠時，借「已經學過」的其他冊句型（例：四下借四上、三下），不借還沒學到的冊
+    order = lambda vol, g: g * 2 + (0 if vol[3] == 'A' else 1)   # 115AG4K：第 4 個字是 A（上）／B（下）
+    mine = order(volume, grade)
     lower = []
     for code, (vol, _, g, _, _) in SETS.items():
-        if vol != volume and g <= grade and vol not in {x['volume'] for x in lower}:
+        if vol != volume and order(vol, g) <= mine and vol not in {x['volume'] for x in lower}:
             lower += [dict(q, volume=vol) for q in volume_patterns(vol)]
     out = []
     for p in pats:

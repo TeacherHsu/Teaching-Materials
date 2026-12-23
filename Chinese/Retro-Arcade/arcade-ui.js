@@ -19,7 +19,8 @@
   };
 
   // ---------- 代號與題庫 ----------
-  const CODES = ['G1B', 'G1B2', 'G2B', 'G2B2', 'G3B', 'G3B2', 'G4B', 'G4B2', 'G6B', 'G6B2'];
+  const CODES = ['G1A', 'G2A', 'G2A2', 'G3A', 'G3A2', 'G4A', 'G4A2', 'G6A', 'G6A2',
+    'G1B', 'G1B2', 'G2B', 'G2B2', 'G3B', 'G3B2', 'G4B', 'G4B2', 'G6B', 'G6B2'];
   const code = () => {
     const g = new URLSearchParams(location.search).get('g');
     return CODES.includes(g) ? g : 'G3B';
