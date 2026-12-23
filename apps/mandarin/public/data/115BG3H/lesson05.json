@@ -358,7 +358,7 @@
       "id": "word:115BG3H05:e9918011",
       "word": "摘",
       "zhuyin": "ㄓㄞ",
-      "meaning": "採取",
+      "meaning": "用手把花、葉或果實採下來",
       "example_sentence": "阿嬤在菜園摘番茄。",
       "example_status": "approved",
       "level": "basic",
@@ -366,7 +366,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "採取",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H05:5d25a9ad",
@@ -763,7 +766,7 @@
     {
       "id": "paragraph_summary:115BG3H05:b6f6750a",
       "para_no": 2,
-      "summary": "嬸嬸說明種茶需要溫和的天氣、足夠的雨量、早晚大溫差和常有的雲霧。",
+      "summary": "嬸嬸說，天氣溫和、雨水夠多、早晚溫度差很多，又常有雲霧，茶樹才長得好。",
       "structure_role": "鹿谷的特產",
       "status": "approved",
       "source": "115 教專 主旨、大意、段落大意",
@@ -1614,9 +1617,9 @@
   "application": {
     "id": "application:115BG3H05",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "approved_on": "2026-12-24",
     "kind": "導覽單",
     "situation": "你拿到一張茶園的活動導覽單。",
     "title": "茶園體驗日",
@@ -1661,8 +1664,8 @@
       "question": "喝到好茶，你想謝謝泡茶的師傅，可以說哪一句？",
       "options": [
         "謝謝師傅，這杯茶好香！",
-        "再快一點，我要走了。",
-        "茶有什麼好喝的。"
+        "我還要一杯，請你快一點倒。",
+        "我覺得茶苦苦的，不好喝。"
       ],
       "answer": "謝謝師傅，這杯茶好香！",
       "explanation": "有禮貌的道謝，讓對方知道你喜歡他的用心。"

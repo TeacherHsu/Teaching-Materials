@@ -820,7 +820,7 @@
       "id": "reading_question:115BG2H07:4ebb03b9",
       "stem": "課文裡的彩虹有幾種顏色？是哪幾種？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "有七種：紅、橙、黃、綠、藍、靛、紫。",
+      "answer_hint": "課文說彩虹是七彩的，所以有七種。想想看過的彩虹：紅、橙、黃、綠、藍、靛、紫。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L07閱讀理解提問-色彩變變變.doc）"
     },
@@ -836,7 +836,7 @@
       "id": "reading_question:115BG2H07:f822fea2",
       "stem": "你覺得妹妹是怎麼樣的人？請從課文找兩個證據。",
       "strategy_tag": "",
-      "answer_hint": "自由回答，例如：妹妹很有好奇心，因為她看到姐姐調顏色，就也想自己試試看。",
+      "answer_hint": "自由回答，例如：妹妹很有好奇心。第一，她看姐姐調顏色，就想自己試試看；第二，她聽了姐姐的方法，馬上動手把顏料混在一起。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L07閱讀理解提問-色彩變變變.doc）"
     },
@@ -844,7 +844,7 @@
       "id": "reading_question:115BG2H07:4550bf15",
       "stem": "這一課想告訴我們什麼道理？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "只要有紅、黃、藍三種顏料，就能調出許多顏色；也要像妹妹一樣多觀察、有問題就問，再動手試一試。",
+      "answer_hint": "只用紅、黃、藍三種顏料，可以調出許多顏色；也要像妹妹一樣多觀察、有問題就問，再動手試一試。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L07閱讀理解提問-色彩變變變.doc）"
     }
@@ -853,198 +853,74 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H07:1b105c16",
+      "id": "polyphone:115BG2H07:調",
       "char": "調",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄊㄧㄠˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「調味」「調皮」",
           "senses": [
             {
-              "definition": "混合、配合",
+              "definition": "",
               "examples": [
-                "調色",
-                "調味"
-              ]
-            },
-            {
-              "definition": "使和諧、使均勻合適",
-              "examples": [
-                "調和"
-              ]
-            },
-            {
-              "definition": "使和解",
-              "examples": [
-                "調解",
-                "協調"
+                "調味",
+                "調皮"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄉㄧㄠˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「調查」「對調」",
           "senses": [
             {
-              "definition": "互換",
+              "definition": "",
               "examples": [
-                "對調",
-                "調課"
-              ]
-            },
-            {
-              "definition": "言詞、意見",
-              "examples": [
-                "論調",
-                "老調"
-              ]
-            },
-            {
-              "definition": "樂律、韻律",
-              "examples": [
-                "曲調",
-                "調子"
+                "調查",
+                "對調"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H07:cfa26acf",
-      "char": "幾",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "詢問數目的疑問詞",
-              "examples": [
-                "幾個"
-              ]
-            },
-            {
-              "definition": "詢問時間的疑問詞",
-              "examples": [
-                "幾時"
-              ]
-            },
-            {
-              "definition": "表示大於一，而小於十的不定數目",
-              "examples": [
-                "十幾人"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "將近、相去不遠",
-              "examples": [
-                "幾乎"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H07:6e0a103c",
-      "char": "呵",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "助詞。用於句尾或語氣停頓處。表示驚嘆的語氣",
-              "examples": [
-                "好香呵！"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "噓氣使暖和",
-              "examples": [
-                "呵氣"
-              ]
-            },
-            {
-              "definition": "狀聲詞。形容笑聲",
-              "examples": [
-                "呵呵大笑"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H07:6cc9c13e",
+      "id": "polyphone:115BG2H07:將",
       "char": "將",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄤ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「將來」",
           "senses": [
             {
-              "definition": "把",
+              "definition": "",
               "examples": [
-                "請將門關好"
-              ]
-            },
-            {
-              "definition": "快要",
-              "examples": [
-                "將來",
-                "將要"
-              ]
-            },
-            {
-              "definition": "以、用",
-              "examples": [
-                "將計就計"
+                "將來"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄤˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「將領」",
           "senses": [
             {
-              "definition": "統率士兵的人",
+              "definition": "",
               "examples": [
                 "將領"
-              ]
-            },
-            {
-              "definition": "喻指超群傑出的人才",
-              "examples": [
-                "健將"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1723,7 +1599,7 @@
     {
       "id": "discussion_question:115BG2H07:f822fea2",
       "stem": "你覺得妹妹是怎麼樣的人？請從課文找兩個證據。",
-      "answer_hint": "自由回答，例如：妹妹很有好奇心，因為她看到姐姐調顏色，就也想自己試試看。",
+      "answer_hint": "自由回答，例如：妹妹很有好奇心。第一，她看姐姐調顏色，就想自己試試看；第二，她聽了姐姐的方法，馬上動手把顏料混在一起。",
       "strategy_tag": "",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L07閱讀理解提問-色彩變變變.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
@@ -1734,7 +1610,7 @@
       "id": "discussion_question:115BG2H07:336ad992",
       "stem": "如果給你紅色、黃色和藍色的顏料，你最想調出什麼顏色？想用它畫什麼？",
       "answer_hint": "自由回答，例如：用黃色加藍色調出綠色，畫一片大草地。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
@@ -1743,9 +1619,9 @@
   "application": {
     "id": "application:115BG2H07",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-09",
+    "approved_on": "2026-12-24",
     "kind": "邀請卡",
     "situation": "同學交給你一張邀請卡。",
     "title": "彩虹畫展邀請卡",
@@ -1791,11 +1667,11 @@
       "id": "application:115BG2H07:response",
       "question": "你想邀請爸爸去看畫展。你可以說哪一句？",
       "options": [
-        "爸爸，星期五下午有畫展，可以來嗎？",
-        "爸爸，我們班要辦一個畫展喔。",
-        "星期五你一定要來，不來就算了！"
+        "爸爸，星期五下午我們教室有畫展，你可以來嗎？",
+        "爸爸，我們班要辦一個畫展，有好多漂亮的圖喔。",
+        "爸爸，你星期五一定要來看畫展，不來就算了！"
       ],
-      "answer": "爸爸，星期五下午有畫展，可以來嗎？",
+      "answer": "爸爸，星期五下午我們教室有畫展，你可以來嗎？",
       "explanation": "邀請別人要說清楚時間和地點，再用「可以來嗎」詢問，對方比較容易答應。",
       "evidence": [
         "星期五下午"

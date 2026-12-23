@@ -427,15 +427,18 @@
       "id": "word:115BG2H11:a961012b",
       "word": "女媧補天",
       "zhuyin": "ㄋㄩˇ ㄨㄚ ㄅㄨˇ ㄊㄧㄢ",
-      "meaning": "傳說上古時代，女媧曾煉五色石以補天的裂縫，截斷鰲足以作為撐天的大柱",
-      "example_sentence": "古時候有一個傳說，女媧補天是用五色石頭把天上的洞補起來。",
+      "meaning": "傳說很久以前天破了，女媧用五色石把天補好",
+      "example_sentence": "我最喜歡女媧補天的故事，她好勇敢，救了大家。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson11/vocabulary/l11-07.webp",
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "傳說上古時代，女媧曾煉五色石以補天的裂縫，截斷鰲足以作為撐天的大柱",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG2H11:9ae60ddf",
@@ -631,14 +634,14 @@
     {
       "id": "idiom_sentence:115BG2H11:亡羊補牢:b0150abf",
       "idiom_id": "idiom:115BG2H11:109d0c1b",
-      "rewritten": "牧場主人發現羊圈破了個洞，趕快補好，免得其他羊再跑掉，這就是亡羊補牢。",
+      "rewritten": "跑掉一隻羊後，主人趕快補好羊圈，亡羊補牢還不晚。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L11生字延伸成語-蜘蛛救蛋.doc，WORD）"
     },
     {
       "id": "idiom_sentence:115BG2H11:揚眉吐氣:79664e02",
       "idiom_id": "idiom:115BG2H11:ac516234",
-      "rewritten": "弟弟之前總是學不會跳繩，努力練習後，今天終於連跳了一百下，覺得揚眉吐氣。",
+      "rewritten": "弟弟一直學不會跳繩，今天終於成功了，真是揚眉吐氣。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L11生字延伸成語-蜘蛛救蛋.doc，WORD）"
     },
@@ -729,7 +732,7 @@
     {
       "id": "paragraph_summary:115BG2H11:b58b3273",
       "para_no": 4,
-      "summary": "鴿子媽媽細心照顧，小鴿子平安孵出來，小蜘蛛這才放心離開。",
+      "summary": "鴿子媽媽用心照顧蛋，小鴿子平安孵出來，小蜘蛛這才放心離開。",
       "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -788,7 +791,7 @@
     {
       "id": "reading_question:115BG2H11:b4149136",
       "stem": "鴿子媽媽發現蛋有裂痕時，心情會怎麼樣？你從哪裡看得出來？",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "推論訊息",
       "answer_hint": "她會很吃驚、很緊張，因為她心急的到處向大家求救。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L11閱讀理解提問-蜘蛛救蛋.doc）"
@@ -822,106 +825,65 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H11:bf994478",
+      "id": "polyphone:115BG2H11:處",
       "char": "處",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄔㄨˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「好處」「到處」",
           "senses": [
             {
-              "definition": "地方、場所、所在",
+              "definition": "",
               "examples": [
-                "住處",
-                "益處"
-              ]
-            },
-            {
-              "definition": "機關團體的組織單位",
-              "examples": [
-                "人事處"
+                "好處",
+                "到處"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄔㄨˇ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「處理」「相處」",
           "senses": [
             {
-              "definition": "居住、止息",
-              "examples": [
-                "獨處"
-              ]
-            },
-            {
-              "definition": "存在、停留",
-              "examples": [
-                "處於逆境"
-              ]
-            },
-            {
-              "definition": "交往、對待",
-              "examples": [
-                "相處"
-              ]
-            },
-            {
-              "definition": "裁制、懲罰",
-              "examples": [
-                "處分",
-                "處罰"
-              ]
-            },
-            {
-              "definition": "辦理、治理",
+              "definition": "",
               "examples": [
                 "處理",
-                "處置"
+                "相處"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H11:41575328",
+      "id": "polyphone:115BG2H11:吐",
       "char": "吐",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄊㄨˇ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「吐氣」",
           "senses": [
             {
-              "definition": "利用氣流與舌頭使勁，排出口中的東西",
+              "definition": "",
               "examples": [
-                "吐痰",
                 "吐氣"
-              ]
-            },
-            {
-              "definition": "說出",
-              "examples": [
-                "吐露",
-                "傾吐"
-              ]
-            },
-            {
-              "definition": "言詞、語句",
-              "examples": [
-                "談吐"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄊㄨˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「嘔吐」",
           "senses": [
             {
-              "definition": "腹中或胸中物自口湧出的現象",
+              "definition": "",
               "examples": [
                 "嘔吐"
               ]
@@ -930,7 +892,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

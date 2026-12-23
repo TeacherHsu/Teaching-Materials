@@ -386,7 +386,7 @@
       "id": "word:115BG3H06:e709ba30",
       "word": "打嗝",
       "zhuyin": "ㄉㄚˇ ㄍㄜˊ",
-      "meaning": "因噎氣或吃得太飽，引起聲門急速關閉而發出特殊的聲音",
+      "meaning": "吃太飽或喝太快時，喉嚨忍不住發出「嗝」的聲音",
       "example_sentence": "弟弟喝汽水喝太快，打嗝了。",
       "example_status": "approved",
       "level": "basic",
@@ -394,7 +394,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "因噎氣或吃得太飽，引起聲門急速關閉而發出特殊的聲音",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H06:4240e0b9",
@@ -1521,9 +1524,9 @@
   "application": {
     "id": "application:115BG3H06",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "approved_on": "2026-12-24",
     "kind": "通知單",
     "situation": "老師發下一張戶外教育通知單。",
     "title": "月世界戶外教育",
@@ -1568,8 +1571,8 @@
       "question": "同學想跨過欄杆摸泥漿，你可以說什麼？",
       "options": [
         "不可以進去，我們站在外面看。",
-        "好啊，我也要摸。",
-        "快點，趁老師沒看到。"
+        "等一下，我也想跟你一起進去。",
+        "老師沒有看到，你摸快一點。"
       ],
       "answer": "不可以進去，我們站在外面看。",
       "explanation": "通知單規定要站在欄杆外，提醒同學才能保持安全。"

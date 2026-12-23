@@ -14,6 +14,7 @@ import { ChoiceQuiz } from '../components/ChoiceQuiz.js';
 import { TaskBanner } from '../components/TaskBanner.js';
 import { missingContentNotice } from './engine.js';
 import { chunkRounds } from '../utils/chunk.js';
+import { separateClashing, wordsClash } from '../utils/synonyms.js';
 import { PronunciationNotice } from '../components/PronunciationNotice.js';
 
 
@@ -23,7 +24,7 @@ export function wordLevel(word) {
 }
 
 function pickDistractorWords(all, exclude, n) {
-  const pool = all.filter((w) => w.word !== exclude.word);
+  const pool = all.filter((w) => w.word !== exclude.word && !wordsClash(w, exclude));
   return shuffled(pool).slice(0, n);
 }
 
@@ -78,7 +79,7 @@ export function buildVocabularyActivity(lesson, onBack) {
   const basicFirst = [...words].sort((a, b) => (wordLevel(a) === wordLevel(b) ? 0 : wordLevel(a) === 'basic' ? -1 : 1));
 
   const recognitionRounds = chunkRounds(basicFirst);
-  const matchingRounds = chunkRounds(basicFirst);
+  const matchingRounds = separateClashing(chunkRounds(basicFirst));
   const choiceRounds = chunkRounds(basicFirst).map((round) => round.map((w) => buildChoiceItem(w, words)));
 
   const steps = [];

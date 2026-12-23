@@ -572,7 +572,7 @@
       "word": "足球",
       "zhuyin": "ㄗㄨˊ ㄑㄧㄡˊ",
       "meaning": "一種球類運動",
-      "example_sentence": "我們用一個大足球在操場練習傳球。",
+      "example_sentence": "哥哥喜歡足球，放學後常和同學一起踢。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson06/vocabulary/l06-12.webp",
@@ -586,7 +586,7 @@
       "word": "比",
       "zhuyin": "ㄅㄧˇ",
       "meaning": "相較、較量",
-      "example_sentence": "我的身高比弟弟高一個頭。",
+      "example_sentence": "我比弟弟高一個頭。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson06/vocabulary/l06-13.webp",
@@ -613,7 +613,7 @@
       "id": "word:115BG2H06:72a63d63",
       "word": "學校",
       "zhuyin": "ㄒㄩㄝˊ ㄒㄧㄠˋ",
-      "meaning": "講學研習的教育機構",
+      "meaning": "老師教課、學生學習的地方",
       "example_sentence": "我們的學校旁邊有一座小公園。",
       "example_status": "approved",
       "level": "basic",
@@ -621,7 +621,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "講學研習的教育機構",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG2H06:464a7be5",
@@ -748,7 +751,7 @@
     {
       "id": "idiom_sentence:115BG2H06:口蜜腹劍:def22aba",
       "idiom_id": "idiom:115BG2H06:2358b99d",
-      "rewritten": "故事裡的壞狐狸嘴上說得很好聽，心裡卻想騙走小雞，真是口蜜腹劍。",
+      "rewritten": "壞狐狸說話很好聽，心裡卻想騙走小雞，真是口蜜腹劍。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L06生字延伸成語-好好的說話.doc，WORD）"
     },
@@ -977,151 +980,51 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H06:f565c3b0",
+      "id": "polyphone:115BG2H06:從",
       "char": "從",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄘㄨㄥˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「從前」「從來」",
           "senses": [
             {
-              "definition": "自",
+              "definition": "",
               "examples": [
-                "從此",
+                "從前",
                 "從來"
-              ]
-            },
-            {
-              "definition": "跟隨",
-              "examples": [
-                "跟從",
-                "力不從心"
-              ]
-            },
-            {
-              "definition": "依順",
-              "examples": [
-                "服從",
-                "順從"
-              ]
-            },
-            {
-              "definition": "參與",
-              "examples": [
-                "從軍",
-                "從事"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄘㄨㄥ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「從容」",
           "senses": [
             {
-              "definition": "舒緩悠閒、不慌不忙的樣子",
+              "definition": "",
               "examples": [
                 "從容"
               ]
             }
           ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "隨侍的人",
-              "examples": [
-                "侍從",
-                "隨從"
-              ]
-            },
-            {
-              "definition": "附和的、次要的",
-              "examples": [
-                "從犯"
-              ]
-            }
-          ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H06:d8cb0b4f",
-      "char": "比",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "相較、較量",
-              "examples": [
-                "比較"
-              ]
-            },
-            {
-              "definition": "依照、仿照",
-              "examples": [
-                "比照"
-              ]
-            },
-            {
-              "definition": "用手勢模擬動作",
-              "examples": [
-                "比手畫腳"
-              ]
-            },
-            {
-              "definition": "譬喻",
-              "examples": [
-                "比喻"
-              ]
-            },
-            {
-              "definition": "表示比賽的得分",
-              "examples": [
-                "這場競賽的結果是三比二"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "緊靠、相鄰",
-              "examples": [
-                "比鄰",
-                "比肩"
-              ]
-            },
-            {
-              "definition": "結黨",
-              "examples": [
-                "朋比"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H06:2a43ff68",
+      "id": "polyphone:115BG2H06:校",
       "char": "校",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄒㄧㄠˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「學校」「校長」",
           "senses": [
             {
-              "definition": "施教求學的地方",
+              "definition": "",
               "examples": [
                 "學校",
                 "校長"
@@ -1130,13 +1033,13 @@
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄠˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「校對」",
           "senses": [
             {
-              "definition": "訂正、考訂",
+              "definition": "",
               "examples": [
-                "校稿",
                 "校對"
               ]
             }
@@ -1144,7 +1047,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1621,7 +1524,7 @@
       "id": "discussion_question:115BG2H06:342c0a20",
       "stem": "你想寫信給誰？你想告訴他什麼事？",
       "answer_hint": "自由回答，例如：想寫信給住在外地的奶奶，告訴她我學會游泳了。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false

@@ -1500,7 +1500,7 @@
       "id": "discussion_question:115BG4K06:own01",
       "stem": "你住的社區或家鄉，有哪些特別的景物？介紹給同學聽。",
       "answer_hint": "自由回答，例如：我家附近有一座古老的廟，廟前有一棵大榕樹，夏天很涼快。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false,
@@ -1511,9 +1511,9 @@
   "application": {
     "id": "application:115BG4K06",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-10",
+    "approved_on": "2026-12-24",
     "kind": "導覽說明",
     "situation": "你和家人走進老街文化館，門口放著一張導覽說明。",
     "title": "老街文化館導覽",
@@ -1544,8 +1544,8 @@
         "question": "在二樓的小巷模型要注意什麼？",
         "options": [
           "小心穿越，不要跑步",
-          "可以用手摸",
-          "要大聲介紹"
+          "可以用手摸摸看模型",
+          "要大聲介紹給家人聽"
         ],
         "answer": "小心穿越，不要跑步",
         "explanation": "導覽說明上寫：「請小朋友小心穿越，不要跑步。」",
@@ -1559,8 +1559,8 @@
       "question": "你看到有人想用手摸展品，你可以對他說哪一句？",
       "options": [
         "請不要用手摸，我們一起用眼睛看就好。",
-        "喂，你不要亂摸啦！",
-        "不關我的事，不要管他。"
+        "喂，你怎麼可以亂摸！我要去告訴別人。",
+        "摸一下應該沒關係，只要不弄壞就好了。"
       ],
       "answer": "請不要用手摸，我們一起用眼睛看就好。",
       "explanation": "導覽說明請大家不要用手摸展品。有禮貌的提醒，別人比較願意聽。",

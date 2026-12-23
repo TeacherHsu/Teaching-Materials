@@ -9,6 +9,7 @@ import { TaskBanner } from '../components/TaskBanner.js';
 import { missingContentNotice } from './engine.js';
 import { filterByStatus } from '../utils/preview.js';
 import { chunkRounds } from '../utils/chunk.js';
+import { wordsClash } from '../utils/synonyms.js';
 
 const ROUND_MIN = 3;
 const ROUND_MAX = 5;
@@ -43,7 +44,7 @@ function buildCharacterItems(prevLessons) {
 function buildWordItems(prevLessons) {
   const allWords = prevLessons.flatMap(readyWordsOf);
   return allWords.map((w, i) => {
-    const distractorPool = allWords.filter((o) => o.word !== w.word);
+    const distractorPool = allWords.filter((o) => o.word !== w.word && !wordsClash(o, w));
     const distractors = shuffled(distractorPool).slice(0, 3).map((o) => o.word);
     const options = shuffled([...new Set([w.word, ...distractors])]);
     return {

@@ -25,7 +25,7 @@
     const g = new URLSearchParams(location.search).get('g');
     return CODES.includes(g) ? g : 'G3B';
   };
-  const DATA_VERSION = '20261224d';
+  const DATA_VERSION = '20261224e';
   const loadBank = () => new Promise((resolve, reject) => {
     const s = document.createElement('script');
     s.src = `data/${code()}.js?v=${DATA_VERSION}`;
