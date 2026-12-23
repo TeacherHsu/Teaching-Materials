@@ -6,6 +6,84 @@
   "height": 960,
   "lessons": [
     {
+      "lesson": "lesson01",
+      "vocabulary": {
+        "遛達": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-01.webp",
+          "sha256": "928c4d5446b222eb8685643438c64dad324f2a148b76d9c359bbbe6de4e1fb79"
+        },
+        "俐落": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-05.webp",
+          "sha256": "2bd7aa863450666a28f76829b69a8c8da54ddffed24594f02e99d26eb17704b8"
+        },
+        "咖啡": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-06.webp",
+          "sha256": "0b8e9392fd0e4a4687a3c25ce9ece071fee13d0fc51a51b5a306005094f8397a"
+        },
+        "倚牆": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-07.webp",
+          "sha256": "250248ed643a7fdc43812578468bd662ae46cc40c1d59e30c786f281537e7e06"
+        },
+        "貨色": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-08.webp",
+          "sha256": "13746b73828dc7744d76c8e2663e2ddfa2b7e600183d0ce9c1f8820a36aaec7d"
+        },
+        "分贈": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-10.webp",
+          "sha256": "8f1e9f4428fad974337f97452bca1b402e9495fbd37c31554d176069a7a235d7"
+        },
+        "襯托": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-14.webp",
+          "sha256": "831b7f95b13acc982e438e83432ff0ec8060a94116c634aafd463a1b944b94ce"
+        },
+        "購買": {
+          "image": "assets/115BG6H/lesson01/vocabulary/l01-16.webp",
+          "sha256": "d1f31f8a69e39d96015392bb359a6d4eeea8e041996f9879030141e50d0f0310"
+        }
+      },
+      "idioms": {
+        "視同陌路": {
+          "image": "assets/115BG6H/lesson01/idioms/視同陌路.webp",
+          "sha256": "fff0b4631b087fbf0c55489915bcb66a8fb00a547eccbeb29005e64a7f3c7591"
+        },
+        "伶牙俐齒": {
+          "image": "assets/115BG6H/lesson01/idioms/伶牙俐齒.webp",
+          "sha256": "2cbab306c2e9c396f6cf03dbdfd1af26878b2e3a6e662dc888e0bc62e19aaba8"
+        },
+        "不偏不倚": {
+          "image": "assets/115BG6H/lesson01/idioms/不偏不倚.webp",
+          "sha256": "5f21c54f6ec68749f6d6fd03d933af497296c5de160fb06384b92a4394b7daf6"
+        },
+        "奇貨可居": {
+          "image": "assets/115BG6H/lesson01/idioms/奇貨可居.webp",
+          "sha256": "958144137db922969241e9613903511d2990548b4abdf71c63a7778b6779f382"
+        },
+        "相見恨晚": {
+          "image": "assets/115BG6H/lesson01/idioms/相見恨晚.webp",
+          "sha256": "479d2cbd5f1bc393561790ba52b19bb2dbe0fac90a75b38a746a0a1ca23bf815"
+        },
+        "爭奇鬥豔": {
+          "image": "assets/115BG6H/lesson01/idioms/爭奇鬥豔.webp",
+          "sha256": "3d3e14bcb064275c6faf9dbb9b57aafbdddb0a6ee0698670156df92ae71b1fe9"
+        },
+        "心狠手辣": {
+          "image": "assets/115BG6H/lesson01/idioms/心狠手辣.webp",
+          "sha256": "5fdfed04672bbe929632aa433dc46f5ec8f2d93301d6089194556e893978656a"
+        },
+        "烘雲托月": {
+          "image": "assets/115BG6H/lesson01/idioms/烘雲托月.webp",
+          "sha256": "9173661f8908438ddfea5ebe49a95e2c4b2cbf27b0dda92801a02fa792e05f5f"
+        }
+      },
+      "story": {
+        "課文圖1": {
+          "image": "assets/115BG6H/lesson01/story/scene-01.webp",
+          "sha256": "4b75dead0acf68217c714413544d535cfae15aaaa65f87d5754891fce20fb6f3",
+          "description": "旅人在傳統市場攤位前看蔬菜、鮮魚和長棍麵包，聽攤販介紹"
+        }
+      }
+    },
+    {
       "lesson": "lesson02",
       "vocabulary": {
         "嘶啞": {

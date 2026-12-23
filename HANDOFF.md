@@ -1,6 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-23｜Windows｜Claude Code｜狀態：🚧 施工中：115BG6H L01 共用插圖（只動 assets/115BG6H/lesson01 與 illustration-index/115BG6H.json）
+## 2026-12-23｜Windows｜Claude Code｜狀態：✅ 115BG6H L01 共用插圖整合（圖已放正本，待家中 Mac 登記）
+<!-- AUTO-RESUME: none -->
+- 將六下第 1 課學習單的 17 張插圖放入 `apps/mandarin/public/assets/115BG6H/lesson01/`：語詞 8、成語 8、情境 1。由學習單成品取出 960×960 原圖轉檔，本機沒有原始檔，生成工具未確認。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。
+- 本課仍缺圖：語詞 逛、繫、陌生、恨不得、大剌剌、豔紅、辣椒、相得益彰；成語 惡名昭彰。
+- 下一步（家中 Mac）：和 L02～09 一起執行 `python3 tools/dabutie/link_shared_illustrations.py --volume 115BG6H`，再跑 `mark_pending_images.py --volume 115BG6H`。Windows 已用 `--check` 預檢：L01～09 可連結 171 張，問題 0 筆。沒有改課次 JSON。
+- 17 張逐張檢視過，無文字、無個資；均為 960×960 WebP、≤300 KiB。
+- 驗證：`validate_shared_illustrations.py`（299 張）、`npm run validate`、`build`、`check-dist`／`check-assets` 通過。課文外洩檢查因無密碼略過；這次沒有跑 `test-*.mjs`。
 
 ## 2026-12-23｜Windows｜Claude Code｜狀態：✅ 115BG6H L07～09 共用插圖整合（圖已放正本，待家中 Mac 登記）
 <!-- AUTO-RESUME: none -->
