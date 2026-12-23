@@ -354,14 +354,17 @@
       "id": "word:115BG1H04:d047ee5d",
       "word": "什麼",
       "zhuyin": "ㄕㄣˊ ˙ㄇㄜ",
-      "meaning": "指示代名詞，泛指一般事物",
+      "meaning": "問問題時用的詞，問的是東西或事情",
       "example_sentence": "你的書包裡有什麼？",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "指示代名詞，泛指一般事物",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H04:540481f2",
@@ -422,7 +425,7 @@
       "word": "姐姐",
       "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
       "meaning": "稱比自己先出生的同胞女子",
-      "example_sentence": "姐姐今天要教我折紙。",
+      "example_sentence": "姐姐今天要教我摺紙。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG1H/lesson04/vocabulary/l04-07.webp",
@@ -654,7 +657,7 @@
     {
       "id": "idiom_sentence:115BG1H04:畫蛇添足:37745311",
       "idiom_id": "idiom:115BG1H04:18745c13",
-      "rewritten": "小花的畫已經畫好了，她又在天空加了很多線，反而變亂了，真是畫蛇添足。",
+      "rewritten": "圖已經畫好了，小花又亂加好多線，真是畫蛇添足。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L04生字延伸成語-送什麼呢.doc，WORD）"
     }
@@ -832,210 +835,72 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H04:8338088e",
+      "id": "polyphone:115BG1H04:什",
       "char": "什",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄕㄣˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「什麼」",
           "senses": [
             {
-              "definition": "疑問代詞，指不特定的人、事、物等",
+              "definition": "",
               "examples": [
-                "他在做什麼？"
-              ]
-            },
-            {
-              "definition": "疑問形容詞",
-              "examples": [
-                "什麼事"
+                "什麼"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄕˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「什錦」",
           "senses": [
             {
-              "definition": "數多品雜",
+              "definition": "",
               "examples": [
-                "什錦",
-                "什物"
-              ]
-            },
-            {
-              "definition": "數目字。同「十」",
-              "examples": [
-                "什佰"
+                "什錦"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG1H04:535a7668",
-      "char": "麼",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "詞尾",
-              "examples": [
-                "什麼",
-                "這麼",
-                "那麼"
-              ]
-            },
-            {
-              "definition": "助詞。表示有所斟酌的語氣",
-              "examples": [
-                "不幫他麼"
-              ]
-            },
-            {
-              "definition": "麼—\t表示疑問的語氣",
-              "examples": [
-                "幹麼？"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H04:2019e012",
-      "char": "呢",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "表示疑問的語氣",
-              "examples": [
-                "這件事要怎麼解決呢？"
-              ]
-            },
-            {
-              "definition": "表示加強、確定的語氣",
-              "examples": [
-                "外面正下著雨呢！"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "一種毛織物",
-              "examples": [
-                "呢絨",
-                "呢料"
-              ]
-            },
-            {
-              "definition": "形容聲音",
-              "examples": [
-                "燕語呢喃"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H04:e7581a26",
+      "id": "polyphone:115BG1H04:要",
       "char": "要",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄧㄠˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「重要」",
           "senses": [
             {
-              "definition": "應該、必須",
+              "definition": "",
               "examples": [
-                "要努力學習"
-              ]
-            },
-            {
-              "definition": "關鍵、重點",
-              "examples": [
-                "綱要",
-                "摘要"
-              ]
-            },
-            {
-              "definition": "重大的、重要的",
-              "examples": [
-                "要點"
-              ]
-            },
-            {
-              "definition": "將要、即將",
-              "examples": [
-                "我要開動了"
-              ]
-            },
-            {
-              "definition": "索取、希望得到",
-              "examples": [
-                "要錢"
-              ]
-            },
-            {
-              "definition": "⑥\t\t\t收為己有",
-              "examples": [
-                "這幅畫我要了"
-              ]
-            },
-            {
-              "definition": "⑦\t請求",
-              "examples": [
-                "他要我幫這個忙"
+                "重要"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄧㄠ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「要求」",
           "senses": [
             {
-              "definition": "約定、約會",
+              "definition": "",
               "examples": [
-                "要約"
-              ]
-            },
-            {
-              "definition": "求取",
-              "examples": [
-                "要求",
-                "要功"
-              ]
-            },
-            {
-              "definition": "脅迫",
-              "examples": [
-                "要挾"
+                "要求"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1357,7 +1222,7 @@
       "official": {
         "head": "想了想",
         "examples": [
-          "笑了笑",
+          "想了想",
           "摸了摸"
         ],
         "structure": "動詞（動作）＋了＋動詞（動作）"
@@ -1471,9 +1336,9 @@
                 "feedback": "對！小朋友伸出手，摸了摸小狗的頭。"
               },
               {
-                "text": "笑了笑",
+                "text": "想了想",
                 "correct": false,
-                "feedback": "圖片裡的小朋友是用手摸小狗，不是在笑。"
+                "feedback": "圖片裡的小朋友伸手摸小狗，不是停下來想事情。"
               }
             ]
           },

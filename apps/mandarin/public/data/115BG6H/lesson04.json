@@ -852,7 +852,7 @@
       "id": "reading_question:115BG6H04:1b471813",
       "stem": "故事的結尾是怎麼寫的？有什麼效果？",
       "strategy_tag": "比較評估",
-      "answer_hint": "只用幾個字寫出嘗過後證實了，簡短有力。",
+      "answer_hint": "只用「取之，信然」這四個字，就寫出大家摘來吃，發現果然是苦的，簡短有力。",
       "status": "approved",
       "source": "115 教專 閱讀理解提問"
     },
@@ -1696,9 +1696,9 @@
   "application": {
     "id": "application:115BG6H04",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "閱讀任務卡",
     "situation": "老師在圖書角放了一張小組閱讀任務卡。",
     "title": "古人故事任務卡",
@@ -1744,8 +1744,8 @@
       "question": "小組討論時，你的看法和大家不同，你會怎麼說？",
       "options": [
         "我有另一個想法，可以聽我說說看嗎？",
-        "你們都錯了，聽我的就對了。",
-        "算了，我什麼都不說。"
+        "你們的想法都不對，聽我的才會比較快。",
+        "算了，反正你們人多，我就不說了。"
       ],
       "answer": "我有另一個想法，可以聽我說說看嗎？",
       "explanation": "有自己的看法可以好好提出來，也要聽聽別人的理由。"

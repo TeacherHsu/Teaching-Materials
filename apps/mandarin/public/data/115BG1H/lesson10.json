@@ -375,7 +375,7 @@
       "id": "word:115BG1H10:65665c00",
       "word": "小樹",
       "zhuyin": "ㄒㄧㄠˇ ㄕㄨˋ",
-      "meaning": "尚未長成大型木本植物的總稱",
+      "meaning": "還沒有長高長大的樹",
       "example_sentence": "我在花盆裡種了一棵小樹。",
       "example_status": "approved",
       "level": "basic",
@@ -383,13 +383,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "尚未長成大型木本植物的總稱",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H10:daa1cd90",
       "word": "打雷",
       "zhuyin": "ㄉㄚˇ ㄌㄟˊ",
-      "meaning": "雲層因為放電而振動空氣所發出的巨響",
+      "meaning": "天空發出轟隆隆的大聲音",
       "example_sentence": "天空打雷了，小狗嚇得躲起來。",
       "example_status": "approved",
       "level": "basic",
@@ -397,7 +400,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "雲層因為放電而振動空氣所發出的巨響",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H10:c859629d",
@@ -501,7 +507,7 @@
       "id": "word:115BG1H10:72b31b20",
       "word": "溫柔",
       "zhuyin": "ㄨㄣ ㄖㄡˊ",
-      "meaning": "溫和柔順",
+      "meaning": "輕輕的、很和氣，讓人覺得舒服",
       "example_sentence": "老師說話很溫柔，大家都喜歡她。",
       "example_status": "approved",
       "level": "basic",
@@ -509,14 +515,17 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "溫和柔順",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H10:c4d72ee8",
       "word": "勇敢",
       "zhuyin": "ㄩㄥˇ ㄍㄢˇ",
       "meaning": "有勇氣、敢於作為",
-      "example_sentence": "小明很勇敢，他第一次上臺講故事，大聲的把故事說完了。",
+      "example_sentence": "小明很勇敢，第一次上臺就把故事說完了。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG1H/lesson10/vocabulary/l10-12.webp",
@@ -678,7 +687,7 @@
     {
       "id": "idiom_sentence:115BG1H10:咬牙切齒:59a2d61e",
       "idiom_id": "idiom:115BG1H10:2fc2b089",
-      "rewritten": "姐姐的玩具被弄壞了，氣得咬牙切齒。",
+      "rewritten": "玩具被人弄壞了，姐姐氣得咬牙切齒。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L10生字延伸成語-一棵小樹.doc，WORD）"
     }
@@ -854,7 +863,7 @@
       "id": "reading_question:115BG1H10:83e0111d",
       "stem": "種子變成小樹的過程中，心情有什麼變化？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "一開始很害怕；長出小葉子後，變得開心；長成小樹時，更有自信了。",
+      "answer_hint": "一開始很害怕；聽了小草和麻雀的話，就變勇敢，願意長大了。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L10閱讀理解提問-一棵小樹.doc）"
     },
@@ -871,137 +880,40 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H10:7cc69db3",
-      "char": "吃",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "口中咀嚼食物後嚥下",
-              "examples": [
-                "吃飯",
-                "吃藥"
-              ]
-            },
-            {
-              "definition": "捱受、接納",
-              "examples": [
-                "吃驚",
-                "吃虧"
-              ]
-            },
-            {
-              "definition": "耗費",
-              "examples": [
-                "吃力"
-              ]
-            },
-            {
-              "definition": "吃—\t說話不流暢，有時重複或拉長字音",
-              "examples": [
-                "口吃"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H10:cb647628",
+      "id": "polyphone:115BG1H10:長",
       "char": "長",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄤˇ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「長大」「校長」",
           "senses": [
             {
-              "definition": "滋生、發育",
+              "definition": "",
               "examples": [
-                "長高",
-                "長進"
-              ]
-            },
-            {
-              "definition": "主管、領導人",
-              "examples": [
+                "長大",
                 "校長"
-              ]
-            },
-            {
-              "definition": "年齡高過",
-              "examples": [
-                "哥哥長我三歲"
-              ]
-            },
-            {
-              "definition": "年紀大、輩分高的人",
-              "examples": [
-                "師長"
-              ]
-            },
-            {
-              "definition": "生成、顯得",
-              "examples": [
-                "那個小女孩長得很可愛"
-              ]
-            },
-            {
-              "definition": "⑥\t排行第一",
-              "examples": [
-                "長子",
-                "長女"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄔㄤˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「長短」「長跑」",
           "senses": [
             {
-              "definition": "⑴\t事物兩端的距離大的。與「短」相對：",
-              "examples": []
-            },
-            {
-              "definition": "指空間",
+              "definition": "",
               "examples": [
-                "長程",
+                "長短",
                 "長跑"
-              ]
-            },
-            {
-              "definition": "指時間",
-              "examples": [
-                "晝長夜短"
-              ]
-            },
-            {
-              "definition": "⑵\t長度",
-              "examples": [
-                "繩子長十公尺"
-              ]
-            },
-            {
-              "definition": "⑶\t專精的技能、長處",
-              "examples": [
-                "專長"
-              ]
-            },
-            {
-              "definition": "⑷\t專精於、擅長於",
-              "examples": [
-                "他長於百米短跑"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L10-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1564,7 +1476,7 @@
             "prompt": "a small sapling standing upright in a gentle wind with sunshine breaking through clouds, a few leaves swaying",
             "layout": "square-native"
           },
-          "image_hint": "看圖：小樹苗遇到風雨，卻挺直地站著，牠怎麼長大？",
+          "image_hint": "看圖：風吹雨打以後，小樹苗還是站得直直的。它是怎麼長大的？",
           "answer": [
             "勇敢",
             "的",

@@ -430,7 +430,7 @@
       "id": "word:115BG3H10:446999cd",
       "word": "既然",
       "zhuyin": "ㄐㄧˋ ㄖㄢˊ",
-      "meaning": "連詞。多用在上半句的句首，表示前提，而後再加以推論",
+      "meaning": "連接詞。先說已經知道的事，再說因此要怎麼做",
       "example_sentence": "既然太陽出來了，我們就去散步吧。",
       "example_status": "approved",
       "level": "basic",
@@ -438,7 +438,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "連詞。多用在上半句的句首，表示前提，而後再加以推論",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG3H10:140ad3f0",
@@ -796,7 +799,7 @@
       "id": "reading_question:115BG3H10:93749490",
       "stem": "故事裡兩個人的心情，一開始和最後有什麼不同？為什麼？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "一開始兩人猜畫猜得很高興；後來小王子不滿意畫好的羊，飛行員也有點不高興；最後小王子得到喜歡的羊很開心，飛行員很佩服他。",
+      "answer_hint": "一開始小王子猜對了，飛行員很吃驚；後來小王子不滿意畫好的羊，飛行員也開始不高興；最後小王子很開心，飛行員很佩服他。",
       "status": "approved",
       "source": "115 教專 閱讀理解提問"
     },
@@ -1330,7 +1333,7 @@
       "status": "approved",
       "source": "115BG3H／翰林三下 115 教專短語練習；詞塊、圖片描述與判定為本站自編（CF 2026-12-22 核准）",
       "official": {
-        "head": "瞧了又瞧",
+        "head": "聞了又聞",
         "examples": [],
         "structure": "動詞（動作）＋了又＋動詞（動作）"
       },
@@ -1411,7 +1414,7 @@
             "prompt": "哪一個比較適合這張圖片？",
             "options": [
               {
-                "text": "瞧了又瞧",
+                "text": "聞了又聞",
                 "correct": true,
                 "feedback": "對！瞧了又瞧。"
               },
@@ -1480,9 +1483,9 @@
                 "feedback": "對！擦了又擦。"
               },
               {
-                "text": "瞧了又瞧",
+                "text": "聞了又聞",
                 "correct": false,
-                "feedback": "圖裡最清楚的動作是用抹布擦。"
+                "feedback": "圖裡的人拿著抹布擦窗戶，沒有用鼻子聞。"
               }
             ]
           },
@@ -1520,9 +1523,9 @@
   "application": {
     "id": "application:115BG3H10",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "邀請卡",
     "situation": "同學送給你一張邀請卡。",
     "title": "畫畫分享會",
@@ -1567,8 +1570,8 @@
       "question": "同學把你畫的雲看成棉花糖。你可以怎麼回答？",
       "options": [
         "很像耶！我畫的是雲，你看它在天上。",
-        "你連這個都看不懂！",
-        "我不要給你看了。"
+        "這明明就是雲，你怎麼會看不出來？",
+        "你看錯了，我不想再給你看了。"
       ],
       "answer": "很像耶！我畫的是雲，你看它在天上。",
       "explanation": "別人猜錯時，好好說明就可以了。"

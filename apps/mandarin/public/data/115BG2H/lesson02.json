@@ -455,7 +455,7 @@
       "id": "word:115BG2H02:9a954de1",
       "word": "荷葉",
       "zhuyin": "ㄏㄜˊ ㄧㄝˋ",
-      "meaning": "荷的葉子，大而圓，表面具潤滑層，雨水不易滲透",
+      "meaning": "荷花的葉子，又大又圓，水滴在上面會滾來滾去",
       "example_sentence": "青蛙跳到荷葉上，像坐在一張小綠床上。",
       "example_status": "approved",
       "level": "basic",
@@ -463,7 +463,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "荷的葉子，大而圓，表面具潤滑層，雨水不易滲透",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H02:3c1e8578",
@@ -511,7 +514,7 @@
       "word": "被",
       "zhuyin": "ㄅㄟˋ",
       "meaning": "蒙受、遭受",
-      "example_sentence": "我的鉛筆盒被弟弟弄掉在地上了。",
+      "example_sentence": "我的帽子被風吹走了。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -565,7 +568,7 @@
       "id": "word:115BG2H02:4db5f747",
       "word": "海浪",
       "zhuyin": "ㄏㄞˇ ㄌㄤˋ",
-      "meaning": "海水受風吹、氣壓變化等外力作用的影響所產生的波浪",
+      "meaning": "海水被風吹動，一高一低的波浪",
       "example_sentence": "海浪一個接一個，拍上了岸邊的石頭。",
       "example_status": "approved",
       "level": "basic",
@@ -573,14 +576,17 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "海水受風吹、氣壓變化等外力作用的影響所產生的波浪",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H02:280b4b6c",
       "word": "救",
       "zhuyin": "ㄐㄧㄡˋ",
       "meaning": "援助、使脫離困難或危急",
-      "example_sentence": "小朋友掉進水裡，大家趕快把他救上岸。",
+      "example_sentence": "救生員丟出救生圈，把落水的人救上岸。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson02/vocabulary/l02-14.webp",
@@ -769,7 +775,7 @@
     {
       "id": "idiom_sentence:115BG2H02:不可救藥:9a521d74",
       "idiom_id": "idiom:115BG2H02:03ddb8ce",
-      "rewritten": "老房子壞得太嚴重，已經不可救藥，只好拆掉重蓋。",
+      "rewritten": "故事裡的大盜一直騙人，怎麼勸都不改，真是不可救藥。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L02生字延伸成語-小水滴愛上探險.doc，WORD）"
     },
@@ -951,7 +957,7 @@
       "id": "reading_question:115BG2H02:a99e3660",
       "stem": "雲媽媽是怎麼讓波波改變心意的？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "她讓波波從天上看見大地上的花草動物很缺水，再說明水很重要，波波就知道自己能幫上忙。",
+      "answer_hint": "她告訴波波，植物和動物都要有水才能活。波波知道自己很重要，就鼓起勇氣再試一次。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L02閱讀理解提問-小水滴愛上探險.doc）"
     },
@@ -984,78 +990,29 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H02:e1c91844",
+      "id": "polyphone:115BG2H02:落",
       "char": "落",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄌㄨㄛˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「降落」",
           "senses": [
             {
-              "definition": "脫離、下墜",
+              "definition": "",
               "examples": [
-                "降落",
-                "落下"
-              ]
-            },
-            {
-              "definition": "衰敗",
-              "examples": [
-                "淪落",
-                "家道中落"
-              ]
-            },
-            {
-              "definition": "跟不上",
-              "examples": [
-                "落後",
-                "落伍"
-              ]
-            },
-            {
-              "definition": "停留、留下",
-              "examples": [
-                "落腳"
-              ]
-            },
-            {
-              "definition": "人所聚居的地方",
-              "examples": [
-                "部落"
-              ]
-            },
-            {
-              "definition": "⑥\t停留、停頓的地方",
-              "examples": [
-                "下落"
+                "降落"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄌㄚˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「丟三落四」",
           "senses": [
             {
-              "definition": "錯位",
-              "examples": [
-                "落枕"
-              ]
-            },
-            {
-              "definition": "得到",
-              "examples": [
-                "落個清靜"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "遺漏、忘記",
+              "definition": "",
               "examples": [
                 "丟三落四"
               ]
@@ -1064,88 +1021,67 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H02:46c224f2",
+      "id": "polyphone:115BG2H02:荷",
       "char": "荷",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄜˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「荷花」",
           "senses": [
             {
-              "definition": "植物名。葉大而圓，夏天開紅或白色花。地下莖與果實皆可食用",
+              "definition": "",
               "examples": [
-                "荷花",
-                "荷葉"
+                "荷花"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄜˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「負荷」",
           "senses": [
             {
-              "definition": "承當、擔負",
+              "definition": "",
               "examples": [
                 "負荷"
-              ]
-            },
-            {
-              "definition": "用肩膀扛著",
-              "examples": [
-                "荷鋤"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H02:b49a82ea",
+      "id": "polyphone:115BG2H02:圈",
       "char": "圈",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄑㄩㄢ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「圓圈」「花圈」",
           "senses": [
             {
-              "definition": "外圓中空的環狀物",
+              "definition": "",
               "examples": [
+                "圓圈",
                 "花圈"
-              ]
-            },
-            {
-              "definition": "畫環形記號",
-              "examples": [
-                "圈選"
-              ]
-            },
-            {
-              "definition": "指某些特定行業的範疇",
-              "examples": [
-                "演藝圈",
-                "電影圈"
-              ]
-            },
-            {
-              "definition": "量詞。計算環繞次數的單位",
-              "examples": [
-                "繞場一圈"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄩㄢˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「豬圈」",
           "senses": [
             {
-              "definition": "飼養牲畜的地方",
+              "definition": "",
               "examples": [
                 "豬圈"
               ]
@@ -1154,54 +1090,42 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H02:e5109d82",
+      "id": "polyphone:115BG2H02:轉",
       "char": "轉",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄨㄢˇ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「轉彎」「轉告」",
           "senses": [
             {
-              "definition": "迴旋環繞",
+              "definition": "",
               "examples": [
-                "轉圈",
-                "公轉"
-              ]
-            },
-            {
-              "definition": "迷失方向",
-              "examples": [
-                "昏頭轉向"
+                "轉彎",
+                "轉告"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄨㄢˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「轉圈」",
           "senses": [
             {
-              "definition": "改變方向或變換形勢、情況等",
+              "definition": "",
               "examples": [
-                "轉彎",
-                "轉變"
-              ]
-            },
-            {
-              "definition": "間接傳送",
-              "examples": [
-                "轉交",
-                "轉告"
+                "轉圈"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1805,7 +1729,7 @@
       "id": "discussion_question:115BG2H02:640e3b7e",
       "stem": "你有沒有很想試試看、又有點害怕的事？後來你怎麼做？",
       "answer_hint": "自由回答，例如：想學騎腳踏車又怕跌倒，爸爸在旁邊扶著，我就慢慢學會了。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false

@@ -536,7 +536,7 @@
       "id": "word:115BG2H04:9e18a3ce",
       "word": "蝌蚪",
       "zhuyin": "ㄎㄜ ㄉㄡˇ",
-      "meaning": "蛙或蟾蜍的幼體。生活在水裡。頭圓尾大而側扁。成長時先生後肢，再生前肢，尾漸漸縮小至不見，最後變成蛙或蟾蜍",
+      "meaning": "青蛙小時候的樣子，住在水裡，頭圓圓的，有長尾巴，長大才有腳",
       "example_sentence": "小蝌蚪在池塘裡甩著小尾巴游泳。",
       "example_status": "approved",
       "level": "basic",
@@ -544,7 +544,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "蛙或蟾蜍的幼體。生活在水裡。頭圓尾大而側扁。成長時先生後肢，再生前肢，尾漸漸縮小至不見，最後變成蛙或蟾蜍",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H04:a2169f42",
@@ -565,7 +568,7 @@
       "word": "老天爺",
       "zhuyin": "ㄌㄠˇ ㄊㄧㄢ ㄧㄝˊ",
       "meaning": "天上可以主宰人命運的神",
-      "example_sentence": "很久沒下雨，農夫抬頭看看天，對老天爺說：「請下一場雨吧。」",
+      "example_sentence": "很久沒下雨了，農夫對老天爺說：「請下雨吧。」",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson04/vocabulary/l04-15.webp",
@@ -706,7 +709,7 @@
     {
       "id": "idiom_sentence:115BG2H04:虎頭蛇尾:d1a3d6c4",
       "idiom_id": "idiom:115BG2H04:36175900",
-      "rewritten": "小狐狸一開始畫得很認真，後來越畫越隨便，最後只畫了幾筆，真是虎頭蛇尾。",
+      "rewritten": "小狐狸畫畫虎頭蛇尾，開始很認真，後來只隨便畫幾筆。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L04生字延伸成語-一場雨.doc，WORD）"
     },
@@ -865,7 +868,7 @@
       "id": "reading_question:115BG2H04:a64a3b83",
       "stem": "這場雨讓稻田和蚯蚓的家有什麼不一樣的變化？",
       "strategy_tag": "",
-      "answer_hint": "稻子和蘿蔔喝飽了水，變得更青翠；蚯蚓的家淹了水，牠們只好爬出來。",
+      "answer_hint": "稻子喝飽了水，可以長得更好；蚯蚓的家淹了水，牠們只好爬出來。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L04閱讀理解提問-一場雨.doc）"
     },
@@ -906,123 +909,73 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H04:d5471dd8",
+      "id": "polyphone:115BG2H04:喝",
       "char": "喝",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄜ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「吃喝玩樂」",
           "senses": [
             {
-              "definition": "飲用液體或流質食物",
+              "definition": "",
               "examples": [
-                "喝水",
                 "吃喝玩樂"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄜˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「喝采」",
           "senses": [
             {
-              "definition": "高聲叫",
+              "definition": "",
               "examples": [
-                "喝采",
-                "吆喝"
+                "喝采"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H04:76bf8830",
+      "id": "polyphone:115BG2H04:答",
       "char": "答",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄉㄚˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「回答」「解答」",
           "senses": [
             {
-              "definition": "狀聲詞。形容時鐘或水滴的聲音",
+              "definition": "",
               "examples": [
-                "滴答"
+                "回答",
+                "解答"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄉㄚ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「答應」",
+          "senses": [
             {
-              "definition": "對答、理睬",
+              "definition": "",
               "examples": [
                 "答應"
               ]
             }
           ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "應對、回覆別人的問題",
-              "examples": [
-                "回答",
-                "解答"
-              ]
-            },
-            {
-              "definition": "回報他人的恩惠",
-              "examples": [
-                "報答"
-              ]
-            }
-          ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H04:781bef75",
-      "char": "泥",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "水和土的混合物",
-              "examples": [
-                "泥巴",
-                "汙泥"
-              ]
-            },
-            {
-              "definition": "搗碎、壓碎調勻後，像泥狀的東西",
-              "examples": [
-                "棗泥",
-                "芋泥"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "固執、拘束、放不開",
-              "examples": [
-                "拘泥"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L04-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

@@ -377,7 +377,7 @@
       "id": "word:115BG1H12:f431a05a",
       "word": "故事",
       "zhuyin": "ㄍㄨˋ ㄕˋ",
-      "meaning": "傳說或杜撰的事情",
+      "meaning": "有人物、有事情發生，可以說給別人聽的內容",
       "example_sentence": "奶奶每天晚上都會講故事給我聽。",
       "example_status": "approved",
       "level": "basic",
@@ -385,7 +385,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "傳說或杜撰的事情",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H12:5bb6c4cb",
@@ -433,14 +436,17 @@
       "id": "word:115BG1H12:f442329f",
       "word": "什麼",
       "zhuyin": "ㄕㄣˊ ˙ㄇㄜ",
-      "meaning": "疑問代詞，指不特定的人、事、物等",
+      "meaning": "問問題時用的詞，問的是東西或事情",
       "example_sentence": "你在吃什麼好吃的東西？",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "疑問代詞，指不特定的人、事、物等",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H12:e7d99cac",
@@ -488,7 +494,7 @@
       "id": "word:115BG1H12:bc20ed3b",
       "word": "狼",
       "zhuyin": "ㄌㄤˊ",
-      "meaning": "體形像狗的哺乳動物。晝伏夜出，會襲擊人畜",
+      "meaning": "長得很像狗的野生動物",
       "example_sentence": "大野狼常常出現在童話故事裡。",
       "example_status": "approved",
       "level": "basic",
@@ -496,13 +502,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "體形像狗的哺乳動物。晝伏夜出，會襲擊人畜",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H12:6c1c1490",
       "word": "時間",
       "zhuyin": "ㄕˊ ㄐㄧㄢ",
-      "meaning": "有起點和終點的一段時刻",
+      "meaning": "做某件事的時候",
       "example_sentence": "下課的時間到了，我們跑到操場玩。",
       "example_status": "approved",
       "level": "basic",
@@ -510,7 +519,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "有起點和終點的一段時刻",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H12:120903f7",
@@ -544,7 +556,7 @@
       "id": "word:115BG1H12:e5e0428e",
       "word": "動物",
       "zhuyin": "ㄉㄨㄥˋ ㄨˋ",
-      "meaning": "相對於植物的另一大類生物",
+      "meaning": "會自己走動、要吃東西的生物，像小狗和小鳥",
       "example_sentence": "動物園裡有很多可愛的動物。",
       "example_status": "approved",
       "level": "basic",
@@ -552,7 +564,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "相對於植物的另一大類生物",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H12:4e7f4409",
@@ -756,7 +771,7 @@
     {
       "id": "paragraph_summary:115BG1H12:75c36652",
       "para_no": 1,
-      "summary": "老師請每個人都上臺說故事，有一位同學不敢一個人上臺，一位同學一說話就發抖，我則怕上臺會忘記要說什麼。",
+      "summary": "老師請大家上臺說故事。有人不敢自己上臺，有人會發抖，我怕忘記怎麼說。",
       "structure_role": "原因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
@@ -822,7 +837,7 @@
     },
     {
       "id": "reading_question:115BG1H12:22bd7c2c",
-      "stem": "說到上臺說故事，其中一位同學在煩惱什麼？",
+      "stem": "後來負責說故事的同學，一開始在煩惱什麼？",
       "strategy_tag": "提取訊息",
       "answer_hint": "他不敢一個人上臺說故事。",
       "status": "approved",
@@ -838,7 +853,7 @@
     },
     {
       "id": "reading_question:115BG1H12:15fdd4d4",
-      "stem": "說到上臺說故事，另一位同學在煩惱什麼？",
+      "stem": "後來演大野狼的同學，一開始在煩惱什麼？",
       "strategy_tag": "提取訊息",
       "answer_hint": "一上臺說話就會發抖。",
       "status": "approved",
@@ -881,110 +896,38 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H12:dd058eda",
-      "char": "麼",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "詞尾",
-              "examples": [
-                "這麼",
-                "那麼"
-              ]
-            },
-            {
-              "definition": "助詞。表示有所斟酌的語氣",
-              "examples": [
-                "不幫他麼"
-              ]
-            },
-            {
-              "definition": "麼—\t表示疑問的語氣",
-              "examples": [
-                "幹麼？"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H12:e9676801",
+      "id": "polyphone:115BG1H12:間",
       "char": "間",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄢ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「房間」",
           "senses": [
             {
-              "definition": "時候",
+              "definition": "",
               "examples": [
-                "晚間",
-                "晨間"
-              ]
-            },
-            {
-              "definition": "處所、地方",
-              "examples": [
-                "房間",
-                "診間"
-              ]
-            },
-            {
-              "definition": "兩者之中",
-              "examples": [
-                "彼此之間"
-              ]
-            },
-            {
-              "definition": "量詞。計算房屋等建築物的單位",
-              "examples": [
-                "一間辦公室"
+                "房間"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄢˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「間隔」",
           "senses": [
             {
-              "definition": "空隙",
+              "definition": "",
               "examples": [
-                "間隙",
-                "親密無間"
-              ]
-            },
-            {
-              "definition": "分隔",
-              "examples": [
-                "間隔",
-                "間斷"
-              ]
-            },
-            {
-              "definition": "挑撥、分化",
-              "examples": [
-                "挑撥離間"
-              ]
-            },
-            {
-              "definition": "夾雜",
-              "examples": [
-                "間雜",
-                "黑白相間"
+                "間隔"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

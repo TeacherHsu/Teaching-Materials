@@ -302,14 +302,17 @@
       "id": "word:115BG4K08:488b3367",
       "word": "與眾不同",
       "zhuyin": "ㄩˇ ㄓㄨㄥˋ ㄅㄨˋ ㄊㄨㄥˊ",
-      "meaning": "獨樹一幟，和一般人不同",
+      "meaning": "和大家不一樣，很特別",
       "example_sentence": "小美在書包上掛了自己做的小花，看起來與眾不同。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson08/vocabulary/l08-01.webp",
       "status": "ready",
       "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "獨樹一幟，和一般人不同",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG4K08:0ec6181d",
@@ -620,7 +623,7 @@
     {
       "id": "idiom_sentence:115BG4K08:舉棋不定:f53eb474",
       "idiom_id": "idiom:115BG4K08:a8cdd1da",
-      "rewritten": "冰箱裡有巧克力和草莓兩種冰淇淋，我舉棋不定，站在那裡想了好久。",
+      "rewritten": "冰淇淋有巧克力和草莓兩種口味，我舉棋不定，想了好久。",
       "status": "approved",
       "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
     },
@@ -642,7 +645,7 @@
       "guide": "請學生說一說，是否曾聽聞哪些人、事、物與常人不同。",
       "analysis": "",
       "examples": [
-        "同桌用彩色筆畫出與眾不同的書籤，大家都想借來看。",
+        "小文用彩色筆畫出與眾不同的書籤，大家都想借來看。",
         "這隻小狗的耳朵一黑一白，與眾不同。"
       ],
       "examples_status": "approved",
@@ -1487,9 +1490,9 @@
   "application": {
     "id": "application:115BG4K08",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-10",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "社團招生海報",
     "situation": "學校川堂的布告欄上貼著一張海報。",
     "title": "自然社招生",
@@ -1506,8 +1509,8 @@
         "question": "自然社每週三下午要做什麼？",
         "options": [
           "用放大鏡觀察小動物，再把發現畫下來",
-          "到操場練習賽跑",
-          "在教室裡抄課文"
+          "到操場上練習賽跑，再記錄時間",
+          "在教室裡讀課文，再把課文抄在本子上"
         ],
         "answer": "用放大鏡觀察小動物，再把發現畫下來",
         "explanation": "海報上寫：「社員可以用放大鏡觀察牠們的構造，再把發現畫在筆記本上。」",
@@ -1535,8 +1538,8 @@
       "question": "你想參加自然社，老師問你為什麼想加入，哪一句回答最合適？",
       "options": [
         "我很喜歡壁虎，想知道牠為什麼能爬牆。",
-        "我隨便看看。",
-        "因為別人都參加。"
+        "我的好朋友要參加，所以我也要參加。",
+        "我還沒有想過，先隨便參加看看再說。"
       ],
       "answer": "我很喜歡壁虎，想知道牠為什麼能爬牆。",
       "explanation": "說出自己真正的興趣，老師才知道你為什麼想參加，也會更願意幫你。"

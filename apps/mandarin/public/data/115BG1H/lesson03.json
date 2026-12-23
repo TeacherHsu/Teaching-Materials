@@ -399,7 +399,7 @@
       "id": "word:115BG1H03:3c2fc891",
       "word": "涼",
       "zhuyin": "ㄌㄧㄤˊ",
-      "meaning": "微寒",
+      "meaning": "有一點點冷，不熱",
       "example_sentence": "夏天吹來涼涼的風，坐在樹下好舒服。",
       "example_status": "approved",
       "level": "basic",
@@ -407,13 +407,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "微寒",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H03:31b4b73b",
       "word": "小鳥",
       "zhuyin": "ㄒㄧㄠˇ ㄋㄧㄠˇ",
-      "meaning": "長尾飛禽的總稱。全身有羽毛，能飛行",
+      "meaning": "有羽毛和翅膀，會飛的小動物",
       "example_sentence": "小鳥站在窗邊的樹枝上唱歌。",
       "example_status": "approved",
       "level": "basic",
@@ -421,7 +424,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "長尾飛禽的總稱。全身有羽毛，能飛行",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H03:cfd57739",
@@ -566,14 +572,17 @@
       "id": "word:115BG1H03:9abe3eba",
       "word": "會",
       "zhuyin": "ㄏㄨㄟˋ",
-      "meaning": "能、可以",
+      "meaning": "學會了，做得到",
       "example_sentence": "我的弟弟會自己穿鞋子了。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "meaning_original": "能、可以",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H03:195e3cff",
@@ -733,7 +742,7 @@
     {
       "id": "idiom_sentence:115BG1H03:天衣無縫:dcd600a0",
       "idiom_id": "idiom:115BG1H03:0ac71edc",
-      "rewritten": "他們兩人合作跳舞，動作一模一樣，真是天衣無縫。",
+      "rewritten": "他們一起跳舞，配合得天衣無縫，一個地方都沒有出錯。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
     },
@@ -747,7 +756,7 @@
     {
       "id": "idiom_sentence:115BG1H03:拖泥帶水:1da0aa05",
       "idiom_id": "idiom:115BG1H03:366619f8",
-      "rewritten": "小熊說要出門，卻一下找帽子，一下找鞋子，拖泥帶水的，半天還沒走。",
+      "rewritten": "小熊要出門，卻一直找這個、找那個，拖泥帶水的。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L03生字延伸成語-美好的一天.doc，WORD）"
     }
@@ -886,7 +895,7 @@
       "id": "reading_question:115BG1H03:4ab0a72d",
       "stem": "課文為什麼說妹妹是「一朵會動的花」？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "因為山上的花是粉紅色，妹妹也穿著粉紅色的衣服，在花旁邊跑，遠遠看就像一朵會動的花。",
+      "answer_hint": "因為妹妹的衣服是粉紅色的，她又在花的旁邊跑來跑去，遠遠看就像會動的花。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
     },
@@ -902,7 +911,7 @@
       "id": "reading_question:115BG1H03:85ce84f7",
       "stem": "課文裡的「我」和妹妹是什麼關係？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "是一家人，「我」是妹妹的哥哥或姊姊。",
+      "answer_hint": "是一家人，「我」是妹妹的哥哥或姐姐。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L03閱讀理解提問-美好的一天.doc）"
     },
@@ -927,61 +936,29 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H03:953e686c",
+      "id": "polyphone:115BG1H03:會",
       "char": "會",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄨㄟˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「機會」",
           "senses": [
             {
-              "definition": "能、能夠",
+              "definition": "",
               "examples": [
-                "一定會實現"
+                "機會"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄎㄨㄞˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「會計」",
+          "senses": [
             {
-              "definition": "集合、相見",
-              "examples": [
-                "會合",
-                "會面"
-              ]
-            },
-            {
-              "definition": "團體組織",
-              "examples": [
-                "教會",
-                "農會"
-              ]
-            },
-            {
-              "definition": "瞭解、領悟",
-              "examples": [
-                "體會"
-              ]
-            },
-            {
-              "definition": "時機",
-              "examples": [
-                "機會",
-                "適逢其會"
-              ]
-            },
-            {
-              "definition": "⑥\t多數人的聚會",
-              "examples": [
-                "宴會",
-                "晚會"
-              ]
-            },
-            {
-              "definition": "會—\t片刻，短暫的時間",
-              "examples": [
-                "一會"
-              ]
-            },
-            {
-              "definition": "會—\t管理財務帳目的人",
+              "definition": "",
               "examples": [
                 "會計"
               ]
@@ -990,70 +967,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H03:176dbb9d",
-      "char": "給",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "交付、授與",
-              "examples": [
-                "給錢"
-              ]
-            },
-            {
-              "definition": "替、為",
-              "examples": [
-                "請給我拿些吃的"
-              ]
-            },
-            {
-              "definition": "向",
-              "examples": [
-                "快給他道謝"
-              ]
-            },
-            {
-              "definition": "被、受",
-              "examples": [
-                "我給他騙了"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "供應",
-              "examples": [
-                "供給",
-                "自給自足"
-              ]
-            },
-            {
-              "definition": "授與、賜予",
-              "examples": [
-                "給與"
-              ]
-            },
-            {
-              "definition": "公職人員的薪俸",
-              "examples": [
-                "俸給"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

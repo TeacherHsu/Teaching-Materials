@@ -383,14 +383,17 @@
       "id": "word:115BG3H04:32281441",
       "word": "柔媚",
       "zhuyin": "ㄖㄡˊ ㄇㄟˋ",
-      "meaning": "溫柔嫵媚",
+      "meaning": "柔和又美麗",
       "example_sentence": "風吹柳枝，看起來很柔媚。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG3H/lesson04/vocabulary/l04-05.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "溫柔嫵媚",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG3H04:59fe20ca",
@@ -1634,9 +1637,9 @@
   "application": {
     "id": "application:115BG3H04",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "活動海報",
     "situation": "車站的牆上貼著一張散步活動的海報。",
     "title": "河邊看晚霞",
@@ -1681,8 +1684,8 @@
       "question": "弟弟想跑到河邊玩水，你可以說什麼？",
       "options": [
         "那裡很危險，我們走裡面一點。",
-        "快去，我在這裡看。",
-        "沒關係，跳下去看看。"
+        "你自己去玩，我在這裡看你。",
+        "不要吵我，我正在看風景。"
       ],
       "answer": "那裡很危險，我們走裡面一點。",
       "explanation": "海報提醒不要靠近邊緣，看到危險要提醒別人。"

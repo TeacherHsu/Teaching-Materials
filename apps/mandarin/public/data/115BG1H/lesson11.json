@@ -448,7 +448,7 @@
       "id": "word:115BG1H11:d4c28303",
       "word": "哭",
       "zhuyin": "ㄎㄨ",
-      "meaning": "因痛苦而哭號、流淚",
+      "meaning": "因為難過或很痛，流下眼淚",
       "example_sentence": "弟弟跌倒了，痛得哭起來。",
       "example_status": "approved",
       "level": "basic",
@@ -456,7 +456,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "因痛苦而哭號、流淚",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H11:3b860eab",
@@ -476,7 +479,7 @@
       "id": "word:115BG1H11:1c6563a9",
       "word": "試",
       "zhuyin": "ㄕˋ",
-      "meaning": "實驗、探看",
+      "meaning": "先做做看，看看行不行",
       "example_sentence": "我想試一試，能不能一口氣吹熄蠟燭。",
       "example_status": "approved",
       "level": "basic",
@@ -484,14 +487,17 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "實驗、探看",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H11:d57cb730",
       "word": "後來",
       "zhuyin": "ㄏㄡˋ ㄌㄞˊ",
       "meaning": "之後、以後",
-      "example_sentence": "哥哥剛開始不會騎腳踏車，後來練習了很久，就學會了。",
+      "example_sentence": "哥哥本來不會騎車，後來天天練習，就學會了。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -647,7 +653,7 @@
     {
       "id": "idiom_sentence:115BG1H11:反覆無常:49a948e4",
       "idiom_id": "idiom:115BG1H11:260db533",
-      "rewritten": "今天晴天，下午又下雨，天氣反覆無常，讓人不知道要不要帶傘。",
+      "rewritten": "早上出大太陽，中午下雨，現在又放晴，天氣真是反覆無常。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L11生字延伸成語-鉛筆和橡皮擦.doc，WORD）"
     },
@@ -775,7 +781,7 @@
   ],
   "main_idea": {
     "id": "main_idea:115BG1H11:60c6d424",
-    "gist": "鉛筆寫錯字，橡皮擦就替它擦掉，還鼓勵它再試。後來鉛筆把字寫好了，橡皮擦以為自己沒用了，可是鉛筆說還需要它。",
+    "gist": "鉛筆寫錯字，橡皮擦就幫它擦掉，還為它加油。後來鉛筆把字寫好了，要學畫畫，還是請橡皮擦幫忙。",
     "theme": "朋友互相幫忙，一起進步，把事情做得更好。",
     "status": "approved",
     "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
@@ -876,59 +882,65 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H11:d883bd2f",
+      "id": "polyphone:115BG1H11:漂",
+      "char": "漂",
+      "readings": [
+        {
+          "zhuyin": "ㄆㄧㄠˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「漂亮」",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "漂亮"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄆㄧㄠ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「漂流」「漂浮」",
+          "senses": [
+            {
+              "definition": "",
+              "examples": [
+                "漂流",
+                "漂浮"
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "ready",
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
+    },
+    {
+      "id": "polyphone:115BG1H11:正",
       "char": "正",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄥˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「正在」「正好」",
           "senses": [
             {
-              "definition": "不偏斜的",
+              "definition": "",
               "examples": [
-                "正中",
-                "公正"
-              ]
-            },
-            {
-              "definition": "合規矩、常理的",
-              "examples": [
-                "端正"
-              ]
-            },
-            {
-              "definition": "恰巧、剛好",
-              "examples": [
+                "正在",
                 "正好"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄓㄥ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「正月」",
+          "senses": [
             {
-              "definition": "動作在進行中",
-              "examples": [
-                "他正在讀書"
-              ]
-            },
-            {
-              "definition": "修改錯誤",
-              "examples": [
-                "改正",
-                "訂正"
-              ]
-            },
-            {
-              "definition": "⑥\t肯定的。與「反」相對",
-              "examples": [
-                "正面"
-              ]
-            },
-            {
-              "definition": "⑦\t原本的、正式的",
-              "examples": [
-                "正職"
-              ]
-            },
-            {
-              "definition": "正—\t農曆的第一個月",
+              "definition": "",
               "examples": [
                 "正月"
               ]
@@ -937,59 +949,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H11:ae95e6fd",
-      "char": "漂",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "美麗、好看",
-              "examples": [
-                "漂亮女孩"
-              ]
-            },
-            {
-              "definition": "精彩、出色",
-              "examples": [
-                "這件事你做得很漂亮"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "用水沖洗",
-              "examples": [
-                "用水漂一漂"
-              ]
-            },
-            {
-              "definition": "加上藥劑洗物，使顏色發生變化",
-              "examples": [
-                "漂白",
-                "漂染"
-              ]
-            },
-            {
-              "definition": "漂—\t浮在液面上",
-              "examples": [
-                "漂浮",
-                "漂流"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L11-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1576,6 +1536,12 @@
           "大",
           "又",
           "圓"
+        ],
+        [
+          "又",
+          "香",
+          "又",
+          "圓"
         ]
       ],
       "semantic_rejects": [
@@ -1596,15 +1562,6 @@
             "圓"
           ],
           "feedback": "順序對了。「正確」是沒有錯，「圓」是形狀，這兩個放在一起說不通。"
-        },
-        {
-          "chunks": [
-            "又",
-            "香",
-            "又",
-            "圓"
-          ],
-          "feedback": "順序對了。「香」是氣味，「圓」是形狀，想一想一樣東西會不會又香又圓。"
         }
       ],
       "rounds": [

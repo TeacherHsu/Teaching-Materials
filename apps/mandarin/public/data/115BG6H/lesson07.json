@@ -841,7 +841,7 @@
       "analysis": "",
       "examples": [
         "只要肯開口問，老師都願意教我們。",
-        "只要每天練習，跳繩的次數都能慢慢增加。",
+        "只要每天練習，每個人的跳繩次數都能慢慢增加。",
         "只要大家合作，再大的教室都能打掃乾淨。"
       ],
       "examples_status": "approved",
@@ -1892,9 +1892,9 @@
   "application": {
     "id": "application:115BG6H07",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "邀請函",
     "situation": "你從老師手上拿到一張社團成果展的邀請函。",
     "title": "好奇心成果展",
@@ -1947,7 +1947,7 @@
     },
     "write": {
       "prompt": "用「只要……都……」寫一句鼓勵自己的話。",
-      "model": "只要願意多問一句，我都能學到新東西。",
+      "model": "只要願意多問一句，我每次都能學到新東西。",
       "pattern_id": "sentence_pattern:115BG6H07:0edebc9e"
     }
   }

@@ -99,9 +99,9 @@
       "type": "習寫字",
       "level": "basic",
       "examples": [
-        "哎呀",
-        "唉呀",
-        "咿咿呀呀"
+        "好呀",
+        "是呀",
+        "來呀"
       ],
       "image": null,
       "audio_override": null,
@@ -400,7 +400,7 @@
       "id": "word:115BG1H01:2c8c9722",
       "word": "弟弟",
       "zhuyin": "ㄉㄧˋ ˙ㄉㄧ",
-      "meaning": "稱謂。稱同胞手足中，後出生的男性親屬",
+      "meaning": "家裡年紀比自己小的男生",
       "example_sentence": "弟弟喜歡和我一起玩積木。",
       "example_status": "approved",
       "level": "basic",
@@ -408,7 +408,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%BC%9F%E5%BC%9F",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "稱謂。稱同胞手足中，後出生的男性親屬",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H01:59ae6ca4",
@@ -455,20 +458,23 @@
       "id": "word:115BG1H01:d20d46ea",
       "word": "著",
       "zhuyin": "˙ㄓㄜ",
-      "meaning": "在動詞或形容詞後，表示動作、狀態持續存在",
+      "meaning": "放在動作的後面，表示動作還在繼續",
       "example_sentence": "妹妹抱著小熊睡覺。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%91%97"
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%91%97",
+      "meaning_original": "在動詞或形容詞後，表示動作、狀態持續存在",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H01:b6158171",
       "word": "天氣",
       "zhuyin": "ㄊㄧㄢ ㄑㄧˋ",
-      "meaning": "氣候",
+      "meaning": "外面是晴天、雨天，是冷還是熱",
       "example_sentence": "今天天氣很好，我們去公園玩。",
       "example_status": "approved",
       "level": "basic",
@@ -476,13 +482,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%A4%A9%E6%B0%A3",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "氣候",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H01:ed4880da",
       "word": "暖和",
       "zhuyin": "ㄋㄨㄢˇ ˙ㄏㄨㄛ",
-      "meaning": "溫暖",
+      "meaning": "不冷，身體覺得很舒服",
       "example_sentence": "穿上外套，身體就暖和了。",
       "example_status": "approved",
       "level": "basic",
@@ -490,7 +499,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%9A%96%E5%92%8C",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "溫暖",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H01:9e0adcd8",
@@ -733,7 +745,7 @@
       "id": "reading_question:115BG1H01:c32de97c",
       "stem": "弟弟問完問題，媽媽為什麼笑了？",
       "strategy_tag": "推論訊息",
-      "answer_hint": "因為弟弟把媽媽的話聽錯了，以為春天是一個人。",
+      "answer_hint": "因為弟弟以為春天是一個人，問得很可愛，媽媽覺得好笑又有趣。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
     },
@@ -757,7 +769,7 @@
       "id": "reading_question:115BG1H01:4eebb26e",
       "stem": "課文裡用了哪些方法發現春天？",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "用眼睛看到花開、草綠，用身體感覺天氣變暖，用鼻子聞到花香。",
+      "answer_hint": "用眼睛看到花開了、草也綠了，用身體感覺到天氣變暖和。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L01閱讀理解提問-春天來了.doc）"
     },
@@ -774,139 +786,50 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H01:c5dcd850",
-      "char": "呀",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "助詞。表示驚訝或肯定的語氣",
-              "examples": [
-                "他呀！應該又睡過頭了"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H01:17e801da",
-      "char": "壓",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "嘆詞。表示感嘆、驚訝或肯定的語氣",
-              "examples": []
-            },
-            {
-              "definition": "狀聲詞。形容開門聲",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H01:bd3c1f48",
+      "id": "polyphone:115BG1H01:還",
       "char": "還",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄞˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「還是」",
           "senses": [
             {
-              "definition": "仍舊、依然",
+              "definition": "",
               "examples": [
                 "還是"
-              ]
-            },
-            {
-              "definition": "更",
-              "examples": [
-                "梨子比蘋果還貴"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄨㄢˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「歸還」",
           "senses": [
             {
-              "definition": "交回所借用的財物",
+              "definition": "",
               "examples": [
-                "還書"
+                "歸還"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG1H01:c5ad1d3d",
+      "id": "polyphone:115BG1H01:著",
       "char": "著",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄠˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「睡著」",
           "senses": [
             {
-              "definition": "表示動作、狀態的存在",
-              "examples": [
-                "貼著",
-                "隨著"
-              ]
-            },
-            {
-              "definition": "表示動作持續進行",
-              "examples": [
-                "說著話"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "穿上",
-              "examples": [
-                "著衣",
-                "穿著"
-              ]
-            },
-            {
-              "definition": "到達、接觸",
-              "examples": [
-                "著陸"
-              ]
-            },
-            {
-              "definition": "依附，使依附",
-              "examples": [
-                "著色"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "助詞。附動詞後，表示動作已達結果的語氣",
+              "definition": "",
               "examples": [
                 "睡著"
               ]
@@ -914,53 +837,22 @@
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄠ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「著急」「著涼」",
           "senses": [
             {
-              "definition": "受",
-              "examples": [
-                "著涼"
-              ]
-            },
-            {
-              "definition": "發生",
+              "definition": "",
               "examples": [
                 "著急",
-                "著慌"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "撰述、寫作",
-              "examples": [
-                "編著"
-              ]
-            },
-            {
-              "definition": "文章、作品的通稱",
-              "examples": [
-                "名著",
-                "巨著"
-              ]
-            },
-            {
-              "definition": "顯明",
-              "examples": [
-                "著名",
-                "顯著"
+                "著涼"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

@@ -306,14 +306,17 @@
       "id": "word:115BG4K01:b1b24600",
       "word": "潔白",
       "zhuyin": "ㄐㄧㄝˊ ㄅㄞˊ",
-      "meaning": "乾淨清白",
+      "meaning": "乾淨又雪白",
       "example_sentence": "媽媽把潔白的床單鋪在床上，房間看起來好清爽。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson01/vocabulary/l01-01.webp",
       "status": "ready",
       "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
-      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%BD%94%E7%99%BD"
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%BD%94%E7%99%BD",
+      "meaning_original": "乾淨清白",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG4K01:6665a5f0",
@@ -374,14 +377,17 @@
       "id": "word:115BG4K01:4f0b361d",
       "word": "調和",
       "zhuyin": "ㄊㄧㄠˊ ㄏㄜˊ",
-      "meaning": "和諧、融洽",
+      "meaning": "搭配得很好，看起來很舒服",
       "example_sentence": "黃色的牆配上綠色的窗簾，顏色很調和，看起來很舒服。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson01/vocabulary/l01-06.webp",
       "status": "ready",
       "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
-      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%AA%BF%E5%92%8C"
+      "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E8%AA%BF%E5%92%8C",
+      "meaning_original": "和諧、融洽",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG4K01:a4cb8fc5",
@@ -712,7 +718,7 @@
       "analysis_status": "approved",
       "examples": [
         "這家麵包店不單賣麵包，還賣好喝的豆漿。",
-        "弟弟不單會騎腳踏車，還會表演單腳站著騎。"
+        "弟弟不單會騎腳踏車，還會自己幫輪胎打氣。"
       ],
       "examples_status": "approved",
       "status": "ready",
@@ -1532,18 +1538,21 @@
           "倒了",
           "懶得",
           "收"
+        ],
+        [
+          "書包",
+          "倒了",
+          "懶得",
+          "收"
+        ],
+        [
+          "杯子",
+          "倒了",
+          "懶得",
+          "收"
         ]
       ],
       "semantic_rejects": [
-        {
-          "chunks": [
-            "書包",
-            "倒了",
-            "懶得",
-            "收"
-          ],
-          "feedback": "順序對了。「書包倒了」之後再「懶得收」，這樣說得通嗎？想想這個東西怎麼了、你會怎麼處理。"
-        },
         {
           "chunks": [
             "書包",
@@ -1633,15 +1642,6 @@
             "收"
           ],
           "feedback": "順序對了。「玩具髒了」之後再「懶得收」，這樣說得通嗎？想想這個東西怎麼了、你會怎麼處理。"
-        },
-        {
-          "chunks": [
-            "杯子",
-            "倒了",
-            "懶得",
-            "收"
-          ],
-          "feedback": "順序對了。「杯子倒了」之後再「懶得收」，這樣說得通嗎？想想這個東西怎麼了、你會怎麼處理。"
         },
         {
           "chunks": [
@@ -2197,7 +2197,7 @@
       "id": "discussion_question:115BG4K01:own01",
       "stem": "如果你的房間或書桌變亂了，你會怎麼讓它變整齊？",
       "answer_hint": "自由回答，例如：先把書放回書架，再把垃圾丟掉，最後把桌面擦乾淨。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-10 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false,

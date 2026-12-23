@@ -360,7 +360,7 @@
       "word": "不管",
       "zhuyin": "ㄅㄨˋ ㄍㄨㄢˇ",
       "meaning": "不理會、不論",
-      "example_sentence": "不管天氣多熱，爸爸都戴帽子。",
+      "example_sentence": "不管吃什麼水果，妹妹都會先洗乾淨。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -1135,7 +1135,7 @@
       "id": "listening:115BG3H02:03",
       "passage": "獻之練了很多年，大家都讚美他的字。",
       "stem": "獻之練了很多年，大家都讚美他的字。",
-      "question": "大家怎麼對待他寫的字？",
+      "question": "大家看了他的字，有什麼反應？",
       "options": [
         "稱讚",
         "嫌棄",
@@ -1479,9 +1479,9 @@
   "application": {
     "id": "application:115BG3H02",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "公告",
     "situation": "教室後面的公布欄貼了一張新公告。",
     "title": "跳繩練習公告",
@@ -1526,8 +1526,8 @@
       "question": "同學一直跳不過，覺得很難過，你可以說什麼？",
       "options": [
         "沒關係，我們一起慢慢練。",
-        "你怎麼這麼慢？",
-        "你不要跳了。"
+        "大家都會跳，你怎麼不會？",
+        "你去旁邊休息，不用練了。"
       ],
       "answer": "沒關係，我們一起慢慢練。",
       "explanation": "公告說多練就會進步，鼓勵同學能讓他願意再試。"

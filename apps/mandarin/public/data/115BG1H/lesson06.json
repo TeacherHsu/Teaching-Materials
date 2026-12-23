@@ -447,7 +447,7 @@
       "id": "word:115BG1H06:7f3fdeed",
       "word": "游",
       "zhuyin": "ㄧㄡˊ",
-      "meaning": "在水面浮行",
+      "meaning": "在水裡往前動",
       "example_sentence": "小鴨在池塘裡游得很快。",
       "example_status": "approved",
       "level": "basic",
@@ -455,13 +455,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "在水面浮行",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H06:ee06c2f5",
       "word": "青蛙",
       "zhuyin": "ㄑㄧㄥ ㄨㄚ",
-      "meaning": "兩棲類動物。表皮光滑溼潤，足有蹼，善跳躍、游泳",
+      "meaning": "會跳也會游泳，叫聲是「呱呱」的動物",
       "example_sentence": "青蛙躲在荷葉下，呱呱的叫。",
       "example_status": "approved",
       "level": "basic",
@@ -469,7 +472,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "兩棲類動物。表皮光滑溼潤，足有蹼，善跳躍、游泳",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H06:1ce6fd9e",
@@ -503,7 +509,7 @@
       "id": "word:115BG1H06:f7794e65",
       "word": "葉子",
       "zhuyin": "ㄧㄝˋ ˙ㄗ",
-      "meaning": "植物行光合作用的器官",
+      "meaning": "長在樹枝或草上，常常是綠色、一片一片的東西",
       "example_sentence": "秋天到了，樹上的葉子變黃了。",
       "example_status": "approved",
       "level": "basic",
@@ -511,7 +517,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "植物行光合作用的器官",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H06:e9bfbace",
@@ -645,7 +654,7 @@
     {
       "id": "idiom_sentence:115BG1H06:一毛不拔:071ce45e",
       "idiom_id": "idiom:115BG1H06:e539bcdf",
-      "rewritten": "小狐狸有一大盒餅乾，一塊也不肯分給別人，大家都說牠一毛不拔。",
+      "rewritten": "小狐狸有好多餅乾，卻一塊也不分給別人，真是一毛不拔。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L06生字延伸成語-毛毛蟲過河.doc，WORD）"
     },
@@ -774,7 +783,7 @@
     {
       "id": "paragraph_summary:115BG1H06:ad12d716",
       "para_no": 3,
-      "summary": "大家用河面上的大葉子當船，青蛙拉，小魚推，再加上風的幫忙，毛毛蟲就開心的到了河的另一邊。",
+      "summary": "大葉子當船，青蛙來拉，小魚來推，風也幫忙，毛毛蟲順利過河了。",
       "structure_role": "結果",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）"
@@ -816,7 +825,7 @@
     },
     {
       "id": "reading_question:115BG1H06:52d3d0c7",
-      "stem": "毛毛蟲想過河，卻過不去，只能在岸邊乾著急。他的心情是什麼？",
+      "stem": "毛毛蟲站在河邊，沒有辦法過河。他的心情怎麼樣？",
       "strategy_tag": "推論訊息",
       "answer_hint": "他很著急。",
       "status": "approved",
@@ -875,76 +884,38 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H06:3c6aa720",
-      "char": "忠",
+      "id": "polyphone:115BG1H06:中",
+      "char": "中",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄨㄥ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「中間」",
           "senses": [
             {
-              "definition": "指在某一範圍裡",
-              "examples": []
-            },
+              "definition": "",
+              "examples": [
+                "中間"
+              ]
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄓㄨㄥˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「中獎」",
+          "senses": [
             {
-              "definition": "距離四方或兩端相等的部位",
-              "examples": []
-            },
-            {
-              "definition": "泛指某一時間內",
-              "examples": []
-            },
-            {
-              "definition": "某個動作正在進行",
-              "examples": []
-            },
-            {
-              "definition": "居於高低、大小、好壞之間的",
-              "examples": []
-            },
-            {
-              "definition": "⑥\t半",
-              "examples": []
-            },
-            {
-              "definition": "⑦\t中國的簡稱",
-              "examples": []
+              "definition": "",
+              "examples": [
+                "中獎"
+              ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H06:4bb6dae1",
-      "char": "重",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "進入其中、達到要點",
-              "examples": []
-            },
-            {
-              "definition": "切合、符合",
-              "examples": []
-            },
-            {
-              "definition": "遭受、感染",
-              "examples": []
-            },
-            {
-              "definition": "獲得、得到",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L06-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1063,7 +1034,7 @@
         {
           "char": "娃",
           "zhuyin": null,
-          "example": "洋娃"
+          "example": "洋娃娃"
         },
         {
           "char": "哇",
@@ -1655,7 +1626,7 @@
               {
                 "text": "拍拍手",
                 "correct": true,
-                "feedback": "對！小朋友高興地拍拍手。"
+                "feedback": "對！小朋友高興的拍拍手。"
               },
               {
                 "text": "招招手",
@@ -1664,7 +1635,7 @@
               }
             ]
           },
-          "scene": "小朋友高興地拍拍手。"
+          "scene": "小朋友高興的拍拍手。"
         }
       ],
       "approved_by": "CF",

@@ -420,7 +420,7 @@
       "id": "word:115BG2H03:e5be300b",
       "word": "紫斑蝶",
       "zhuyin": "ㄗˇ ㄅㄢ ㄉㄧㄝˊ",
-      "meaning": "一種中大型蝴蝶，喜熱帶氣候，前翅背面為紫色，並帶有物理光澤",
+      "meaning": "一種蝴蝶，喜歡溫暖的地方，翅膀會閃著紫色的光",
       "example_sentence": "秋天一到，成群的紫斑蝶會飛到溫暖的地方。",
       "example_status": "approved",
       "level": "basic",
@@ -428,14 +428,17 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "一種中大型蝴蝶，喜熱帶氣候，前翅背面為紫色，並帶有物理光澤",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H03:a752cb87",
       "word": "北",
       "zhuyin": "ㄅㄟˇ",
       "meaning": "北極所在的方向。與「南」相對",
-      "example_sentence": "指南針的紅色針頭，總是指著北的方向。",
+      "example_sentence": "指南針的紅色針頭，總是指著北方。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson03/vocabulary/l03-02.webp",
@@ -504,7 +507,7 @@
       "word": "溜",
       "zhuyin": "ㄌㄧㄡ",
       "meaning": "滑動、滑落",
-      "example_sentence": "冬天的時候，哥哥穿著溜冰鞋在冰上滑來滑去。",
+      "example_sentence": "姐姐穿著溜冰鞋，一下子就溜到前面去了。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson03/vocabulary/l03-07.webp",
@@ -573,7 +576,7 @@
       "id": "word:115BG2H03:0c96bf7a",
       "word": "鳥",
       "zhuyin": "ㄋㄧㄠˇ",
-      "meaning": "長尾飛禽的總稱。卵生，全身被羽毛。前肢變化為翅膀，能飛行，後肢為腳，用以行走或站立",
+      "meaning": "有羽毛和翅膀的動物，會下蛋，大多會飛",
       "example_sentence": "樹上有一隻小鳥正在唱歌。",
       "example_status": "approved",
       "level": "basic",
@@ -581,7 +584,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "長尾飛禽的總稱。卵生，全身被羽毛。前肢變化為翅膀，能飛行，後肢為腳，用以行走或站立",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H03:f3c0f7c4",
@@ -948,88 +954,65 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H03:b8adddd5",
+      "id": "polyphone:115BG2H03:擔",
       "char": "擔",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄉㄢ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「擔心」「擔任」",
           "senses": [
             {
-              "definition": "憂慮、操心",
+              "definition": "",
               "examples": [
                 "擔心",
-                "擔憂"
-              ]
-            },
-            {
-              "definition": "用肩膀挑東西",
-              "examples": [
-                "擔水",
-                "擔柴"
-              ]
-            },
-            {
-              "definition": "負責、承當",
-              "examples": [
-                "擔當",
                 "擔任"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄉㄢˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「重擔」",
           "senses": [
             {
-              "definition": "肩負的責任",
+              "definition": "",
               "examples": [
                 "重擔"
-              ]
-            },
-            {
-              "definition": "量詞。計算成挑物品的單位",
-              "examples": [
-                "一擔米",
-                "兩擔柴"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H03:85f1f392",
+      "id": "polyphone:115BG2H03:膀",
       "char": "膀",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄅㄤˇ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「翅膀」「肩膀」",
           "senses": [
             {
-              "definition": "鳥禽類的兩翼",
+              "definition": "",
               "examples": [
-                "翅膀"
-              ]
-            },
-            {
-              "definition": "頸部以下、手肘以上的部位。有時偏指肩或臂的部分",
-              "examples": [
-                "肩膀",
-                "臂膀"
+                "翅膀",
+                "肩膀"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄆㄤˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「膀胱」",
           "senses": [
             {
-              "definition": "泌尿系統中儲尿的器官",
+              "definition": "",
               "examples": [
                 "膀胱"
               ]
@@ -1038,7 +1021,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L03-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1491,6 +1474,12 @@
           "顆顆",
           "飛上",
           "天空"
+        ],
+        [
+          "一",
+          "片片",
+          "飛上",
+          "天空"
         ]
       ],
       "semantic_rejects": [
@@ -1619,15 +1608,6 @@
             "池塘"
           ],
           "feedback": "順序對了。「顆顆」是說圓圓小小的東西（像水珠），這樣的東西會「飄進」嗎？想一想動作要配對的東西。"
-        },
-        {
-          "chunks": [
-            "一",
-            "片片",
-            "飛上",
-            "天空"
-          ],
-          "feedback": "順序對了。「片片」是說薄薄的東西（像葉子），這樣的東西會「飛上」嗎？想一想動作要配對的東西。"
         },
         {
           "chunks": [

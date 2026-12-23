@@ -428,7 +428,7 @@
       "word": "有益",
       "zhuyin": "ㄧㄡˇ ㄧˋ",
       "meaning": "有幫助",
-      "example_sentence": "多吃青菜對身體很有益。",
+      "example_sentence": "多吃青菜對身體有益。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -1521,7 +1521,7 @@
             "prompt": "哪一個比較適合這張圖片？",
             "options": [
               {
-                "text": "忍不住看了三眼",
+                "text": "忍不住喝了兩口",
                 "correct": true,
                 "feedback": "對！忍不住看了三眼。"
               },
@@ -1559,7 +1559,7 @@
                 "feedback": "對！忍不住喝了兩口。"
               },
               {
-                "text": "忍不住看了三眼",
+                "text": "忍不住喝了兩口",
                 "correct": false,
                 "feedback": "圖裡的小朋友已經把果汁喝進嘴裡了。"
               }
@@ -1592,9 +1592,9 @@
                 "feedback": "對！忍不住笑了一聲。"
               },
               {
-                "text": "忍不住看了三眼",
+                "text": "忍不住喝了兩口",
                 "correct": false,
-                "feedback": "圖裡最清楚的是他張嘴笑出聲。"
+                "feedback": "圖裡沒有飲料，他是看到小狗笑出聲。"
               }
             ]
           },
@@ -1632,9 +1632,9 @@
   "application": {
     "id": "application:115BG3H07",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "便條",
     "situation": "放學回家，你在冰箱上看到一張便條。",
     "title": "冰箱上的便條",
@@ -1679,13 +1679,13 @@
       "question": "你打開冰箱，很想馬上吃泡菜。你可以怎麼說？",
       "options": [
         "媽媽，泡菜可以吃的時候，請告訴我。",
-        "我現在就偷偷吃掉。",
-        "我把整罐都拿去吃。"
+        "媽媽不在家，我先偷偷吃一口就好。",
+        "我好想吃，現在就把整罐拿出來。"
       ],
       "answer": "媽媽，泡菜可以吃的時候，請告訴我。",
       "explanation": "先問大人，也不要一次吃太多。",
       "evidence": [
-        "吃的時候"
+        "請先不要打開"
       ]
     },
     "write": {

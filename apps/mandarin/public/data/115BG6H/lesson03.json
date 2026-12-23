@@ -613,7 +613,7 @@
     {
       "id": "idiom_sentence:115BG6H03:前倨後恭:2a26f645",
       "idiom_id": "idiom:115BG6H03:ed4998eb",
-      "rewritten": "那人先是愛理不理，聽說對方是老闆，立刻前倨後恭。",
+      "rewritten": "那人本來愛理不理，聽說對方是老闆就變得很客氣，真是前倨後恭。",
       "status": "approved",
       "source": "115 教專 成語"
     },
@@ -840,7 +840,7 @@
     {
       "id": "paragraph_summary:115BG6H03:a8107e7d",
       "para_no": 6,
-      "summary": "在雨天穿著只蓋住腳背的緬甸拖鞋，作者覺得尺寸剛剛好。",
+      "summary": "作者看著腳上的緬甸拖鞋，覺得大小剛剛好，開心的走進雨中。",
       "structure_role": "影響",
       "status": "approved",
       "source": "115 教專 主旨、大意、段落大意",
@@ -1667,9 +1667,9 @@
   "application": {
     "id": "application:115BG6H03",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "參訪提醒",
     "situation": "班上要去拜訪一位新住民阿姨的家，老師發了提醒單。",
     "title": "拜訪提醒單",
@@ -1685,8 +1685,8 @@
         "question": "進門前要做什麼？",
         "options": [
           "脫鞋並把鞋子排好",
-          "戴上帽子",
-          "先吃點心"
+          "先向阿姨借紙和筆",
+          "先坐下來吃點心"
         ],
         "answer": "脫鞋並把鞋子排好",
         "explanation": "提醒單寫：「進門前請脫鞋，並把鞋子排好。」",
@@ -1714,8 +1714,8 @@
       "question": "阿姨端出你沒看過的點心，你會怎麼說？",
       "options": [
         "謝謝阿姨，請問這個叫什麼名字？",
-        "看起來好奇怪，我不要。",
-        "你們怎麼吃這種東西？"
+        "這個看起來好奇怪，我可以不要吃嗎？",
+        "你們平常都吃這種東西嗎？好特別。"
       ],
       "answer": "謝謝阿姨，請問這個叫什麼名字？",
       "explanation": "先道謝再請教，是尊重別人文化的好方法。"

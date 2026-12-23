@@ -436,7 +436,7 @@
       "id": "word:115BG2H08:188ee386",
       "word": "傳來",
       "zhuyin": "ㄔㄨㄢˊ ㄌㄞˊ",
-      "meaning": "輾轉散布",
+      "meaning": "聲音或消息從別的地方過來",
       "example_sentence": "遠處傳來火車的汽笛聲，原來是列車進站了。",
       "example_status": "approved",
       "level": "basic",
@@ -444,7 +444,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "輾轉散布",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H08:2fa7c0dd",
@@ -577,7 +580,7 @@
       "word": "離開",
       "zhuyin": "ㄌㄧˊ ㄎㄞ",
       "meaning": "與人、物或地方分開",
-      "example_sentence": "走出家門離開前，要記得把燈關掉。",
+      "example_sentence": "離開教室前，要記得把燈關掉。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson08/vocabulary/l08-15.webp",
@@ -703,7 +706,7 @@
     {
       "id": "idiom_sentence:115BG2H08:孟母三遷:d0b5dceb",
       "idiom_id": "idiom:115BG2H08:f4377226",
-      "rewritten": "孟母三遷的故事，是說孟子的媽媽為了孩子，搬了三次家，找到適合學習的環境。",
+      "rewritten": "孟母三遷是說，孟子的媽媽為了讓他好好學習，搬了三次家。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L08生字延伸成語-孵蛋的男孩.doc，WORD）"
     },
@@ -784,7 +787,7 @@
     {
       "id": "paragraph_summary:115BG2H08:426c92de",
       "para_no": 1,
-      "summary": "屋外傳來吵吵鬧鬧的雞叫聲，媽媽趕去查看，看到小男孩坐在雞窩裡，正想趕走一直啄他的母雞。",
+      "summary": "屋外傳來吵吵鬧鬧的雞叫聲，媽媽趕去一看，小男孩坐在雞窩裡，母雞一直啄他，他想把牠趕走。",
       "structure_role": "起因",
       "status": "approved",
       "source": "dabutie:12主旨、課文大意、段落大意（2下主旨、課文大意、段落大意.docx）"
@@ -852,7 +855,7 @@
       "id": "reading_question:115BG2H08:2e68da1d",
       "stem": "從課文來看，雞窩是什麼樣的地方？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "雞窩是鋪著乾草，讓母雞下蛋、孵蛋的地方。",
+      "answer_hint": "雞窩是母雞住的地方，母雞會在那裡下蛋、孵蛋。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L08閱讀理解提問-孵蛋的男孩.doc）"
     },
@@ -909,49 +912,30 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H08:29fc0b10",
+      "id": "polyphone:115BG2H08:傳",
       "char": "傳",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄔㄨㄢˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「傳染」「宣傳」",
           "senses": [
             {
-              "definition": "輾轉散布",
+              "definition": "",
               "examples": [
                 "傳染",
                 "宣傳"
-              ]
-            },
-            {
-              "definition": "由一方交給另一方，或由上代交給下代",
-              "examples": [
-                "傳球",
-                "傳承"
-              ]
-            },
-            {
-              "definition": "教授",
-              "examples": [
-                "傳授",
-                "傳教士"
-              ]
-            },
-            {
-              "definition": "表達、表現",
-              "examples": [
-                "傳神",
-                "眉目傳情"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄨㄢˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「自傳」「傳記」",
           "senses": [
             {
-              "definition": "記載某人一生事蹟的文字",
+              "definition": "",
               "examples": [
                 "自傳",
                 "傳記"
@@ -961,7 +945,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1590,7 +1574,7 @@
       "id": "discussion_question:115BG2H08:016ed088",
       "stem": "你對什麼事情最好奇？你會用什麼方法找到答案？",
       "answer_hint": "自由回答，例如：我好奇月亮為什麼會變形狀，會去圖書館找書，或是問老師。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false

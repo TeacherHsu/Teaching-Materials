@@ -405,14 +405,17 @@
       "id": "word:115BG2H09:94091bbb",
       "word": "非常",
       "zhuyin": "ㄈㄟ ㄔㄤˊ",
-      "meaning": "特別的、不尋常的",
+      "meaning": "很、十分",
       "example_sentence": "今晚的月亮非常圓，像一個大銀盤。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "特別的、不尋常的",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H09:87c2c133",
@@ -446,15 +449,18 @@
       "id": "word:115BG2H09:195f3583",
       "word": "燒壞",
       "zhuyin": "ㄕㄠ ㄏㄨㄞˋ",
-      "meaning": "以火焚燒導致東西毀壞",
-      "example_sentence": "吹風機用了太久，終於燒壞了，不能再用了。",
+      "meaning": "東西太熱或著火，壞掉不能用了",
+      "example_sentence": "吹風機用太久，燒壞了，不能再用了。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson09/vocabulary/l09-07.webp",
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "以火焚燒導致東西毀壞",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H09:50cfc1ba",
@@ -475,7 +481,7 @@
       "word": "白費",
       "zhuyin": "ㄅㄞˊ ㄈㄟˋ",
       "meaning": "付出心力而沒有得到效果",
-      "example_sentence": "弟弟剛堆好的沙堡被海浪沖垮了，他覺得一早的辛苦都白費了。",
+      "example_sentence": "沙堡被海浪沖垮了，弟弟的辛苦都白費了。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson09/vocabulary/l09-09.webp",
@@ -488,7 +494,7 @@
       "id": "word:115BG2H09:53313b8f",
       "word": "燈絲",
       "zhuyin": "ㄉㄥ ㄙ",
-      "meaning": "真空管中的金屬絲",
+      "meaning": "燈泡裡細細的金屬線，通電後會發光",
       "example_sentence": "燈絲斷掉了，所以這顆燈泡不會亮。",
       "example_status": "approved",
       "level": "basic",
@@ -496,7 +502,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "真空管中的金屬絲",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H09:f8156a9e",
@@ -517,7 +526,7 @@
       "word": "實驗",
       "zhuyin": "ㄕˊ ㄧㄢˋ",
       "meaning": "為了了解某種現象或理論，用各種方法反覆試驗的過程",
-      "example_sentence": "在科學課，老師讓我們做一個有趣的實驗。",
+      "example_sentence": "生活課上，老師讓我們做一個有趣的實驗。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson09/vocabulary/l09-12.webp",
@@ -734,7 +743,7 @@
       "category": "造句練習",
       "head": "雖然當時已經有了電燈，卻賣得非常貴，很多人買不起。",
       "structure": "雖然當時已經有了電燈，卻賣得非常貴，很多人買不起。",
-      "description": "用「非常」形容某個事物很特別、不尋常。",
+      "description": "把「非常」放在形容詞前面，表示「很」的意思，程度很高。",
       "guide": "",
       "analysis": "",
       "examples": [
@@ -865,7 +874,7 @@
     },
     {
       "id": "reading_question:115BG2H09:bebe84c4",
-      "stem": "愛迪生說：「這沒有白費力氣！我已經知道有一千多種材料不能做燈絲。」這句話看得出他是怎樣的態度？",
+      "stem": "大家勸愛迪生不要再試了，他卻說自己知道了很多不能用的材料，力氣沒有白花。這看得出他是怎樣的態度？",
       "strategy_tag": "",
       "answer_hint": "他很樂觀積極，把失敗當成學到東西的機會。",
       "status": "approved",
@@ -891,61 +900,14 @@
       "id": "reading_question:115BG2H09:8cd5a417",
       "stem": "你覺得愛迪生為什麼能成功？請從第八、九課舉出例子。",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說已經知道一千多種材料不能用，這也是收穫。",
+      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說自己找出了很多不能用的材料，這也是收穫。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）"
     }
   ],
   "polysemy": [],
   "polysemy_senses": [],
-  "polyphones": [
-    {
-      "id": "polyphone:115BG2H09:ae05b6c5",
-      "char": "便",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "不貴、價格不高",
-              "examples": [
-                "便宜"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H09:28a1985a",
-      "char": "變",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "順利、方便、無阻礙的",
-              "examples": []
-            },
-            {
-              "definition": "輕鬆的、簡單的",
-              "examples": []
-            },
-            {
-              "definition": "適當的時機",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    }
-  ],
+  "polyphones": [],
   "lookalikes": [
     {
       "id": "lookalike:115BG2H09:1d74c079",
@@ -1667,8 +1629,9 @@
     },
     "polyphones": {
       "label": "一字多音",
-      "status": "available",
-      "activity": "polyphones"
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "本課沒有適合的多音字"
     },
     "lookalikes": {
       "label": "形似字",
@@ -1714,7 +1677,7 @@
     {
       "id": "discussion_question:115BG2H09:8cd5a417",
       "stem": "你覺得愛迪生為什麼能成功？請從第八、九課舉出例子。",
-      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說已經知道一千多種材料不能用，這也是收穫。",
+      "answer_hint": "自由回答，例如：因為他不怕失敗，一直努力嘗試。像第九課，大家勸他不要白費力氣，他卻說自己找出了很多不能用的材料，這也是收穫。",
       "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L09閱讀理解提問-點亮世界的人.doc）；官方標「自由回答」的開放題，移到說說看（2026-12-09 草擬，待 CF 審核）",
@@ -1725,14 +1688,14 @@
   "application": {
     "id": "application:115BG2H09",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-09 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-09",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "實驗小卡",
-    "situation": "科學課開始前，老師發下一張實驗小卡。",
-    "title": "科學課實驗小卡",
-    "passage": "今天的科學課，我們要做讓燈泡亮起來的實驗。\n這個實驗不一定一次就成功。\n失敗了也沒關係，換個方法再試一試。\n成功的時候，請舉手告訴老師。",
-    "signature": "科學老師",
+    "situation": "生活課開始前，老師發下一張實驗小卡。",
+    "title": "生活課實驗小卡",
+    "passage": "今天的生活課，我們要做讓燈泡亮起來的實驗。\n這個實驗不一定一次就成功。\n失敗了也沒關係，換個方法再試一試。\n成功的時候，請舉手告訴老師。",
+    "signature": "王老師",
     "lesson_words": [
       "實驗",
       "成功",
@@ -1741,7 +1704,7 @@
     "questions": [
       {
         "id": "application:115BG2H09:q1",
-        "question": "今天的科學課要做什麼？",
+        "question": "今天的生活課要做什麼？",
         "options": [
           "讓燈泡亮起來的實驗",
           "畫一張燈泡的圖",

@@ -665,7 +665,7 @@
     {
       "id": "idiom_sentence:115BG6H09:凶神惡煞:92aef297",
       "idiom_id": "idiom:115BG6H09:64592e3d",
-      "rewritten": "戲臺上的門神畫得凶神惡煞，其實是在守護大家。",
+      "rewritten": "廟門上的門神看起來像凶神惡煞，其實是在守護大家。",
       "status": "approved",
       "source": "115 教專 成語"
     },
@@ -1868,9 +1868,9 @@
   "application": {
     "id": "application:115BG6H09",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "通知",
     "situation": "戶外教學前，老師發給你一張海邊活動通知。",
     "title": "海邊觀鳥活動通知",
@@ -1907,7 +1907,7 @@
         "answer": "安靜欣賞，不伸手摸",
         "explanation": "通知上寫：「看到雛鳥請安靜欣賞，不要伸手摸牠。」",
         "evidence": [
-          "安靜欣賞，不"
+          "安靜欣賞，不要伸手摸牠"
         ]
       }
     ],
@@ -1916,8 +1916,8 @@
       "question": "同學想走到水邊玩水，你可以說哪一句？",
       "options": [
         "漲潮很危險，我們回老師那邊吧。",
-        "快去快去，我幫你看著。",
-        "你自己決定就好。"
+        "你先去玩，我在這裡幫你看著。",
+        "只玩一下下應該不會有事吧。"
       ],
       "answer": "漲潮很危險，我們回老師那邊吧。",
       "explanation": "提醒同學注意安全，並一起回到大人身邊。"

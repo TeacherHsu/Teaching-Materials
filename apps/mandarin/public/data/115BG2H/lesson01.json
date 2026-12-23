@@ -308,8 +308,8 @@
       "type": "習寫字",
       "level": "basic",
       "examples": [
-        "哇哇",
-        "哇哇叫"
+        "走哇",
+        "快跑哇"
       ],
       "image": null,
       "audio_override": null,
@@ -464,7 +464,7 @@
       "id": "word:115BG2H01:9b08b9d4",
       "word": "公園",
       "zhuyin": "ㄍㄨㄥ ㄩㄢˊ",
-      "meaning": "經過造園處理或保留其自然狀態，以作為公眾戶外遊憩及享受大自然的特定場所",
+      "meaning": "種了花草樹木，讓大家散步、遊玩和休息的地方",
       "example_sentence": "放學後，我和同學在公園玩溜滑梯。",
       "example_status": "approved",
       "level": "basic",
@@ -472,13 +472,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E5%85%AC%E5%9C%92",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "經過造園處理或保留其自然狀態，以作為公眾戶外遊憩及享受大自然的特定場所",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H01:25a298a7",
       "word": "鬼針草",
       "zhuyin": "ㄍㄨㄟˇ ㄓㄣ ㄘㄠˇ",
-      "meaning": "植物名。常附著於人的衣服上或動物的身體上，藉以散布、繁殖",
+      "meaning": "一種野草，種子有刺，會黏在衣服或動物的毛上，被帶到別的地方",
       "example_sentence": "小狗跑過草地，身上黏了好幾顆鬼針草的種子。",
       "example_status": "approved",
       "level": "basic",
@@ -486,7 +489,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%AC%BC%E9%87%9D%E8%8D%89",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "植物名。常附著於人的衣服上或動物的身體上，藉以散布、繁殖",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H01:7189ed4b",
@@ -576,7 +582,7 @@
       "id": "word:115BG2H01:2432e6d8",
       "word": "昭和草",
       "zhuyin": "ㄓㄠ ㄏㄜˊ ㄘㄠˇ",
-      "meaning": "菊科植物，瘦果被絨毛，藉風力傳播",
+      "meaning": "一種野草，種子帶著白毛，風一吹就會飛走",
       "example_sentence": "路邊的昭和草開出了小小的花。",
       "example_status": "approved",
       "level": "basic",
@@ -584,13 +590,16 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E6%98%AD%E5%92%8C%E8%8D%89",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "菊科植物，瘦果被絨毛，藉風力傳播",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H01:25e0d341",
       "word": "黑",
       "zhuyin": "ㄏㄟ",
-      "meaning": "完全吸收光線，像煤或墨般深暗的顏色。與「白」相對",
+      "meaning": "像墨汁、木炭一樣的顏色。與「白」相對",
       "example_sentence": "小黑狗的毛又黑又亮。",
       "example_status": "approved",
       "level": "basic",
@@ -598,7 +607,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E9%BB%91",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "完全吸收光線，像煤或墨般深暗的顏色。與「白」相對",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG2H01:fb025c25",
@@ -965,138 +977,39 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H01:faee4b2e",
+      "id": "polyphone:115BG2H01:行",
       "char": "行",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄒㄧㄥˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「行走」",
           "senses": [
             {
-              "definition": "走、走路",
+              "definition": "",
               "examples": [
-                "直行",
-                "前行"
-              ]
-            },
-            {
-              "definition": "前往",
-              "examples": [
-                "南行"
-              ]
-            },
-            {
-              "definition": "流動、流通",
-              "examples": [
-                "發行",
-                "運行"
-              ]
-            },
-            {
-              "definition": "做、從事、實施",
-              "examples": [
-                "行善"
-              ]
-            },
-            {
-              "definition": "舉止、作為",
-              "examples": [
-                "言行",
-                "行為"
+                "行走"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄤˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「銀行」「排行」",
           "senses": [
             {
-              "definition": "排列的隊伍中，直列者為行",
+              "definition": "",
               "examples": [
-                "行列"
-              ]
-            },
-            {
-              "definition": "依長幼秩序排列",
-              "examples": [
+                "銀行",
                 "排行"
               ]
-            },
-            {
-              "definition": "營業交易的機構",
-              "examples": [
-                "銀行"
-              ]
-            },
-            {
-              "definition": "職業的類別",
-              "examples": [
-                "各行各業"
-              ]
-            },
-            {
-              "definition": "量詞。計算成排東西的單位",
-              "examples": [
-                "一目十行"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "品德、操守",
-              "examples": [
-                "品行",
-                "操行"
-              ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H01:f747acb9",
-      "char": "哇",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "助詞。置於句尾",
-              "examples": [
-                "快走哇！"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "狀聲詞。形容哭聲",
-              "examples": [
-                "哇哇大哭"
-              ]
-            },
-            {
-              "definition": "嘆詞。表示驚嘆的語氣",
-              "examples": [
-                "哇！好漂亮的圖畫"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L01-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1806,7 +1719,7 @@
       "id": "discussion_question:115BG2H01:7ff04e40",
       "stem": "你在校園或公園裡看過哪些植物的種子？它們長什麼樣子？",
       "answer_hint": "自由回答，例如：看過蒲公英的種子，白白的像小傘，一吹就飛走了。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false

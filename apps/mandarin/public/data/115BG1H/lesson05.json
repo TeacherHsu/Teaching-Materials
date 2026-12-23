@@ -440,14 +440,17 @@
       "id": "word:115BG1H05:62742eef",
       "word": "才",
       "zhuyin": "ㄘㄞˊ",
-      "meaning": "方、始",
+      "meaning": "要先等一等，等到那時候就能做",
       "example_sentence": "等紅燈變綠燈，我們才可以過馬路。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "meaning_original": "方、始",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H05:84210b78",
@@ -774,13 +777,13 @@
       "id": "reading_question:115BG1H05:efb87ce0",
       "stem": "小麻雀在哪裡？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "在教室窗外的樹枝上。",
+      "answer_hint": "在教室的窗戶外面。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L05閱讀理解提問-窗外的小麻雀.doc）"
     },
     {
       "id": "reading_question:115BG1H05:c734085d",
-      "stem": "小麻雀「啾啾喳喳」的叫，是想說什麼？",
+      "stem": "小麻雀「吱吱喳喳」的叫，是想說什麼？",
       "strategy_tag": "推論訊息",
       "answer_hint": "是想請主角和牠一起去玩。",
       "status": "approved",
@@ -1487,7 +1490,7 @@
       "label": "一字多音",
       "status": "missing",
       "activity": "polyphones",
-      "note": "教材審核中（僅 0 筆，未達門檻 1）"
+      "note": "本課沒有適合的多音字"
     },
     "lookalikes": {
       "label": "形似字",

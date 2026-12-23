@@ -394,7 +394,7 @@
       "word": "端",
       "zhuyin": "ㄉㄨㄢ",
       "meaning": "以手平正的托、拿",
-      "example_sentence": "我小心的端著一碗熱湯。",
+      "example_sentence": "我小心的端著一碗飯，放到桌上。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -436,7 +436,7 @@
       "word": "化學",
       "zhuyin": "ㄏㄨㄚˋ ㄒㄩㄝˊ",
       "meaning": "研究物質的結構、性質及變化反應的一門科學",
-      "example_sentence": "清潔劑裡有化學成分，不能放進嘴巴。",
+      "example_sentence": "姐姐上化學課，學到鐵為什麼會生鏽。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -816,7 +816,7 @@
       "id": "reading_question:115BG3H09:ff366d09",
       "stem": "中、日、韓三地的筷子，有哪裡一樣？哪裡不一樣？",
       "strategy_tag": "比較評估",
-      "answer_hint": "一樣的是都是吃飯用的餐具；不一樣的是外形。",
+      "answer_hint": "一樣：都是吃飯用的餐具。不一樣：中式的比較長，日式的比較短，韓式的比較扁。",
       "status": "approved",
       "source": "115 教專 閱讀理解提問"
     },
@@ -1515,9 +1515,9 @@
   "application": {
     "id": "application:115BG3H09",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "通知",
     "situation": "老師發下一張戶外教學通知。",
     "title": "戶外教學通知",
@@ -1562,8 +1562,8 @@
       "question": "同學忘了帶筷子，很著急。你可以說哪一句？",
       "options": [
         "我們一起問老師有沒有可以借用的筷子。",
-        "誰叫你忘記，不理你。",
-        "你用手抓就好了。"
+        "你自己忘記帶的，我也沒有辦法幫忙。",
+        "沒有筷子沒關係，你用手抓來吃就好。"
       ],
       "answer": "我們一起問老師有沒有可以借用的筷子。",
       "explanation": "主動幫忙想辦法，是體貼的做法。"

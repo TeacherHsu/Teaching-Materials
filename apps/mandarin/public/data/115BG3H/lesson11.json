@@ -596,7 +596,7 @@
     {
       "id": "idiom_sentence:115BG3H11:進退維谷:64e19515",
       "idiom_id": "idiom:115BG3H11:b7ad58e5",
-      "rewritten": "巷子太窄，車子進不去也退不出，真是進退維谷。",
+      "rewritten": "車子卡在窄巷裡，不能往前也不能後退，真是進退維谷。",
       "status": "approved",
       "source": "115 教專 成語"
     },
@@ -701,7 +701,7 @@
       "examples": [
         "一旦聽到上課鈴聲，我們就回教室。",
         "一旦天氣變冷，阿嬤就會煮熱湯。",
-        "一旦把手放開，氣球就飛走了。"
+        "一旦把手放開，氣球就會飛走。"
       ],
       "examples_status": "approved",
       "status": "ready",
@@ -780,7 +780,7 @@
     {
       "id": "paragraph_summary:115BG3H11:1d968808",
       "para_no": 8,
-      "summary": "晴朗的天空忽然雷雨交加，那兩條龍飛上天，很快就無影無蹤，牆上只留下另外兩條。",
+      "summary": "晴朗的天空忽然變暗，又打雷又閃電。那兩條龍飛上天，很快就無影無蹤，牆上只留下另外兩條。",
       "structure_role": "故事結局",
       "status": "approved",
       "source": "115 教專 主旨、大意、段落大意",
@@ -1600,9 +1600,9 @@
   "application": {
     "id": "application:115BG3H11",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
-    "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "source": "original（Claude 草擬，待CF核准 2026-12-23 審查稿 核准；自編內容，非課文）",
+    "approved_by": "待CF核准",
+    "approved_on": "2026-12-23 審查稿",
     "kind": "活動海報",
     "situation": "走廊上貼了一張活動海報。",
     "title": "彩繪風箏活動",
@@ -1648,8 +1648,8 @@
       "question": "同學畫眼睛時手抖了一下，很難過。你可以說哪一句？",
       "options": [
         "沒關係，我們一起想辦法把它改得更好看。",
-        "畫壞了，丟掉吧。",
-        "你畫得真糟糕。"
+        "已經畫壞了，你把它丟掉，再重新做一個吧。",
+        "你剛才怎麼不小心一點？現在很難看。"
       ],
       "answer": "沒關係，我們一起想辦法把它改得更好看。",
       "explanation": "鼓勵同學，再一起想辦法。"

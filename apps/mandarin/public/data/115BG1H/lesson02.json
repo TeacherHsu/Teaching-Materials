@@ -363,7 +363,7 @@
       "id": "word:115BG1H02:e110e1e6",
       "word": "小雨",
       "zhuyin": "ㄒㄧㄠˇ ㄩˇ",
-      "meaning": "空氣中的水蒸氣遇冷凝結而降落的小水滴",
+      "meaning": "下得不大的雨",
       "example_sentence": "天空飄著小雨，我們撐起傘走回家。",
       "example_status": "approved",
       "level": "basic",
@@ -371,7 +371,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "空氣中的水蒸氣遇冷凝結而降落的小水滴",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H02:f762d9e5",
@@ -419,7 +422,7 @@
       "id": "word:115BG1H02:86f949df",
       "word": "小河",
       "zhuyin": "ㄒㄧㄠˇ ㄏㄜˊ",
-      "meaning": "水道的通稱",
+      "meaning": "小小的、不太寬的河流",
       "example_sentence": "小河裡的水清清的，還有小蝦在游。",
       "example_status": "approved",
       "level": "basic",
@@ -427,7 +430,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "水道的通稱",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H02:74731e49",
@@ -489,7 +495,7 @@
       "id": "word:115BG1H02:ec0e71d0",
       "word": "小魚",
       "zhuyin": "ㄒㄧㄠˇ ㄩˊ",
-      "meaning": "生活在水中，以鰓呼吸，以鰭游泳的一種動物",
+      "meaning": "小小的、住在水裡會游泳的動物",
       "example_sentence": "魚缸裡有一條小魚，正在吐泡泡。",
       "example_status": "approved",
       "level": "basic",
@@ -497,7 +503,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "生活在水中，以鰓呼吸，以鰭游泳的一種動物",
+      "meaning_approved_by": "待CF核准",
+      "meaning_approved_on": "2026-12-23 審查稿"
     },
     {
       "id": "word:115BG1H02:0c3f5746",
@@ -778,7 +787,7 @@
   "main_idea": {
     "id": "main_idea:115BG1H02:ab5185f9",
     "gist": "小雨喜歡唱歌，走到河邊、田裡和街上，唱出不同的歌聲，大家看到她都很開心。",
-    "theme": "春天的小雨滋潤大地，讓萬物都有了生氣。",
+    "theme": "春天的小雨帶來水，讓魚、稻苗和人都很開心。",
     "status": "approved",
     "source": "dabutie:12主旨、課文大意、段落大意（114 國語1下主旨、課文大意、段落大意.docx）",
     "distractors": [
@@ -813,7 +822,7 @@
       "id": "reading_question:115BG1H02:00f67778",
       "stem": "小雨輕輕的唱歌時，聽起來是什麼聲音？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "是「西麗 西麗」的聲音。",
+      "answer_hint": "是「淅瀝淅瀝」的聲音。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）"
     },
@@ -821,7 +830,7 @@
       "id": "reading_question:115BG1H02:0c0062db",
       "stem": "小雨快樂的唱歌時，聽起來是什麼聲音？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "是「低搭 低搭」的聲音。",
+      "answer_hint": "是「滴答滴答」的聲音。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L02閱讀理解提問-小雨.doc）"
     },
@@ -878,81 +887,74 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H02:d7a16d8f",
+      "id": "polyphone:115BG1H02:樂",
       "char": "樂",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄌㄜˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「快樂」「歡樂」",
           "senses": [
             {
-              "definition": "歡喜、愉悅",
+              "definition": "",
               "examples": [
                 "快樂",
                 "歡樂"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄩㄝˋ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「音樂」",
+          "senses": [
             {
-              "definition": "令人愉快的事",
+              "definition": "",
               "examples": [
-                "天倫之樂"
+                "音樂"
               ]
-            },
-            {
-              "definition": "笑",
-              "examples": [
-                "他把所有人都逗樂了！"
-              ]
-            },
-            {
-              "definition": "喜愛",
-              "examples": [
-                "樂於助人"
-              ]
-            },
-            {
-              "definition": "樂—\t有規律而和諧動人的聲音",
-              "examples": [
-                "音樂",
-                "奏樂"
-              ]
-            },
-            {
-              "definition": "興—\t快樂、喜悅",
-              "examples": []
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG1H02:7acd9d97",
+      "id": "polyphone:115BG1H02:興",
       "char": "興",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄒㄧㄥˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「高興」「興趣」",
           "senses": [
             {
-              "definition": "創立、建造、舉辦",
+              "definition": "",
               "examples": [
-                "興建"
+                "高興",
+                "興趣"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄒㄧㄥ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「興奮」",
+          "senses": [
             {
-              "definition": "旺盛、昌盛",
+              "definition": "",
               "examples": [
-                "興隆",
-                "興旺"
+                "興奮"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L02-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1177,8 +1179,8 @@
     },
     {
       "id": "listening:115BG1H02:02",
-      "passage": "小雨走到田裡，輕輕的唱歌給稻苗聽。",
-      "stem": "小雨走到田裡，輕輕的唱歌給稻苗聽。",
+      "passage": "小雨到了田裡，快樂的唱歌給稻苗聽。",
+      "stem": "小雨到了田裡，快樂的唱歌給稻苗聽。",
       "question": "小雨唱歌給誰聽？",
       "options": [
         "稻苗",

@@ -472,7 +472,7 @@
       "word": "亂丟",
       "zhuyin": "ㄌㄨㄢˋ ㄉㄧㄡ",
       "meaning": "任意、隨便的將物品扔掉、拋棄",
-      "example_sentence": "公園裡到處都是垃圾，都是有人亂丟造成的。",
+      "example_sentence": "有人亂丟垃圾，公園變得好髒。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG2H/lesson05/vocabulary/l05-02.webp",
@@ -820,7 +820,7 @@
     {
       "id": "idiom_sentence:115BG2H05:脫胎換骨:e7deadb1",
       "idiom_id": "idiom:115BG2H05:89284707",
-      "rewritten": "那間舊教室重新粉刷、換上新桌椅後，整個脫胎換骨，變得又明亮又漂亮。",
+      "rewritten": "舊教室重新刷油漆、換上新桌椅，像脫胎換骨一樣。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L05生字延伸成語-笑容回來了.doc，WORD）"
     },
@@ -985,7 +985,7 @@
     },
     {
       "id": "reading_question:115BG2H05:063ad1b1",
-      "stem": "明光看愛心媽媽做資源回收時，發現她有什麼特別的地方？",
+      "stem": "明光看愛心媽媽整理回收物時，發現她有什麼特別的地方？",
       "strategy_tag": "",
       "answer_hint": "她做事時總是面帶微笑，讓人覺得很好相處。",
       "status": "approved",
@@ -1011,7 +1011,7 @@
       "id": "reading_question:115BG2H05:f7d04c65",
       "stem": "明光改變以後，教室和以前比起來有什麼不一樣？",
       "strategy_tag": "比較評估",
-      "answer_hint": "以前教室又亂又擠，明光很生氣，大家也不開心；後來教室變整齊，大家有說有笑。",
+      "answer_hint": "以前明光常大聲叫人，同學不敢跟他說話；後來他說話客氣，大家常常有說有笑。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（2下L05閱讀理解提問-笑容回來了.doc）"
     },
@@ -1028,69 +1028,16 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H05:15813d93",
-      "char": "竊",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "貼近、親近",
-              "examples": []
-            },
-            {
-              "definition": "咬磨",
-              "examples": []
-            },
-            {
-              "definition": "密合",
-              "examples": []
-            },
-            {
-              "definition": "急迫、急促",
-              "examples": []
-            },
-            {
-              "definition": "一定、千萬",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H05:ab9b33c6",
-      "char": "切",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "從中割斷、分開",
-              "examples": [
-                "切菜"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H05:9a79594d",
+      "id": "polyphone:115BG2H05:露",
       "char": "露",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄌㄡˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「露出」「露臉」",
           "senses": [
             {
-              "definition": "顯現。口語單用動詞",
+              "definition": "",
               "examples": [
                 "露出",
                 "露臉"
@@ -1099,26 +1046,14 @@
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄌㄨˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「露水」「露營」",
           "senses": [
             {
-              "definition": "靠近地面的水蒸氣，遇冷而凝結成的小水珠",
+              "definition": "",
               "examples": [
-                "露水"
-              ]
-            },
-            {
-              "definition": "表現、顯現",
-              "examples": [
-                "顯露",
-                "暴露"
-              ]
-            },
-            {
-              "definition": "在室外沒有遮蔽",
-              "examples": [
-                "露天",
+                "露水",
                 "露營"
               ]
             }
@@ -1126,7 +1061,7 @@
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L05-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
@@ -1627,7 +1562,7 @@
               {
                 "text": "頭髮越來越短",
                 "correct": false,
-                "feedback": "圖片裡的頭髮愈來愈長，不是愈來愈短。"
+                "feedback": "圖片裡的頭髮越來越長，不是越來越短。"
               }
             ]
           },
@@ -1657,7 +1592,7 @@
               {
                 "text": "笑容越來越少",
                 "correct": false,
-                "feedback": "圖片裡的笑愈來愈大，不是愈來愈少。"
+                "feedback": "圖片裡笑著的人變多了，笑容不是越來越少。"
               }
             ]
           },
@@ -1762,7 +1697,7 @@
       "id": "discussion_question:115BG2H05:8cbd8185",
       "stem": "請同學幫忙的時候，怎麼說，別人會比較願意幫你？",
       "answer_hint": "自由回答，例如：「請你幫我把紙放進回收箱，謝謝你！」",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
@@ -1771,7 +1706,7 @@
       "id": "discussion_question:115BG2H05:a1a16c0e",
       "stem": "你在班上負責什麼工作？做這個工作時，你會怎麼和同學說話？",
       "answer_hint": "自由回答，例如：我負責發作業本，會說「這是你的本子，請收好喔」。",
-      "strategy_tag": "比較評估",
+      "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "original:draft（2026-12-09 Claude 草擬的生活連結題，待 CF 審核；非大補帖內容）",
       "converted_to_choice": false
