@@ -42,6 +42,10 @@ SETS = {
     'G2B2': {'volume': '115BG2H', 'from': 7, 'to': 12, 'label': '翰林二下', 'grade': 2},
     'G4B': {'volume': '115BG4K', 'from': 1, 'to': 6, 'label': '康軒四下', 'grade': 4},
     'G4B2': {'volume': '115BG4K', 'from': 7, 'to': 12, 'label': '康軒四下', 'grade': 4},
+    'G3B': {'volume': '115BG3H', 'from': 1, 'to': 6, 'label': '翰林三下', 'grade': 3},
+    'G3B2': {'volume': '115BG3H', 'from': 7, 'to': 12, 'label': '翰林三下', 'grade': 3},
+    'G6B': {'volume': '115BG6H', 'from': 1, 'to': 6, 'label': '翰林六下', 'grade': 6},
+    'G6B2': {'volume': '115BG6H', 'from': 7, 'to': 9, 'label': '翰林六下', 'grade': 6},   # 六下只有 9 課
 }
 
 TONE = re.compile('[ˊˇˋ˙]')
