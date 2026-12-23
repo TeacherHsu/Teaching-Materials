@@ -1,5 +1,9 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-23｜雲端｜Claude Code｜狀態：🚧 施工中：115B 復古風複習遊戲（新增 `Chinese/Retro-Arcade/`，會改 `apps/mandarin/public/data/course-index.json` 115B 各冊 `reviews`）
+<!-- AUTO-RESUME: none -->
+- 請勿同時修改上述範圍。
+
 ## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 翰林三下、六下的寵物餵食、朗讀打怪、形似字跑酷上線（`feat/115b-g3-g6-games` → main）
 <!-- AUTO-RESUME: none -->
 - 115B 五冊至此都有這三款。代號 `G3B`（1～6 課）、`G3B2`（7～12 課）、`G6B`（1～6 課）、`G6B2`（7～9 課，六下只有 9 課）；入口在年級頁「綜合複習」。
