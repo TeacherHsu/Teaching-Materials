@@ -1,5 +1,16 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 115BG6H 共用插圖登記、同詞圖跨冊沿用；上學期五冊確認沒有缺圖（`feat/115b-link-shared-illustrations` → main）
+<!-- AUTO-RESUME: none -->
+- 六下第 1～9 課：登記共用插圖 171 張（語詞 103、成語 68）。依索引精確對詞與 SHA-256，171 張做成總覽看過。
+- 跨冊沿用：別冊已有同詞同義的圖，直接指過去，不複製、不重畫。三下 20 張（語詞 6、成語 14）、六下 3 張（經濟、出版、並駕齊驅）。登記在 `apps/mandarin/tools/dabutie/reused_illustrations.json`，`link_shared_illustrations.py` 會一起處理；成語圖路徑可寫 `/assets/<來源冊>/...`。
+- 重建腳本 `rebuild_115b_hanlin.sh` 改為兩冊都會自動登記共用圖（原本只有三下，六下重建會掉成語圖標記）。
+- 仍待產圖（等 CF 說可以用 Codex 額度）：三下語詞 117、成語 22、短語 36；六下語詞 39、成語 6、短語 27。清單：`python3 tools/dabutie/mark_pending_images.py --volume <冊> --list`。
+- 課文情境圖（`story/`，六下 28 張、三下 15 張）網站目前沒有對應欄位，只供學習單與複習卷使用。
+- **上學期五冊沒有缺圖**：語詞 822、成語 346、短語 104 張全部已登記，檔案都在。若有電腦回報 G1、G3、G4、G6 上學期缺圖，先檢查找圖方式：上學期成語檔名帶編號或 `-fit`（例 `01_聞雞起舞.webp`、`01_難能可貴-fit.webp`），用 `<成語>.webp` 猜檔名，346 個只找得到 12 個。**一律讀課次 JSON 的 `idioms[].image`／`words[].image`，不要猜檔名。** 上學期也沒有 `illustration-index`，沒有索引不等於缺圖。
+- 守則更正（CF 2026-12-23 同意）：`AGENTS.md`／`CLAUDE.md` 第五節原寫「成語圖檔名就是成語」，改為一律查課次 JSON。
+- 驗證：validate、pytest 131、build、check-dist、check-assets、工作流完整性、123 支 `test-*.mjs` 全過；瀏覽器看過六下語詞卡與三下成語關卡。
+
 ## 2026-12-23｜Windows｜Claude Code｜狀態：✅ 115BG6H L01 共用插圖整合（圖已放正本，待家中 Mac 登記）
 <!-- AUTO-RESUME: none -->
 - 將六下第 1 課學習單的 17 張插圖放入 `apps/mandarin/public/assets/115BG6H/lesson01/`：語詞 8、成語 8、情境 1。由學習單成品取出 960×960 原圖轉檔，本機沒有原始檔，生成工具未確認。對照與 SHA-256 見 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)。

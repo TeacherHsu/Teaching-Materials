@@ -21,7 +21,7 @@ for n in ${LESSONS:-$ALL}; do
     python3 tools/dabutie/apply_rewrites.py "$WORK/rewrites/lesson$nn.json" "$out"
   fi
 done
-if [ "$VOL" = 115BG3H ] && [ -z "${SKIP_LINK:-}" ]; then python3 tools/dabutie/link_shared_illustrations.py --volume "$VOL"; fi  # 重建會清掉成語共用插圖欄位
+if [ -z "${SKIP_LINK:-}" ]; then python3 tools/dabutie/link_shared_illustrations.py --volume "$VOL"; fi  # 重建會清掉成語共用插圖欄位
 python3 tools/dabutie/mark_pending_images.py --volume "$VOL"  # 沒有圖檔的位置標待補圖；圖檔補上後重跑就接回
 echo "重建完成：$VOL（${LESSONS:-$ALL}）"
 echo "接著跑：node scripts/sync-review-coverage.mjs --write（重建會清掉舊字新詞索引）"
