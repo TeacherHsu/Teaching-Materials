@@ -2,24 +2,32 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下語詞圖 67 張上線，本冊語詞、成語、短語圖全部補齊（→ main）
+<!-- AUTO-RESUME: none -->
+- 新圖在 `apps/mandarin/public/assets/115BG3H/lesson01～12/vocabulary/`，各課 10、5、7、8、4、6、7、4、4、3、5、4 張。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；已登記 [115BG3H 插圖索引](apps/mandarin/public/illustration-index/115BG3H.json) 與課次 JSON。
+- 第 1～6 課新圖的檔號接在舊圖之後，**和語詞順序無關**，哪張圖對哪個詞一律查 JSON。
+- 抽象詞多半畫例句情境，要和詞、解釋一起呈現；不適合單獨拿來考看圖猜詞（即使、既然、仍然、某些、不管、究竟等）。
+- `mark_pending_images.py --volume 115BG3H --list` 已歸零。
+- 驗證：`verify.mjs` 三組共 140 項通過、失敗 0、未驗證 0；12 課語詞圖都載得到，「學會語詞」第一頁 375px 無橫向捲動。沒有逐題做完，iPad 未實測。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下照樣造短語圖 36 張上線，並修正 4 題選項（→ main）
 <!-- AUTO-RESUME: none -->
 - 新圖在 `apps/mandarin/public/assets/phrases/115BG3H<課>-<英文>.webp`，第 1～12 課各 3 張。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；已用 `mark_pending_images.py` 接回課次 JSON（短語圖不列入插圖索引）。
 - 修正「哪一個比較適合這張圖片？」4 題：第 7 課第 1、2 題、第 8 課第 2 題、第 10 課第 1 題，原本兩個選項相同，其中 3 題正確答案也標錯。CF 同日核准改法。各冊同類題共 262 題都查過，只有這 4 題有錯；目前沒有自動檢查會擋這種錯。
-- 本冊仍待補：語詞 67（多為抽象詞）。成語、短語已齊。
+- 本冊語詞 67 張已於同日補齊，見上一筆。
 - 驗證：`verify.mjs` 三組共 140 項通過、失敗 0、未驗證 0；預覽 12 課「照樣造短語」第一題，圖都顯示、375px 無橫向捲動。第 2、3 題沒有逐題點過，iPad 未實測。
 
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下第 7～12 課成語圖 22 張上線，本冊成語圖已齊（→ main）
 <!-- AUTO-RESUME: none -->
 - 新圖在 `apps/mandarin/public/assets/115BG3H/lesson07～12/idioms/`，檔名是成語本身；第 7～12 課各 2、4、5、3、3、5 張。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；已登記 [115BG3H 插圖索引](apps/mandarin/public/illustration-index/115BG3H.json) 與課次 JSON。
-- 本冊仍待補：語詞 67（多為抽象詞）；短語 36 張已於同日補齊，見上一筆。
+- 本冊短語 36、語詞 67 張已於同日補齊，見前兩筆。
 - 驗證：`verify.mjs` 三組共 140 項通過、失敗 0、未驗證 0；預覽 6 課「生字變成語」，成語圖都載入、375px 無橫向捲動。沒有逐題作答走完，iPad 未實測。
 
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下第 7～12 課語詞圖 50 張上線（→ main）
 <!-- AUTO-RESUME: none -->
 - 新圖在 `apps/mandarin/public/assets/115BG3H/lesson07～12/vocabulary/`，各課 7、8、9、9、8、9 張；Codex 產圖、逐張檢查，CF 2026-12-24 定稿。詞與圖的對照、SHA-256 記在 [115BG3H 插圖索引](apps/mandarin/public/illustration-index/115BG3H.json)，課次 JSON 已用 `link_shared_illustrations.py` 登記。
 - 學習單、Wordwall、複習卷直接用這批圖，不要再生。
-- 本冊待補（成語 22、短語 36 張已於同日補齊，見前兩筆）：語詞 67（多為抽象詞），清單用 `mark_pending_images.py --volume 115BG3H --list`。
+- 本冊成語 22、短語 36、語詞 67 張已於同日補齊，見前三筆。
 - 驗證：`verify.mjs` 三組共 140 項通過、失敗 0、未驗證 0；預覽開 6 課「學會語詞」，圖都載入、375px 無橫向捲動、主控台無錯誤。沒有逐題作答走完，iPad 未實測。
 
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ AI 說明檔只留一份正本（PR 11，`claude/slim-ai-instructions` → main）
