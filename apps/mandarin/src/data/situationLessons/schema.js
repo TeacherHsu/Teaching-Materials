@@ -15,6 +15,13 @@ export function validateSituationLesson(lesson) {
   check(lesson.paragraphCounts?.length > 0 && lesson.paragraphCounts.every(n=>Number.isInteger(n) && n>0), 'paragraphCounts');
   const expected = lesson.paragraphCounts.flatMap((count,i)=>Array.from({length:count},(_,n)=>`${i+1}:${n}`));
   check(lesson.sentenceCount === expected.length, 'sentenceCount');
+  if(lesson.readings!==undefined){
+    const ids=Array.isArray(lesson.readings)?lesson.readings.map(r=>r?.lessonId):[];
+    check(ids.length>=2 && ids.every(id=>/^\d{3}[AB]G\d[A-Z]\d{2}$/.test(id)) && new Set(ids).size===ids.length,'readings lessons');
+    check(new Set(ids.map(id=>id.slice(0,-2))).size===1,'readings same volume');
+    check(ids.includes(lesson.lessonId),'readings include lessonId');
+    check(lesson.readings.every(r=>Number.isInteger(r.paragraphs) && r.paragraphs>0) && lesson.readings.reduce((n,r)=>n+r.paragraphs,0)===lesson.paragraphCounts.length,'readings paragraphs');
+  }
   const excluded = lesson.excludedUnits || [];
   check(Array.isArray(excluded), 'excluded units');
   const omitted = [];

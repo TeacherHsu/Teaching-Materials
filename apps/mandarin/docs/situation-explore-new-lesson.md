@@ -63,3 +63,22 @@ export default {
 
 流程、硬性規則、驗收方法與已上線課次清單的正本在 sped-os：`30-materials/first-person-reading/README.md`。
 注意：本檔第4點的「960×960 正方形」是早期規劃；目前 16 課實際都用 2400×1024 橫幅場景，容量上限為每課 ≤ 4 MB、單檔 ≤ 300 KB（`scripts/test-situation-asset-budget.mjs`）。
+
+## 跨課遊戲（兩課共用一個遊戲）
+
+兩課的故事要連起來才完整時使用（例：一下7〈借筆〉＋一下8〈兩張卡片〉）。單課不要加這個欄位。
+
+```js
+lessonId: '115BG1H08',            // 檔名、素材資料夾、進度都用這個課號
+readings: [                       // 依閱讀順序；同一冊、不重複，必須包含 lessonId
+  { lessonId: '115BG1H07', paragraphs: 4 },
+  { lessonId: '115BG1H08', paragraphs: 4 },
+],
+paragraphCounts: [/* 兩課各段句數依序接在一起，共 8 個 */],
+```
+
+- 段號接續往下數：第二課的第 1 段是 5。`refs`、`beats`、`timeline` 都用接續後的段號。
+- 兩課的課文樂園頁面會自動出現同一個入口，寫著「把第7、8課的故事連起來」；從哪一課進去，返回鍵就回哪一課；進度共用。
+- 任何一課的課文還沒收進密文，就停在輸入密碼的畫面；段數和設定不符時顯示「課文與線索版本尚未對齊」。
+- 一課只能屬於一個遊戲，重複時建置會直接報錯。
+- 測試：`node scripts/test-situation-cross-lesson.mjs`。

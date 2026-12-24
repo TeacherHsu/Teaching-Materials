@@ -10,7 +10,7 @@ assert.equal(rules.pinyinSyllableToZhuyin('zhi4'), 'ㄓˋ');
 assert.equal(rules.pinyinSyllableToZhuyin('wen2'), 'ㄨㄣˊ');
 assert.equal(rules.pinyinSyllableToZhuyin('jue2'), 'ㄐㄩㄝˊ');
 assert.equal(rules.pinyinSyllableToZhuyin('xi0'), '˙ㄒㄧ');
-assert.equal(rules.VERSION, '1.9.0');
+assert.equal(rules.VERSION, '1.10.0');
 
 function analyze(text, known = {}) {
     const readings = Array.from(text, (_, index) => known[index] || 'ㄗ');
@@ -92,6 +92,11 @@ expectReading('成為老師', 1, 'ㄨㄟˊ');
 expectReading('被稱為杏壇', 2, 'ㄨㄟˊ');
 expectReading('可以為師矣', 2, 'ㄨㄟˊ');
 expectReading('何者為善', 2, 'ㄨㄟˊ');
+expectReading('王戎不為所動的樣子', 3, 'ㄨㄟˊ');
+expectReading('王戎不為所動的樣子', 2, 'ㄅㄨˋ');
+// CF 2026-12-25 裁定：一模一樣 ㄇㄛˊ；模樣未裁定，維持 ㄇㄨˊ。
+expectReading('寫得一模一樣', 3, 'ㄇㄛˊ');
+expectReading('他的模樣', 2, 'ㄇㄨˊ');
 // 「得」：助動詞要在謂語開頭，補語與固定輕聲詞不得誤判。
 expectReading('得意的說', 0, 'ㄉㄜˊ');
 expectReading('懂得分辨', 1, '˙ㄉㄜ');

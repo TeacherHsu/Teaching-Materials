@@ -5,7 +5,7 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
     'use strict';
 
-    const VERSION = '1.9.0';
+    const VERSION = '1.10.0';
 
     // Teacher-approved defaults. Phrase rules below take precedence when the
     // surrounding text establishes another reading.
@@ -119,6 +119,7 @@
         '為伍', '為敵', '為生', '為業', '為榮', '為傲', '為妙', '為上', '為限',
         '何者為', '則為', '即為', '習以為常', '不以為然', '融為一體', '化險為夷',
         '所作所為', '人為', '無為', '有為', '大有可為', '為所欲為',
+        '不為所動', // 簡編本 ㄅㄨˋ ㄨㄟˊ ㄙㄨㄛˇ ㄉㄨㄥˋ；CF 2026-12-25 確認（六下4）
     ];
     // 「處」的動詞義（處理、相處、居處）讀 ㄔㄨˇ；名詞的地方義讀 ㄔㄨˋ。
     const CHU3_PHRASES = [
@@ -485,7 +486,9 @@
         ...targetChar('field-chang2', ['場圃', '晒穀場', '曬穀場'], '場', 'ㄔㄤˊ'),
         ...targetChar('xing1', ['興建', '興奮', '興盛', '復興', '振興', '興起', '興辦', '興學'], '興', 'ㄒㄧㄥ'),
         ...targetChar('xing4', ['高興', '興趣', '助興', '掃興'], '興', 'ㄒㄧㄥˋ'),
-        ...targetChar('mu2', ['模樣', '一模一樣'], '模', 'ㄇㄨˊ'),
+        ...targetChar('mu2', ['模樣'], '模', 'ㄇㄨˊ'),
+        // CF 2026-12-25 裁定「一模一樣」採簡編本 ㄇㄛˊ（三下2）；「模樣」未裁定，維持原讀法。
+        ...targetChar('mo2-yimoyiyang', ['一模一樣'], '模', 'ㄇㄛˊ'),
         ...targetChar('mo2', ['模型', '模仿', '模擬', '模範'], '模', 'ㄇㄛˊ'),
         ...targetChar('tan2', ['彈電吉他', '彈吉他', '彈琴', '彈奏', '彈鋼琴'], '彈', 'ㄊㄢˊ'),
         ...targetChar('dan4', ['子彈', '彈珠', '彈簧', '炸彈'], '彈', 'ㄉㄢˋ'),

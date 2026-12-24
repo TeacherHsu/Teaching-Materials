@@ -9,6 +9,7 @@ import { operationComplete } from '../activities/firstPersonInteraction.js';
 import { h, clear } from '../utils/dom.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { getReading, unlockWithPassword, cryptoAvailable } from '../utils/classroomKey.js';
+import { getSituationReading } from '../utils/situationReading.js';
 import { splitSentences } from '../utils/readingUnits.js';
 import { seededOrder } from '../utils/shuffle.js';
 import { cancelSpeaking, speak, speechSupported } from '../utils/speech.js';
@@ -95,9 +96,13 @@ export function FirstPersonPage(lesson) {
     return dialog;
   }
 
+  const misaligned = () => h('div', { class: 'fp-gate' }, [say('課文與線索版本尚未對齊，請老師先核對本課原文。'), h('a', { href: `#/lesson/${lesson.lesson_id}/reader` }, '課文點讀')]);
+
   async function start() {
     clear(rootBody);
-    const reading = getReading(lesson.lesson_id);
+    let reading;
+    try { reading = getSituationReading(config, getReading); }
+    catch { rootBody.append(misaligned()); return; }
     if (!reading) {
       const gate = h('section', { class: 'fp-gate' }, [h('p', { class: 'fp-kicker' }, '課文樂園・課文情境探索'), h('h1', {}, config.gateTitle), say(config.introduction)]);
       const input = h('input', { type: 'password', id: 'fp-password', autocomplete: 'off', required: true });
@@ -134,7 +139,7 @@ export function FirstPersonPage(lesson) {
         }
         sources.set(`${sc.id}:${clue.id}`, blocks);
       }
-    } catch { rootBody.append(h('div', { class: 'fp-gate' }, [say('課文與線索版本尚未對齊，請老師先核對本課原文。'), h('a', { href: `#/lesson/${lesson.lesson_id}/reader` }, '課文點讀')])); return; }
+    } catch { rootBody.append(misaligned()); return; }
     if (!disposed) enterScene();
   }
 

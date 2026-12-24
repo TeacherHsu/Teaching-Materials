@@ -2,6 +2,14 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 情境探索支援跨課、補兩條讀音規則（→ main）
+<!-- AUTO-RESUME: none -->
+- 設定檔加 `readings` 就能一個遊戲讀兩課：兩課頁面都出現同一個入口、段號接續、進度共用。沒有這個欄位的舊課行為不變。寫法見 `apps/mandarin/docs/situation-explore-new-lesson.md` 最後一節，測試 `scripts/test-situation-cross-lesson.mjs`。
+- 目前還沒有跨課遊戲上線；第一個會是一下7＋8，等插畫與設定檔完成後入口才會出現。
+- Reading Tool 讀音規則 1.10.0（CF 2026-12-25 裁定）：「一模一樣」改 ㄇㄛˊ、「不為所動」的「為」ㄨㄟˊ。「模樣」未裁定，仍是 ㄇㄨˊ（簡編本是 ㄇㄛˊ）。
+- 115B 五冊課文還沒收進密文，`check-text-leak.mjs` 只查密文裡的課次，所以**沒有查到 115B**。2026-12-25 另行比對公開資料，沒有整篇課文外流。
+- 驗證：`verify.mjs` 三組共 141 項通過、失敗 0、未驗證 0；讀音三支稽核 85 課通過；跨課入口用臨時設定在 375px 看過第 7、8 課，已刪除臨時檔。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG6H 六下補圖 72 張上線，三下、六下圖片全部補齊（→ main）
 <!-- AUTO-RESUME: none -->
 - 語詞 39、成語 6 張在 `apps/mandarin/public/assets/115BG6H/lesson01～09/` 的 `vocabulary/`、`idioms/`，短語 27 張在 `apps/mandarin/public/assets/phrases/115BG6H<課>-<英文>.webp`。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；語詞與成語已登記 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)，三類都已接回課次 JSON。
