@@ -1,6 +1,6 @@
 # 交接紀錄（最新的寫在最上面）
 
-## 2026-12-24｜家中 Mac｜Claude Code｜狀態：⏸ 二下第 12 課補 4 組形似字（分支 `feat/g2b-l12-lookalikes`，待 CF 說上線）
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 二下第 12 課補 4 組形似字（`feat/g2b-l12-lookalikes` → main）
 <!-- AUTO-RESUME: none -->
 - 補第 1～4 組（主王玉、免兔、樂藥、浪狼娘），來源大補帖 04 形音輕鬆學，已對過原頁影像。第 12 課現有 7 組。
 - 原因：該表組號用 Word 自動編號，儲存格是空的，抽取器無聲略過。已修 `extractors/vocab_explanations.py` 並加測試；一下、二下 24 課重抽比對，只有這課有差。
