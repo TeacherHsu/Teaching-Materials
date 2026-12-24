@@ -407,11 +407,10 @@
       "example_sentence": "這塊布的經緯很細密，摸起來很柔軟。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson05/vocabulary/l05-06.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H05:dd5c46db",
@@ -460,11 +459,10 @@
       "example_sentence": "這個鋁罐洗乾淨後要拿去回收。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson05/vocabulary/l05-10.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     },
     {
       "id": "word:115BG6H05:9526ac76",
@@ -526,11 +524,10 @@
       "example_sentence": "「好大的蘿蔔唷！」弟弟驚訝的叫了起來。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson05/vocabulary/l05-15.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     }
   ],
   "word_meanings": [],
@@ -1967,11 +1964,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H05-melon.webp",
             "alt": "瓜田裡有好幾個圓滾滾的大西瓜",
             "prompt": "several big round watermelons in a field, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H05-melon"
+            "layout": "square-native"
           },
           "image_hint": "看圖：田裡的東西是什麼？形狀和大小呢？",
           "answer": [
@@ -2003,11 +1999,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H05-flowers.webp",
             "alt": "花園裡開著紅、黃、紫各色的花",
             "prompt": "a garden full of flowers in red, yellow and purple, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H05-flowers"
+            "layout": "square-native"
           },
           "image_hint": "看圖：花園裡的花有幾種顏色？",
           "answer": [
@@ -2039,11 +2034,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H05-puppies.webp",
             "alt": "幾隻小狗在草地上追著球玩",
             "prompt": "a few playful puppies chasing a ball on grass, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H05-puppies"
+            "layout": "square-native"
           },
           "image_hint": "看圖：草地上的小動物在做什麼？看起來怎麼樣？",
           "answer": [

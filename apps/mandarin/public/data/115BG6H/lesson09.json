@@ -393,11 +393,10 @@
       "example_sentence": "弟弟用稚拙的筆畫，寫下自己的名字。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson09/vocabulary/l09-05.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H09:34568c42",
@@ -407,11 +406,10 @@
       "example_sentence": "消防員不懼辛苦，努力保護大家的安全。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson09/vocabulary/l09-06.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     },
     {
       "id": "word:115BG6H09:58f45452",
@@ -421,11 +419,10 @@
       "example_sentence": "這場雨下得很凶，我們先在走廊等一等。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson09/vocabulary/l09-07.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     },
     {
       "id": "word:115BG6H09:37e6a875",
@@ -474,11 +471,10 @@
       "example_sentence": "大雨過後溪水滔滔，我們不可以靠近溪邊。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson09/vocabulary/l09-11.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H09:ff020803",
@@ -1741,11 +1737,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H09-school.webp",
             "alt": "校園裡樹木翠綠，小朋友開心的跑跳",
             "prompt": "a lively school yard with green trees and children playing, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H09-school"
+            "layout": "square-native"
           },
           "image_hint": "看圖：校園裡熱鬧嗎？有精神嗎？",
           "answer": [
@@ -1773,11 +1768,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H09-smile.webp",
             "alt": "老爺爺瞇著眼睛，溫和的微笑",
             "prompt": "a kind grandfather smiling warmly, close portrait, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H09-smile"
+            "layout": "square-native"
           },
           "image_hint": "看圖：爺爺笑起來給人什麼感覺？",
           "answer": [
@@ -1805,11 +1799,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H09-night.webp",
             "alt": "月亮掛在天上，小房子靜靜的亮著一盞燈",
             "prompt": "a quiet night with a moon above a small house with one warm window, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H09-night"
+            "layout": "square-native"
           },
           "image_hint": "看圖：晚上吵不吵？",
           "answer": [

@@ -424,11 +424,10 @@
       "example_sentence": "值日生把黑板擦乾淨，是責無旁貸的事。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson06/vocabulary/l06-07.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H06:99d07ab4",
@@ -464,11 +463,10 @@
       "example_sentence": "假日你想去圖書館，抑或到公園走走？",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson06/vocabulary/l06-10.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H06:9e34c750",
@@ -504,11 +502,10 @@
       "example_sentence": "他每天複習一點點，數學成績慢慢進步了。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson06/vocabulary/l06-13.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H06:197c155e",
@@ -544,11 +541,10 @@
       "example_sentence": "學習的地方不侷限在教室，菜市場也能學。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson06/vocabulary/l06-16.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H06:3a69b448",
@@ -592,10 +588,11 @@
       "idiom": "追本溯源",
       "definition": "追溯事物的根本源頭。",
       "related_char": "溯",
-      "image": null,
+      "image": "idioms/追本溯源.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
     },
     {
       "id": "idiom:115BG6H06:057f5f73",
@@ -635,10 +632,11 @@
       "idiom": "抑揚頓挫",
       "definition": "抑，降低。揚，升高。頓，停頓。挫，轉折。抑揚頓挫，形容詩文作品或音樂之聲響高低轉折，富變化又有節奏。",
       "related_char": "抑",
-      "image": null,
+      "image": "idioms/抑揚頓挫.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
     },
     {
       "id": "idiom:115BG6H06:e0e95b7d",
@@ -667,10 +665,11 @@
       "idiom": "凌雲壯志",
       "definition": "凌雲，超越天際的氣勢。壯志，偉大的志向。凌雲壯志比喻高遠的志向。",
       "related_char": "凌",
-      "image": null,
+      "image": "idioms/凌雲壯志.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
     },
     {
       "id": "idiom:115BG6H06:d5aa4f85",
@@ -688,10 +687,11 @@
       "idiom": "侷促不安",
       "definition": "形容緊張恐懼，不知所措的樣子。",
       "related_char": "侷",
-      "image": null,
+      "image": "idioms/侷促不安.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
     },
     {
       "id": "idiom:115BG6H06:2c7a8bbb",
@@ -1783,11 +1783,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H06-gift.webp",
             "alt": "小朋友把存錢筒裡的錢拿出來，手上抱著包好的禮物",
             "prompt": "a child holding a wrapped gift box next to an emptied piggy bank, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H06-gift"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小朋友先做了什麼，才有這份禮物？",
           "answer": [
@@ -1815,11 +1814,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H06-medal.webp",
             "alt": "滿頭大汗的小朋友跑完步，胸前掛著獎牌",
             "prompt": "a sweating child in sportswear proudly wearing a medal after running, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H06-medal"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小朋友流了很多汗，得到什麼？",
           "answer": [
@@ -1847,11 +1845,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H06-card.webp",
             "alt": "小朋友坐在桌前，用彩色筆畫好一張卡片",
             "prompt": "a child drawing a greeting card with colored pens at a desk, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H06-card"
+            "layout": "square-native"
           },
           "image_hint": "看圖：卡片是怎麼來的？",
           "answer": [

@@ -360,11 +360,10 @@
       "example_sentence": "古時候有些士兵離開家鄉，到遙遠的邊疆守衛。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/vocabulary/l02-01.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H02:d03c218f",
@@ -387,11 +386,10 @@
       "example_sentence": "考試前，我先摒除雜念，專心看題目。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/vocabulary/l02-03.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H02:2d2f2566",
@@ -401,11 +399,10 @@
       "example_sentence": "俗諺說：「早起的鳥兒有蟲吃。」",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/vocabulary/l02-04.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "簡編本逐字組合，整詞無條目，CF 2026-12-22 同意採用（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     },
     {
       "id": "word:115BG6H02:d845d6ef",
@@ -493,11 +490,10 @@
       "example_sentence": "弟弟覺得打雷聲很恐怖，趕快靠到媽媽身邊。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/vocabulary/l02-11.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H02:d1c40bc3",
@@ -520,11 +516,10 @@
       "example_sentence": "她的嗓音清亮，很適合朗讀詩歌。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson02/vocabulary/l02-13.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H02:8c71bb23",
@@ -618,10 +613,11 @@
       "idiom": "未老先衰",
       "definition": "還不到老年，體力精神就已衰頹。",
       "related_char": "衰",
-      "image": null,
+      "image": "idioms/未老先衰.webp",
       "status": "ready",
       "source": "115 教專 成語",
-      "image_pending": true
+      "image_layout": "square-contain",
+      "image_origin": "shared-illustration-index"
     },
     {
       "id": "idiom:115BG6H02:560e7d87",
@@ -1902,11 +1898,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H02-show.webp",
             "alt": "小朋友看著臺上很多人打鼓跳舞",
             "prompt": "children watching a lively stage performance with drummers and dancers, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H02-show"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小朋友在看什麼？場面熱不熱鬧？",
           "answer": [
@@ -1935,11 +1930,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H02-flower.webp",
             "alt": "女孩站在開滿各色花朵的山坡上",
             "prompt": "a girl enjoying a hillside covered with flowers of many colors, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H02-flower"
+            "layout": "square-native"
           },
           "image_hint": "看圖：山坡上有很多顏色，她在欣賞什麼？",
           "answer": [
@@ -1968,11 +1962,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H02-piano.webp",
             "alt": "男孩閉著眼睛聽姊姊彈鋼琴",
             "prompt": "a boy with closed eyes listening to his older sister playing the piano, music notes floating, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H02-piano"
+            "layout": "square-native"
           },
           "image_hint": "看圖：耳朵聽到了什麼聲音？",
           "answer": [

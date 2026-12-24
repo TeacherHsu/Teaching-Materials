@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG6H 六下補圖 72 張上線，三下、六下圖片全部補齊（→ main）
+<!-- AUTO-RESUME: none -->
+- 語詞 39、成語 6 張在 `apps/mandarin/public/assets/115BG6H/lesson01～09/` 的 `vocabulary/`、`idioms/`，短語 27 張在 `apps/mandarin/public/assets/phrases/115BG6H<課>-<英文>.webp`。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；語詞與成語已登記 [115BG6H 插圖索引](apps/mandarin/public/illustration-index/115BG6H.json)，三類都已接回課次 JSON。
+- 抽象詞多半畫例句情境，要和詞、解釋一起呈現；不適合單獨拿來考看圖猜詞（劉、唯、抑或、嗯、唷、號等）。
+- `mark_pending_images.py --volume 115BG6H --list` 已歸零；短語 27 題的選項沒有重複或答案標錯。
+- 驗證：`verify.mjs` 三組共 140 項通過、失敗 0、未驗證 0；9 課的圖都載得到，語詞、成語、短語頁 375px 無橫向捲動。沒有逐題做完，iPad 未實測。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 115BG3H 三下語詞圖 67 張上線，本冊語詞、成語、短語圖全部補齊（→ main）
 <!-- AUTO-RESUME: none -->
 - 新圖在 `apps/mandarin/public/assets/115BG3H/lesson01～12/vocabulary/`，各課 10、5、7、8、4、6、7、4、4、3、5、4 張。Codex 產圖、逐張檢查，CF 2026-12-24 定稿；已登記 [115BG3H 插圖索引](apps/mandarin/public/illustration-index/115BG3H.json) 與課次 JSON。
@@ -105,7 +112,7 @@
 - 六下第 1～9 課：登記共用插圖 171 張（語詞 103、成語 68）。依索引精確對詞與 SHA-256，171 張做成總覽看過。
 - 跨冊沿用：別冊已有同詞同義的圖，直接指過去，不複製、不重畫。三下 20 張（語詞 6、成語 14）、六下 3 張（經濟、出版、並駕齊驅）。登記在 `apps/mandarin/tools/dabutie/reused_illustrations.json`，`link_shared_illustrations.py` 會一起處理；成語圖路徑可寫 `/assets/<來源冊>/...`。
 - 重建腳本 `rebuild_115b_hanlin.sh` 改為兩冊都會自動登記共用圖（原本只有三下，六下重建會掉成語圖標記）。
-- 仍待產圖（等 CF 說可以用 Codex 額度）：三下語詞 117、成語 22、短語 36；六下語詞 39、成語 6、短語 27。清單：`python3 tools/dabutie/mark_pending_images.py --volume <冊> --list`。
+- （2026-12-24 已全部補齊，見最上方紀錄）當時仍待產圖（等 CF 說可以用 Codex 額度）：三下語詞 117、成語 22、短語 36；六下語詞 39、成語 6、短語 27。清單：`python3 tools/dabutie/mark_pending_images.py --volume <冊> --list`。
 - 課文情境圖（`story/`，六下 28 張、三下 15 張）網站目前沒有對應欄位，只供學習單與複習卷使用。
 - **上學期五冊沒有缺圖**：語詞 822、成語 346、短語 104 張全部已登記，檔案都在。若有電腦回報 G1、G3、G4、G6 上學期缺圖，先檢查找圖方式：上學期成語檔名帶編號或 `-fit`（例 `01_聞雞起舞.webp`、`01_難能可貴-fit.webp`），用 `<成語>.webp` 猜檔名，346 個只找得到 12 個。**一律讀課次 JSON 的 `idioms[].image`／`words[].image`，不要猜檔名。** 上學期也沒有 `illustration-index`，沒有索引不等於缺圖。
 - 守則更正（CF 2026-12-23 同意）：`AGENTS.md`／`CLAUDE.md` 第五節原寫「成語圖檔名就是成語」，改為一律查課次 JSON。
@@ -140,7 +147,7 @@
 - 來源：CF 裁定 114 大補帖不正確，這兩冊完全不讀 114。逐課來源檔在私有區 `~/mandarin-work/<冊>/source-115/`；步驟見 `apps/mandarin/docs/lesson-generation-workflow.md`「翰林三下、六下」。
 - 檢查：`tools/dabutie/check_textbook_source.py` 逐條比對 115 PDF；21 課另由未參與製作的審查者逐頁對照教專，問題已修。CF 2026-12-22 決定 15 項並核准兩冊，紀錄：`apps/mandarin/docs/review/2026-12-22-115b-hanlin-decisions.md`。
 - 網站共用修正：句型固定說法「條件、假設、目的」原本會把「無論……都……」「就算……也……」「為了……」講錯，已改寫（`src/activities/sentencePractice.js`）；已上線的四下第 4、10 課要等本分支合併才會更正。主旨頁與待審頁顯示合併段落；年級頁分組標題寫實際最後一課。
-- 圖片：CF 指示文字題先上線、圖片留位置，**等 CF 說 Codex 額度可以再產圖**。三下第 1～6 課已接 GitHub 共用圖 85 張（語詞 49、成語 36）。待補 441 張：三下語詞 123、成語 36、短語 36；六下語詞 144、成語 75、短語 27。
+- 圖片（2026-12-24 已全部補齊）：CF 指示文字題先上線、圖片留位置，**等 CF 說 Codex 額度可以再產圖**。三下第 1～6 課已接 GitHub 共用圖 85 張（語詞 49、成語 36）。待補 441 張：三下語詞 123、成語 36、短語 36；六下語詞 144、成語 75、短語 27。
   - 清單：`python3 tools/dabutie/mark_pending_images.py --volume 115BG3H --list`（六下換 115BG6H）。短語圖的畫面描述在 `phrase_builders[].rounds[].image.alt`／`prompt`。
   - 補圖：成語放 `public/assets/<冊>/lessonNN/idioms/<成語>.webp`、短語放 `public/assets/phrases/<slot>.webp`，再跑同一支腳本就會接回；語詞圖用 `scripts/fill_vocabulary_images.py` 或共用插圖索引，之後同樣重跑一次。
   - 缺圖時：語詞卡、成語卡留圖框；照樣造短語改顯示圖片描述，題目用語不叫學生看圖（`phraseBuilder.js` 的 `withoutPicture`）。

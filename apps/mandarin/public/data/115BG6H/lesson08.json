@@ -360,11 +360,10 @@
       "example_sentence": "媽媽常包水餃，包起來駕輕就熟。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson08/vocabulary/l08-01.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H08:3ad51f8d",
@@ -374,11 +373,10 @@
       "example_sentence": "爺爺很會說故事，生活小事信手拈來都很有趣。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson08/vocabulary/l08-02.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H08:2c8fa3cb",
@@ -466,11 +464,10 @@
       "example_sentence": "喝過阿嬤煮的紅豆湯，我死心塌地愛上這個味道。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson08/vocabulary/l08-09.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H08:3e650813",
@@ -506,11 +503,10 @@
       "example_sentence": "麵包師傅的手藝精湛，做出的麵包又香又軟。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson08/vocabulary/l08-12.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H08:715f85f7",
@@ -533,11 +529,10 @@
       "example_sentence": "讀完短文後，我用一句話說出它的要旨。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson08/vocabulary/l08-14.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H08:6716fa8f",
@@ -1804,11 +1799,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H08-milk.webp",
             "alt": "月曆旁邊，小朋友拿著一杯牛奶喝",
             "prompt": "a child drinking a glass of fresh milk beside a wall calendar with daily check marks and no numbers, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H08-milk"
+            "layout": "square-native"
           },
           "image_hint": "看圖：月曆每天打勾，小朋友做什麼？",
           "answer": [
@@ -1835,11 +1829,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H08-clothes.webp",
             "alt": "三個小朋友都穿著乾淨整齊的衣服",
             "prompt": "three children standing together all wearing clean neat clothes, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H08-clothes"
+            "layout": "square-native"
           },
           "image_hint": "看圖：幾個小朋友穿得怎麼樣？",
           "answer": [
@@ -1866,11 +1859,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H08-veggie.webp",
             "alt": "早、中、晚三份餐盤上都有青菜",
             "prompt": "three meal trays side by side, each with a portion of green vegetables, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H08-veggie"
+            "layout": "square-native"
           },
           "image_hint": "看圖：三個餐盤裡都有什麼？",
           "answer": [

@@ -347,11 +347,10 @@
       "example_sentence": "這件衣服太大了，請幫我換小一號。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson03/vocabulary/l03-03.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     },
     {
       "id": "word:115BG6H03:f37feffe",
@@ -491,11 +490,10 @@
       "example_sentence": "媽媽聽完我的計畫，點點頭說：「嗯，很好。」",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson03/vocabulary/l03-14.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
     }
   ],
   "word_meanings": [],
@@ -1523,11 +1521,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H03-desk.webp",
             "alt": "抽屜裡的文具和紙張亂成一團，小朋友皺著眉看",
             "prompt": "a child looking at a messy desk drawer with stationery and papers jumbled, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H03-desk"
+            "layout": "square-native"
           },
           "image_hint": "看圖：抽屜裡的東西排得怎麼樣？",
           "answer": [
@@ -1557,11 +1554,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H03-bridge.webp",
             "alt": "小朋友走在搖搖晃晃的小木橋上，張開雙手保持平衡",
             "prompt": "a child walking carefully on a small wobbly wooden plank bridge in a playground, arms spread for balance, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG6H03-bridge"
+            "layout": "square-native"
           },
           "image_hint": "看圖：腳下的木板會怎麼樣？走起來呢？",
           "answer": [
@@ -1591,11 +1587,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H03-bag.webp",
             "alt": "小朋友用兩手提著一大袋書，身體歪向一邊，表情吃力",
             "prompt": "a child struggling to lift a cloth tote bag full of thick books with both hands, body leaning, effortful expression, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H03-bag"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小朋友用什麼動作拿袋子？看起來輕鬆嗎？",
           "answer": [

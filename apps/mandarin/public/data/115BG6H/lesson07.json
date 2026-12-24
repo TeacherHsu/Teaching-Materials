@@ -412,11 +412,10 @@
       "example_sentence": "裁判秉持公平的原則，判定比賽結果。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson07/vocabulary/l07-06.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H07:4aa22b4c",
@@ -426,11 +425,10 @@
       "example_sentence": "弟弟好像有與生俱來的節奏感，聽到音樂就打拍子。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson07/vocabulary/l07-07.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H07:0131f31c",
@@ -440,11 +438,10 @@
       "example_sentence": "小貓誕生後，貓媽媽細心的照顧牠們。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson07/vocabulary/l07-08.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H07:31c272fd",
@@ -519,11 +516,10 @@
       "example_sentence": "在畫畫這個領域，她學到了很多新技巧。",
       "example_status": "approved",
       "level": "basic",
-      "image": null,
+      "image": "/assets/115BG6H/lesson07/vocabulary/l07-14.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
     },
     {
       "id": "word:115BG6H07:376e4431",
@@ -1762,11 +1758,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H07-room.webp",
             "alt": "一間很大的教室，桌椅之間有很多走路的空間",
             "prompt": "a large spacious classroom with wide aisles between desks, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H07-room"
+            "layout": "square-native"
           },
           "image_hint": "看圖：這間教室大不大？走起來擠嗎？",
           "answer": [
@@ -1795,11 +1790,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H07-lamp.webp",
             "alt": "書桌上的檯燈亮亮的，照著打開的書本",
             "prompt": "a bright desk lamp lighting up an open book on a desk, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H07-lamp"
+            "layout": "square-native"
           },
           "image_hint": "看圖：檯燈照出來的光怎麼樣？",
           "answer": [
@@ -1828,11 +1822,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG6H07-pillow.webp",
             "alt": "小朋友抱著蓬鬆的枕頭，臉頰陷進枕頭裡，笑得很舒服",
             "prompt": "a child hugging a big fluffy soft pillow, cheek sinking into it, smiling comfortably, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG6H07-pillow"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小朋友抱著什麼？摸起來怎麼樣？",
           "answer": [
