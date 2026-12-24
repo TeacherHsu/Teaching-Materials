@@ -120,3 +120,11 @@ def test_pick_lookalike_rows_takes_first_three_rows_and_ignores_template_residue
 def test_pick_lookalike_rows_rejects_vocabulary_tables():
     assert pick_lookalike_rows([["2.", "1.", "生字"], ["甲", "乙", ""], ["甲", "本課語詞"]]) is None
     assert pick_lookalike_rows([["1."], ["甲"]]) is None
+
+
+def test_pick_lookalike_rows_accepts_auto_numbered_table_without_label_text():
+    rows = [["", "", ""], ["", "甲", "乙", "", "丙", "丁"], ["", "：甲例", "：乙例", "", "：丙例", "：丁例"]]
+    assert pick_lookalike_rows(rows) == rows
+    # 沒有組號時條件要嚴：例詞沒有「：」或字列不是單字，都不能當成字形辨別表
+    assert pick_lookalike_rows([[""], ["甲", "乙"], ["甲例", "乙例"]]) is None
+    assert pick_lookalike_rows([[""], ["語詞", "乙"], ["：甲例", "：乙例"]]) is None
