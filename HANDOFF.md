@@ -2,6 +2,12 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ AI 說明檔只留一份正本（PR 11，`claude/slim-ai-instructions` → main）
+<!-- AUTO-RESUME: none -->
+- 兩個 `CLAUDE.md` 只剩一行 `@AGENTS.md`，**規則一律改 `AGENTS.md`**。手動讀檔時看到這一行，要接著讀同資料夾的 `AGENTS.md`。
+- 根目錄 `AGENTS.md` 第五節合併重複說明；CF 指示補回「新成語圖用成語本身當檔名」與「沒有 `illustration-index` 不等於缺圖」。
+- `check-agent-rules`（`CLAUDE.md` 匯入、`src/` 無 `force-cache`）與共用插圖索引檢查併入 `.github/scripts/verify.mjs`，不另開 workflow。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 舊交接紀錄移到封存檔（`chore/archive-handoff`）
 <!-- AUTO-RESUME: none -->
 - 2026-12-09 以前的紀錄逐字移到 `HANDOFF-ARCHIVE.md`，內容與順序未改；格式範本留在本檔最後。目的是減少 AI 每次開工讀取的量。

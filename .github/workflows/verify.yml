@@ -33,6 +33,6 @@ jobs:
       - name: 安裝套件
         run: |
           npm ci --prefix apps/mandarin
-          python -m pip install --quiet pytest lxml
+          python -m pip install --quiet pytest lxml Pillow
       - name: 完工驗證
         run: node .github/scripts/verify.mjs

@@ -40,7 +40,7 @@ const NEEDS_PASSWORD = {
 };
 const SKIPPED_ITSELF = { pattern: /⏭|⚠[^\n]*(跳過|略過)|[1-9]\d* skipped/, reason: '部分內容自行略過，缺教室密碼、私有資料或 macOS 工具' };
 const NEEDS_DICTIONARY = { pattern: /找不到讀音表或簡編本詞庫|找不到簡編本詞庫/, reason: '需要家中 Mac 的本機字典' };
-const NEEDS_PYTHON_PACKAGE = { pattern: /No module named '?(pytest|lxml)/, reason: '這台電腦沒有安裝 pytest 或 lxml' };
+const NEEDS_PYTHON_PACKAGE = { pattern: /No module named '?(pytest|lxml|PIL)/, reason: '這台電腦沒有安裝 pytest、lxml 或 Pillow' };
 
 const results = [];
 
@@ -88,6 +88,10 @@ if (groups.includes('web')) {
     async () => { if (await npm('build')) await npm('check-dist'); },
     () => npm('validate'),
     () => npm('check-workflow'),
+    () => npm('check-agent-rules'),
+    () => python('共用插圖索引', ['apps/mandarin/scripts/validate_shared_illustrations.py'], {
+      unverifiedWhen: IN_CI ? [] : [NEEDS_PYTHON_PACKAGE],
+    }),
     async () => {
       const { classroomPassword } = await import('../../apps/mandarin/scripts/classroom-password.mjs');
       if (classroomPassword()) await npm('check-evidence');

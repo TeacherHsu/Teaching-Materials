@@ -18,7 +18,7 @@ PR 會自動跑同一支腳本。施工途中可用 `--only=web`、`--only=games
 - **未驗證**：這台電腦缺教室密碼或本機字典。照實列給 CF，不可寫成通過。不可向 CF 索取密碼，也不可把密碼寫進任何檔案或 GitHub 設定。
 - 題庫與課次不同步：用該遊戲 README 的產生器重產，不要手改 `data/*.js`。
 
-有動到共用插圖或插圖索引，另跑 `python3 apps/mandarin/scripts/validate_shared_illustrations.py`（需 Pillow）。
+共用插圖索引、`CLAUDE.md` 只匯入 `AGENTS.md`、`src/` 不可用 `force-cache`，也都包含在這支腳本裡。插圖檢查需要 Pillow，沒有安裝會列為「未驗證」。
 
 ## 2. 實際操作
 
