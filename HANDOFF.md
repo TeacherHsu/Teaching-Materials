@@ -1,5 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 更新 115A 過期的證據句雜湊，檢查涵蓋全部欄位（PR 12，`fix/evidence-115a` → main）
+<!-- AUTO-RESUME: none -->
+- 原因：先前斷句改動（ce39b494）把句末「」」歸回前一句，只更新了情境探索的雜湊；其餘 194 處仍是舊值。句子位置沒變，學生看到的畫面不受影響。
+- 改了 22 個 `115AG*` 課次 JSON 的 `sha`，教材文字未動。
+- `tools/reading_evidence.mjs`、`scripts/check-all-evidence.mjs` 原本只查選擇題，現在也查問答、討論、段落大意、聽力、解碼等欄位。**之後改斷句，要重跑 `check-all-evidence.mjs`。**
+- 驗證：家中 Mac 完整驗證全過，4,204 個雜湊全數對上。沒有開瀏覽器逐課看。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 二下第 12 課補 4 組形似字（`feat/g2b-l12-lookalikes` → main）
 <!-- AUTO-RESUME: none -->
 - 補第 1～4 組（主王玉、免兔、樂藥、浪狼娘），來源大補帖 04 形音輕鬆學，已對過原頁影像。第 12 課現有 7 組。
