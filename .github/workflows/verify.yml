@@ -1,0 +1,38 @@
+name: verify
+
+# PR 階段的完工驗證，在合併（＝上線）之前擋下壞掉的改動。
+# 只檢查、不部署；部署仍由 pages.yml 負責。
+# 檢查內容寫在 .github/scripts/verify.mjs，本機與 AI 用同一支，不要在這裡另外加步驟。
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: apps/mandarin/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 安裝套件
+        run: |
+          npm ci --prefix apps/mandarin
+          python -m pip install --quiet pytest lxml
+      - name: 完工驗證
+        run: node .github/scripts/verify.mjs
