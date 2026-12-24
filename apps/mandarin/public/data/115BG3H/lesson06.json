@@ -1397,11 +1397,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H06-grandma.webp",
             "alt": "一隻小貓瞇著眼睛坐在奶奶懷裡",
             "prompt": "a content cat with half-closed eyes sitting in a grandmother's lap, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H06-grandma"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小貓在誰的懷裡？牠覺得怎麼樣？",
           "answer": [
@@ -1429,11 +1428,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H06-bench.webp",
             "alt": "兩個小朋友坐在公園長椅上大笑",
             "prompt": "two children laughing happily on a park bench, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H06-bench"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他們坐在哪裡？臉上是什麼表情？",
           "answer": [
@@ -1461,11 +1459,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H06-piano.webp",
             "alt": "一個小朋友坐在鋼琴前面看著琴譜練習",
             "prompt": "a child sitting at a piano, looking closely at sheet music and practicing, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H06-piano"
+            "layout": "square-native"
           },
           "image_hint": "看圖：她坐在哪裡？她練琴時認不認真？",
           "answer": [

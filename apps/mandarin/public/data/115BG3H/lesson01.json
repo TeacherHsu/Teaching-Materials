@@ -1533,11 +1533,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H01-eat.webp",
             "alt": "一個小朋友摸著圓圓的肚子，面前還有一碗飯",
             "prompt": "a child holding a full round tummy, a bowl of rice still on the table in front, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H01-eat"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他吃飽了，碗裡的東西怎麼了？",
           "answer": [
@@ -1566,11 +1565,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H01-kick.webp",
             "alt": "一顆球卡在椅子下面，小朋友用腳踢",
             "prompt": "a ball stuck under a chair while a child tries to kick it, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H01-kick"
+            "layout": "square-native"
           },
           "image_hint": "看圖：球卡在哪裡？踢得動嗎？",
           "answer": [
@@ -1599,11 +1597,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H01-pot.webp",
             "alt": "一個很大的鍋子，小朋友用雙手也拿不動",
             "prompt": "a very big heavy pot on the floor, a child trying to lift it with both hands without success, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H01-pot"
+            "layout": "square-native"
           },
           "image_hint": "看圖：鍋子很重，他拿得動嗎？",
           "answer": [

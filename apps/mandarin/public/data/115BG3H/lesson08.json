@@ -1634,11 +1634,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H08-riceball.webp",
             "alt": "一個小朋友用手捏出剛剛好大小的飯糰",
             "prompt": "a child shaping a medium sized rice ball with both hands, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H08-riceball"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他手裡捏的東西大小怎麼樣？",
           "answer": [
@@ -1667,11 +1666,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H08-walk.webp",
             "alt": "一個小朋友用穩穩的速度走在路上",
             "prompt": "a child walking calmly at a steady pace on a sidewalk, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H08-walk"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他走路的速度怎麼樣？",
           "answer": [
@@ -1685,7 +1683,7 @@
             "prompt": "哪一個比較適合這張圖片？",
             "options": [
               {
-                "text": "捏出不大不小的飯糰",
+                "text": "踏著不快不慢的腳步",
                 "correct": true,
                 "feedback": "對！踏著不快不慢的腳步。"
               },
@@ -1700,11 +1698,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H08-water.webp",
             "alt": "阿嬤端來一杯溫度剛好的開水",
             "prompt": "a grandmother bringing a glass of warm water on a small tray, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H08-water"
+            "layout": "square-native"
           },
           "image_hint": "看圖：阿嬤端來的水溫度怎麼樣？",
           "answer": [

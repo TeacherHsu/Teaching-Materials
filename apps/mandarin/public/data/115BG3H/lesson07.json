@@ -1498,11 +1498,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H07-peek.webp",
             "alt": "一個小朋友一直回頭看桌上包好的禮物",
             "prompt": "a child glancing back again and again at a wrapped gift box on a table, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H07-peek"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他的眼睛一直往哪裡瞧？",
           "answer": [
@@ -1516,7 +1515,7 @@
             "prompt": "哪一個比較適合這張圖片？",
             "options": [
               {
-                "text": "忍不住喝了兩口",
+                "text": "忍不住看了三眼",
                 "correct": true,
                 "feedback": "對！忍不住看了三眼。"
               },
@@ -1531,11 +1530,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H07-drink.webp",
             "alt": "一個口渴的小朋友捧著果汁杯喝",
             "prompt": "a thirsty child holding a glass of fruit juice and drinking, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H07-drink"
+            "layout": "square-native"
           },
           "image_hint": "看圖：果汁好香，他做了什麼？",
           "answer": [
@@ -1554,7 +1552,7 @@
                 "feedback": "對！忍不住喝了兩口。"
               },
               {
-                "text": "忍不住喝了兩口",
+                "text": "忍不住看了三眼",
                 "correct": false,
                 "feedback": "圖裡的小朋友已經把果汁喝進嘴裡了。"
               }
@@ -1564,11 +1562,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H07-laugh.webp",
             "alt": "一個小朋友看到小狗戴著帽子，笑了出來",
             "prompt": "a child laughing at a puppy wearing a tiny hat, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H07-laugh"
+            "layout": "square-native"
           },
           "image_hint": "看圖：看到小狗的樣子，他有什麼反應？",
           "answer": [

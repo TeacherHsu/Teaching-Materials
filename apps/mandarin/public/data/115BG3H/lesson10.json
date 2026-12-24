@@ -1391,11 +1391,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H10-look.webp",
             "alt": "一個小朋友彎著腰，一直盯著魚缸裡的小魚",
             "prompt": "a child bending down and staring closely at a small fish tank, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H10-look"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他的眼睛在做什麼？",
           "answer": [
@@ -1408,7 +1407,7 @@
             "prompt": "哪一個比較適合這張圖片？",
             "options": [
               {
-                "text": "聞了又聞",
+                "text": "瞧了又瞧",
                 "correct": true,
                 "feedback": "對！瞧了又瞧。"
               },
@@ -1423,11 +1422,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H10-smell.webp",
             "alt": "一個小朋友把鼻子湊近花朵",
             "prompt": "a child putting their nose close to a flower again and again, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H10-smell"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他的鼻子在做什麼？",
           "answer": [
@@ -1455,11 +1453,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H10-wipe.webp",
             "alt": "一個小朋友拿著抹布反覆擦窗戶",
             "prompt": "a child wiping a window pane repeatedly with a cloth, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H10-wipe"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他手上拿著什麼？做什麼？",
           "answer": [

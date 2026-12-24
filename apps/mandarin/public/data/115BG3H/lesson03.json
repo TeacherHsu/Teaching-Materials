@@ -1389,11 +1389,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H03-piano.webp",
             "alt": "一個小朋友彈鋼琴，音符飄出來",
             "prompt": "a child playing the piano with musical notes floating out, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H03-piano"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他在彈什麼？聽起來怎麼樣？",
           "answer": [
@@ -1423,11 +1422,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H03-paint.webp",
             "alt": "一個小朋友在紙上畫彩色的花",
             "prompt": "a child painting colorful flowers on paper, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H03-paint"
+            "layout": "square-native"
           },
           "image_hint": "看圖：紙上畫了什麼？",
           "answer": [
@@ -1457,11 +1455,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H03-sing.webp",
             "alt": "一個小朋友拿著麥克風唱歌，大家微笑著聽",
             "prompt": "a child singing into a microphone while others listen and smile, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H03-sing"
+            "layout": "square-native"
           },
           "image_hint": "看圖：她在做什麼？大家喜歡嗎？",
           "answer": [

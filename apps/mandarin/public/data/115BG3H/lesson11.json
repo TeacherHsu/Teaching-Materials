@@ -1469,11 +1469,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H11-wash.webp",
             "alt": "弟弟滿手泥巴，站在水龍頭前洗手",
             "prompt": "a little boy with muddy hands washing them at a tap, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H11-wash"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他的手怎麼了？只好做什麼？",
           "answer": [
@@ -1501,11 +1500,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H11-umbrella.webp",
             "alt": "下雨天，妹妹撐著傘走路",
             "prompt": "a little girl walking in the rain holding an umbrella, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H11-umbrella"
+            "layout": "square-native"
           },
           "image_hint": "看圖：天氣怎麼樣？妹妹只好做什麼？",
           "answer": [
@@ -1533,11 +1531,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H11-rest.webp",
             "alt": "哥哥腳踝貼著藥布，坐在椅子上",
             "prompt": "an older boy sitting on a chair resting his bandaged ankle, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H11-rest"
+            "layout": "square-native"
           },
           "image_hint": "看圖：哥哥的腳怎麼了？只好做什麼？",
           "answer": [

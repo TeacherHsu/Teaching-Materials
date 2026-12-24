@@ -1461,11 +1461,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H04-melon.webp",
             "alt": "桌上放著一顆很圓的大西瓜",
             "prompt": "one big round watermelon on a table, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H04-melon"
+            "layout": "square-native"
           },
           "image_hint": "看圖：西瓜是什麼形狀？",
           "answer": [
@@ -1493,11 +1492,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H04-giraffe.webp",
             "alt": "一隻很高的長頸鹿站在小樹旁邊",
             "prompt": "a very tall giraffe standing next to a small tree, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H04-giraffe"
+            "layout": "square-native"
           },
           "image_hint": "看圖：長頸鹿和樹比起來怎麼樣？",
           "answer": [
@@ -1525,11 +1523,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H04-train.webp",
             "alt": "一列有很多節車廂的玩具火車",
             "prompt": "a toy train with many cars forming a long line, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H04-train"
+            "layout": "square-native"
           },
           "image_hint": "看圖：火車有很多節，看起來怎麼樣？",
           "answer": [

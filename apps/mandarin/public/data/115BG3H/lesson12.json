@@ -1703,11 +1703,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H12-shrink.webp",
             "alt": "童話裡的小女孩喝下飲料後變得很小",
             "prompt": "a storybook girl drinking from a small bottle and becoming tiny next to a table leg, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H12-shrink"
+            "layout": "square-native"
           },
           "image_hint": "看圖：喝了以後，身體怎麼了？",
           "answer": [
@@ -1737,11 +1736,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H12-balloon.webp",
             "alt": "小朋友用力吹氣球，氣球鼓起來",
             "prompt": "a child blowing up a balloon that is getting bigger, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H12-balloon"
+            "layout": "square-native"
           },
           "image_hint": "看圖：他對氣球做什麼？氣球怎麼了？",
           "answer": [
@@ -1771,11 +1769,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H12-light.webp",
             "alt": "小朋友按下牆上的開關，電燈亮起來",
             "prompt": "a child pressing a wall switch and a lamp lighting up, white background, soft low-saturation colors, one clear subject, no text",
-            "layout": "square-native",
-            "slot": "115BG3H12-light"
+            "layout": "square-native"
           },
           "image_hint": "看圖：按下開關後，電燈怎麼了？",
           "answer": [

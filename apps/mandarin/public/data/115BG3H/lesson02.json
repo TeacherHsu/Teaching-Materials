@@ -1348,11 +1348,10 @@
       "rounds": [
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H02-swim.webp",
             "alt": "一條小魚在魚缸裡游過來又游過去",
             "prompt": "a small fish swimming back and forth in a fish tank, dotted path, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H02-swim"
+            "layout": "square-native"
           },
           "image_hint": "看圖：小魚在做什麼？",
           "answer": [
@@ -1381,11 +1380,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H02-fly.webp",
             "alt": "一隻蝴蝶在花叢中飛過來飛過去",
             "prompt": "a butterfly fluttering back and forth among flowers, dotted flight path, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H02-fly"
+            "layout": "square-native"
           },
           "image_hint": "看圖：蝴蝶在做什麼？",
           "answer": [
@@ -1414,11 +1412,10 @@
         },
         {
           "image": {
-            "src": null,
+            "src": "/assets/phrases/115BG3H02-jump.webp",
             "alt": "一隻兔子在草地上跳過來跳過去",
             "prompt": "a rabbit hopping back and forth on grass, dotted hop arcs, white background, soft low-saturation colors, no text",
-            "layout": "square-native",
-            "slot": "115BG3H02-jump"
+            "layout": "square-native"
           },
           "image_hint": "看圖：兔子在做什麼？",
           "answer": [
