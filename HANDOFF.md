@@ -1,5 +1,11 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ AI 說明檔只留一份正本（PR 11，`claude/slim-ai-instructions` → main）
+<!-- AUTO-RESUME: none -->
+- 兩個 `CLAUDE.md` 只剩一行 `@AGENTS.md`，**規則一律改 `AGENTS.md`**。手動讀檔時看到這一行，要接著讀同資料夾的 `AGENTS.md`。
+- 根目錄 `AGENTS.md` 第五節合併重複說明；CF 指示補回「新成語圖用成語本身當檔名」與「沒有 `illustration-index` 不等於缺圖」。
+- `check-agent-rules`（`CLAUDE.md` 匯入、`src/` 無 `force-cache`）與共用插圖索引檢查併入 `.github/scripts/verify.mjs`，不另開 workflow。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 新增 verify skill 與 PR 自動檢查（PR 13，`ci/pr-checks-verify-skill` → main）
 <!-- AUTO-RESUME: none -->
 - 完工驗證統一跑 `node .github/scripts/verify.mjs`（可加 `--only=web`、`games`、`import`）；步驟與瀏覽器檢查見 `.claude/skills/verify/SKILL.md`。
