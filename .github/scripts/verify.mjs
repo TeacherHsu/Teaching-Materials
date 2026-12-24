@@ -38,7 +38,7 @@ const NEEDS_PASSWORD = {
   pattern: /local classroom credential is required|local password required|需要教室密碼/,
   reason: '需要教室密碼',
 };
-const SKIPPED_ITSELF = { pattern: /⏭|⚠[^\n]*(跳過|略過)/, reason: '部分內容自行略過，缺教室密碼或私有資料' };
+const SKIPPED_ITSELF = { pattern: /⏭|⚠[^\n]*(跳過|略過)|[1-9]\d* skipped/, reason: '部分內容自行略過，缺教室密碼、私有資料或 macOS 工具' };
 const NEEDS_DICTIONARY = { pattern: /找不到讀音表或簡編本詞庫|找不到簡編本詞庫/, reason: '需要家中 Mac 的本機字典' };
 const NEEDS_PYTHON_PACKAGE = { pattern: /No module named '?(pytest|lxml)/, reason: '這台電腦沒有安裝 pytest 或 lxml' };
 
