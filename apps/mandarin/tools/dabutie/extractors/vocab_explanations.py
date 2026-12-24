@@ -213,7 +213,15 @@ def pick_lookalike_rows(cell_texts: list[list[str]]) -> list[list[str]] | None:
     if len(cell_texts) < 3:
         return None
     labels = [c.strip() for c in cell_texts[0] if c.strip()]
-    if not labels or not all(LABEL_CELL.match(c) for c in labels):
+    if not labels:
+        # 組號用 Word 自動編號，儲存格抽不到文字（2026-12-24：二下第 12 課第 1～4 組因此漏掉，
+        # 也沒有任何提示）。改看後兩列：全是單字，且每個例詞都以「：」開頭，才認定是字形辨別表。
+        chars = [c.strip() for c in cell_texts[1] if c.strip()]
+        defs = [c.strip() for c in cell_texts[2] if c.strip()]
+        if len(chars) >= 2 and len(chars) == len(defs) and all(len(c) == 1 for c in chars) and all(d[0] in "：:" for d in defs):
+            return cell_texts[:3]
+        return None
+    if not all(LABEL_CELL.match(c) for c in labels):
         return None
     return cell_texts[:3]
 

@@ -1,5 +1,11 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 二下第 12 課補 4 組形似字（`feat/g2b-l12-lookalikes` → main）
+<!-- AUTO-RESUME: none -->
+- 補第 1～4 組（主王玉、免兔、樂藥、浪狼娘），來源大補帖 04 形音輕鬆學，已對過原頁影像。第 12 課現有 7 組。
+- 原因：該表組號用 Word 自動編號，儲存格是空的，抽取器無聲略過。已修 `extractors/vocab_explanations.py` 並加測試；一下、二下 24 課重抽比對，只有這課有差。
+- 重產形似字跑酷、敲冰找錯字 `G2B2`，各多 3 題（玉兔、搗藥、姑娘）；復古街機快取參數 `20261224f`。
+
 ## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 115B 五冊內容審查完成，CF 2026-12-24 核准，已合併 main
 <!-- AUTO-RESUME: none -->
 - 57 課逐課審查，對照表與取捨見 `apps/mandarin/docs/review/2026-12-23-115b-content-review.md`。
