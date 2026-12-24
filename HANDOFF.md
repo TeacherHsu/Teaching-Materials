@@ -1,5 +1,12 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 新增 verify skill 與 PR 自動檢查（PR 13，`ci/pr-checks-verify-skill` → main）
+<!-- AUTO-RESUME: none -->
+- 完工驗證統一跑 `node .github/scripts/verify.mjs`（可加 `--only=web`、`games`、`import`）；步驟與瀏覽器檢查見 `.claude/skills/verify/SKILL.md`。
+- 之後每個 PR 會自動跑同一支腳本（`.github/workflows/verify.yml`），只檢查、不發布。直接推 main 不會觸發。
+- **PR 綠燈不代表全部查過**：GitHub 沒有教室密碼、私有字典與 macOS 工具，課文外洩檢查等項目會列為「未驗證」，合併教材改動前要在家中 Mac 跑一次。
+- `test_volumes.py` 有一支測試需要 macOS 的 `textutil`，沒有時改為略過。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 更新 115A 過期的證據句雜湊，檢查涵蓋全部欄位（PR 12，`fix/evidence-115a` → main）
 <!-- AUTO-RESUME: none -->
 - 原因：先前斷句改動（ce39b494）把句末「」」歸回前一句，只更新了情境探索的雜湊；其餘 194 處仍是舊值。句子位置沒變，學生看到的畫面不受影響。
