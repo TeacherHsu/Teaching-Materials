@@ -2,6 +2,10 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：🚧 施工中：115BG3H 第 7～12 課語詞圖 50 張放入共用插圖
+<!-- AUTO-RESUME: none -->
+- 範圍：`apps/mandarin/public/assets/115BG3H/lesson07～12/`、`public/illustration-index/115BG3H.json`、`public/data/115BG3H/`。其他人請先不要動這三處。
+
 ## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ AI 說明檔只留一份正本（PR 11，`claude/slim-ai-instructions` → main）
 <!-- AUTO-RESUME: none -->
 - 兩個 `CLAUDE.md` 只剩一行 `@AGENTS.md`，**規則一律改 `AGENTS.md`**。手動讀檔時看到這一行，要接著讀同資料夾的 `AGENTS.md`。
