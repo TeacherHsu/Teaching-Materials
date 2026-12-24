@@ -1,4 +1,5 @@
 """冊別設定（volumes.py）：每冊的大補帖資料夾對照。用合成資料夾，不依賴大補帖原文。"""
+import shutil
 import pytest
 
 import import_lesson
@@ -73,6 +74,7 @@ def test_g3_layout_unchanged_default(tmp_path):
     assert source_folder(tmp_path, None, "idioms").name == "PDF"
 
 
+@pytest.mark.skipif(shutil.which("textutil") is None, reason="需要 macOS 的 textutil（匯入流程只在家中 Mac 執行）")
 def test_characters_doc_source_reports_missing_not_crash(tmp_path):
     import extractors.characters as ex_characters
     vol = get_volume("115BG1H")

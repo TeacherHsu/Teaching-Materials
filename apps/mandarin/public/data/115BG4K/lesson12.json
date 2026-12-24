@@ -316,14 +316,17 @@
       "id": "word:115BG4K12:21716f4c",
       "word": "筋斗雲",
       "zhuyin": "ㄐㄧㄣ ㄉㄡˇ ㄩㄣˊ",
-      "meaning": "西遊記中，孫悟空飛行時所乘的雲",
+      "meaning": "《西遊記》中，孫悟空飛行時所乘的雲",
       "example_sentence": "孫悟空一翻身，就跳上筋斗雲飛走了。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson12/vocabulary/l12-02.webp",
       "status": "ready",
       "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
-      "zhuyin_source": "簡編本詞＋字（待 CF 確認）：簡編本有「筋斗」ㄐㄧㄣ ㄉㄡˇ，「雲」只有一讀"
+      "zhuyin_source": "簡編本詞＋字（待 CF 確認）：簡編本有「筋斗」ㄐㄧㄣ ㄉㄡˇ，「雲」只有一讀",
+      "meaning_original": "西遊記中，孫悟空飛行時所乘的雲",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG4K12:4d9c6825",
@@ -416,14 +419,17 @@
       "id": "word:115BG4K12:a7160416",
       "word": "齊天大聖",
       "zhuyin": "ㄑㄧˊ ㄊㄧㄢ ㄉㄚˋ ㄕㄥˋ",
-      "meaning": "西遊記中美猴王 孫悟空的稱號",
+      "meaning": "《西遊記》中美猴王孫悟空的稱號",
       "example_sentence": "孫悟空給自己取了一個響亮的名號，叫作齊天大聖。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson12/vocabulary/l12-09.webp",
       "status": "ready",
       "source": "dabutie:05詞語解釋（生字詞語＋課文詞語）／06字音字形",
-      "zhuyin_source": "簡編本逐字＋詞（待 CF 確認）：簡編本有「大聖」ㄉㄚˋ ㄕㄥˋ；「齊」本課生字已判 ㄑㄧˊ（齊等義）；「大」ㄉㄞˋ 簡編本只用於「大夫」"
+      "zhuyin_source": "簡編本逐字＋詞（待 CF 確認）：簡編本有「大聖」ㄉㄚˋ ㄕㄥˋ；「齊」本課生字已判 ㄑㄧˊ（齊等義）；「大」ㄉㄞˋ 簡編本只用於「大夫」",
+      "meaning_original": "西遊記中美猴王 孫悟空的稱號",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG4K12:f0175274",
@@ -459,7 +465,7 @@
       "word": "形影不離",
       "zhuyin": "ㄒㄧㄥˊ ㄧㄥˇ ㄅㄨˋ ㄌㄧˊ",
       "meaning": "形容關係親密，無時無刻不在一起",
-      "example_sentence": "我和同桌是好朋友，上學、下課都形影不離。",
+      "example_sentence": "我和小安是好朋友，上學、下課都形影不離。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson12/vocabulary/l12-12.webp",
@@ -472,7 +478,7 @@
       "word": "曾幾何時",
       "zhuyin": "ㄘㄥˊ ㄐㄧˇ ㄏㄜˊ ㄕˊ",
       "meaning": "時間沒過多久，有感慨之意",
-      "example_sentence": "曾幾何時，這棵小樹苗已經長得比屋頂還高了。",
+      "example_sentence": "這家小店本來天天客滿，曾幾何時，已經關門不做了。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
@@ -501,7 +507,7 @@
       "word": "洋洋得意",
       "zhuyin": "ㄧㄤˊ ㄧㄤˊ ㄉㄜˊ ㄧˋ",
       "meaning": "十分得意的樣子",
-      "example_sentence": "他考了一百分，洋洋得意的把考卷拿給大家看。",
+      "example_sentence": "弟弟第一次自己綁好鞋帶，洋洋得意的秀給大家看。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG4K/lesson12/vocabulary/l12-15.webp",
@@ -625,7 +631,7 @@
     {
       "id": "idiom_sentence:115BG4K12:不修邊幅:6d91eec1",
       "idiom_id": "idiom:115BG4K12:09f2e376",
-      "rewritten": "那位老科學家總是不修邊幅，頭髮亂亂的，可是一談到實驗就眼睛發亮。",
+      "rewritten": "老科學家不修邊幅，頭髮亂亂的，做起實驗卻非常細心。",
       "status": "approved",
       "source": "dabutie:04生字延伸成語（國小國語4下生字延伸成語.doc）"
     },
@@ -750,7 +756,7 @@
       "guide": "教師先假設某種情境，再請學生聯想，隔了一段時間後，可能有什麼改變，並用「曾幾何時」把對事物改變的感慨寫出來。",
       "analysis": "",
       "examples": [
-        "曾幾何時，這條小路已經鋪上了新的柏油。",
+        "去年這裡還是一片草地，曾幾何時，已經蓋滿了房子。",
         "曾幾何時，我已經從一年級的小朋友，變成四年級的學生了。"
       ],
       "examples_status": "approved",
@@ -1037,7 +1043,7 @@
       "id": "reading_question:115BG4K12:ec19528d",
       "stem": "你覺得如來佛是個怎麼樣的人？請從課文裡找理由。",
       "strategy_tag": "詮釋整合",
-      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空自己認輸。",
+      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空知道自己沒那麼厲害。",
       "status": "approved",
       "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）",
       "free_response": true
@@ -1196,8 +1202,8 @@
       "question": "孫悟空做到什麼事，就能得到天宮？",
       "options": [
         "從如來佛的手掌飛出去",
-        "打贏玉皇大帝",
-        "學會七十二變"
+        "在比武的時候打贏玉皇大帝",
+        "一個晚上就學會七十二變"
       ],
       "answer": "從如來佛的手掌飛出去",
       "status": "approved",
@@ -1633,18 +1639,15 @@
           "吃",
           "著",
           "蘋果"
+        ],
+        [
+          "靜靜",
+          "看",
+          "著",
+          "蘋果"
         ]
       ],
       "semantic_rejects": [
-        {
-          "chunks": [
-            "靜靜",
-            "看",
-            "著",
-            "蘋果"
-          ],
-          "feedback": "順序對了。想一想：「看著蘋果」說得通嗎？「靜靜」適合用在這個動作上嗎？"
-        },
         {
           "chunks": [
             "靜靜",
@@ -1841,9 +1844,9 @@
                 "feedback": "對！小朋友輕輕抱著小貓。"
               },
               {
-                "text": "輕輕吃著小貓",
+                "text": "輕輕抱著蘋果",
                 "correct": false,
-                "feedback": "小貓不能吃；圖裡的小朋友是在抱著小貓。"
+                "feedback": "圖裡的小朋友抱的是小貓，不是蘋果。"
               }
             ]
           },
@@ -1957,6 +1960,11 @@
           "星星",
           "般的",
           "眼睛"
+        ],
+        [
+          "彩虹",
+          "般的",
+          "雲朵"
         ]
       ],
       "semantic_rejects": [
@@ -1975,14 +1983,6 @@
             "眼睛"
           ],
           "feedback": "順序對了。不過「眼睛」和「棉花」好像沒有相像的地方，想一想它們哪裡一樣。"
-        },
-        {
-          "chunks": [
-            "彩虹",
-            "般的",
-            "雲朵"
-          ],
-          "feedback": "順序對了。不過「雲朵」和「彩虹」好像沒有相像的地方，想一想它們哪裡一樣。"
         },
         {
           "chunks": [
@@ -2079,7 +2079,7 @@
     {
       "id": "discussion_question:115BG4K12:ec19528d",
       "stem": "你覺得如來佛是個怎麼樣的人？請從課文裡找理由。",
-      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空自己認輸。",
+      "answer_hint": "自由回答，例如：我覺得如來佛很有智慧，因為他沒有硬打，而是用比賽讓孫悟空知道自己沒那麼厲害。",
       "strategy_tag": "詮釋整合",
       "status": "approved",
       "source": "dabutie:15閱讀理解（國小國語4下閱讀理解.doc）；官方標「學生自由作答」的開放題，移到說說看（2026-12-10 草擬，待 CF 審核）",
@@ -2103,9 +2103,9 @@
   "application": {
     "id": "application:115BG4K12",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-10 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-10",
+    "approved_on": "2026-12-24",
     "kind": "演出海報",
     "situation": "社區活動中心的門口貼著一張演出海報。",
     "title": "兒童布偶劇《齊天大聖》",
@@ -2151,8 +2151,8 @@
       "question": "你想約好朋友一起去看，哪一句說法最合適？",
       "options": [
         "週六下午兩點有《齊天大聖》布偶劇，你想和我一起去看嗎？",
-        "你一定要陪我去。",
-        "我不告訴你要去看什麼。"
+        "週六下午有一齣很好看的戲，你一定要陪我去，不可以說不要！",
+        "我有一個很好玩的地方想去，時間和地點到時候你就知道了。"
       ],
       "answer": "週六下午兩點有《齊天大聖》布偶劇，你想和我一起去看嗎？",
       "explanation": "邀請別人時，說清楚時間和活動，再問對方想不想去，對方比較好決定。",

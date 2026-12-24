@@ -358,7 +358,7 @@
       "id": "word:115BG2H12:cb325e51",
       "word": "搗藥",
       "zhuyin": "ㄉㄠˇ ㄧㄠˋ",
-      "meaning": "以杵臼撞擊藥材加以磨碎",
+      "meaning": "把藥材放進容器裡，用棒子敲碎",
       "example_sentence": "奶奶把藥草放進小缽，用杵慢慢的搗藥。",
       "example_status": "approved",
       "level": "basic",
@@ -366,12 +366,15 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "以杵臼撞擊藥材加以磨碎",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG2H12:d5eb7c45",
-      "word": "姑",
-      "zhuyin": "ㄍㄨ",
+      "word": "姑娘",
+      "zhuyin": "ㄍㄨ ˙ㄋㄧㄤ",
       "meaning": "年輕女子",
       "example_sentence": "故事裡的姑娘提著花籃，走進了森林。",
       "example_status": "approved",
@@ -647,7 +650,7 @@
     {
       "id": "idiom_sentence:115BG2H12:無理取鬧:f4604b73",
       "idiom_id": "idiom:115BG2H12:308ac45c",
-      "rewritten": "小象想要的玩具賣完了，就躺在地上大哭，這是無理取鬧的行為。",
+      "rewritten": "玩具賣完了，小象還躺在地上大哭，真是無理取鬧。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（2下L12生字延伸成語-玉兔搗藥.doc，WORD）"
     },
@@ -670,8 +673,8 @@
     {
       "id": "sentence_pattern:115BG2H12:42f19b58",
       "category": "句型練習",
-      "head": "姑要吳剛把桂樹先砍倒，才教他減重新妙招。",
-      "structure": "姑要吳剛把桂樹先砍倒，才教他減重新妙招。",
+      "head": "姑娘要吳剛把桂樹先砍倒，才教他減重新妙招。",
+      "structure": "姑娘要吳剛把桂樹先砍倒，才教他減重新妙招。",
       "description": "「要」先達成某種條件，「才」能得到想要的結果。",
       "guide": "",
       "analysis": "",
@@ -830,211 +833,159 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG2H12:ef046134",
-      "char": "養",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "照顧、撫育",
-              "examples": [
-                "養育",
-                "撫養"
-              ]
-            },
-            {
-              "definition": "培植花木，或飼養動物",
-              "examples": [
-                "養魚"
-              ]
-            },
-            {
-              "definition": "修練",
-              "examples": [
-                "修養"
-              ]
-            },
-            {
-              "definition": "治療、調護",
-              "examples": [
-                "養病",
-                "保養"
-              ]
-            },
-            {
-              "definition": "對生長或保健有益的",
-              "examples": [
-                "養分",
-                "養料"
-              ]
-            },
-            {
-              "definition": "⑥\t經認領撫育而沒有親生關係的",
-              "examples": [
-                "養母",
-                "養子"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "晚輩供養長輩",
-              "examples": [
-                "奉養父母"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H12:f32829fd",
+      "id": "polyphone:115BG2H12:重",
       "char": "重",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄓㄨㄥˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「體重」「重要」",
           "senses": [
             {
-              "definition": "人或物的重量",
+              "definition": "",
               "examples": [
-                "體重"
-              ]
-            },
-            {
-              "definition": "重量大。與「輕」相對",
-              "examples": [
-                "那箱書太重了"
-              ]
-            },
-            {
-              "definition": "程度深，有濃厚、劇烈、嚴峻、繁多等意思",
-              "examples": [
-                "重傷"
-              ]
-            },
-            {
-              "definition": "用力大的",
-              "examples": [
-                "腳步重"
-              ]
-            },
-            {
-              "definition": "尊崇",
-              "examples": [
-                "尊重",
-                "敬重"
-              ]
-            },
-            {
-              "definition": "⑥\t態度不輕率",
-              "examples": [
-                "莊重",
-                "慎重"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H12:d8665515",
-      "char": "蟲",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "再、另",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG2H12:76736fe1",
-      "char": "了",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "表示完成。與「得」、「不」等連用，表示可能完成或不可能完成",
-              "examples": [
-                "辦得了",
-                "走不了"
+                "體重",
+                "重要"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄔㄨㄥˊ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「重新」「重複」",
           "senses": [
             {
-              "definition": "助詞。表示動作結束或不耐煩、勸止等的語氣",
+              "definition": "",
               "examples": [
-                "到了",
-                "夠了"
+                "重新",
+                "重複"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     },
     {
-      "id": "polyphone:115BG2H12:b691e982",
+      "id": "polyphone:115BG2H12:嚇",
       "char": "嚇",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄒㄧㄚˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「驚嚇」",
           "senses": [
             {
-              "definition": "害怕、使人害怕",
+              "definition": "",
               "examples": [
-                "驚嚇",
-                "嚇一跳"
+                "驚嚇"
               ]
             }
           ]
         },
         {
-          "zhuyin": null,
+          "zhuyin": "ㄏㄜˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「恐嚇」",
           "senses": [
             {
-              "definition": "用言語怒叱或武力逼迫，使人害怕",
+              "definition": "",
               "examples": [
-                "恐嚇",
-                "嚇阻"
+                "恐嚇"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [
+    {
+      "id": "lookalike:115BG2H12:84eecd95",
+      "group_no": "1",
+      "chars": [
+        {
+          "char": "主",
+          "zhuyin": null,
+          "example": "公主、主人"
+        },
+        {
+          "char": "王",
+          "zhuyin": null,
+          "example": "國王、王牌"
+        },
+        {
+          "char": "玉",
+          "zhuyin": "ㄩˋ",
+          "example": "玉米、寶玉"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H12:caeb772c",
+      "group_no": "2",
+      "chars": [
+        {
+          "char": "免",
+          "zhuyin": null,
+          "example": "免費、避免"
+        },
+        {
+          "char": "兔",
+          "zhuyin": "ㄊㄨˋ",
+          "example": "兔子、白兔"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H12:d3361aea",
+      "group_no": "3",
+      "chars": [
+        {
+          "char": "樂",
+          "zhuyin": null,
+          "example": "快樂、樂觀"
+        },
+        {
+          "char": "藥",
+          "zhuyin": "ㄧㄠˋ",
+          "example": "吃藥、藥局"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
+    {
+      "id": "lookalike:115BG2H12:6b87821e",
+      "group_no": "4",
+      "chars": [
+        {
+          "char": "浪",
+          "zhuyin": "ㄌㄤˋ",
+          "example": "海浪、浪費"
+        },
+        {
+          "char": "狼",
+          "zhuyin": null,
+          "example": "野狼、狼犬"
+        },
+        {
+          "char": "娘",
+          "zhuyin": "ㄋㄧㄤˊ",
+          "example": "伴娘、娘家"
+        }
+      ],
+      "status": "ready",
+      "source": "dabutie:05形音輕鬆學（L12-形音輕鬆學.docx，語詞解釋）"
+    },
     {
       "id": "lookalike:115BG2H12:90061182",
       "group_no": "5",

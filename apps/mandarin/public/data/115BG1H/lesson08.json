@@ -455,7 +455,7 @@
       "id": "word:115BG1H08:bcf8d3e4",
       "word": "忍不住",
       "zhuyin": "ㄖㄣˇ ㄅㄨˋ ㄓㄨˋ",
-      "meaning": "不能忍受",
+      "meaning": "沒有辦法控制自己",
       "example_sentence": "電影演到好笑的地方，大家忍不住笑起來。",
       "example_status": "approved",
       "level": "basic",
@@ -463,7 +463,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "不能忍受",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H08:5f770af6",
@@ -524,14 +527,17 @@
       "id": "word:115BG1H08:8420946d",
       "word": "吧",
       "zhuyin": "˙ㄅㄚ",
-      "meaning": "語助詞。表示同意",
-      "example_sentence": "好吧，我陪你一起去。",
+      "meaning": "放在句子最後，表示邀請或商量",
+      "example_sentence": "下雨了，我們一起撐傘吧！",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "meaning_original": "語助詞。表示同意",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H08:7d1e5c9a",
@@ -644,7 +650,7 @@
     {
       "id": "idiom_sentence:115BG1H08:見義勇為:fe4a080c",
       "idiom_id": "idiom:115BG1H08:3e631a19",
-      "rewritten": "看到有人跌倒了，哥哥見義勇為，馬上跑過去扶他起來，還叫老師來幫忙。",
+      "rewritten": "有人跌倒了，哥哥見義勇為，馬上過去扶他，還去找老師。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L08生字延伸成語-兩張卡片.doc，WORD）"
     },
@@ -860,111 +866,38 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H08:9bd40d16",
+      "id": "polyphone:115BG1H08:教",
       "char": "教",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄐㄧㄠˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「教室」",
           "senses": [
             {
-              "definition": "訓誨、誘導",
+              "definition": "",
               "examples": [
-                "教育",
-                "教子有方"
+                "教室"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄐㄧㄠ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「教書」",
+          "senses": [
             {
-              "definition": "指宗教",
+              "definition": "",
               "examples": [
-                "佛教",
-                "基督教"
-              ]
-            },
-            {
-              "definition": "禮儀、規矩",
-              "examples": [
-                "家教",
-                "禮教"
-              ]
-            },
-            {
-              "definition": "使、讓",
-              "examples": [
-                "真教人難過！"
-              ]
-            },
-            {
-              "definition": "教—\t傳授",
-              "examples": [
-                "教唱",
                 "教書"
               ]
-            },
-            {
-              "definition": "啊—\t嘆詞。表示驚嘆或疑問的語氣",
-              "examples": []
-            },
-            {
-              "definition": "啊—\t助詞",
-              "examples": []
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H08:89cc3e0d",
-      "char": "吧",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "表示同意",
-              "examples": [
-                "好吧！"
-              ]
-            },
-            {
-              "definition": "表示指使",
-              "examples": [
-                "快走吧！"
-              ]
-            },
-            {
-              "definition": "表示商量、請求",
-              "examples": [
-                "教教我吧！"
-              ]
-            },
-            {
-              "definition": "表示推測",
-              "examples": [
-                "明天該不會下雨吧！"
-              ]
-            },
-            {
-              "definition": "表示感嘆",
-              "examples": [
-                "算了吧！"
-              ]
-            },
-            {
-              "definition": "吧—\t酒店",
-              "examples": [
-                "吧檯",
-                "酒吧"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L08-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

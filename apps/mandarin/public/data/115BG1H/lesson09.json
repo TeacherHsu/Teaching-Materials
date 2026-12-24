@@ -425,7 +425,7 @@
       "id": "word:115BG1H09:21a8d127",
       "word": "小矮人",
       "zhuyin": "ㄒㄧㄠˇ ㄞˇ ㄖㄣˊ",
-      "meaning": "身材較正常人為短小的人",
+      "meaning": "故事裡個子小小的人",
       "example_sentence": "故事裡的小矮人，住在森林裡的小房子。",
       "example_status": "approved",
       "level": "basic",
@@ -433,7 +433,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教師裁定",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "身材較正常人為短小的人",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H09:61537e6d",
@@ -467,7 +470,7 @@
       "id": "word:115BG1H09:dd086d30",
       "word": "健康",
       "zhuyin": "ㄐㄧㄢˋ ㄎㄤ",
-      "meaning": "生理及心理機能正常，強壯安適，沒有缺陷和疾病",
+      "meaning": "身體和心情都很好，有精神",
       "example_sentence": "多運動、多喝水，身體才會健康。",
       "example_status": "approved",
       "level": "basic",
@@ -475,7 +478,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "生理及心理機能正常，強壯安適，沒有缺陷和疾病",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H09:b6766875",
@@ -494,15 +500,18 @@
       "id": "word:115BG1H09:11a3dabe",
       "word": "溫暖",
       "zhuyin": "ㄨㄣ ㄋㄨㄢˇ",
-      "meaning": "溫馨",
-      "example_sentence": "喝一杯熱牛奶，肚子暖暖的，覺得很溫暖。",
+      "meaning": "被關心時，心裡覺得很舒服",
+      "example_sentence": "我生病時，同學來關心我，我覺得好溫暖。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG1H/lesson09/vocabulary/l09-12.webp",
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "溫馨",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H09:55d7da39",
@@ -608,7 +617,7 @@
     {
       "id": "idiom_sentence:115BG1H09:兩敗俱傷:fddcbca7",
       "idiom_id": "idiom:115BG1H09:3364da76",
-      "rewritten": "小熊和小兔為了搶同一個球吵個不停，最後球被老師收走了，兩敗俱傷。",
+      "rewritten": "小熊和小兔搶球，球被拉破了，誰都不能玩，真是兩敗俱傷。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L09生字延伸成語-友情的柺杖.doc，WORD）"
     },
@@ -669,7 +678,7 @@
       "id": "sentence_pattern:115BG1H09:8430ce8d",
       "category": "短語練習",
       "head": "一步一步",
-      "structure": "一＋量詞（事物或動作的單位）＋一＋量詞（事物或動作的",
+      "structure": "一＋量詞（事物或動作的單位）＋一＋量詞（事物或動作的單位）",
       "description": "重複使用單位量詞來形容事物或動作。",
       "guide": "",
       "analysis": "",
@@ -819,7 +828,7 @@
       "id": "reading_question:115BG1H09:6da660b5",
       "stem": "兩位好朋友用什麼方式幫助「我」？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "一位讓「我」把手搭在他的肩膀上，扶著「我」走；另一位牽著「我」的手，帶「我」前進。",
+      "answer_hint": "他們一個在左邊，一個在右邊，陪「我」慢慢走到健康中心。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L09閱讀理解提問-友情的枴杖.doc）"
     },
@@ -841,8 +850,8 @@
     },
     {
       "id": "reading_question:115BG1H09:f598050a",
-      "stem": "第七、八課和這一課，都有什麼共同的道理？",
-      "strategy_tag": "",
+      "stem": "第七課、第八課和這一課，有什麼一樣的道理？",
+      "strategy_tag": "比較評估",
       "answer_hint": "朋友之間要互相幫助、互相關心。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L09閱讀理解提問-友情的枴杖.doc）"
@@ -850,110 +859,7 @@
   ],
   "polysemy": [],
   "polysemy_senses": [],
-  "polyphones": [
-    {
-      "id": "polyphone:115BG1H09:25eac189",
-      "char": "覺",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "感受到、意識到",
-              "examples": [
-                "發覺"
-              ]
-            },
-            {
-              "definition": "感官接受刺激產生的反應",
-              "examples": [
-                "知覺",
-                "味覺"
-              ]
-            },
-            {
-              "definition": "賢能有智慧的人",
-              "examples": [
-                "先覺"
-              ]
-            }
-          ]
-        },
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "睡眠",
-              "examples": [
-                "睡覺",
-                "睡午覺"
-              ]
-            },
-            {
-              "definition": "量詞。計算入睡次數的單位",
-              "examples": [
-                "睡了一覺"
-              ]
-            },
-            {
-              "definition": "得—\t助詞。用在動詞、形容詞後面，表示結果或性狀",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H09:23a8a222",
-      "char": "得",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "獲取",
-              "examples": [
-                "獲得",
-                "得獎"
-              ]
-            },
-            {
-              "definition": "契合、適宜",
-              "examples": [
-                "得體"
-              ]
-            },
-            {
-              "definition": "可以、能夠",
-              "examples": [
-                "不得無禮"
-              ]
-            },
-            {
-              "definition": "快意、滿足",
-              "examples": [
-                "自得",
-                "得意"
-              ]
-            },
-            {
-              "definition": "得—\t應該、必須、需要",
-              "examples": [
-                "總得"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L09-形音輕鬆學.docx，語詞解釋）"
-    }
-  ],
+  "polyphones": [],
   "lookalikes": [
     {
       "id": "lookalike:115BG1H09:adaf4d79",
@@ -1589,7 +1495,7 @@
           "一天一天",
           "一頁一頁"
         ],
-        "structure": "一＋量詞（事物或動作的單位）＋一＋量詞（事物或動作的"
+        "structure": "一＋量詞（事物或動作的單位）＋一＋量詞（事物或動作的單位）"
       },
       "authored_note": "詞塊拆分、圖片描述、語意判定與回饋為本站編寫（非官方教材），需教師確認。",
       "slots": [
@@ -1777,8 +1683,9 @@
     },
     "polyphones": {
       "label": "一字多音",
-      "status": "available",
-      "activity": "polyphones"
+      "status": "missing",
+      "activity": "polyphones",
+      "note": "本課沒有適合的多音字"
     },
     "lookalikes": {
       "label": "形似字",

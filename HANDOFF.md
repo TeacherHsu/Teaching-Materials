@@ -1,5 +1,41 @@
 # 交接紀錄（最新的寫在最上面）
 
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 新增 verify skill 與 PR 自動檢查（PR 13，`ci/pr-checks-verify-skill` → main）
+<!-- AUTO-RESUME: none -->
+- 完工驗證統一跑 `node .github/scripts/verify.mjs`（可加 `--only=web`、`games`、`import`）；步驟與瀏覽器檢查見 `.claude/skills/verify/SKILL.md`。
+- 之後每個 PR 會自動跑同一支腳本（`.github/workflows/verify.yml`），只檢查、不發布。直接推 main 不會觸發。
+- **PR 綠燈不代表全部查過**：GitHub 沒有教室密碼、私有字典與 macOS 工具，課文外洩檢查等項目會列為「未驗證」，合併教材改動前要在家中 Mac 跑一次。
+- `test_volumes.py` 有一支測試需要 macOS 的 `textutil`，沒有時改為略過。
+
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 更新 115A 過期的證據句雜湊，檢查涵蓋全部欄位（PR 12，`fix/evidence-115a` → main）
+<!-- AUTO-RESUME: none -->
+- 原因：先前斷句改動（ce39b494）把句末「」」歸回前一句，只更新了情境探索的雜湊；其餘 194 處仍是舊值。句子位置沒變，學生看到的畫面不受影響。
+- 改了 22 個 `115AG*` 課次 JSON 的 `sha`，教材文字未動。
+- `tools/reading_evidence.mjs`、`scripts/check-all-evidence.mjs` 原本只查選擇題，現在也查問答、討論、段落大意、聽力、解碼等欄位。**之後改斷句，要重跑 `check-all-evidence.mjs`。**
+- 驗證：家中 Mac 完整驗證全過，4,204 個雜湊全數對上。沒有開瀏覽器逐課看。
+
+## 2026-12-24｜家中 Mac｜Claude Code｜狀態：✅ 二下第 12 課補 4 組形似字（`feat/g2b-l12-lookalikes` → main）
+<!-- AUTO-RESUME: none -->
+- 補第 1～4 組（主王玉、免兔、樂藥、浪狼娘），來源大補帖 04 形音輕鬆學，已對過原頁影像。第 12 課現有 7 組。
+- 原因：該表組號用 Word 自動編號，儲存格是空的，抽取器無聲略過。已修 `extractors/vocab_explanations.py` 並加測試；一下、二下 24 課重抽比對，只有這課有差。
+- 重產形似字跑酷、敲冰找錯字 `G2B2`，各多 3 題（玉兔、搗藥、姑娘）；復古街機快取參數 `20261224f`。
+
+## 2026-12-23｜家中 Mac｜Claude Code｜狀態：✅ 115B 五冊內容審查完成，CF 2026-12-24 核准，已合併 main
+<!-- AUTO-RESUME: none -->
+- 57 課逐課審查，對照表與取捨見 `apps/mandarin/docs/review/2026-12-23-115b-content-review.md`。
+- 一下、二下「一字多音」補上 20 課：`tools/polyphone_sets.py`（重新匯入課次後要重跑）。同義詞互斥在 `src/utils/synonyms.js`。
+- 另含二上第 1～12 課一字多音例詞亂碼修正（獨立 commit）。
+- 核准欄位已改為 `CF`／`2026-12-24`。
+- 合併後重產復古街機題庫 `G3B2`、`G4B`、`G6B2`（例句改寫連帶更新），快取參數升到 `20261224e`。
+- 注意：例句、提問、大意的私有改寫檔（`~/mandarin-work/<冊別>/rewrites/`）未同步；匯入器會保留已核准內容，但從空白重建會拿到舊句。二下第 12 課「姑娘」在來源檔是「姑」，重新匯入要再改。
+
+## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 上學期各冊加入敲冰找錯字、句型搭橋；移除課文偵探密室（→ main）
+<!-- AUTO-RESUME: none -->
+- CF 2026-12-23 指示。敲冰找錯字加到上學期 9 組（`G1A`～`G6A2`），句型搭橋加到 7 組（一上沒有成對關聯詞；二上 7～12 題目不足 4 題不開）。下學期二下 7～12 因為改從例句找關聯詞，現在也有句型搭橋（4 題）。
+- 句型題產生器改進：名稱沒有「……」時從例句找關聯詞、至少兩句一致才採用；兩個空格相鄰不出；「的、在、是」短語不出；讓步（即使）併入轉折家族；只借已學過的冊當干擾項。下學期既有句型題隨之小幅變動。
+- **課文偵探密室已刪除**：`detective*.html/js/css`、`detective-core.js`、`detective2*`、`detective3d.js`、`data/detective-*.js`、`tools/build_detective.py`、`tools/qa/play-detective*.js`、4 支 detective 測試、`img/hub/detective.webp`、`DETECTIVE-REDESIGN.md`（共 24 檔）。年級頁 9 筆入口、遊戲大廳卡片移除；`p0-visual` 只留蛇梯與題庫基線兩項、`scene3d` 測試與 QA fixture 去掉密室部分、`p0-baseline.json` 移除密室條目。最後版本在 commit 706d086。
+- 驗證：Review-Games 7 支測試全過（大富翁、蛇梯、哆寶、賓果、3D 元件）、`check_data.py` 全 ✅；Retro-Arcade 23 項、`build_data.py --check` 19 組 ✅；validate、build、check-dist 見本次推送紀錄。
+
 ## 2026-12-23｜雲端｜Claude Code｜狀態：✅ 復古街機兩款：語音口語化、答錯畫面回饋（→ main）
 <!-- AUTO-RESUME: none -->
 - CF 回饋：指導語音太死板重複、要更有獎勵；答錯要有對應畫面（敲冰被冰塊砸到、過橋掛在懸崖邊）。

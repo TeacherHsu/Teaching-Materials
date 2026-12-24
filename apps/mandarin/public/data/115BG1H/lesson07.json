@@ -463,14 +463,17 @@
       "id": "word:115BG1H07:5b52db2f",
       "word": "都",
       "zhuyin": "ㄉㄡ",
-      "meaning": "甚至、也",
-      "example_sentence": "弟弟累得連話都不想說。",
+      "meaning": "全部，一個也沒有少",
+      "example_sentence": "小朋友都到了，我們可以出發了。",
       "example_status": "approved",
       "level": "basic",
       "image": null,
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
-      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））"
+      "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
+      "meaning_original": "甚至、也",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H07:89cc3a6b",
@@ -531,7 +534,7 @@
       "id": "word:115BG1H07:9a175266",
       "word": "背",
       "zhuyin": "ㄅㄟ",
-      "meaning": "用背、肩膀來負荷、承擔",
+      "meaning": "把東西放在背上或肩膀上帶著走",
       "example_sentence": "媽媽背著大包包去買菜。",
       "example_status": "approved",
       "level": "basic",
@@ -539,7 +542,10 @@
       "status": "ready",
       "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_origin": "generated:codex-oauth-vocabulary-meaning"
+      "image_origin": "generated:codex-oauth-vocabulary-meaning",
+      "meaning_original": "用背、肩膀來負荷、承擔",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG1H07:c39a2f89",
@@ -692,7 +698,7 @@
     {
       "id": "idiom_sentence:115BG1H07:知己知彼:596f2b5e",
       "idiom_id": "idiom:115BG1H07:d68f479b",
-      "rewritten": "比賽前，哥哥先想想自己會什麼，也看看對手會什麼，這就是知己知彼。",
+      "rewritten": "比賽前，哥哥先想好自己和對手會什麼，做到知己知彼。",
       "status": "approved",
       "source": "dabutie:生字延伸成語（1下L07生字延伸成語-借筆.doc，WORD）"
     },
@@ -841,9 +847,9 @@
     },
     {
       "id": "reading_question:115BG1H07:84213de8",
-      "stem": "拿筆的同學為什麼沒問過同意就拿筆？",
+      "stem": "拿筆的同學為什麼沒有先問，就把筆拿走？",
       "strategy_tag": "提取訊息",
-      "answer_hint": "因為她忘了帶筆，剛好筆的主人又不在座位上，就先拿來用。",
+      "answer_hint": "她想借筆，可是筆的主人剛好不在，她就自己先拿去用了。",
       "status": "approved",
       "source": "dabutie:15閱讀理解提問（1下L07閱讀理解提問-借筆.doc）"
     },
@@ -900,121 +906,38 @@
   "polysemy_senses": [],
   "polyphones": [
     {
-      "id": "polyphone:115BG1H07:c8526db3",
-      "char": "都",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "甚至、也",
-              "examples": [
-                "一動都不動"
-              ]
-            },
-            {
-              "definition": "概括全部",
-              "examples": [
-                "我們都是學生"
-              ]
-            },
-            {
-              "definition": "已經",
-              "examples": [
-                "天都亮了"
-              ]
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H07:692a070f",
-      "char": "督",
-      "readings": [
-        {
-          "zhuyin": null,
-          "dabutie_zhuyin": null,
-          "senses": [
-            {
-              "definition": "城市",
-              "examples": []
-            },
-            {
-              "definition": "中央政府及地方政府的所在地",
-              "examples": []
-            },
-            {
-              "definition": "背—負荷、擔負",
-              "examples": []
-            }
-          ]
-        }
-      ],
-      "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
-    },
-    {
-      "id": "polyphone:115BG1H07:5c9681ac",
+      "id": "polyphone:115BG1H07:背",
       "char": "背",
       "readings": [
         {
-          "zhuyin": null,
+          "zhuyin": "ㄅㄟˋ",
           "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「背面」",
           "senses": [
             {
-              "definition": "胸部的後面，從後腰以上到脖子以下的部位",
+              "definition": "",
               "examples": [
-                "背痛"
-              ]
-            },
-            {
-              "definition": "泛指物體的反面或後面",
-              "examples": [
-                "刀背",
                 "背面"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "zhuyin": "ㄅㄟ",
+          "dabutie_zhuyin": null,
+          "zhuyin_basis": "簡編本詞目「背包」",
+          "senses": [
             {
-              "definition": "用背部對著",
+              "definition": "",
               "examples": [
-                "背著太陽"
-              ]
-            },
-            {
-              "definition": "離開、拋棄",
-              "examples": [
-                "背棄",
-                "離鄉背井"
-              ]
-            },
-            {
-              "definition": "違反",
-              "examples": [
-                "背叛",
-                "違背"
-              ]
-            },
-            {
-              "definition": "⑥\t躲避、瞞著",
-              "examples": [
-                "背地裡"
-              ]
-            },
-            {
-              "definition": "⑦\t默念、記憶",
-              "examples": [
-                "背臺詞"
+                "背包"
               ]
             }
           ]
         }
       ],
       "status": "ready",
-      "source": "dabutie:05形音輕鬆學（L07-形音輕鬆學.docx，語詞解釋）"
+      "source": "例詞由本站挑選，注音查教育部《國語辭典簡編本》開放資料"
     }
   ],
   "lookalikes": [

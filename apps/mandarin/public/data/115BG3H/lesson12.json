@@ -332,7 +332,7 @@
       "id": "word:115BG3H12:1b0b7390",
       "word": "無聊",
       "zhuyin": "ㄨˊ ㄌㄧㄠˊ",
-      "meaning": "煩悶、精神空虛，沒有依賴寄託",
+      "meaning": "沒有事情做，覺得悶悶的",
       "example_sentence": "下雨天不能出去玩，弟弟覺得好無聊。",
       "example_status": "approved",
       "level": "basic",
@@ -340,7 +340,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "煩悶、精神空虛，沒有依賴寄託",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H12:b98befad",
@@ -471,7 +474,7 @@
       "id": "word:115BG3H12:b3434b51",
       "word": "夢",
       "zhuyin": "ㄇㄥˋ",
-      "meaning": "睡眠時因腦部的意識活動，而引起的幻覺、幻象",
+      "meaning": "睡著時，腦中出現的畫面和故事",
       "example_sentence": "昨天晚上我做了一個飛上天的夢。",
       "example_status": "approved",
       "level": "basic",
@@ -479,7 +482,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "本課生字讀音（教育部《國語辭典簡編本》開放資料（2014_20260929））",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "睡眠時因腦部的意識活動，而引起的幻覺、幻象",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H12:f40e7681",
@@ -626,7 +632,7 @@
       "examples": [
         "一吹氣球就變大",
         "一按電燈就變亮",
-        "一澆水花就抬頭"
+        "一推大門就打開"
       ],
       "examples_status": "approved",
       "status": "ready",
@@ -654,7 +660,7 @@
       "category": "造句練習",
       "head": "永遠",
       "structure": "永遠",
-      "description": "時間副詞「永遠」連接兩個分句，表示上面情況導致永遠的結果。",
+      "description": "一直都是這樣，不會改變。",
       "guide": "",
       "analysis": "先寫一樣特別的東西，再用「永遠」說出一直不變的結果。",
       "analysis_status": "approved",
@@ -1833,9 +1839,9 @@
   "application": {
     "id": "application:115BG3H12",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "approved_on": "2026-12-24",
     "kind": "活動通知",
     "situation": "班上要演故事，你收到一張通知。",
     "title": "故事劇場",
@@ -1881,8 +1887,8 @@
       "question": "同學演戲時忘了臺詞。你可以怎麼做？",
       "options": [
         "小聲提醒他，陪他繼續演。",
-        "大聲笑他。",
-        "自己走下臺不演了。"
+        "笑著告訴大家他忘記了。",
+        "不管他，自己先走下臺。"
       ],
       "answer": "小聲提醒他，陪他繼續演。",
       "explanation": "安靜的幫忙提醒，同學比較不緊張。"

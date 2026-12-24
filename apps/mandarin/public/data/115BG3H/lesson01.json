@@ -374,14 +374,17 @@
       "id": "word:115BG3H01:fc357d5a",
       "word": "潔白",
       "zhuyin": "ㄐㄧㄝˊ ㄅㄞˊ",
-      "meaning": "乾淨清白",
+      "meaning": "乾淨又雪白",
       "example_sentence": "新買的床單又潔白又柔軟。",
       "example_status": "approved",
       "level": "basic",
       "image": "/assets/115BG3H/lesson01/vocabulary/l01-01.webp",
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
-      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）"
+      "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
+      "meaning_original": "乾淨清白",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H01:8ce52936",
@@ -494,7 +497,7 @@
       "id": "word:115BG3H01:055fff47",
       "word": "放棄",
       "zhuyin": "ㄈㄤˋ ㄑㄧˋ",
-      "meaning": "拋棄",
+      "meaning": "停下來，不再繼續做",
       "example_sentence": "拼圖很難，我還是不想放棄。",
       "example_status": "approved",
       "level": "basic",
@@ -502,7 +505,10 @@
       "status": "ready",
       "source": "115 教專 語詞解釋、形似字、多音字",
       "zhuyin_source": "教育部《國語辭典簡編本》開放資料（2014_20260929）",
-      "image_pending": true
+      "image_pending": true,
+      "meaning_original": "拋棄",
+      "meaning_approved_by": "CF",
+      "meaning_approved_on": "2026-12-24"
     },
     {
       "id": "word:115BG3H01:30d0f923",
@@ -1851,9 +1857,9 @@
   "application": {
     "id": "application:115BG3H01",
     "status": "approved",
-    "source": "original（Claude 草擬，CF 2026-12-22 核准；自編內容，非課文）",
+    "source": "original（Claude 草擬，CF 2026-12-24 核准；自編內容，非課文）",
     "approved_by": "CF",
-    "approved_on": "2026-12-22",
+    "approved_on": "2026-12-24",
     "kind": "留言",
     "situation": "放學回家，你在書桌上看到爸爸寫的紙條。",
     "title": "給孩子的紙條",
@@ -1898,8 +1904,8 @@
       "question": "你有一個字寫了好幾次還是不好看，可以怎麼說？",
       "options": [
         "爸爸，這個字好難，可以教我嗎？",
-        "我不寫了，把紙丟掉。",
-        "隨便寫一寫就好。"
+        "這個字太難了，我以後都不寫了。",
+        "隨便寫一寫，反正沒有人會看。"
       ],
       "answer": "爸爸，這個字好難，可以教我嗎？",
       "explanation": "遇到困難可以開口請人幫忙，不用馬上放棄。"

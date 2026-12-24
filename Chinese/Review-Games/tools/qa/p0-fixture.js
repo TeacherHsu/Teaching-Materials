@@ -30,36 +30,6 @@ choose('作答時間', '0');
 choose('隊伍數', '4'); choose('玩家數', '4'); choose('蛇的規則', params.get('qaSlide') || '3');
 if (location.pathname.includes('dobble')) choose('模式', params.get('qaMode') || 'solo');
 if (location.pathname.includes('bingo')) { choose('模式', '4'); choose('分隊玩法', 'versus'); }
-if (location.pathname.includes('detective')) {
-  clickText('開始偵探'); await wait(300);
-  const game = DT_DEBUG.game, C = DetectiveCore, state = params.get('qaRoom') || 'last-clue';
-  const holders = game.objects.filter(o => game.clues.some(c => c.id === o.holds));
-  holders.slice(0, state === 'last-clue' ? -1 : undefined).forEach(o => C.investigate(game, o.id));
-  if (state === 'final-door') {
-    const perms = a => a.length <= 1 ? [a] : a.flatMap((x, i) => perms(a.filter((_, k) => k !== i)).map(r => [x, ...r]));
-    const combos = (a, n) => n === 0 ? [[]] : a.flatMap((x, i) => combos(a.slice(i + 1), n - 1).map(r => [x, ...r]));
-    for (const p of game.puzzles.filter(p => !['search', 'final'].includes(p.type))) {
-      let answer;
-      if (p.type === 'sort') answer = p.answer.slice();
-      if (p.type === 'dial') answer = p.items.map(i => i.answer);
-      if (p.type === 'keys') answer = p.locks.map(i => i.answer);
-      if (p.type === 'blocks') answer = combos(p.blocks, p.need).flatMap(perms).find(a => C.blocksOk(p.item, a));
-      if (['compare', 'cause'].includes(p.type)) answer = { choice: p.answer, evidence: p.evidence };
-      const result = C.check(game, p.id, answer); if (!result.ok) throw Error('fixture 未能依原規則解題：' + p.id);
-    }
-  }
-  clickText('進入密室'); await wait(6000);
-  const before = JSON.stringify(game.state), fault = params.get('qaFault');
-  if (fault === 'render' && roomView.renderer) { roomView.renderer.render = () => { throw Error('QA render failure'); }; roomView.kick(); }
-  if (fault === 'context' && roomView.renderer) roomView.renderer.domElement.dispatchEvent(new Event('webglcontextlost', { cancelable: true }));
-  if (fault === 'calm') document.body.classList.add('calm');
-  await wait(500);
-  if (JSON.stringify(game.state) !== before) throw Error('視圖降級改動遊戲狀態');
-  const rects = [...document.querySelectorAll('.dt-mark')].map(b => b.getBoundingClientRect());
-  const collisions = rects.flatMap((a, i) => rects.slice(i + 1).filter(b => a.left < b.right + 7 && a.right + 7 > b.left && a.top < b.bottom + 7 && a.bottom + 7 > b.top));
-  if (collisions.length) throw Error('密室標記互蓋');
-  return { fixture: 'detective-' + state, fault, unchanged: before === JSON.stringify(game.state), state: JSON.parse(JSON.stringify(DT_DEBUG.game.state)), markers: document.querySelectorAll('.dt-mark').length, entries: document.querySelectorAll('.dt-list button').length, status: document.querySelector('.dt-status').textContent };
-}
 clickText('開始遊戲'); await wait(6000);
 const v = views[0];
 if (v && ['snakes', 'monopoly'].includes(v.kind)) {

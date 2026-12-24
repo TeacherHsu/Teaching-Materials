@@ -16,8 +16,9 @@ const bank = (code) => {
 const CODES = fs.readdirSync(path.join(ROOT, 'data')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3));
 const seeded = (seed = 1) => () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
 
-test('十組題庫都在（一下到六下，各兩組）', () => {
-  assert.deepEqual(CODES.sort(), ['G1B', 'G1B2', 'G2B', 'G2B2', 'G3B', 'G3B2', 'G4B', 'G4B2', 'G6B', 'G6B2']);
+test('十九組題庫都在（115 上學期 9 組、下學期 10 組）', () => {
+  assert.deepEqual(CODES.sort(), ['G1A', 'G1B', 'G1B2', 'G2A', 'G2A2', 'G2B', 'G2B2', 'G3A', 'G3A2', 'G3B', 'G3B2',
+    'G4A', 'G4A2', 'G4B', 'G4B2', 'G6A', 'G6A2', 'G6B', 'G6B2']);
 });
 
 test('選項數跟著支持程度 2／3／4，正解一定在裡面、不重複', () => {
@@ -76,11 +77,27 @@ test('句型搭橋：挖空後補回關聯詞等於原句；干擾項不含正�
   }
 });
 
-test('句型搭橋：三下以上每組至少 4 題；一下、二下沒有成對關聯詞句型，題庫是空的', () => {
+test('句型搭橋：每組不是 0 題（不開）就是至少 4 題；一年級沒有成對關聯詞句型；三年級以上每組都開', () => {
   for (const code of CODES) {
     const n = bank(code).pattern.length;
-    if (/^G[12]B/.test(code)) assert.equal(n, 0, code);
-    else assert.ok(n >= 4, `${code} 只有 ${n} 題`);
+    assert.ok(n === 0 || n >= 4, `${code} 只有 ${n} 題`);
+    if (/^G1/.test(code)) assert.equal(n, 0, code);
+    if (/^G[346]/.test(code)) assert.ok(n >= 4, `${code} 只有 ${n} 題`);
+  }
+});
+test('句型搭橋：兩個空格不會黏在一起；「的、在、是」這類短語用字不當關聯詞', () => {
+  for (const code of CODES) for (const q of bank(code).pattern) {
+    q.segs.forEach((s, i) => { if (s == null) assert.notEqual(q.segs[i + 1], null, `${code} ${q.sentence}`); });
+    for (const p of q.pieces) assert.ok(!['的', '在', '是', '不', '了', '有', '讓'].includes(p), `${code} ${q.sentence}`);
+  }
+});
+test('年級頁入口：每組都有敲冰找錯字；句型搭橋只登記在有題目的組；偵探密室已移除', () => {
+  const index = JSON.parse(fs.readFileSync(path.join(ROOT, '../../apps/mandarin/public/data/course-index.json'), 'utf8'));
+  const urls = index.grades.flatMap((g) => g.volumes.flatMap((v) => (v.reviews || []).flatMap((r) => r.items.map((i) => i.url))));
+  assert.ok(!urls.some((u) => /detective/.test(u)));
+  for (const code of CODES) {
+    assert.ok(urls.includes(`../Chinese/Retro-Arcade/ice.html?g=${code}`), code);
+    assert.equal(urls.includes(`../Chinese/Retro-Arcade/bridge.html?g=${code}`), bank(code).pattern.length > 0, code);
   }
 });
 

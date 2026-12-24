@@ -54,7 +54,7 @@ for (const name of readdirSync(overrideRoot).filter((f) => f.endsWith('.json')))
       console.log(`  ${set.volume} 第 ${lessonNo} 課 ${item.word}：${[...word.meaning].length} 字 → ${[...item.meaning].length} 字`);
       word.meaning_original = word.meaning_original || word.meaning;
       word.meaning = item.meaning;
-      word.meaning_approved_by = set.approved_by;
+      word.meaning_approved_by = item.approved_by || set.approved_by;
       word.meaning_approved_on = item.approved_on || set.approved_on;
       changed += 1;
       touched = true;
