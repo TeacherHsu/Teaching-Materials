@@ -87,13 +87,21 @@ if (!isCli) {
   // 詩句解碼的詩句也是存位置＋雜湊，一起檢查；--show 會把詩句和白話意思印出來對照
   const decode = (lesson.genre_activity?.type === 'decode' ? lesson.genre_activity.pairs : [])
     .map((pair, i) => ({ id: `decode:${i + 1}`, line: pair.line, meaning: pair.meaning }));
-  const owners = [...(lesson.reading_questions || []), ...decode];
+  // 四種欄位都存位置＋雜湊，少查一種就會悄悄過期（2026-12-24：斷句規則改過後，
+  // 段落摘要、開放題、聽聽看的 162 處沒有跟著更新，因為這裡當時只查選擇題）。
+  const owners = [
+    ...(lesson.reading_questions || []),
+    ...(lesson.discussion_questions || []),
+    ...(lesson.paragraph_summary || []),
+    ...(lesson.listening || []),
+    ...decode,
+  ];
   for (const q of owners) {
     if (q.meaning && process.argv.includes('--show')) {
       const sentences = byPara.get(q.line.para) || [];
       console.log(`  ${q.line.sentences.map((i) => sentences[i]).join('')}  →  ${q.meaning}`);
     }
-    for (const key of ['evidence', 'context', 'line']) {
+    for (const key of ['evidence', 'context', 'line', 'text_spots', 'passage_ref']) {
       const spots = q[key];
       if (!spots) continue;
       for (const spot of Array.isArray(spots) ? spots : [spots]) {
