@@ -1,0 +1,138 @@
+/* 「寫出改變」：左邊是會跟著句子改變的場景，右邊一次只做一件事。
+   三種顏色固定：藍＝看到、玫瑰＝覺得、橄欖＝動手；每一格另有圖示或文字，不只靠顏色。 */
+.writing-entry { margin-top: var(--space-4); }
+.writing-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); margin-bottom: var(--space-2); }
+.writing-head h1 { margin: 0; }
+.writing-sub { margin: 0; font-size: 22px; color: var(--text-secondary); }
+.writing__body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3); align-items: start; }
+.writing__body--wide { grid-template-columns: minmax(0, 1fr); }
+.writing__side { display: grid; gap: var(--space-2); position: sticky; top: var(--space-2); }
+.writing__lines { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.writing__lines li, .writing-line { display: flex; align-items: center; gap: var(--space-1); padding: var(--space-1) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-card); font-size: 20px; line-height: 1.5; }
+.writing__lines li > span:first-child, .writing-line > p { flex: 1; margin: 0; }
+.writing-line { width: 100%; box-sizing: border-box; background: var(--color-warning-surface); box-shadow: none; font-size: var(--font-size-body); }
+
+/* 場景 */
+.change-scene { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 28px; background: var(--color-surface-muted); box-shadow: var(--shadow-raised); }
+.change-scene__base { display: block; width: 100%; height: 100%; }
+.change-scene__patch { position: absolute; inset: 0; background-size: 100% 100%; opacity: 0; transition: opacity 1200ms ease; pointer-events: none; }
+.change-scene__patch--on { opacity: 1; }
+.change-scene__gift { position: absolute; transform: translate(-50%, -100%); pointer-events: none; filter: drop-shadow(0 3px 3px rgba(51, 47, 41, 0.35)); }
+.change-scene__pin { position: absolute; transform: translate(-50%, -50%); min-width: 72px; min-height: 52px; padding: 4px 18px; white-space: nowrap; font: inherit; font-size: 22px; font-weight: 700; color: var(--module-blue-dark); background: var(--color-surface); border: 3px dashed var(--module-blue); border-radius: var(--radius-pill); box-shadow: var(--shadow-raised); cursor: pointer; }
+.change-scene__pin:hover:not(:disabled) { background: var(--module-blue-tint); }
+.change-scene__pin:focus-visible, .writing-pick__btn:focus-visible, .writing-seg:focus-visible, .writing-gap:focus-visible, .writing-input:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.change-scene__pin:disabled { opacity: 0; cursor: default; }
+.change-scene__pin--now:disabled { opacity: 1; border-style: solid; background: var(--color-highlight-surface); color: var(--text-primary); }
+
+/* 看到／覺得／動手 */
+.writing-seg--see { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-seg--act { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+.writing-parts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.writing-parts__item { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 4px 18px; box-sizing: border-box; font: inherit; font-size: 22px; font-weight: 700; color: var(--part-dark); background: var(--part-tint); border: 2px solid var(--part); border-radius: var(--radius-pill); }
+button.writing-parts__item { cursor: pointer; }
+.writing-parts__item span { display: grid; }
+.writing-model { display: flex; align-items: center; gap: var(--space-1); width: 100%; }
+.writing-model__line { flex: 1; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.writing-seg { min-height: 52px; padding: 4px 12px; font: inherit; font-size: var(--font-size-body); color: var(--text-primary); background: var(--part-tint); border: 0; border-bottom: 4px solid var(--part); border-radius: var(--radius-sm); }
+button.writing-seg { display: inline-flex; align-items: center; gap: 6px; text-align: left; }
+.writing-seg__icon { display: grid; flex: none; color: var(--part-dark); }
+.writing-seg--plain .writing-seg__icon { display: none; } /* 找的時候不先給圖示，找到才出現 */
+.writing-seg--plain { background: var(--color-surface); border: 2px dashed var(--module-blue); cursor: pointer; }
+.writing-seg--plain:hover { background: var(--module-blue-tint); }
+.writing-seg--miss { background: var(--module-terracotta-tint); border-color: var(--module-terracotta); }
+.writing-seg--on { outline: 4px solid var(--module-teal); outline-offset: 1px; font-weight: 700; }
+.writing-join { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); font-size: var(--font-size-body); }
+.writing-join > span:not(.writing-join__gap) { padding: var(--space-1) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface-muted); }
+.writing-join__gap { display: grid; place-items: center; width: 48px; height: 48px; border: 3px dashed var(--module-blue); border-radius: 50%; font-weight: 700; color: var(--module-blue-dark); }
+
+/* 選地方、選東西 */
+.writing-picks { display: flex; flex-wrap: wrap; gap: var(--space-2); width: 100%; }
+.writing-pick { flex: 1 1 110px; max-width: 220px; display: grid; justify-items: center; gap: var(--space-1); }
+.writing-pick--place { flex-basis: 240px; max-width: 290px; }
+.writing-pick__btn { display: grid; justify-items: center; gap: var(--space-1); width: 100%; padding: var(--space-2); font: inherit; color: var(--text-primary); background: var(--color-surface); border: 3px solid var(--color-border); border-bottom-width: 6px; border-radius: var(--radius-lg); cursor: pointer; }
+.writing-pick__btn:hover { border-color: var(--module-blue); }
+.writing-pick__btn img { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: var(--radius-md); }
+.writing-picks--pens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.writing-picks--pens .writing-pick__btn { padding: var(--space-1); }
+.writing-picks--pens img { width: 104px; }
+.writing-pick__name { font-size: var(--font-size-body); font-weight: 700; }
+
+/* 寫 */
+.writing-frame { margin: 0; width: 100%; box-sizing: border-box; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 2.2; }
+.writing-gap { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); display: inline; margin: 0 4px; padding: 6px 10px; font: inherit; color: var(--part-dark); background: var(--part-tint); border: 0; border-bottom: 3px solid var(--part); border-radius: var(--radius-sm); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.writing-gap.writing-seg--see { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-gap.writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-gap.writing-seg--act { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+span.writing-gap { white-space: nowrap; }
+span.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
+button.writing-gap { cursor: pointer; text-align: left; line-height: 1.5; }
+button.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
+.writing-frame > p { flex: 1; margin: 0; }
+.writing-gap--now { outline: 3px dashed var(--part); outline-offset: 2px; }
+.writing-ideas, .writing-slot, .writing-own, .writing-tip { display: grid; gap: var(--space-2); width: 100%; justify-items: stretch; }
+.writing-slot > .btn { justify-self: start; }
+.writing-slot__message { display: flex; align-items: center; gap: var(--space-1); font-size: 20px; color: var(--module-terracotta-dark); }
+.writing-slot__message:empty { display: none; }
+.writing-own__note { margin: 0; font-size: var(--font-size-meta); color: var(--text-secondary); }
+.writing-before { margin: 0; font-size: 22px; color: var(--text-secondary); }
+.writing-input { width: 100%; box-sizing: border-box; min-height: 60px; padding: var(--space-2) var(--space-3); font: inherit; font-size: var(--font-size-body); line-height: 1.6; color: var(--text-primary); background: var(--color-surface); border: 3px solid var(--module-blue); border-radius: var(--radius-md); resize: vertical; }
+.writing-edit { width: 100%; }
+.writing-edit > .writing-input { field-sizing: content; flex: 1; min-width: 0; }
+.writing-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
+.writing-passage { width: 100%; box-sizing: border-box; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 1.9; }
+.writing-passage p { margin: 0 0 var(--space-1); text-indent: 2em; }
+
+.writing-spoken { display: flex; align-items: center; gap: var(--space-1); margin: 0; }
+.writing-spoken > span:first-child { flex: 1; }
+.writing__goal { padding: 4px var(--space-2); border-radius: var(--radius-md); background: var(--color-highlight-surface); font-size: 20px; line-height: 1.5; }
+.writing-ideas .guided-choice__option { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px var(--space-1); }
+.writing-tag { padding: 2px 10px; border-radius: var(--radius-pill); background: var(--color-highlight-surface); color: var(--text-primary); font-size: var(--font-size-meta); white-space: nowrap; }
+
+/* 小書 */
+.writing-book { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); width: min(100%, 960px); margin-inline: auto; border-radius: 28px; overflow: hidden; background: var(--color-warning-surface); box-shadow: var(--shadow-raised); }
+.writing-book .change-scene { border-radius: 0; box-shadow: none; }
+.writing-book__text { display: grid; align-content: center; justify-items: start; gap: var(--space-2); padding: var(--space-4); border-left: 8px solid var(--color-highlight-surface); font-size: clamp(24px, 2.6vw, 32px); line-height: 1.8; }
+.writing-book__text p, .writing-book__text h2 { margin: 0; }
+.writing-book__text--cover { justify-items: center; text-align: center; }
+.writing-book__text--cover p { font-size: 22px; }
+.writing-book__pen { width: 112px; height: 112px; object-fit: contain; }
+.writing-book__nav { width: 100%; justify-content: center; align-items: center; }
+.writing-print { display: none; }
+
+@media (max-width: 699px) {
+  .writing__body { grid-template-columns: minmax(0, 1fr); }
+  /* 手機一欄：場景 → 作答 → 目標與寫好的句子，作答區才不會被推到畫面外 */
+  .writing__side:not([hidden]) { display: contents; }
+  .writing__task { order: 1; }
+  .writing__goal, .writing__lines { order: 2; }
+  .writing__side .change-scene, .writing__side .image-frame { width: min(100%, 260px); margin-inline: auto; }
+  .change-scene__pin { min-width: 60px; min-height: 46px; padding: 2px 10px; font-size: 18px; }
+  .writing-pick { flex-basis: 96px; }
+  .writing-pick__btn { padding: var(--space-1); }
+  .writing-pick__name { font-size: 20px; }
+  .writing-book { grid-template-columns: minmax(0, 1fr); }
+  .writing-book__text { border-left: 0; border-top: 8px solid var(--color-highlight-surface); padding: var(--space-3); }
+}
+@media (prefers-reduced-motion: reduce) { .change-scene__patch { transition: none; } }
+
+@media print {
+  @page { size: A4 portrait; margin: 14mm; }
+  html:has(.writing-print), body:has(.writing-print) { background: #fff !important; }
+  body:has(.writing-print) :is(.app-header, .site-footer, footer, .breadcrumb, .present-exit) { display: none !important; }
+  body:has(.writing-print) .container--guided > :not(.writing),
+  .writing > :not(.writing__body), .writing__side, .writing__task > :not(.writing-print) { display: none !important; }
+  .writing__task { position: static; padding: 0; box-shadow: none; background: none; }
+  .writing__body { display: block; }
+  .writing-print { display: block; color: #000; }
+  .writing-print section + section { break-before: page; }
+  .writing-print h1 { margin: 0; text-align: center; font-size: 22pt; }
+  .writing-print__by { margin: 2mm 0 4mm; text-align: center; font-size: 13pt; }
+  .writing-print .change-scene { width: 88mm; margin: 0 auto 5mm; box-shadow: none; border-radius: 6mm; }
+  .writing-print__para { margin: 0 0 2mm; font-size: 16pt; line-height: 1.75; text-indent: 2em; }
+  .writing-print__reply { margin-top: 5mm; padding: 4mm 5mm; border: 1.5pt solid #777; border-radius: 4mm; font-size: 13pt; break-inside: avoid; }
+  .writing-print__reply p { margin: 0 0 1mm; }
+  .writing-print__rule { height: 9mm; border-bottom: 1pt solid #777; }
+  .writing-print__grid { display: grid; grid-template-columns: repeat(12, 14mm); justify-content: center; border-top: 1pt solid #777; border-left: 1pt solid #777; width: max-content; margin: 4mm auto 0; }
+  .writing-print__grid i { width: 14mm; height: 14mm; box-sizing: border-box; border-right: 1pt solid #777; border-bottom: 1pt solid #777; }
+}
