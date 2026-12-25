@@ -1,0 +1,157 @@
+{
+  "kind": "contrast",
+  "title": "寫出不同",
+  "intro": "你寫一句，故事就往前走。",
+  "cover": "/assets/115BG4K/lesson02/writing/tomato-4.webp",
+  "parts": [
+    { "key": "think", "label": "一直想", "icon": "think" },
+    { "key": "do", "label": "馬上做", "icon": "hand" }
+  ],
+  "model": {
+    "image": "/assets/115BG4K/lesson02/guided/b.webp",
+    "alt": "富和尚身邊堆滿行李，還在想；窮和尚拿著水瓶和缽，準備出發",
+    "lead": "作者寫兩個人的不同，會把「一直想」和「馬上做」放在一起。",
+    "sentence": [
+      { "part": "think", "text": "富和尚一直在準備，" },
+      { "part": "do", "text": "窮和尚" },
+      { "part": "link", "text": "卻" },
+      { "part": "do", "text": "說做就做。" }
+    ],
+    "asks": [
+      { "part": "do", "stem": "哪一段在寫馬上做的人？點點看。", "praise": "你找到馬上做的人了。先寫一個人，再寫另一個人，讀的人就能比一比。", "hint": "再找找，誰沒有一直等？" },
+      { "part": "link", "stem": "哪一個詞告訴我們，後面的做法不一樣？點點看。", "praise": "你找到「卻」了。後面和前面不一樣，就可以用「卻」。", "hint": "這個詞只有一個字。" }
+    ],
+    "join": {
+      "lead": "換你幫課文把兩句接成一句。",
+      "image": "/assets/115BG4K/lesson02/guided/c.webp",
+      "alt": "窮和尚背著包袱，走在長長的山路上",
+      "first": "富和尚還在煩惱",
+      "second": "窮和尚已經出發了",
+      "stem": "中間要用哪一個詞接起來？",
+      "options": ["可是", "所以", "如果", "或是"],
+      "why": {
+        "所以": "「所以」後面要接結果。富和尚煩惱，不會讓窮和尚出發。",
+        "如果": "「如果」說的是還沒發生的事。窮和尚真的出發了。",
+        "或是": "「或是」是兩件事選一件。這兩件事都發生了。"
+      },
+      "hints": ["一個還在想，一個已經走了。哪一個詞可以說「不一樣」？"],
+      "result": "富和尚還在煩惱，可是窮和尚已經出發了。",
+      "praise": "用「可是」接起來，讀的人就知道兩個人不一樣。"
+    }
+  },
+  "goals": [
+    { "id": "three", "text": "每一句都寫出兩個朋友的不同", "check": "我每一句都寫出兩個朋友的不同" },
+    { "id": "word", "text": "用這一課學過的語詞，寫進句子裡", "check": "我用了這一課學過的語詞" },
+    { "id": "own", "text": "至少一句用我自己想的話", "check": "我有一句是自己想的" }
+  ],
+  "lesson_words": ["準備", "顧慮", "思前想後", "為難", "絆腳石", "到達", "慚愧", "不以為然"],
+  "links": ["卻", "可是"],
+  "readers": [
+    { "id": "class", "label": "同學", "to": "給一起讀書的同學" },
+    { "id": "teacher", "label": "老師", "to": "給老師" },
+    { "id": "family", "label": "家人", "to": "給我的家人" }
+  ],
+  "pens": [
+    { "id": "hedgehog", "label": "小刺蝟作家" },
+    { "id": "fox", "label": "小狐狸作家" },
+    { "id": "panda", "label": "小貓熊作家" },
+    { "id": "penguin", "label": "小企鵝作家" }
+  ],
+  "places": [
+    {
+      "id": "tomato",
+      "name": "種番茄",
+      "a": "小熊",
+      "b": "小松鼠",
+      "stages": [
+        "/assets/115BG4K/lesson02/writing/tomato-0.webp",
+        "/assets/115BG4K/lesson02/writing/tomato-1.webp",
+        "/assets/115BG4K/lesson02/writing/tomato-2.webp",
+        "/assets/115BG4K/lesson02/writing/tomato-3.webp",
+        "/assets/115BG4K/lesson02/writing/tomato-4.webp"
+      ],
+      "alts": [
+        "小熊和小松鼠站在屋子前面，身邊各有一個空花盆",
+        "小熊坐在空花盆旁邊想事情，小松鼠正在花盆裡種東西",
+        "下大雨了，小熊坐在空花盆旁邊想事情，小松鼠撐傘保護小芽",
+        "小熊的花盆是空的，小松鼠的花盆長滿紅番茄",
+        "小熊也種出小芽了，小松鼠在旁邊笑"
+      ],
+      "stand": { "x": 49, "y": 65, "w": 13 },
+      "gifts": [
+        { "id": "seeds", "name": "番茄種子", "phrase": "一包番茄種子", "image": "/assets/115BG4K/lesson02/writing/gift-seeds.webp" },
+        { "id": "trowel", "name": "小鏟子", "phrase": "一把小鏟子", "image": "/assets/115BG4K/lesson02/writing/gift-trowel.webp" },
+        { "id": "tomato", "name": "大番茄", "phrase": "一顆大番茄", "image": "/assets/115BG4K/lesson02/writing/gift-tomato.webp" }
+      ],
+      "spots": [
+        {
+          "id": "start", "when": "一開始",
+          "think": ["一直思前想後", "說自己還沒準備好", "一直煩惱要種哪一種番茄"],
+          "do": ["馬上把種子種進土裡", "拿起小鏟子開始種", "先種一顆種子試試看"]
+        },
+        {
+          "id": "rain", "when": "下大雨的時候",
+          "think": ["決定再等一等", "顧慮更多了", "擔心種子會淋壞"],
+          "do": ["撐著傘保護小芽", "冒著雨照顧小芽", "不把大雨當成絆腳石"]
+        },
+        {
+          "id": "ripe", "when": "三個月後",
+          "think": ["還是只有一個空花盆", "還是沒有種下種子", "只能在旁邊看番茄"],
+          "do": ["已經種出又大又紅的番茄", "有好多番茄可以吃", "把番茄照顧得又高又壯"]
+        }
+      ],
+      "opening": { "lead": "小熊和小松鼠都想", "ideas": ["種出又大又紅的番茄", "吃到自己種的番茄", "在家門前種番茄"] },
+      "event": "後來，小松鼠帶著{phrase}來找小熊。",
+      "ending": { "lead": "小熊收到以後，也", "ideas": ["動手種下第一顆種子", "決定當天就開始種", "馬上動手種番茄"] },
+      "titles": ["小熊也動手了", "兩個朋友種番茄", "說做就做"]
+    },
+    {
+      "id": "kite",
+      "name": "放風箏",
+      "a": "小象",
+      "b": "小兔子",
+      "stages": [
+        "/assets/115BG4K/lesson02/writing/kite-0.webp",
+        "/assets/115BG4K/lesson02/writing/kite-1.webp",
+        "/assets/115BG4K/lesson02/writing/kite-2.webp",
+        "/assets/115BG4K/lesson02/writing/kite-3.webp",
+        "/assets/115BG4K/lesson02/writing/kite-4.webp"
+      ],
+      "alts": [
+        "小象和小兔子站在草地上，一起看著天空",
+        "小象坐著想事情，小兔子正在做風箏",
+        "小兔子的風箏破了一個洞，正在用膠帶貼好，小象坐在旁邊看",
+        "小兔子的紅風箏飛得好高，小象抬頭看",
+        "小象也放起藍色的風箏，小兔子在旁邊笑"
+      ],
+      "stand": { "x": 48, "y": 69, "w": 13 },
+      "gifts": [
+        { "id": "tape", "name": "膠帶", "phrase": "一捲膠帶", "image": "/assets/115BG4K/lesson02/writing/gift-tape.webp" },
+        { "id": "paper", "name": "彩色紙", "phrase": "一疊彩色紙", "image": "/assets/115BG4K/lesson02/writing/gift-paper.webp" },
+        { "id": "string", "name": "風箏線", "phrase": "一捲風箏線", "image": "/assets/115BG4K/lesson02/writing/gift-string.webp" }
+      ],
+      "spots": [
+        {
+          "id": "start", "when": "一開始",
+          "think": ["一直思前想後", "說自己還沒準備好", "一直煩惱風箏會飛不起來"],
+          "do": ["馬上準備紙和竹子", "動手把紙貼在竹子上", "先做一個簡單的風箏"]
+        },
+        {
+          "id": "torn", "when": "小兔子的風箏破了",
+          "think": ["覺得做風箏太難了", "顧慮更多了", "更不敢開始做了"],
+          "do": ["用膠帶把破洞貼好", "一點一點把風箏修好", "慢慢的把破洞補起來"]
+        },
+        {
+          "id": "sunday", "when": "到了星期天",
+          "think": ["還是沒有自己的風箏", "還在想要做什麼形狀", "只能抬頭看風箏"],
+          "do": ["已經在草地上放風箏", "讓風箏飛得又高又遠", "拉著線開心的放風箏"]
+        }
+      ],
+      "opening": { "lead": "小象和小兔子都想", "ideas": ["做一個會飛的風箏", "在草地上放風箏", "讓風箏飛到天空上"] },
+      "event": "後來，小兔子帶著{phrase}來找小象。",
+      "ending": { "lead": "小象收到以後，也", "ideas": ["動手做了一個風箏", "決定當天就開始做", "馬上動手做風箏"] },
+      "titles": ["小象也動手了", "兩個朋友放風箏", "說做就做"]
+    }
+  ],
+  "heart": { "lead": "我覺得", "ideas": ["想好了，就要動手做", "先做一小步，就會不一樣", "有朋友一起做，更有力量"] }
+}
