@@ -10,12 +10,12 @@ const TONES = {
   shown: { title: '一起看', icon: svg('<path d="M3 6c3-1.5 6-1.5 9 0 3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0-3-1.5-6-1.5-9 0z"/><path d="M12 6v13"/>') },
 };
 
-/** @param {{tone: 'found'|'retry'|'hint'|'shown', text: string, title?: string}} opts */
-export function FeedbackNote({ tone, text, title = TONES[tone].title }) {
+/** @param {{tone: 'found'|'retry'|'hint'|'shown', text: string, title?: string, rich?: (text:string) => string|HTMLElement}} opts */
+export function FeedbackNote({ tone, text, title = TONES[tone].title, rich = (t) => t }) {
   const { icon } = TONES[tone];
   return h('div', { class: `feedback-note feedback-note--${tone}`, role: 'status', 'aria-live': 'polite' }, [
     h('span', { class: 'feedback-note__icon', html: icon }),
-    h('p', { class: 'feedback-note__text' }, [h('strong', {}, title), h('span', {}, text)]),
+    h('p', { class: 'feedback-note__text' }, [h('strong', {}, rich(title)), h('span', {}, rich(text))]),
     SpeakButton({ text, variant: 'speak-button--option' }),
   ]);
 }

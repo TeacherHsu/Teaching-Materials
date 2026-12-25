@@ -2,11 +2,12 @@
 /**
  * 把四小站設計（tools/guided-reading/<課次>.json）寫進課次 JSON 的 guided_reading。
  * 句組只存段號、句序與雜湊，不存課文。預設一律 draft；CF 核准後才加 --approve。
- *   node tools/apply_guided_reading.mjs 115BG4K01 [--approve]
+ *   node tools/apply_guided_reading.mjs 115BG4K01 [--approve] [--polyphones]  （短課文版：--polyphones 列出要人工看過的多音字）
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { guidedZhuyin } from './guided_zhuyin.mjs';
 import { lessonSentences, sentenceHash } from './reading_evidence.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -39,6 +40,13 @@ for (const seg of design.segments) {
   seg.groups = seg.groups.map(spot);
 }
 design.connect.cause.spots = design.connect.cause.spots.map(spot);
+
+if (design.form === 'short') {
+  const { table, polyphones } = guidedZhuyin(design, lesson);
+  design.zhuyin = table;
+  delete design.zhuyin_readings;
+  if (process.argv.includes('--polyphones')) console.log(polyphones.join('\n'));
+}
 
 lesson.guided_reading = { status: process.argv.includes('--approve') ? 'approved' : 'draft', ...design };
 writeFileSync(file, `${JSON.stringify(lesson, null, 2)}\n`);
