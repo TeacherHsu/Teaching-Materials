@@ -24,6 +24,7 @@ for (const id of process.argv.slice(2)) {
   for (const r of g.connect.rows) out.push(`| ${r.object} | ${cols.map((c) => (r.ask === c.key ? `**${r[c.key]}**` : r[c.key])).join(' | ')} |`);
   const { cause } = g.connect;
   out.push('', `**全課問題**：${cause.stem}`, '', `- 正解：${cause.options[0]}`, ...cause.options.slice(1).map((o) => `- ${o} → ${cause.why[o]}`), `- 答完後：${cause.after}`, '',
+    ...(g.connect.order ? [`**課文順序和事情順序**：${g.connect.order.stem}（${g.connect.order.options.join('／')}；正解：${g.connect.order.answer}）`, ''] : []),
     `**說故事**：${g.retell.frames.join(' ')}`, '', `**說想法**：${g.retell.opinion.stem}（${g.retell.opinion.options.join('／')}）`, '');
 }
 console.log(out.join('\n'));

@@ -28,6 +28,11 @@ export const STORY_ICONS = {
   plane: svg('<path d="M24 5c3 0 4 4 4 8v6l14 9v4l-14-4v8l5 4v3l-9-2-9 2v-3l5-4v-8L6 32v-4l14-9v-6c0-4 1-8 4-8z"/>'),
   gift: svg('<path d="M7 17h34v8H7zM10 25h28v17H10zM24 17v25M24 17c-10 0-12-10-6-10 4 0 6 5 6 10zM24 17c10 0 12-10 6-10-4 0-6 5-6 10z"/>'),
   globe: svg('<circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c-11 11-11 25 0 36M24 6c11 11 11 25 0 36"/>'),
+  moon: svg('<path d="M31 6a18 18 0 1 0 11 27A16 16 0 0 1 31 6z"/>'),
+  bed: svg('<path d="M5 12v28M5 33h38v7M43 33v-5c0-4-3-6-7-6H18v11M8 22h7v6H8z"/>'),
+  cloud: svg('<path d="M13 36a8 8 0 0 1 0-16 11 11 0 0 1 21-3 9.5 9.5 0 0 1 1 19z"/>'),
+  mountain: svg('<path d="M4 40L19 12l9 16 5-8 11 20zM14 22l5 4 5-4"/>'),
+  palm: svg('<path d="M14 26V13a3 3 0 0 1 6 0v10V9a3 3 0 0 1 6 0v14V11a3 3 0 0 1 6 0v13-7a3 3 0 0 1 6 0v14c0 8-6 12-12 12-7 0-10-4-16-14 2-3 4-3 6 0"/>'),
   leaf: svg('<path d="M8 40C8 18 20 8 41 8c0 21-10 31-28 28M8 40c5-10 12-17 22-22"/>'),
   mirror: svg('<ellipse cx="24" cy="20" rx="12" ry="15"/><path d="M24 35v7M16 42h16M19 24c2 3 8 3 10 0M20 16v1M28 16v1"/>'),
 };
