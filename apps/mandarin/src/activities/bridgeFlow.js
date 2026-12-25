@@ -74,7 +74,7 @@ export function createBridgeFlow({
   function pass(kind) {
     const was = phase;
     const whole = readsWhole();
-    if (whole && phase !== 'repair' && kind !== 'read') results[bridge].assisted = true;
+    if (whole && phase !== 'repair' && (kind === 'echo' || kind === 'teacher')) results[bridge].assisted = true;
     if (was === 'plank' && !isSingle()) {
       reset();
       plank += 1;
@@ -96,7 +96,8 @@ export function createBridgeFlow({
     silent = 0;
     const r = results[bridge];
     r.tries += 1;
-    if (phase === 'repair') r.repaired = Math.max(r.repaired ?? 0, accuracy);
+    // 跟讀有開口就過，不拿來算進步；只比學生自己念的那一次
+    if (phase === 'repair') { if (attempt !== 3) r.repaired = accuracy; }
     else if (readsWhole() && r.first === null) r.first = accuracy;
     if (attempt === 3) return pass('echo');
     if (passed) return pass(attempt === 1 ? 'read' : 'retry');
@@ -115,6 +116,7 @@ export function createBridgeFlow({
     let result = { outcome: 'ignored' };
     if (event.type === 'read') result = read(event);
     else if (event.type === 'silent') { silent += 1; result = { outcome: 'silent' }; }
+    else if (event.type === 'part') { readings += 1; result = { outcome: 'part' }; }   // 一句一句跟的前幾句：只計開口次數
     else if (event.type === 'teacher') { readings += 1; results[bridge].tries += 1; result = pass('teacher'); }
     return { ...result, state: snapshot() };
   }

@@ -50,14 +50,19 @@ await say(page, '小貓輕輕跳上窗台看著外面的大雨');
 assert.match(page.textContent, /今天念完 2 句，開口練習 9 次。/);
 assert.ok(find(page, '再念這一站'));
 
-// 麥克風被擋：出現老師確認；切換老師判讀可走下去
+// 收音時不能播提示、連點不算念完；麥克風被擋就改成老師判讀
 page = await open();
 await click(page, '開始念');
 await click(page, '我來念');
+const speaker = page.find((n) => n.hasClass('speak-button') && n.getAttribute('aria-label') === '朗讀：');
+assert.equal(speaker.disabled, true);
+await click(page, '念完了');
+assert.ok(find(page, '念完了'), '連點後仍在收音');
 mic.fail('not-allowed');
 await tick();
-assert.ok(find(page, '老師確認通過'));
-await click(page, '改由老師判讀');
+assert.equal(speaker.disabled, false);
+assert.match(page.textContent, /麥克風沒有打開/);
+assert.equal(find(page, '我來念'), null);
 await click(page, '念對了');
 assert.match(page.textContent, /這一段念得很清楚/);
 

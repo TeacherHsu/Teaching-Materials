@@ -69,6 +69,7 @@ const INSTRUCTION = {
   repair: '這座橋要再加強。把整句再念一次，讓它更牢！',
   again: '快好了！看看有底線的字，再念一次。',
   echo: '先聽一次，再跟著念。',
+  failed: '剛剛沒有聽清楚，再念一次。',
   silent: '我沒聽到聲音。靠近一點，再念一次。',
   split: '我們先一句一句念，把橋板鋪好。',
   blocked: '麥克風沒有打開，請老師幫忙。',
@@ -103,7 +104,6 @@ export function BridgePage(lesson) {
   const showZhuyin = reciteZhuyinOn(lesson.volume?.grade ?? Number(lessonId.charAt(5)));
   let teacherMode = !recognitionSupported();
   let indexFailed = false;     // 同音字資料載不到：保留老師確認鈕
-  let blocked = false;
   let session = null;
   let closed = false;
   let speakRun = 0;
@@ -180,11 +180,12 @@ export function BridgePage(lesson) {
     const guide = h('p', { class: 'bridge__guide', 'aria-live': 'polite' });
     const controls = h('div', { class: 'quiz-option-row bridge__controls' });
     const step = h('p', { class: 'meta' });
+    const speaker = SpeakButton({ text: () => `${praise.textContent}${guide.textContent}` });
     body.appendChild(h('div', { class: 'card' }, [
       step, stage, text,
       h('div', { class: 'quiz-option-row' }, [
         h('div', {}, [praise, guide]),
-        SpeakButton({ text: () => `${praise.textContent}${guide.textContent}` }),
+        speaker,
       ]),
       controls,
     ]));
@@ -276,9 +277,12 @@ export function BridgePage(lesson) {
         add(button('念對了', () => finish({ passed: true, accuracy: 100 }), 'btn btn--primary'));
         add(button('再練習', () => finish({ passed: false, accuracy: 0 })));
       } else {
+        let startedAt = 0;
         const mic = button('我來念', () => {
           if (busy) return;
-          if (session) { session.stop(); return; }
+          if (session) { if (Date.now() - startedAt > 800) session.stop(); return; }   // 連點不算念完
+          startedAt = Date.now();
+          speaker.disabled = true;    // 收音時不播提示，免得電腦聽到自己
           speakRun += 1;
           cancelSpeaking();
           mic.textContent = '念完了';
@@ -290,14 +294,14 @@ export function BridgePage(lesson) {
               session = null;
               if (closed) return;
               if (heard.length) { finish(judgeReading(scorableChars(unit.tokens), heard)); return; }
-              if (code === 'blocked') blocked = true;
-              flow.send({ type: 'silent' });
-              draw(code === 'blocked' ? INSTRUCTION.blocked : INSTRUCTION.silent, false);
+              if (code === 'blocked') teacherMode = true;
+              else flow.send({ type: 'silent' });
+              draw(INSTRUCTION[code] || INSTRUCTION.silent, false);
             },
           });
         }, 'btn btn--primary recite__mic');
         add(mic);
-        if (state.teacherPass || blocked || indexFailed) add(button('老師確認通過', () => finish(null)));
+        if (state.teacherPass || indexFailed) add(button('老師確認通過', () => finish(null)));
       }
       if (recognitionSupported()) {
         add(button(teacherMode ? '改用自動判斷' : '改由老師判讀', () => {
@@ -316,6 +320,7 @@ export function BridgePage(lesson) {
       stopAll();
       const before = flow.state();
       if (result && echoParts(before) && part + 1 < before.unit.planks.length) {
+        flow.send({ type: 'part' });
         part += 1;             // 一句一句跟，全部跟完才算一次
         busy = false;
         draw();
@@ -348,8 +353,9 @@ export function BridgePage(lesson) {
       drawStage(state);
       drawText(state);
       guide.textContent = message || guideFor(state);
+      speaker.disabled = false;
       drawControls(state);
-      if (autoplay && state.autoHear) demo(target(state).say);
+      if (autoplay && !document.hidden && state.autoHear) demo(target(state).say);
     }
 
     onHidden = () => { if (!busy) draw(null, false); };
@@ -371,7 +377,10 @@ export function BridgePage(lesson) {
     };
     body.appendChild(h('div', { class: 'card card--centered' }, [
       h('div', { class: 'quiz-option-row' }, [h('h1', { class: 'gate__title' }, summary), SpeakButton({ text: summary })]),
-      better >= 0 ? h('p', { class: 'bridge__praise' }, '這一句比第一次更清楚了：') : null,
+      better >= 0 ? h('div', { class: 'quiz-option-row' }, [
+        h('p', { class: 'bridge__praise' }, '這一句比第一次更清楚了：'),
+        SpeakButton({ text: `這一句比第一次更清楚了：${bridges[better].say}`, ariaLabel: '朗讀進步的句子' }),
+      ]) : null,
       better >= 0 ? h('p', { class: 'bridge__better' }, bridges[better].text) : null,
       better >= 0 ? button('再念一次', again) : null,
       h('div', { class: 'quiz-option-row' }, [

@@ -39,6 +39,14 @@ r = f.send(no);
 assert.deepEqual([r.improved, r.state.bridge], [false, 1]);
 assert.equal(f.send(ok).state.phase, 'done', '只修兩座');
 
+// 自己第二次念過不算有協助；修橋的跟讀不算進步
+f = createBridgeFlow({ bridges: [bridge(1)] });
+f.send(no); f.send(ok);
+assert.deepEqual([f.state().results[0].assisted, f.state().phase, f.state().autoHear], [false, 'repair', false]);
+f.send({ ...no, accuracy: 20 });
+r = f.send(ok);
+assert.deepEqual([r.improved, r.state.results[0].repaired], [false, 20]);
+
 // 沒聽到不算一次；連續兩次出現老師確認
 f = createBridgeFlow({ bridges: [bridge(1)] });
 f.send({ type: 'silent' });
@@ -62,6 +70,9 @@ assert.equal(f.send(no).outcome, 'split');
 f.send(ok); f.send(ok);
 assert.deepEqual([f.state().phase, f.state().attempt], ['cross', 2]);
 assert.equal(f.send(no).state.attempt, 3);
+const before = [f.state().readings, f.state().results[0].tries];
+f.send({ type: 'part' });
+assert.deepEqual([f.state().readings, f.state().results[0].tries], [before[0] + 1, before[1]], '跟讀前幾句只計開口次數');
 r = f.send(no);
 assert.equal(r.state.results[0].first, 40, '保留第一次整座的結果');
 
