@@ -2,9 +2,9 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
-## 2026-12-25｜家中 Mac｜Claude Code｜狀態：⏳ 四小站第 3 批（115BG4K08～10）草稿待 CF 審
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 3 批（115BG4K08～10）CF 已核准上線
 <!-- AUTO-RESUME: none -->
-- **做了什麼**：四下第 8～10 課的題目與 14 張插圖，`status` 都是 `draft`；分支 `feat/reading-four-stations-batch3`，未推送。已獨立驗收並修正。
+- **做了什麼**：四下第 8～10 課的題目與 14 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正。
 - **程式**：地圖格數跟著小段數走（`story-map__list--4`）；115BG4K08 只有三小段。
 - **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
 
