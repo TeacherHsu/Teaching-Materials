@@ -108,7 +108,7 @@
 .guided-word__meaning { margin: 0 0 var(--space-1); font-size: 22px; line-height: 1.5; }
 .guided-chain { display: grid; gap: var(--space-2); width: 100%; }
 .guided-chain__row { display: grid; grid-template-columns: 4em repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
-.guided-chain__object { display: grid; place-items: center; align-content: center; font-size: 22px; color: var(--module-rose-dark); }
+.guided-chain__object { display: grid; place-items: center; align-content: center; font-size: 22px; text-align: center; text-wrap: balance; color: var(--module-rose-dark); }
 .guided-chain--cols2 .guided-chain__row { grid-template-columns: 5em repeat(2, minmax(0, 1fr)); }
 .guided-chain__icon { display: grid; }
 .guided-chain__mark { display: inline-grid; vertical-align: middle; margin-right: 4px; }
