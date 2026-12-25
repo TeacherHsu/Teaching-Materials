@@ -15,7 +15,7 @@ const lessons = ids.map((id) => {
 const text = (n) => Array.from({ length: n }, (_, i) => `自編短文第${'零一二三四五六七八九十'[i] || '末'}句，`).join('');
 await installFakeReading(Object.fromEntries(lessons.map((l) => {
   const counts = [];
-  for (const { para, sentences } of l.guided_reading.segments.flatMap((s) => s.groups)) counts[para - 1] = Math.max(counts[para - 1] || 0, ...sentences.map((i) => i + 1));
+  for (const { para, sentences } of [...l.guided_reading.segments.flatMap((s) => s.groups), ...l.guided_reading.connect.cause.spots]) counts[para - 1] = Math.max(counts[para - 1] || 0, ...sentences.map((i) => i + 1));
   return [l.lesson_id, Array.from(counts, (n) => text(n || 6))];
 })));
 

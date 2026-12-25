@@ -2,6 +2,12 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 2 批（115BG4K05～07）CF 已核准上線
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 5～7 課的題目與 15 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正 14 項。
+- **程式**：第 4 站的「說這個故事」可用 `retell.what` 換掉；115BG4K04 已改用（說明文），CF 已核准。`test-guided-reading-all.mjs` 的假課文句數改為含證據句。
+- **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 1 批（115BG4K02～04）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：四下第 2～4 課的四小站題目與 15 張插圖，CF 已核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`，否則會變回草稿。CF 指示每一課都比照辦理，順序是 115B 五冊先做，再做 115A。
