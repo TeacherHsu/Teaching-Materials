@@ -7,7 +7,7 @@
 - **做了什麼**：`115BG4K01` 的「讀懂課文」改成四小站（讀之前、一小段一小段讀、連起來、說出來），含正向回饋與視覺回饋。其他 111 課不變。
 - **資料**：正本是 `apps/mandarin/tools/guided-reading/115BG4K01.json`，改完跑 `node tools/apply_guided_reading.mjs 115BG4K01` 寫進課次 JSON。`status` 是 `draft`，只在 `?preview=1` 出現；CF 核准後才加 `--approve`。
 - 規格與計畫在 sped-os 的 `docs/specs/2026-12-25-reading-four-stations-design.md`、`docs/plans/2026-12-25-reading-four-stations.md`。
-- **視覺改版**：故事地圖改用 5 張場景插圖（`public/assets/115BG4K/lesson01/guided/`，Codex 產圖），答對才顯示；四站進度用小芽、花苞、開花表示；題目由刺蝟夥伴問。電腦、平板、手機三種尺寸都用自編課文看過。
+- **視覺改版（CF 已定案，不再改畫面）**：故事地圖改用 5 張場景插圖（`public/assets/115BG4K/lesson01/guided/`，Codex 產圖），答對才顯示；四站進度用小芽、花苞、開花表示；題目由刺蝟夥伴問。電腦、平板、手機三種尺寸都用自編課文看過。
 - **獨立驗收後修正**：答錯或用提示會當場存下，離開再回來不會記成獨立答對；支持層的題目與回饋都會自動念。
 - **沒測**：真實課文的畫面、語音實際聽起來的效果、教室 iPad、學生試用。
 - **待 CF**：審查用語、試聽「懶散、散落、不相稱」、核准上線。
