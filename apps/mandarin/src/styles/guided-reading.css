@@ -92,6 +92,7 @@
 .guided-clues__line mark { background: var(--color-highlight-surface); color: inherit; padding: 2px 4px; box-shadow: inset 0 -3px 0 var(--color-highlight-line); }
 .guided-clues__no { margin-right: var(--space-1); color: var(--text-secondary); font-size: var(--font-size-meta); }
 .guided-frames { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--font-size-body); }
+.guided-frames li { display: flex; align-items: center; gap: var(--space-1); }
 .guided-frames li { padding: var(--space-1) var(--space-3); background: var(--color-surface-muted); border-radius: var(--radius-md); }
 .guided-check { min-height: 52px; padding: var(--space-1) var(--space-3); font: inherit; font-size: 22px; color: var(--text-primary); background: var(--color-surface); border: 2px solid var(--color-border); border-radius: var(--radius-pill); cursor: pointer; }
 .guided-check--on { background: var(--module-teal-tint); border-color: var(--module-teal); }

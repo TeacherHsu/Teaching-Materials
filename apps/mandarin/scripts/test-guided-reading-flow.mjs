@@ -81,7 +81,7 @@ for (const [level, candidates, options] of [['support', 2, 2], ['standard', 3, 3
   assert.equal(d.all('guided-choice__option').length, options, `${level} 選項數`);
   d.press(g.segments[0].gist.options[0]); d.press('放進地圖'); d.press('讀下一小段');
   segment(d, 1);
-  assert.ok(d.text().includes('你猜的是「開始整理東西」'), 'B 段後回看猜測');
+  assert.ok(d.text().includes('你猜的是「開始整理東西」。課文裡，他先做了什麼？'), 'B 段後回看猜測');
   d.press('讀下一小段'); segment(d, 2); d.press('讀下一小段'); segment(d, 3);
   ending(d, level);
   const score = endScoreSession();

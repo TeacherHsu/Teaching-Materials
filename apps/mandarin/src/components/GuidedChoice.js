@@ -10,17 +10,17 @@ import { FeedbackNote } from './FeedbackNote.js';
 /**
  * @param {{
  *   stem: string, options: string[], answer: string, why?: Record<string,string>,
- *   hints?: Array<{text:string, eliminate?:boolean, reads?:boolean, on?:()=>void}>, // reads：on() 會自己念課文
+ *   hints?: Array<{text:string, eliminate?:boolean, on?:()=>void, after?:()=>void}>, // after：回饋念完才做（例：重念課文）
+ *   attempt?: ReturnType<typeof createAttempt>, stopReading?: () => void,
  *   praise: string, autoRead?: boolean, keepOrder?: boolean,
  *   onResolved: (result:'independent'|'hinted'|'revealed') => void,
  *   onNext: () => void, nextLabel?: string,
  * }} opts
  */
-export function GuidedChoice({ stem, options, answer, why = {}, hints = [], praise, autoRead = false, keepOrder = false, onResolved, onNext, nextLabel = '繼續' }) {
-  const attempt = createAttempt();
+export function GuidedChoice({ stem, options, answer, why = {}, hints = [], praise, attempt = createAttempt(), stopReading = () => {}, autoRead = false, keepOrder = false, onResolved, onNext, nextLabel = '繼續' }) {
   let level = 0;
-  let hintReads = false;
-  let usedHint = false;
+  let after = null; // 回饋念完要接著做的事
+  let noteId = 0; // 換了回饋，上一則排定的事就不做
   let waitingForAnswer = false; // 已揭曉，等學生自己點正解
   let done = false;
 
@@ -35,25 +35,30 @@ export function GuidedChoice({ stem, options, answer, why = {}, hints = [], prai
   hintButton.addEventListener('click', () => {
     if (done || waitingForAnswer || level >= hints.length) return;
     attempt.help();
-    usedHint = true;
-    const text = nextHint();
-    note('hint', text, !hintReads);
+    note('hint', nextHint());
   });
   hintButton.hidden = !hints.length;
 
-  /** 換掉回饋列；支持層自動念出來，但不打斷正在重念的課文。 */
-  function note(tone, text, readAloud = true) {
+  /** 換掉回饋列；支持層先念完回饋，再做 after（重念課文）。 */
+  async function note(tone, text) {
+    noteId += 1;
+    const mine = noteId;
+    const then = after;
+    after = null;
     clear(slot);
     slot.appendChild(FeedbackNote({ tone, text }));
-    if (autoRead && readAloud) { cancelSpeaking(); speak(text); }
+    stopReading();
+    if (autoRead) await speak(text);
+    if (mine === noteId && root.isConnected !== false) then?.();
   }
 
   function nextHint() {
-    const hint = hints[Math.min(level, hints.length - 1)];
+    const hint = hints[level];
+    if (!hint) return '';
     level += 1;
     hintButton.hidden = level >= hints.length;
     hint.on?.();
-    hintReads = Boolean(hint.reads);
+    after = hint.after || null;
     if (hint.eliminate) {
       const wrong = buttons.filter((b) => b.text !== answer && !b.el.disabled);
       if (wrong.length > 1) {
@@ -67,6 +72,7 @@ export function GuidedChoice({ stem, options, answer, why = {}, hints = [], prai
 
   function finish(el) {
     done = true;
+    after = null;
     hintButton.hidden = true;
     const result = attempt.result();
     // 只留正解在畫面上，學生不會又去讀錯的選項
@@ -76,8 +82,8 @@ export function GuidedChoice({ stem, options, answer, why = {}, hints = [], prai
     if (result !== 'revealed') playCorrectSound();
     onResolved(result);
     const next = h('button', { class: 'btn btn--primary guided-choice__next', type: 'button' }, nextLabel);
-    next.addEventListener('click', () => { cancelSpeaking(); onNext(); });
-    note(result === 'revealed' ? 'shown' : 'found', praiseFor(result, praise, usedHint));
+    next.addEventListener('click', () => { noteId += 1; cancelSpeaking(); onNext(); });
+    note(result === 'revealed' ? 'shown' : 'found', praiseFor(result, praise, attempt.helped()));
     slot.appendChild(next);
     next.focus?.({ preventScroll: true });
   }
@@ -89,7 +95,6 @@ export function GuidedChoice({ stem, options, answer, why = {}, hints = [], prai
     el.disabled = true;
     el.classList.add('guided-choice__option--miss');
     const step = attempt.miss();
-    hintReads = false;
     if (step === 'reveal') {
       waitingForAnswer = true;
       hintButton.hidden = true;
@@ -98,18 +103,18 @@ export function GuidedChoice({ stem, options, answer, why = {}, hints = [], prai
         if (b.text === answer) b.el.classList.add('guided-choice__option--show');
         else b.el.disabled = true;
       });
-      note('shown', `答案是「${answer}」。點一下它，我們繼續。`, !hintReads);
+      note('shown', `答案是「${answer}」。點一下它，我們繼續。`);
       return;
     }
-    const parts = [why[text], hints.length ? nextHint() : ''].filter(Boolean);
-    note('retry', parts.join('') || '再想一想。', !hintReads);
+    note('retry', [why[text], nextHint()].filter(Boolean).join('') || '再想一想。');
   }
 
-  if (autoRead) { cancelSpeaking(); speak(stem); }
-  return h('div', { class: 'guided-choice' }, [
+  if (autoRead) { stopReading(); speak(stem); }
+  const root = h('div', { class: 'guided-choice' }, [
     h('div', { class: 'guided-ask' }, [h('p', { class: 'guided-ask__text' }, stem), SpeakButton({ text: stem, variant: 'speak-button--option' })]),
     slot, // 回饋固定在題目正下方，每一題都在同一個位置
     h('div', { class: 'guided-choice__options', role: 'group', 'aria-label': '選項' }, buttons.map((b) => b.row)),
     hintButton,
   ]);
+  return root;
 }

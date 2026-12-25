@@ -31,16 +31,22 @@ export function levelOptions(options, count) {
   return options.slice(0, Math.max(2, Math.min(count, options.length)));
 }
 
-/** 一題的作答狀態：第一次錯給提示，第二次錯揭曉。 */
-export function createAttempt(limit = 2) {
-  let wrong = 0;
-  let helped = false;
-  let revealed = false;
+/**
+ * 一題的作答狀態：第一次錯給提示，第二次錯揭曉。
+ * saved 是上次離開時的狀態，onChange 在答錯或用提示時立刻通知：
+ * 不當場存下來的話，學生離開再回來，答錯的題目會變成「獨立答對」。
+ */
+export function createAttempt(limit = 2, saved = null, onChange = () => {}) {
+  let wrong = saved?.wrong || 0;
+  let helped = Boolean(saved?.helped);
+  let revealed = wrong >= limit;
   return {
-    help() { helped = true; },
+    help() { helped = true; onChange({ wrong, helped }); },
+    helped() { return helped; },
     miss() {
       wrong += 1;
       if (wrong >= limit) revealed = true;
+      onChange({ wrong, helped });
       return revealed ? 'reveal' : 'hint';
     },
     result() {
@@ -83,7 +89,7 @@ const writeAll = (all) => {
 };
 
 export function newProgress() {
-  return { v: 1, station: 0, segment: 0, predict: null, outcomes: [] };
+  return { v: 1, station: 0, segment: 0, predict: null, outcomes: [], pending: {} };
 }
 export function loadGuidedProgress(lessonId) {
   const p = readAll()[slot(lessonId)];
