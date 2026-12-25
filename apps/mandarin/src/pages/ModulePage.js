@@ -36,6 +36,7 @@ import { moduleIconMarkup } from '../components/icons.js';
 import { navigate } from '../router/router.js';
 import { isPreview } from '../utils/preview.js';
 import { volumeLabel, volumeHref } from '../utils/volumeLabel.js';
+import { activeGuidedReading } from '../utils/guidedReading.js';
 
 const ACTIVITY_BUILDERS = {
   characters: buildCharactersActivity,
@@ -81,7 +82,9 @@ export function ModulePage(lesson, moduleKey) {
   const mod = lesson.modules[moduleKey];
   const label = (mod && mod.label) || (entry && entry.label) || moduleKey;
   const status = entry ? getModuleStatus(lesson, entry) : { code: 'coming_soon', text: '即將推出' };
-  const root = h('div', { class: 'container' });
+  // 四小站要讓地圖、課文、回饋同時看得到：版面加寬，並收掉上方的裝飾與小方法卡
+  const guided = moduleKey === 'reading' && Boolean(activeGuidedReading(lesson));
+  const root = h('div', { class: guided ? 'container container--guided' : 'container' });
   if (entry) {
     const colorVars = moduleColorVars(entry.color);
     root.setAttribute('style', Object.entries(colorVars).map(([k, v]) => `${k}:${v}`).join(';'));
@@ -105,7 +108,7 @@ export function ModulePage(lesson, moduleKey) {
     return root;
   }
 
-  if (entry) {
+  if (entry && !guided) {
     root.appendChild(
       h('div', { class: 'module-page-strip', 'aria-hidden': 'true' }, [
         h('span', { class: 'module-page-strip__icon', html: moduleIconMarkup(entry.icon) }),
@@ -118,14 +121,14 @@ export function ModulePage(lesson, moduleKey) {
       SpeakButton({ text: label, label: '聽', variant: 'speak-button--option' }),
     ]),
   );
-  { const tip = SpeakTip(); if (tip) root.appendChild(tip); }
+  if (!guided) { const tip = SpeakTip(); if (tip) root.appendChild(tip); }
   if (isPreview()) {
     root.appendChild(h('p', { class: 'meta' }, '預覽模式：待審（draft）內容會顯示並加「待審」標籤，正式上線不會出現。'));
   }
 
   // 學習策略先講一次，不只在答錯時才出現（見 activities/strategyCards.js）。
   // 收成一行「本關小方法」：首屏留給任務；第一次看「學方法」示範時整個藏起來，不重複
-  const strategy = strategyFor(moduleKey);
+  const strategy = guided ? null : strategyFor(moduleKey);
   const strategyCard = strategy ? StrategyCardCompact({ text: strategy }) : null;
   if (strategyCard) root.appendChild(strategyCard);
 

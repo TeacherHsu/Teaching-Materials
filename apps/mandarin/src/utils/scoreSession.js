@@ -43,6 +43,20 @@ export function recordOutcome({ firstTry, revealed, skill = null, transfer = fal
   if (!firstTry && !revealed) session.hintedCount += 1;
 }
 
+/**
+ * 接著上次的進度做：把上次的結果加回本次彙總，星星才會算到整關。
+ * 技能紀錄上次已經寫過，這裡不可以再寫一次。
+ */
+export function restoreOutcomes(outcomes) {
+  if (!session) return;
+  for (const { firstTry, revealed } of outcomes) {
+    session.total += 1;
+    if (firstTry) session.firstTryCount += 1;
+    if (revealed) session.revealedCount += 1;
+    if (!firstTry && !revealed) session.hintedCount += 1;
+  }
+}
+
 /** 結束本次作答並回傳彙總，之後 session 歸零，避免下一個大項誤繼承。 */
 export function endScoreSession() {
   const result = session || { total: 0, firstTryCount: 0, hintedCount: 0, revealedCount: 0 };

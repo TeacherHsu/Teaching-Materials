@@ -101,6 +101,8 @@ function filterLesson(lesson) {
   l.phrase_builders = (l.phrase_builders || []).filter((p) => isPublic(p.status));
   // 我會應用的生活任務是新編內容：沒核准就整份不帶出去（預覽模式用 dev server 看）
   if (l.application && !isPublic(l.application.status)) delete l.application;
+  // 讀懂課文四小站：新編內容，教師核准前整份不進正式站
+  if (l.guided_reading && !isPublic(l.guided_reading.status)) delete l.guided_reading;
   l.listening = (l.listening || []).filter((item) => isPublic(item.status));
   // 注音高手補充語詞：本站編寫，教師核准才進正式站（2026-12-21）
   if (Array.isArray(l.typing_words)) {

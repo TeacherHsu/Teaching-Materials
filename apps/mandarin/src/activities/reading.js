@@ -19,6 +19,8 @@ import { resolveSpots } from '../components/EvidencePanel.js';
 import { shuffle } from '../utils/shuffle.js';
 import { getScaffoldLevel } from '../utils/deviceSettings.js';
 import { clueStrategyLesson } from './strategyLessons.js';
+import { activeGuidedReading } from '../utils/guidedReading.js';
+import { buildGuidedReadingActivity } from './guidedReading.js';
 
 const CN_NUM = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
 function cnNumber(n) {
@@ -211,6 +213,9 @@ export function buildReadingQuizItems(lesson) {
 }
 
 export function buildReadingActivity(lesson, onBack) {
+  // 有四小站資料的課走新流程；其他課維持原本的步驟
+  const guided = activeGuidedReading(lesson);
+  if (guided) return buildGuidedReadingActivity(lesson, guided, onBack);
   const mapBand = textMapBand(lessonGrade(lesson.lesson_id));
   const paragraphs = gradeParagraphs(filterByStatus(lesson.paragraph_summary || []).filter((p) => p.summary), mapBand);
   // 一下、二下（2026-12-09）：沒有單一正解的開放題另寫成討論題（discussion_questions 的

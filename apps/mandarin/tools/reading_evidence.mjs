@@ -95,6 +95,9 @@ if (!isCli) {
     ...(lesson.paragraph_summary || []),
     ...(lesson.listening || []),
     ...decode,
+    // 四小站的句組與全課線索
+    ...(lesson.guided_reading?.segments || []).map((seg) => ({ id: `guided:${seg.id}`, evidence: seg.groups })),
+    ...(lesson.guided_reading ? [{ id: 'guided:cause', evidence: lesson.guided_reading.connect.cause.spots }] : []),
   ];
   for (const q of owners) {
     if (q.meaning && process.argv.includes('--show')) {

@@ -1,0 +1,186 @@
+/* 「讀懂課文」四小站。顏色意思固定：蜂蜜黃＝線索，青綠＝找到了，淡珊瑚＝再看一次。
+   每種狀態都另有圖示、線條或文字，不只靠顏色分辨。 */
+.container--guided { max-width: 1240px; padding-block: var(--space-2); }
+.container--guided h1 { margin: 0; font-size: var(--font-size-section); }
+.container--guided .breadcrumb { margin: 0; }
+.guided { display: grid; gap: var(--space-3); }
+.guided > .review-pending-badge { justify-self: start; }
+.guided [hidden] { display: none !important; }
+.guided__station { margin: 0; font-size: var(--font-size-section); line-height: 1.3; font-weight: 700; color: var(--module-rose-dark); }
+.station-trail { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.station-trail__list { list-style: none; margin: 0; padding: 0 var(--space-2); display: flex; gap: var(--space-3); border-bottom: 5px solid var(--color-highlight-surface); }
+.station-trail__step { display: grid; }
+.station-trail__flower .stem { fill: none; stroke: var(--module-olive); stroke-width: 3; stroke-linecap: round; }
+.station-trail__flower .bud { fill: var(--module-rose); display: none; }
+.station-trail__flower .bloom { fill: var(--color-surface); stroke: var(--module-rose); stroke-width: 2; display: none; }
+.station-trail__flower .heart { fill: var(--color-warning-border); stroke: none; }
+.station-trail__step:not(.station-trail__step--done):not(.station-trail__step--now) { opacity: 0.6; }
+.station-trail__step--now .bud, .station-trail__step--done .bloom { display: block; }
+@keyframes guided-bloom { from { transform: scale(0.2); } 70% { transform: scale(1.15); } to { transform: none; } }
+.station-trail__step--done .bloom { transform-origin: 24px 18px; animation: guided-bloom 500ms ease-out 1; }
+.guided__body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-3); align-items: start; }
+.guided__text, .guided__task { background: var(--color-surface); border-radius: 28px; padding: var(--space-4); box-shadow: var(--shadow-card); }
+.guided__text { border-left: 10px solid var(--color-highlight-surface); } /* 書脊 */
+.guided__text[hidden] + .guided__task { grid-column: 1 / -1; width: min(100%, 880px); box-sizing: border-box; margin-inline: auto; }
+.guided__task { display: grid; gap: var(--space-3); justify-items: start; position: sticky; top: var(--space-2); }
+.guided__task:focus { outline: none; }
+.guided__task > * { max-width: 100%; }
+.guided__pair { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.guided__how, .guided__think { margin: 0; color: var(--text-secondary); font-size: var(--font-size-button); }
+.guided__think { font-weight: 700; color: var(--module-teal-dark); }
+.guided__tools { display: grid; gap: var(--space-2); justify-items: start; }
+.guided__fix { display: grid; gap: var(--space-2); }
+.guided-ask { display: flex; align-items: center; gap: var(--space-2); }
+/* 每一題由刺蝟開口問；它只出現在題目旁，學生看到牠就知道「這裡要回答」 */
+.guided__task > .guided-ask:first-child, .guided-choice > .guided-ask:first-child { width: 100%; }
+.guided__task > .guided-ask:first-child::before, .guided-choice > .guided-ask:first-child::before { content: ""; flex: none; width: 76px; height: 76px; background: url("/assets/bridge/pet-hedgehog.webp") center / contain no-repeat; }
+.guided__task > .guided-ask:first-child .guided-ask__text, .guided-choice > .guided-ask:first-child .guided-ask__text { position: relative; flex: 1; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-weight: 700; }
+.guided__task > .guided-ask:first-child .guided-ask__text::before, .guided-choice > .guided-ask:first-child .guided-ask__text::before { content: ""; position: absolute; left: -10px; top: calc(50% - 9px); border: solid transparent; border-width: 9px 12px 9px 0; border-right-color: var(--color-warning-surface); }
+.guided-ask__text { margin: 0; font-size: var(--font-size-body); line-height: var(--line-height-tight); }
+
+/* 地圖：五格繪本。沒拼出來是空白畫框，答對才出現場景圖 */
+.story-map__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-3); }
+.story-map__cell { display: grid; grid-template-rows: auto auto 1fr; justify-items: center; gap: 2px; padding: var(--space-1) var(--space-1) var(--space-2); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-card); text-align: center; color: var(--text-primary); }
+.story-map__pic { position: relative; display: grid; place-items: center; width: 100%; max-width: 200px; aspect-ratio: 1; border: 3px dashed var(--color-border); border-radius: var(--radius-md); box-sizing: border-box; background: var(--color-warning-surface); color: var(--color-warning-border); }
+.story-map__icon svg { width: 72px; height: 72px; }
+.story-map__icon { display: grid; }
+.story-map__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--color-surface); border-radius: var(--radius-md); }
+.story-map__label { font-size: var(--font-size-meta); font-weight: 700; color: var(--module-rose-dark); }
+.story-map__text { font-size: 20px; line-height: 1.4; }
+.story-map__cell--filled .story-map__pic { border-color: transparent; background: none; color: var(--module-teal); }
+.story-map__cell--current { outline: 4px solid var(--module-rose); }
+.story-map__cell--moved { outline: 4px dashed var(--color-highlight-line); }
+@keyframes story-map-in { from { transform: translateY(18px) rotate(-3deg) scale(0.9); } 60% { transform: rotate(1.5deg) scale(1.04); } to { transform: none; } }
+@keyframes story-map-reveal { from { opacity: 0; transform: scale(0.7); } to { opacity: 1; transform: none; } }
+.story-map__cell--new { animation: story-map-in 600ms ease-out 1; }
+.story-map__cell--new .story-map__img { animation: story-map-reveal 700ms ease-out 1; }
+/* 作答時縮成一條，位置讓給課文 */
+.guided--work .story-map__list { gap: var(--space-2); }
+.guided--work .story-map__cell { grid-template: auto 1fr / 72px minmax(0, 1fr); justify-items: start; align-items: center; column-gap: var(--space-1); padding: 6px; border-radius: var(--radius-md); text-align: left; }
+.guided--work .story-map__pic { grid-row: 1 / 3; width: 72px; }
+.guided--work .story-map__icon svg { width: 36px; height: 36px; }
+.guided--work .story-map__text { align-self: start; font-size: var(--font-size-meta); line-height: 1.3; }
+
+/* 課文 */
+.clue-text { line-height: 2.1; }
+.clue-text.lesson-text--no-zhuyin { line-height: 2; }
+.clue-text__para { margin: 0; transition: opacity 250ms ease; }
+.clue-text__para--dim { opacity: 0.55; }
+.clue-text__no { display: inline-grid; place-items: center; width: 36px; height: 36px; margin-right: var(--space-1); border-radius: 50%; background: var(--module-rose-tint); color: var(--module-rose-dark); font-weight: 700; font-size: var(--font-size-meta); line-height: 1; }
+.clue-text__group { cursor: pointer; padding: 5px 2px; border-radius: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.clue-text__group:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.clue-text__group .lesson-text__ch { padding-block: 0; }
+.clue-text__group--reading { background: var(--module-blue-tint); }
+.clue-text__group--candidate { outline: 2px dashed var(--module-blue); outline-offset: -1px; }
+.clue-text__group--candidate:hover { background: var(--module-blue-tint); }
+.clue-text__group--miss { background: var(--module-terracotta-tint); }
+.clue-text__group--clue { background: var(--color-highlight-surface); box-shadow: inset 0 -4px 0 var(--color-highlight-line); }
+
+/* 選項 */
+.guided-choice { display: grid; gap: var(--space-3); width: 100%; justify-items: start; }
+.guided-choice__options { display: grid; gap: var(--space-2); width: 100%; }
+.guided-choice__row { display: flex; align-items: center; gap: var(--space-1); }
+.guided-choice__option { flex: 1; min-height: 56px; padding: var(--space-2) var(--space-3); text-align: left; font: inherit; font-size: var(--font-size-body); color: var(--text-primary); background: var(--color-surface); border: 2px solid var(--color-border); border-bottom-width: 5px; border-radius: 18px; cursor: pointer; transition: transform 120ms ease, border-color 120ms ease; }
+.guided-choice__option:hover:not(:disabled) { border-color: var(--module-blue); transform: translateY(-2px); }
+.guided-choice__option:active:not(:disabled) { transform: translateY(2px); }
+.guided-choice__option:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.guided-choice__option:disabled { cursor: default; color: var(--text-secondary); }
+.guided-choice__option--miss { background: var(--module-terracotta-tint); border-style: dashed; }
+.guided-choice__option--out { text-decoration: line-through; }
+.guided-choice__option--show { background: var(--color-highlight-surface); border-color: var(--color-highlight-line); }
+.guided-choice__option--right:disabled { background: var(--module-teal-tint); border-color: var(--module-teal); color: var(--text-primary); font-weight: 700; }
+.guided-choice__feedback { display: grid; gap: var(--space-2); justify-items: start; width: 100%; }
+.guided-choice__feedback:empty { display: none; }
+
+/* 回饋列 */
+.feedback-note { display: flex; align-items: center; gap: var(--space-2); width: 100%; box-sizing: border-box; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); border: 2px solid; }
+.feedback-note__icon { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--color-surface); }
+.feedback-note--found .feedback-note__icon { background: var(--module-teal-dark); color: var(--text-on-primary); animation: guided-bloom 450ms ease-out 1; }
+.feedback-note__text { flex: 1; margin: 0; display: grid; font-size: 22px; line-height: 1.5; color: var(--text-primary); }
+.feedback-note--found { background: var(--module-teal-tint); border-color: var(--module-teal); color: var(--module-teal-dark); }
+.feedback-note--retry { background: var(--module-terracotta-tint); border-color: var(--module-terracotta); color: var(--module-terracotta-dark); }
+.feedback-note--hint { background: var(--module-blue-tint); border-color: var(--module-blue); color: var(--module-blue-dark); }
+.feedback-note--shown { background: var(--color-highlight-surface); border-color: var(--color-highlight-line); color: var(--text-primary); }
+
+/* 語詞、連起來、說出來 */
+.guided-word { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-4); align-items: center; }
+.guided-word__title { margin: 0; font-size: var(--font-size-section); font-weight: 700; }
+.guided-word__meaning { margin: 0 0 var(--space-1); font-size: 22px; line-height: 1.5; }
+.guided-chain { display: grid; gap: var(--space-2); width: 100%; }
+.guided-chain__row { display: grid; grid-template-columns: 4em repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+.guided-chain__object { display: grid; place-items: center; align-content: center; font-size: 22px; color: var(--module-rose-dark); }
+.guided-chain__icon { display: grid; }
+.guided-chain__mark { display: inline-grid; vertical-align: middle; margin-right: 4px; }
+/* 看到 → 覺得 → 動手 */
+.guided-chain__cell + .guided-chain__cell::before { content: ""; position: absolute; left: -17px; top: calc(50% - 9px); border: solid transparent; border-width: 9px 0 9px 12px; border-left-color: var(--color-accent); }
+.guided-chain__cell { position: relative; display: grid; align-content: start; padding: var(--space-1) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface-muted); font-size: 22px; line-height: 1.4; }
+.guided-chain__cell small { font-size: var(--font-size-meta); color: var(--text-secondary); }
+.guided-chain__row--now .guided-chain__cell { background: var(--color-warning-surface); }
+.guided-chain__cell--blank { outline: 3px dashed var(--module-blue); outline-offset: -3px; }
+.guided-chain__row .guided-chain__cell--done { background: var(--module-teal-tint); }
+/* 「覺得」那一欄一起亮，看得到同樣的想法重複出現 */
+.guided-chain--feel .guided-chain__row .guided-chain__cell:nth-child(3) { background: var(--color-highlight-surface); box-shadow: inset 0 -4px 0 var(--color-highlight-line); }
+.guided-clues { display: grid; gap: var(--space-1); }
+.guided-clues__line { margin: 0; font-size: 22px; }
+.guided-clues__line mark { background: var(--color-highlight-surface); color: inherit; padding: 2px 4px; box-shadow: inset 0 -3px 0 var(--color-highlight-line); }
+.guided-clues__no { margin-right: var(--space-1); color: var(--text-secondary); font-size: var(--font-size-meta); }
+.guided-frames { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--font-size-body); }
+.guided-frames li { display: flex; align-items: center; gap: var(--space-1); }
+.guided-frames li { padding: var(--space-1) var(--space-3); background: var(--color-highlight-surface); border-radius: var(--radius-pill); }
+.guided-check { min-height: 52px; padding: var(--space-1) var(--space-3); font: inherit; font-size: 22px; color: var(--text-primary); background: var(--color-surface); border: 2px solid var(--color-border); border-radius: var(--radius-pill); cursor: pointer; }
+.guided-check--on { background: var(--module-teal-tint); border-color: var(--module-teal); }
+.guided-check--on::before { content: "✓ "; }
+
+@media (max-width: 899px) {
+  /* 直式：課文在上，任務固定在下方，題目和回饋不會掉到畫面外 */
+  .clue-text__group, .clue-text__para, .guided-chain__row { scroll-margin-bottom: 56vh; } /* 捲到線索或表格時不被任務區蓋住 */
+  .guided__body { display: flex; flex-direction: column; align-items: stretch; }
+  .guided__text:not([hidden]) + .guided__task { position: sticky; top: auto; bottom: 0; z-index: 5; max-height: 52vh; overflow-y: auto; box-shadow: var(--shadow-raised); }
+  .story-map__list { gap: var(--space-1); }
+  .guided--work .story-map__cell { grid-template: auto auto / minmax(0, 1fr); justify-items: center; text-align: center; }
+  .guided--work .story-map__pic { grid-row: auto; width: 100%; max-width: 72px; }
+  .guided--work .story-map__text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-width: 599px) {
+  /* 放卡片時一格一列：左圖右字 */
+  .story-map__list { grid-template-columns: minmax(0, 1fr); }
+  .story-map__cell { grid-template: auto 1fr / 88px minmax(0, 1fr); justify-items: start; align-items: center; column-gap: var(--space-2); padding: 6px; text-align: left; }
+  .story-map__pic { grid-row: 1 / 3; }
+  .story-map__text { align-self: start; }
+  .guided--work .story-map__list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .guided--work .story-map__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .guided--work .story-map__cell { padding: 3px; }
+  .guided__station { font-size: 22px; }
+  .station-trail__list { gap: 2px; padding: 0; }
+  .station-trail__flower { width: 32px; height: 32px; }
+  .guided__text, .guided__task { padding: var(--space-3); border-radius: var(--radius-lg); }
+  .guided__task > .guided-ask:first-child::before, .guided-choice > .guided-ask:first-child::before { width: 48px; height: 48px; }
+  .guided__text:not([hidden]) + .guided__task { max-height: 60vh; }
+  .guided__task, .guided-choice { gap: var(--space-2); }
+  .guided-ask { gap: var(--space-1); }
+  .guided__task > .guided-ask:first-child .guided-ask__text, .guided-choice > .guided-ask:first-child .guided-ask__text { padding: var(--space-1) var(--space-2); }
+  .guided-choice__option { min-height: 52px; padding: var(--space-1) var(--space-3); }
+  .clue-text__group, .clue-text__para, .guided-chain__row { scroll-margin-bottom: 62vh; }
+  .guided-word { grid-template-columns: minmax(0, 1fr); }
+  .guided-word .image-frame { width: min(100%, 220px); }
+  .guided-chain__row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 16px; }
+  .guided-chain__cell { padding: var(--space-1); }
+  .guided-chain__cell + .guided-chain__cell::before { left: -13px; border-left-width: 10px; }
+  .guided-chain__object { grid-column: 1 / -1; display: flex; justify-self: start; gap: var(--space-1); }
+  .guided-chain__icon svg { width: 32px; height: 32px; }
+  .guided .feedback-note { position: relative; display: block; padding: 6px var(--space-2); }
+  .feedback-note__icon { position: absolute; top: 8px; left: var(--space-2); width: 32px; height: 32px; }
+  .feedback-note__icon svg { width: 24px; height: 24px; }
+  .feedback-note__text strong { min-height: 40px; padding: 0 52px 0 42px; line-height: 40px; }
+  .guided .feedback-note .speak-button { position: absolute; top: 0; right: 4px; }
+  /* 放卡片時只放大剛完成的那一張，回饋才不會被擠到畫面外 */
+  .guided:not(.guided--work) .story-map__list:has(.story-map__cell--current) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .guided:not(.guided--work) .story-map__list:has(.story-map__cell--current) .story-map__cell:not(.story-map__cell--current) { grid-template: auto / minmax(0, 1fr); justify-items: center; padding: 3px; }
+  .guided:not(.guided--work) .story-map__list:has(.story-map__cell--current) .story-map__cell:not(.story-map__cell--current) .story-map__pic { grid-row: auto; max-width: 72px; }
+  .guided:not(.guided--work) .story-map__list:has(.story-map__cell--current) .story-map__cell:not(.story-map__cell--current) :is(.story-map__label, .story-map__text) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .guided:not(.guided--work) .story-map__cell--current { order: 1; grid-column: 1 / -1; grid-template-columns: 150px minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-map__cell--new, .story-map__cell--new .story-map__img, .station-trail__step--done .bloom, .feedback-note--found .feedback-note__icon { animation: none; }
+  .clue-text__para, .guided-choice__option { transition: none; }
+}
