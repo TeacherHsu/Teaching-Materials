@@ -189,6 +189,8 @@ export function BridgePage(lesson) {
       controls,
     ]));
 
+    body.scrollIntoView?.({ block: 'start' });   // 讓課文和按鈕同時在畫面裡
+
     let busy = false;
     let part = 0;              // 挑戰程度跟讀時，跟到第幾句
     let planks = [];
@@ -225,7 +227,9 @@ export function BridgePage(lesson) {
             const z = zs[i] || '';
             const el = h('span', { class: `lesson-text__ch${z ? '' : ' lesson-text__ch--punct'}` }, [ZhuyinText(ch, z)]);
             if (z && active && /\p{Script=Han}/u.test(ch)) chars.push([el, ch, says[i] || ch]);
-            box.appendChild(el);
+            const prev = z ? null : box.lastChild;
+            if (prev) box.appendChild(h('span', { class: 'bridge-text__keep' }, [prev, el]));   // 標點不落在行首
+            else box.appendChild(el);
           });
         });
         text.appendChild(box);
