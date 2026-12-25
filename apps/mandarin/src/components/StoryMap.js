@@ -10,6 +10,16 @@ export const STORY_ICONS = {
   house: svg('<path d="M7 23L24 9l17 14M12 20v20h24V20M20 40V29h8v11"/>'),
   table: svg('<path d="M6 19h36M11 19v21M37 19v21M11 27h26M19 19v-7h10v7"/>'),
   yard: svg('<path d="M6 40h36M14 40c0-9-3-13-7-16M14 40c0-11 2-17 6-22M26 40c0-9 3-15 8-19M26 40c0-7-1-11-3-14M37 40c0-6 2-9 5-11"/>'),
+  people: svg('<circle cx="16" cy="15" r="6"/><circle cx="33" cy="15" r="6"/><path d="M5 40c0-9 4-13 11-13 4 0 7 2 8 5 2-3 5-5 9-5 7 0 10 4 10 13"/>'),
+  book: svg('<path d="M24 13c-5-4-11-4-17-3v27c6-1 12-1 17 3 5-4 11-4 17-3V10c-6-1-12-1-17 3zM24 13v27"/>'),
+  bubble: svg('<path d="M7 10h34v23H23l-9 7v-7H7zM15 19h18M15 25h11"/>'),
+  road: svg('<path d="M6 41c6-10 28-8 24-17-2-5-14-2-12-8 1-3 6-4 12-5M22 41c8-4 20-6 16-16M36 12V4l8 3-8 3"/>'),
+  scroll: svg('<path d="M12 9h24v30H12zM8 9h32M8 39h32M18 18h12M18 25h12M18 32h7"/>'),
+  notice: svg('<path d="M10 8h28v32H10zM24 5v6M17 18h14M17 25h14M17 32h8"/>'),
+  paw: svg('<ellipse cx="24" cy="32" rx="9" ry="7"/><circle cx="11" cy="22" r="4"/><circle cx="19" cy="13" r="4"/><circle cx="29" cy="13" r="4"/><circle cx="37" cy="22" r="4"/>'),
+  bowl: svg('<path d="M6 24h36c0 10-7 16-18 16S6 34 6 24zM17 17c-3-4 3-5 0-9M25 17c-3-4 3-5 0-9M33 17c-3-4 3-5 0-9"/>'),
+  lantern: svg('<path d="M24 5v6M17 11h14M17 35h14M17 11c-11 6-11 18 0 24M31 11c11 6 11 18 0 24M24 11v24M24 35v8"/>'),
+  leaf: svg('<path d="M8 40C8 18 20 8 41 8c0 21-10 31-28 28M8 40c5-10 12-17 22-22"/>'),
   mirror: svg('<ellipse cx="24" cy="20" rx="12" ry="15"/><path d="M24 35v7M16 42h16M19 24c2 3 8 3 10 0M20 16v1M28 16v1"/>'),
 };
 

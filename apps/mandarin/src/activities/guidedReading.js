@@ -23,11 +23,17 @@ import { GuidedChoice } from '../components/GuidedChoice.js';
 
 const STATIONS = ['讀之前', '一小段一小段讀', '連起來', '說出來'];
 const small = (d) => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const COLUMNS = [
-  ['see', '看到', small('<path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7z"/><circle cx="12" cy="12" r="3"/>')],
-  ['feel', '覺得', small('<path d="M12 20C5 15 3 12 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1C21 12 19 15 12 20z"/>')],
-  ['act', '動手', small('<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11V4.5a1.5 1.5 0 0 1 3 0V11V5.5a1.5 1.5 0 0 1 3 0V12V8.5a1.5 1.5 0 0 1 3 0V15c0 4-3 6-6 6-4 0-5-2-8-7 1-1.5 2-1.5 3 0"/>')],
-];
+const MARKS = {
+  eye: small('<path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7z"/><circle cx="12" cy="12" r="3"/>'),
+  heart: small('<path d="M12 20C5 15 3 12 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1C21 12 19 15 12 20z"/>'),
+  hand: small('<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11V4.5a1.5 1.5 0 0 1 3 0V11V5.5a1.5 1.5 0 0 1 3 0V12V8.5a1.5 1.5 0 0 1 3 0V15c0 4-3 6-6 6-4 0-5-2-8-7 1-1.5 2-1.5 3 0"/>'),
+  person: small('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 3-7 8-7s8 2 8 7"/>'),
+  bubble: small('<path d="M4 5h16v11H11l-5 4v-4H4z"/>'),
+  star: small('<path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 16.9 6.4 20l1.3-6.2L3 9.5l6.3-.7z"/>'),
+  clock: small('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>'),
+};
+// 第 3 站的表格欄位。每一課可以在資料裡換成適合文體的欄位（例：兩個人對比、節日和希望）
+const STORY_COLUMNS = [{ key: 'see', label: '看到', icon: 'eye' }, { key: 'feel', label: '覺得', icon: 'heart' }, { key: 'act', label: '動手', icon: 'hand' }];
 
 const button = (text, onclick, kind = 'primary') => h('button', { class: `btn btn--${kind}`, type: 'button', onclick }, text);
 // 空格念成「什麼」，不然語音會略過或念出符號
@@ -372,7 +378,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const guessed = progress.predict === guess.unsure ? '你原本還不確定。' : `你猜的是「${guess.options[progress.predict]}」。`;
     const review = guess.review_after === seg.id && progress.predict !== null ? ask(`${guessed}${guess.review}`) : null;
     const text = last
-      ? `整張地圖都是你拼出來的。${panel ? `線索和重點，你${stationSummary([...results('A:'), ...results('B:'), ...results('C:'), ...results('D:')])}` : ''}`
+      ? `整張地圖都是你拼出來的。${panel ? `線索和重點，你${stationSummary(segments.flatMap((s) => results(`${s.id}:`)))}` : ''}`
       : `「${seg.label}」放進地圖了，還有 ${segments.length - progress.segment} 小段。`;
     task(note({ tone: 'found', title: last ? '地圖完成了' : '放好了', text }), review, button(last ? '把它們連起來' : '讀下一小段', last ? connect : readSegment), pauseButton());
   }
@@ -384,9 +390,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     hideText();
     compactMap(true);
     showMap();
-    const { rows, cause, order } = guided.connect;
+    const { rows, cause, order, compare } = guided.connect;
+    const columns = guided.connect.columns || STORY_COLUMNS;
+    const highlight = guided.connect.highlight || { col: 'feel' };
+    let glow = false; // 把相同或不同的地方亮起來
     const known = new Set(); // 已經補上的格子
-    const table = h('div', { class: 'guided-chain' });
+    const table = h('div', { class: `guided-chain guided-chain--cols${columns.length}${compare ? ' guided-chain--compare' : ''}` });
     // 表格放左邊、題目放右邊：填進去的格子和回饋要同時看得到
     textSide.appendChild(table);
     textSide.hidden = false;
@@ -394,26 +403,23 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       clear(table);
       rows.slice(0, upTo + 1).forEach((row, i) => table.appendChild(h('div', { class: `guided-chain__row${i === upTo ? ' guided-chain__row--now' : ''}` }, [
         h('strong', { class: 'guided-chain__object' }, [h('span', { class: 'guided-chain__icon', html: STORY_ICONS[row.icon] || STORY_ICONS.sparkle }), row.object]),
-        ...COLUMNS.map(([key, name, icon]) => {
+        ...columns.map(({ key, label, icon }) => {
           const blank = row.ask === key && !known.has(i);
-          return h('span', { class: `guided-chain__cell${blank ? ' guided-chain__cell--blank' : ''}${row.ask === key && !blank ? ' guided-chain__cell--done' : ''}` }, [
-            h('small', {}, [h('span', { class: 'guided-chain__mark', html: icon }), name]), h('span', {}, blank ? '？' : row[key]),
+          const lit = glow && (highlight.col === key || highlight.row === i);
+          return h('span', { class: `guided-chain__cell${lit ? ' guided-chain__cell--lit' : ''}${blank ? ' guided-chain__cell--blank' : ''}${row.ask === key && !blank ? ' guided-chain__cell--done' : ''}` }, [
+            h('small', {}, [h('span', { class: 'guided-chain__mark', html: MARKS[icon] || MARKS.star }), label]), h('span', {}, blank ? '？' : row[key]),
           ]);
         }),
       ])));
       // 直式畫面的任務區會蓋住下半部，把正在做的這一排捲到看得到的地方
       table.children[upTo]?.scrollIntoView?.({ block: 'nearest' });
     };
-    const intro = {
-      0: '先看花瓶這一排：他看到什麼、覺得怎麼樣，就動手做。',
-      2: '屋裡也一樣。',
-      3: '院子也一樣，他看到了、不滿意，又動手做。',
-    };
+    const lightUp = () => { glow = true; draw(rows.length - 1); };
     const showRow = (i) => {
       if (i >= rows.length) { askCause(); return; }
       const row = rows[i];
       draw(i);
-      if (!row.ask) { task(ask(intro[i] || `${row.object}也一樣。`), button('下一排', () => showRow(i + 1))); return; }
+      if (!row.ask) { task(ask(row.intro), button('下一排', () => showRow(i + 1))); return; }
       task(GuidedChoice({
         stem: row.stem, options: levelOptions(row.options, count), answer: row.options[0],
         hints: [{ text: row.hint }], praise: row.praise, attempt: attemptFor(`connect:${row.object}`), stopReading, autoRead: level.autoRead,
@@ -427,10 +433,10 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       task(GuidedChoice({
         stem: cause.stem, options, answer: cause.options[0], why: cause.why, praise: cause.praise,
         attempt: attemptFor('connect:cause'), stopReading, autoRead: level.autoRead,
-        hints: [{ text: cause.hints[0], on: () => table.classList.add('guided-chain--feel') }, options.length > 2 ? { text: cause.hints[1], eliminate: true } : null].filter(Boolean),
+        hints: [{ text: cause.hints[0], on: lightUp }, options.length > 2 ? { text: cause.hints[1], eliminate: true } : null].filter(Boolean),
         onResolved: (result) => {
           resolve('connect:cause', result, 'reading:詮釋整合');
-          table.classList.add('guided-chain--feel');
+          lightUp();
           if (!byPara) {
             textSide.appendChild(ask(`翻開課本，看第 ${cause.spots.map((s) => s.para).join('、')} 段。${cause.after}`));
             return;
@@ -445,11 +451,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
           clear(textSide);
           textSide.appendChild(clues);
         },
-        onNext: () => { hideText(); compactMap(false); showMap(); askOrder(); },
+        onNext: () => { hideText(); compactMap(false); showMap(); if (order) askOrder(); else finish(); },
       }));
     };
+    const finish = () => { progress = { ...progress, station: 3 }; save(); map.timeOrder(false); tell(); };
+    // 只有先說結果的課文，才需要比較課文順序和事情發生的順序
     const askOrder = () => {
-      const finish = () => { progress = { ...progress, station: 3 }; save(); map.timeOrder(false); tell(); };
       const settle = () => {
         map.timeOrder(true);
         task(ask('照事情發生的先後，它在最後面。'), button('移回課文的順序', () => {

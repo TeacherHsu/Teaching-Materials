@@ -128,7 +128,7 @@
   ],
   "connect": {
     "rows": [
-      { "object": "花瓶", "icon": "vase", "see": "花瓶很髒", "feel": "和花不搭", "act": "洗花瓶" },
+      { "object": "花瓶", "icon": "vase", "see": "花瓶很髒", "feel": "和花不搭", "act": "洗花瓶", "intro": "先看花瓶這一排：他看到什麼、覺得怎麼樣，就動手做。" },
       {
         "object": "桌子", "icon": "table", "see": "有灰塵，擺滿物品", "feel": "和花不搭", "act": "整理桌子",
         "ask": "act", "stem": "桌子和花不搭，他做了什麼？",
@@ -136,8 +136,8 @@
         "hint": "看看「花瓶和桌子」的重點卡，他對桌子做了什麼？",
         "praise": "你用重點卡找到答案。"
       },
-      { "object": "屋裡", "icon": "house", "see": "到處是雜物", "feel": "和花不搭", "act": "打掃屋裡" },
-      { "object": "院子", "icon": "yard", "see": "長滿雜草", "feel": "不滿意", "act": "清理院子" },
+      { "object": "屋裡", "icon": "house", "see": "到處是雜物", "feel": "和花不搭", "act": "打掃屋裡", "intro": "屋裡也一樣。" },
+      { "object": "院子", "icon": "yard", "see": "長滿雜草", "feel": "不滿意", "act": "清理院子", "intro": "院子也一樣，他看到了、不滿意，又動手做。" },
       {
         "object": "自己", "icon": "mirror", "see": "鏡中的自己", "feel": "和花、家裡不搭", "act": "梳洗打扮",
         "ask": "feel", "stem": "他看到鏡中的自己，覺得怎麼樣？",

@@ -3,6 +3,10 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { installFakeDom } from './fake-dom.mjs';
+
+installFakeDom();
+const { STORY_ICONS } = await import('../src/components/StoryMap.js');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -38,6 +42,20 @@ for (const file of files) {
       assert.equal(group.sha.length, group.sentences.length);
     }
   }
+  // 第 3 站：每一格都要有字；不用作答的那一排要有自己的說明
+  const columns = (g.connect.columns || [{ key: 'see' }, { key: 'feel' }, { key: 'act' }]).map((c) => c.key);
+  for (const row of g.connect.rows) {
+    for (const key of columns) assert.ok(row[key], `${id} ${row.object}：「${key}」是空的`);
+    assert.ok(row.ask ? columns.includes(row.ask) : row.intro, `${id} ${row.object}：沒有題目也沒有說明`);
+  }
+  const { highlight } = g.connect;
+  if (highlight) assert.ok(columns.includes(highlight.col) || g.connect.rows[highlight.row], `${id}：要亮起來的欄或排不存在`);
+  // 插圖與圖示
+  for (const card of [g.opening, ...g.segments]) {
+    assert.ok(fs.existsSync(path.join(root, 'public', card.image)), `${id}「${card.label}」沒有插圖`);
+    assert.ok(STORY_ICONS[card.icon], `${id}「${card.label}」的圖示 ${card.icon} 不存在`);
+  }
+  for (const row of g.connect.rows) assert.ok(STORY_ICONS[row.icon], `${id} ${row.object}：圖示 ${row.icon} 不存在`);
   checkOptions(`${id} 全課原因`, g.connect.cause.options, g.connect.cause.why);
   for (const row of g.connect.rows.filter((r) => r.ask)) {
     checkOptions(`${id} ${row.object}`, row.options);

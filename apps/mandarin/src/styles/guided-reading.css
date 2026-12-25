@@ -109,17 +109,19 @@
 .guided-chain { display: grid; gap: var(--space-2); width: 100%; }
 .guided-chain__row { display: grid; grid-template-columns: 4em repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
 .guided-chain__object { display: grid; place-items: center; align-content: center; font-size: 22px; color: var(--module-rose-dark); }
+.guided-chain--cols2 .guided-chain__row { grid-template-columns: 5em repeat(2, minmax(0, 1fr)); }
 .guided-chain__icon { display: grid; }
 .guided-chain__mark { display: inline-grid; vertical-align: middle; margin-right: 4px; }
 /* 看到 → 覺得 → 動手 */
 .guided-chain__cell + .guided-chain__cell::before { content: ""; position: absolute; left: -17px; top: calc(50% - 9px); border: solid transparent; border-width: 9px 0 9px 12px; border-left-color: var(--color-accent); }
+.guided-chain--compare .guided-chain__cell + .guided-chain__cell::before { display: none; } /* 兩個人對比，沒有先後 */
 .guided-chain__cell { position: relative; display: grid; align-content: start; padding: var(--space-1) var(--space-2); border-radius: var(--radius-md); background: var(--color-surface-muted); font-size: 22px; line-height: 1.4; }
 .guided-chain__cell small { font-size: var(--font-size-meta); color: var(--text-secondary); }
 .guided-chain__row--now .guided-chain__cell { background: var(--color-warning-surface); }
 .guided-chain__cell--blank { outline: 3px dashed var(--module-blue); outline-offset: -3px; }
 .guided-chain__row .guided-chain__cell--done { background: var(--module-teal-tint); }
-/* 「覺得」那一欄一起亮，看得到同樣的想法重複出現 */
-.guided-chain--feel .guided-chain__row .guided-chain__cell:nth-child(3) { background: var(--color-highlight-surface); box-shadow: inset 0 -4px 0 var(--color-highlight-line); }
+/* 關鍵的一欄或一排一起亮，看得到相同或不同的地方 */
+.guided-chain__row .guided-chain__cell--lit { background: var(--color-highlight-surface); box-shadow: inset 0 -4px 0 var(--color-highlight-line); }
 .guided-clues { display: grid; gap: var(--space-1); }
 .guided-clues__line { margin: 0; font-size: 22px; }
 .guided-clues__line mark { background: var(--color-highlight-surface); color: inherit; padding: 2px 4px; box-shadow: inset 0 -3px 0 var(--color-highlight-line); }
@@ -164,6 +166,7 @@
   .guided-word { grid-template-columns: minmax(0, 1fr); }
   .guided-word .image-frame { width: min(100%, 220px); }
   .guided-chain__row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 16px; }
+  .guided-chain--cols2 .guided-chain__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .guided-chain__cell { padding: var(--space-1); }
   .guided-chain__cell + .guided-chain__cell::before { left: -13px; border-left-width: 10px; }
   .guided-chain__object { grid-column: 1 / -1; display: flex; justify-self: start; gap: var(--space-1); }
