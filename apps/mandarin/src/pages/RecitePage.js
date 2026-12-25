@@ -300,9 +300,9 @@ function renderChallenge(lesson, reading, backHref) {
       if (errorText) { status.textContent = errorText; return; }
       // 多個候選挑分數最高的（辨識器常把其中一段聽成同音別字）
       const scored = heardList.map((t) => ({ t, s: scoreReading(expected, t) }));
-      const best = scored.reduce((a, b) => (b.s.accuracy > a.s.accuracy ? b : a), scored[0]);
-      const score = best.s;
-      heardLine.textContent = `電腦聽到：「${best.t}」`;
+      const picked = scored.reduce((a, b) => (b.s.accuracy > a.s.accuracy ? b : a), scored[0]);
+      const score = picked.s;
+      heardLine.textContent = `電腦聽到：「${picked.t}」`;
       logAsr({ lessonId, module: 'recite', target: unit.text, heard: heardList, ok: score.accuracy >= 90, accuracy: score.accuracy });
       const speed = fluency(score.total, elapsed);
 
@@ -325,7 +325,8 @@ function renderChallenge(lesson, reading, backHref) {
         }
       });
 
-      const previous = best ? best.charsPerMinute : null;
+      // 每次重讀紀錄：同一頁再念一次時，要和剛才那次比
+      const previous = bestRecite(lessonId, index)?.charsPerMinute ?? null;
       saveRecite(lessonId, index, {
         accuracy: score.accuracy,
         charsPerMinute: speed.charsPerMinute,
@@ -387,7 +388,7 @@ function renderResult(score, speed, previous, unitLabel) {
   const ok = (counts.ok || 0) + (counts.homophone || 0);
 
   // 一定要有文字摘要：顏色不是唯一的線索（色覺與螢幕閱讀器）。
-  const parts = [`這一${unitWord} ${score.total} 個字，念對 ${ok} 個`];
+  const parts = [`這一${unitLabel} ${score.total} 個字，念對 ${ok} 個`];
   if (counts.wrong) parts.push(`念錯 ${counts.wrong} 個`);
   if (counts.missed) parts.push(`漏掉 ${counts.missed} 個`);
   const summary = `${parts.join('、')}。`;
