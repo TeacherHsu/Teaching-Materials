@@ -2,6 +2,14 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站短課文版第 1 課（115BG1H06）CF 已核准上線
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：一年級短課文版（資料寫 `form: "short"`）：先聽整課、選重點用圖、第 3 站排圖，題目與回饋有字旁注音。第一課是一下第 6 課，做法與內容 CF 2026-12-25 核准，`status` 是 `approved`。三、四年級的流程不變。
+- **注音**：`tools/guided_zhuyin.mjs` 查簡編本產生，遇到沒選定的多音字會停下來。加新的畫面文字要補進它的 `UI` 清單，漏了 `test-guided-reading-all` 會報錯。產生後用 `apply_guided_reading.mjs <課次> --polyphones` 逐句看過。
+- **注意**：後面段落的圖若會洩漏答案，不要放進前面的題目（葉子船只在第 3 段出現）。
+- **規格**：sped-os `docs/specs/2026-12-25-reading-four-stations-short-design.md`。
+- **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 8 批（115BG3H10～12）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：翰林三下第 10～12 課的題目與 14 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正。三下 12 課全部完成。

@@ -43,7 +43,7 @@ export const STORY_ICONS = {
  * @param {Array<{id:string, label:string, icon:string, image?:string, text?:string}>} cards 照課文順序
  * @returns {{el:HTMLElement, fill:(id:string, text:string, animate?:boolean)=>void, current:(id:string|null)=>void, timeOrder:(on:boolean)=>void}}
  */
-export function StoryMap(cards) {
+export function StoryMap(cards, rich = (t) => t) {
   const list = h('ol', { class: `story-map__list story-map__list--${cards.length}` });
   const el = h('nav', { class: 'story-map', 'aria-label': '我的課文地圖' }, [list]);
   const cells = new Map();
@@ -55,7 +55,7 @@ export function StoryMap(cards) {
     ]);
     const cell = h('li', { class: 'story-map__cell' }, [
       pic,
-      h('span', { class: 'story-map__label' }, card.label),
+      h('span', { class: 'story-map__label' }, rich(card.label)),
       text,
     ]);
     cells.set(card.id, { cell, text, pic, image: card.image });
@@ -66,7 +66,8 @@ export function StoryMap(cards) {
 
   function fill(id, value, animate = false) {
     const { cell, text, pic, image } = cells.get(id);
-    text.textContent = value;
+    clear(text);
+    text.appendChild(h('span', {}, rich(value)));
     if (image && !pictured.has(id)) {
       pictured.add(id);
       // 旁邊就有重點文字，圖片不必再念一次；載入失敗就留下原本的圖示
