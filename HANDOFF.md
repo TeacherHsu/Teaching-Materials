@@ -2,6 +2,12 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 9 批（115BG1H07～09）CF 已核准上線
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：一下第 7～9 課的短課文版四小站題目與 21 張插圖，CF 2026-12-25 核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`。
+- **共用程式**：`richZhuyin.js` 讓標點跟著前一個字，不會掉到行首；`guided_zhuyin.mjs` 補固定讀音；資料測試允許只有兩句的小段在標準程度二選一。
+- **下一步**：一下其餘 8 課照同樣做法分批做，再做二下。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材第 3 課「寫出特色」：115BG4K03 CF 已核准上線（`feat/writing-studio-lesson03` → main）
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：四下第 3 課新增 `#/lesson/115BG4K03/write`。學生幫小螞蟻或貓頭鷹寫參選的話，每一節是「我……，像……，……。」，三節加開頭結尾成一首小詩。
