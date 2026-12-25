@@ -36,8 +36,8 @@ for (const file of files) {
     const { clue, gist } = s;
     assert.ok(clue.support.includes(clue.answer) && clue.standard.includes(clue.answer), `${id} ${s.id}：候選句少了正解`);
     assert.equal(clue.support.length, 2);
-    // 短課文有的小段只有兩句，標準程度就只能有兩句可選
-    assert.equal(clue.standard.length, short ? Math.min(3, s.groups.length) : 3);
+    // 有的小段只有兩句（短課文、115BG2H09 最後一段），標準程度就只能有兩句可選
+    assert.equal(clue.standard.length, Math.min(3, s.groups.length));
     for (const i of clue.standard) if (i !== clue.answer) assert.ok(clue.wrong[i], `${id} ${s.id}：候選句 ${i} 沒有說明`);
     assert.ok(s.groups[clue.answer].para === clue.locate, `${id} ${s.id}：提示指的段落不對`);
     checkOptions(`${id} ${s.id}`, gist.options, gist.why, gist.pictures);
