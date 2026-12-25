@@ -2,6 +2,10 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🚧 施工中：讀懂課文四小站（`feat/reading-four-stations`，未推送）
+<!-- AUTO-RESUME: none -->
+- 會動 `apps/mandarin/src/activities/reading.js`、`src/pages/ModulePage.js`、`src/utils/scoreSession.js`、`public/data/115BG4K/lesson01.json`，並新增 guided-reading 相關檔案。請勿同時修改。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 115B 五冊課文補進密文、聲音搭橋隊開放到全部 112 課（→ main）
 <!-- AUTO-RESUME: none -->
 - **課文**：密文由 55 課增為 112 課，課次索引裡每一課都有課文；原 55 課解密後內容不變。本次新做 37 課朗讀檔，另 20 課沿用既有檔；明碼只在 `~/mandarin-work/reading-tool-lessons/`。
