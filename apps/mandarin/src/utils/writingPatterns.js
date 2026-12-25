@@ -1,6 +1,7 @@
 // 每一種「寫法」自己的句框、題目和提醒。流程在 activities/writingStudio.js，內容在課次 JSON。
 //   steps：一個人連續做幾件事——我看到……，覺得……，於是……。（四下 1，沒寫 kind 就是這一種）
 //   contrast：兩個角色願望一樣、做法不一樣——甲……，乙卻……。（四下 2）
+//   poem：一節三小句——我……，像……，……。三節用一樣的寫法，就是一首小詩。（四下 3）
 import { buildSentence, cleanSlot, stripLead, trimEnds, hanCount, missingParts, repeatedOpening, changeOpening, withOrder } from './writingStudio.js';
 
 const front = (text) => String(text || '').replace(/^[，。！？、；,.!?;\s]+/u, '');
@@ -187,5 +188,167 @@ const contrast = () => {
   };
 };
 
-const KINDS = { steps, contrast };
+const poem = () => {
+  const label = { do: '做什麼', like: '像什麼', good: '厲害的地方' };
+  const SIMILE = '(?:就|好|很)?像(?:是(?!非))?';
+  /** 自己打了招呼又介紹自己：「老師好，我是……」。用說的常常沒有標點，也算。 */
+  const HELLO = '^([^，,！!。]{0,8}?(?:好|哈囉|嗨|安)[啊呀喔哦囉]?)';
+  const OWN_HELLO = new RegExp(`${HELLO}(?:[，,！!、\\s]+我|我(?:是|叫|的名字))`, 'u');
+  /** 句子已經有主角（我們、大家……）時，前面不再加「我」。 */
+  /** 寫的人就是這隻動物：「小螞蟻搬」「牠搬」都是「我搬」。「螞蟻窩」「他的」「他幫我」說的是別的，不動。 */
+  const names = (place) => `(?:${place.name}|${place.name.replace(/^小/u, '')})`;
+  const self = (place) => `(?:我(?!們)|${names(place)}(?![們窩洞巢家王后人卵蛋媽爸寶朋姐姊哥弟妹爺奶]|大[王隊軍哥姐])|[他她牠](?![們的人鄉國倆家幫給叫請把被跟和對讓教帶陪])(?!.*我))`;
+  /** 先說時間再說我：「晚上我會飛」「有一天，我……」。 */
+  const WHEN_I = '(?:在|到|當|每[天次]|有一?[天次]|有時|今天|昨天|早上|晚上|白天|半夜|中午|下午|平常|天[黑亮]|夜|[春夏秋冬]天|下雨|刮風|如果)[^，,。]{0,10}[，,]?我(?![們的家])';
+  /** 句子已經有主角（我們、大家、它……）時，前面不再加「我」。 */
+  const others = (place, text) => new RegExp(`^(?:我們|[他她牠它]|${names(place)}|大家(?![庭長族風閨])|別人|朋友|同伴|同學|誰|每[個隻位]|${WHEN_I})`, 'u').test(text || '');
+  const subject = (place, text) => (others(place, text) ? '' : '我');
+  /** 前面幾格的字又抄一次（「我搬餅乾，像……」），只留這一格要寫的。要一字不差才去掉。 */
+  const dropCopied = (place, part, text, answers) => {
+    const quote = (s) => s.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&');
+    if (part === 'do' || !answers?.do) return text;
+    const act = `(?:(?:我|${names(place)})?${quote(answers.do)}[，,。\\s]*)`;
+    if (part === 'like') return text.replace(new RegExp(`^${act}(?=${SIMILE})`, 'u'), '');
+    return answers.like ? text.replace(new RegExp(`^${act}?${SIMILE}${quote(answers.like)}(?:[，,。\\s]+|$)`, 'u'), '') : text;
+  };
+  /** 自己又打了「我」「像」，去掉；「像極了」「像樣」是別的詞，要留著。 */
+  const clean = (place, part, raw, spot, answers) => {
+    const text = dropCopied(place, part, trimEnds(raw), answers);
+    if (part === 'do') return peel(trimEnds(text), (t) => trimEnds(t.replace(new RegExp(`^${self(place)}`, 'u'), ''))).replace(new RegExp(`[，,]\\s*${SIMILE}$`, 'u'), '').replace(/,\s*/gu, '，');
+    if (part === 'like') return peel(trimEnds(text), (t) => trimEnds(t.replace(new RegExp(`^(?:我(?!們))?(?:(?:覺得|感覺|看起來)[，,]?)*${SIMILE}(?![極樣話])`, 'u'), ''))).replace(/,\s*/gu, '，');
+    return trimEnds(text).replace(/,\s*/gu, '，');
+  };
+  /** 「像……」從哪裡開始：前面是標點，或後面接「一輛、一位」。想像、畫像、好像在飛都不算。 */
+  const simile = (text) => {
+    const found = text.match(new RegExp(`(^|[，,。、；！!\\s])(?:我(?!們))?(?:看起來)?${SIMILE}(?![極樣話])`, 'u'));
+    const near = text.match(/(?:就|好|很)?像(?=[一兩][隻位輛列條架朵片顆支枝棵艘座個匹台臺盞把道陣群串面張塊頭團])/u);
+    const at = [found ? found.index + found[1].length : -1, near && !/[想畫雕銅影偶]$/u.test(text.slice(0, near.index)) ? near.index : -1].filter((n) => n >= 0);
+    return at.length ? Math.min(...at) : -1;
+  };
+  /** 「像極了小貨車」「眼睛像燈泡」自己就有「像」，前面不再加。逗號後面的「像」不算。 */
+  const linked = (link, like) => (/^像極|^[^，,。；！!]*[^，,。；！!想畫雕銅影偶好就圖蠟錄肖一位個隻台片顆艘]像(?![極樣話])/u.test(like || '') ? '' : link);
+  /** 第一個標點前、後各是什麼。 */
+  const cut = (text) => { const at = text.search(/[，,。；！!]/u); return at < 0 ? [text, ''] : [text.slice(0, at), front(text.slice(at))]; };
+  /** 把整節拆成：做什麼、像什麼、後面的話。合起來就是原來的字，不刪也不改。 */
+  const split = (text) => {
+    const at = simile(text);
+    if (at < 0) return { head: text, like: '', rest: '' };
+    const end = text.slice(at).search(/[，,。；！!]/u);
+    return end < 0 ? { head: text.slice(0, at), like: text.slice(at), rest: '' } : { head: text.slice(0, at), like: text.slice(at, at + end + 1), rest: text.slice(at + end + 1) };
+  };
+  return {
+    stations: ['看作者怎麼寫', '選一隻動物', '一節一節寫', '連起來給人讀'],
+    extraParts: [],
+    giftFirst: false,
+    inOrder: true,
+    verse: true, // 一小句排一行
+    work: { name: '小詩', unit: '首' },
+    replies: ['我想投給這隻動物，因為：', '我最喜歡的一句是：'],
+    finishAt: 'ending',
+    toPlace: '去選一隻動物',
+    placeStem: '動物大王還在找動物之星。這兩隻動物想參加，可是不知道怎麼介紹自己。你想幫誰寫？',
+    nextSpot: '看下一張圖',
+    toJoin: '把三節連起來',
+    blank: { do: '做什麼', like: '什麼', good: '厲害在哪裡' },
+    // start、end：填好以後，「我」「像」和標點跟著那一格走，和示範句長得一樣，手機上也不會單獨掉一行
+    frame: (place, spot, answers) => [{ part: 'do', start: subject(place, answers.do), end: '，' }, '\n', { part: 'like', start: linked(answers.link, answers.like), end: '，' }, '\n', { part: 'good', end: '。' }],
+    build(place, answers) {
+      const act = clean(place, 'do', answers.do);
+      const like = clean(place, 'like', answers.like);
+      return `${subject(place, act)}${act}，${linked(answers.link, like)}${like}，${clean(place, 'good', answers.good)}。`;
+    },
+    clean,
+    /**
+     * 一格裡就寫了兩、三小句：還空著的格子也幫他填好，不用再寫一次。
+     * 已經有字的格子不蓋掉，整段留在這一格——學生寫過的話不會不見。
+     */
+    spread(place, part, text, spot, answers = {}) {
+      const taken = (key, value) => Boolean(answers[key]) && answers[key] !== value;
+      const { head, like: raw, rest } = split(text);
+      const like = clean(place, 'like', raw);
+      const act = clean(place, 'do', head);
+      const last = clean(place, 'good', rest);
+      const [link] = raw.match(/好像|就像/u) || [];
+      // 「我的樣子像……」是一句話，不拆
+      const whole = hanCount(act) >= 2 && hanCount(like) >= 2 && !/(?:覺得|感覺|樣子|身體|看起來)$/u.test(head);
+      const tail = hanCount(last) >= 2 && !taken('good', last) ? { like, good: last } : { like: last ? `${like}，${last}` : like };
+      if (part === 'do') return whole && !taken('like', tail.like) ? { do: act, ...tail, ...(link ? { link } : {}) } : { do: text };
+      if (part === 'like') {
+        // 在這一格又寫了「我……，像……」：前半句併回第一格。中間沒有標點的（「我力氣大像……」）整句留在這一格
+        if (whole && /[，,。；！!]\s*$/u.test(head) && (others(place, head) || new RegExp(`^${self(place)}`, 'u').test(head))) {
+          const before = answers.do || '';
+          const both = !before || act.includes(before) ? act : before.includes(act) ? before : `${before}，${act.startsWith('的') ? '我' : ''}${act}`;
+          return { do: both, ...tail, ...(link ? { link } : {}) };
+        }
+        const [first, after] = cut(text);
+        return hanCount(first) >= 2 && hanCount(after) >= 2 && !taken('good', after) ? { like: first, good: after } : { like: text };
+      }
+      return { [part]: text };
+    },
+    linksFor: (links, answers) => (linked('像', answers.like) ? links : links.slice(0, 1)),
+    linkHow: () => '中間的詞也可以換：像、好像、就像。',
+    question: (place, spot, part) => ({ do: `你就是${place.name}。看看圖，你在做什麼？`, like: '這樣看起來像什麼？找一找有一樣的地方。', good: '這樣很厲害！厲害在哪裡？' }[part]),
+    /** 點子的先後不管怎麼點，都排成：做什麼、像什麼、厲害的地方。 */
+    addIdea(place, text, part, idea, spot) {
+      const before = text.replace(/。$/u, '，'); // 後面還要接，先不收尾
+      if (part === 'do' && new RegExp(`^(?:我|${names(place)})$`, 'u').test(before)) return before + idea;
+      if (part === 'like' && /(?:^|[^想畫雕銅影偶])像$/u.test(before)) return before + idea;
+      if (part === 'like' && before === '我') return `我像${idea}`;
+      if (part === 'good') return `${comma(before)}${idea}`;
+      const { head, like, rest } = split(before);
+      if (like) {
+        if (part === 'do') return `${head ? comma(head) : '我'}${idea}，${like}${rest}`;
+        return `${head}${comma(like)}像${idea}${rest ? `，${front(rest)}` : ''}`;
+      }
+      // 先點了「厲害的地方」：另外兩樣要插在它前面；自己寫的字不搬動
+      const at = Math.min(...(spot?.good || []).map((g) => before.indexOf(g)).filter((n) => n >= 0), before.length);
+      const [lead, after] = [before.slice(0, at), before.slice(at)];
+      return `${comma(lead)}${part === 'like' ? '像' : lead ? '' : '我'}${idea}${after ? `，${after}` : ''}`;
+    },
+    wholeStem: '三小句排成一節了。念一次，聽聽看順不順。',
+    freeStem: (place, spot) => `這一節自己寫：${place.name}${spot.name}。`,
+    freeLabel: (place, spot) => `寫一節${place.name}${spot.name}`,
+    freeHow: '先說說看，再寫下來。忘了寫什麼，就點下面三個圖。',
+    /** 一小句寫一行也可以：換行的地方補上逗號。 */
+    tidy: (text) => String(text || '').trim().replace(/([，。！？、；,.!?;]?)[^\S\n]*\n\s*/gu, (m, mark) => mark || '，'),
+    missing(place, text) {
+      const { head, like, rest } = split(text);
+      if (!like) return /彷彿|好比|一樣|像/u.test(text.replace(/[想畫雕銅影偶]像/gu, '')) ? [] : [label.like];
+      return hanCount(rest) >= 2 || head.split(/[，,。；！!]/u).filter((t) => hanCount(t) >= 2).length > 1 ? [] : [label.good];
+    },
+    tip: () => '',
+    praise: '你寫出了做什麼、像什麼和厲害的地方。',
+    placed: (spot, last) => (last ? '三節都寫好了！' : '這一節放好了！'),
+    when: () => '',
+    line: (text) => text,
+    /** 開頭、結尾已經有的字又打一次，去掉；寫的是完整的一句，就留著他的句子。 */
+    fitLead(place, lead, raw) {
+      const t = front(raw).replace(/[，。、；,.;\s]+$/u, '');
+      if (lead.startsWith('大家好')) {
+        if (!/^大家好[，,！!、\s]*我是/u.test(t) && OWN_HELLO.test(t)) return t.replace(new RegExp(`${HELLO}(?=我)`, 'u'), '$1，');
+        return stripLead(lead, t).replace(/^(?:你們好|你好|哈囉|嗨)[，,！!、\s]*/u, '').replace(/^是(?![非否])/u, '');
+      }
+      const rest = stripLead(lead, t);
+      if (rest === t && /^請/u.test(t)) return t;
+      return rest.replace(lead.startsWith('請') ? /^因為/u : /^(?:可是|但是|但(?=[我他她牠])|不過(?=[，,我])|卻(?!步))[，,]?/u, '').replace(new RegExp(`^${self(place)}`, 'u'), '');
+    },
+    withLead(place, lead, text) {
+      if (lead.startsWith('大家好')) {
+        if (OWN_HELLO.test(text)) return text;
+        if (/^(?:我|大家)/u.test(text)) return `大家好，${text}`;
+        // 「很高興認識你們」「會搬東西」接「我」；「會搬東西的小螞蟻」接「我是」
+        return /^(?:很|會|能|可以|喜歡|愛|有|住|最)/u.test(text) && !/的/u.test(text) && !new RegExp(names(place), 'u').test(text) ? `大家好，我${text}` : lead + text;
+      }
+      if (lead.startsWith('請') ? /^請/u.test(text) : /可是|但是|[，,]不過/u.test(text)) return others(place, text) || /^請/u.test(text) ? text : `我${text}`;
+      return (others(place, text) ? lead.replace(/我$/u, '') : lead) + text;
+    },
+    openingStem: (place) => `寫開頭：跟大家打招呼，說說你是什麼樣的${place.name}。`,
+    eventStem: () => '',
+    endingStem: (place) => `寫結尾：${place.ending.lead.split('，')[0].replace('我', '你')}，可是也有很棒的地方。是什麼？`,
+    heartStem: '最後一句：請大家選你。',
+    vary: () => null, // 三節用一樣的寫法，念起來才有節奏，不建議換
+  };
+};
+
+const KINDS = { steps, contrast, poem };
 export const patternOf = (studio) => (KINDS[studio.kind] || steps)(studio);

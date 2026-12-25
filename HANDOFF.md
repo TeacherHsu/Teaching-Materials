@@ -2,11 +2,23 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
-## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🟡 四小站第 9 批（115BG1H07～09）草稿，待 CF 審
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 9 批（115BG1H07～09）CF 已核准上線
 <!-- AUTO-RESUME: none -->
-- **做了什麼**：一下第 7～9 課的短課文版四小站題目與 21 張插圖，`status` 都是 `draft`，只在 `?preview=1` 出現。
+- **做了什麼**：一下第 7～9 課的短課文版四小站題目與 21 張插圖，CF 2026-12-25 核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`。
 - **共用程式**：`richZhuyin.js` 讓標點跟著前一個字，不會掉到行首；`guided_zhuyin.mjs` 補固定讀音；資料測試允許只有兩句的小段在標準程度二選一。
-- **下一步**：CF 核准後，用 `apply_guided_reading.mjs <課次> --approve` 改成已核准，再推送。
+- **下一步**：一下其餘 8 課照同樣做法分批做，再做二下。
+
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材第 3 課「寫出特色」：115BG4K03 CF 已核准上線（`feat/writing-studio-lesson03` → main）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 3 課新增 `#/lesson/115BG4K03/write`。學生幫小螞蟻或貓頭鷹寫參選的話，每一節是「我……，像……，……。」，三節加開頭結尾成一首小詩。
+- **程式**：`src/utils/writingPatterns.js` 新增第三種寫法 `kind: "poem"`。沒有小東西（`gifts`）也沒有事件（`event`）；一小句排一行；「短文／篇」改成「小詩／首」。第 1、2 課的畫面和線上版逐一比對相同。
+- **核准範圍**：CF 2026-12-25 核准第 3 課，`status` 是 `approved`。要做其他課，先寫成草稿給 CF 看。
+- **課文界線**：示範句是改寫鵝的話，不照抄；兩隻動物課文裡都沒有。
+- **改內容**：正本是 `apps/mandarin/tools/writing-studio/115BG4K03.json`，改完跑 `node tools/apply_writing_studio.mjs 115BG4K03 --approve`；沒加 `--approve` 會變回草稿。
+- 原圖與產圖指令在私有區 `~/mandarin-work/115BG4K/writing-studio-art/lesson03/`，檢查腳本是 `checks/walk3.mjs`、`checks/lex3.mjs`。
+- **驗收**：獨立驗收三輪，必修都已修並加進測試；最後一項（「像眼睛像燈泡」）修好後由四支測試與走查確認，沒有再請第四輪。`verify.mjs --only=web` 通過 151、失敗 0。
+- **書寫學習單**：四下 1～3 課各兩個主題、共 6 份 Word（每份 6 頁），題目和圖直接讀 `tools/writing-studio/*.json`。產生器在私有區 `~/mandarin-work/115BG4K/writing-studio-art/worksheet/gen.py`，成品不進 repo。改了 JSON 的題目或站序，學習單要跟著重產；CF 改過的 Word 檔不可重產蓋掉。
+- **沒測**：教室 iPad、真實語音、學生試用。
 
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站短課文版第 1 課（115BG1H06）CF 已核准上線
 <!-- AUTO-RESUME: none -->
