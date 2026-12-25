@@ -33,6 +33,8 @@ export const STORY_ICONS = {
   cloud: svg('<path d="M13 36a8 8 0 0 1 0-16 11 11 0 0 1 21-3 9.5 9.5 0 0 1 1 19z"/>'),
   mountain: svg('<path d="M4 40L19 12l9 16 5-8 11 20zM14 22l5 4 5-4"/>'),
   palm: svg('<path d="M14 26V13a3 3 0 0 1 6 0v10V9a3 3 0 0 1 6 0v14V11a3 3 0 0 1 6 0v13-7a3 3 0 0 1 6 0v14c0 8-6 12-12 12-7 0-10-4-16-14 2-3 4-3 6 0"/>'),
+  brush: svg('<path d="M41 7L25 23M29 27L45 11M22 24l6 6c-2 7-8 11-19 11 4-4 4-8 5-11 1-4 4-6 8-6z"/>'),
+  note: svg('<path d="M18 36V11l21-4v25"/><circle cx="13" cy="36" r="5"/><circle cx="34" cy="32" r="5"/>'),
   leaf: svg('<path d="M8 40C8 18 20 8 41 8c0 21-10 31-28 28M8 40c5-10 12-17 22-22"/>'),
   mirror: svg('<ellipse cx="24" cy="20" rx="12" ry="15"/><path d="M24 35v7M16 42h16M19 24c2 3 8 3 10 0M20 16v1M28 16v1"/>'),
 };
