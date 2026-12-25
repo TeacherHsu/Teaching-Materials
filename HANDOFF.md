@@ -2,9 +2,14 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
-## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🚧 施工中：讀懂課文四小站（`feat/reading-four-stations`，未推送）
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🚧 讀懂課文四小站：草稿完成，待 CF 審查（`feat/reading-four-stations`，未推送、未上線）
 <!-- AUTO-RESUME: none -->
-- 會動 `apps/mandarin/src/activities/reading.js`、`src/pages/ModulePage.js`、`src/utils/scoreSession.js`、`public/data/115BG4K/lesson01.json`，並新增 guided-reading 相關檔案。請勿同時修改。
+- **做了什麼**：`115BG4K01` 的「讀懂課文」改成四小站（讀之前、一小段一小段讀、連起來、說出來），含正向回饋與視覺回饋。其他 111 課不變。
+- **資料**：正本是 `apps/mandarin/tools/guided-reading/115BG4K01.json`，改完跑 `node tools/apply_guided_reading.mjs 115BG4K01` 寫進課次 JSON。`status` 是 `draft`，只在 `?preview=1` 出現；CF 核准後才加 `--approve`。
+- 規格與計畫在 sped-os 的 `docs/specs/2026-12-25-reading-four-stations-design.md`、`docs/plans/2026-12-25-reading-four-stations.md`。
+- **獨立驗收後修正**：答錯或用提示會當場存下，離開再回來不會記成獨立答對；支持層的題目與回饋都會自動念。
+- **沒測**：真實課文的畫面、語音實際聽起來的效果、教室 iPad、學生試用。
+- **待 CF**：審查用語、試聽「懶散、散落、不相稱」、核准上線。
 
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 115B 五冊課文補進密文、聲音搭橋隊開放到全部 112 課（→ main）
 <!-- AUTO-RESUME: none -->
