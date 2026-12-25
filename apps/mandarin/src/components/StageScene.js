@@ -1,4 +1,4 @@
-// 會往前走的故事場景：同一個地方的五張圖。第 0 張是願望，第 1～3 張各配一句，第 4 張是結局。
+// 會往前走的故事場景：同一個地方的五張圖。第 0 張是願望，第 1～3 張各配一句，第 4 張是結局。沒有小東西的課（四下 3）不寫 stand 和 gifts。
 // 先看到這一段的圖再寫；寫好一句，翻到下一張。介面和 ChangeScene 相同，流程不必分開寫。
 import { h } from '../utils/dom.js';
 import { resolveImageSrc } from './ImageFrame.js';
@@ -9,7 +9,7 @@ export function StageScene({ place, gift = null, done = [], finished = false, st
   const last = stages.length - 1;
   const base = h('img', { class: 'change-scene__base', src: resolveImageSrc(stages[0]), alt: alts[0], draggable: 'false' });
   const layers = stages.slice(1).map((src) => h('div', { class: 'change-scene__patch', style: `background-image:url("${resolveImageSrc(src)}")`, 'aria-hidden': 'true' }));
-  const giftImg = h('img', { class: 'change-scene__gift', alt: '', draggable: 'false', style: `left:${stand.x}%;top:${stand.y}%;width:${stand.w}%` });
+  const giftImg = h('img', { class: 'change-scene__gift', alt: '', draggable: 'false', style: stand ? `left:${stand.x}%;top:${stand.y}%;width:${stand.w}%` : '' });
   const el = h('div', { class: 'change-scene' }, [base, ...layers, giftImg]);
 
   const indexOf = (id) => spots.findIndex((s) => s.id === id);

@@ -2,6 +2,18 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材第 3 課「寫出特色」：115BG4K03 CF 已核准上線（`feat/writing-studio-lesson03` → main）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 3 課新增 `#/lesson/115BG4K03/write`。學生幫小螞蟻或貓頭鷹寫參選的話，每一節是「我……，像……，……。」，三節加開頭結尾成一首小詩。
+- **程式**：`src/utils/writingPatterns.js` 新增第三種寫法 `kind: "poem"`。沒有小東西（`gifts`）也沒有事件（`event`）；一小句排一行；「短文／篇」改成「小詩／首」。第 1、2 課的畫面和線上版逐一比對相同。
+- **核准範圍**：CF 2026-12-25 核准第 3 課，`status` 是 `approved`。要做其他課，先寫成草稿給 CF 看。
+- **課文界線**：示範句是改寫鵝的話，不照抄；兩隻動物課文裡都沒有。
+- **改內容**：正本是 `apps/mandarin/tools/writing-studio/115BG4K03.json`，改完跑 `node tools/apply_writing_studio.mjs 115BG4K03 --approve`；沒加 `--approve` 會變回草稿。
+- 原圖與產圖指令在私有區 `~/mandarin-work/115BG4K/writing-studio-art/lesson03/`，檢查腳本是 `checks/walk3.mjs`、`checks/lex3.mjs`。
+- **驗收**：獨立驗收三輪，必修都已修並加進測試；最後一項（「像眼睛像燈泡」）修好後由四支測試與走查確認，沒有再請第四輪。`verify.mjs --only=web` 通過 151、失敗 0。
+- **書寫學習單**：四下 1～3 課各兩個主題、共 6 份 Word（每份 6 頁），題目和圖直接讀 `tools/writing-studio/*.json`。產生器在私有區 `~/mandarin-work/115BG4K/writing-studio-art/worksheet/gen.py`，成品不進 repo。改了 JSON 的題目或站序，學習單要跟著重產；CF 改過的 Word 檔不可重產蓋掉。
+- **沒測**：教室 iPad、真實語音、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 8 批（115BG3H10～12）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：翰林三下第 10～12 課的題目與 14 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正。三下 12 課全部完成。
