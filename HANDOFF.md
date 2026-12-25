@@ -2,9 +2,9 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
-## 2026-12-25｜家中 Mac｜Claude Code｜狀態：⏸ 四小站第 10 批（115BG2H01～06）草稿，等 CF 審（分支 `feat/reading-four-stations-2h01-06`，未推送）
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 10 批（115BG2H01～06）CF 已核准上線
 <!-- AUTO-RESUME: none -->
-- **做了什麼**：二下第 1～6 課四小站題目與 24 張插圖，`status` 都是 `draft`，只在 `?preview=1` 看得到。CF 核准後才用 `apply_guided_reading.mjs <課次> --approve` 上線。
+- **做了什麼**：二下第 1～6 課四小站題目與 24 張插圖，CF 2026-12-25 核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`。
 - **二年級做法**：沿用三、四年級流程，加字旁注音（G1、G2 一律產生）、每個語詞都有白話說法 `plain`、選項 12 字以內。
 - **共用程式**：`guidedReading.js` 的示範、表格、為什麼題都能顯示注音；`seg.together: true` 讓一行一段的書信結尾一次出現；答完「為什麼」會放出帶注音的線索段落。
 - **注音**：產生後逐句看過，斷詞誤判（都會、和風、看得到）補在 `guided_zhuyin.mjs`。
