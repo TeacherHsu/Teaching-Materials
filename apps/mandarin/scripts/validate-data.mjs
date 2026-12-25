@@ -16,6 +16,9 @@ const lessonSchema = JSON.parse(readFileSync(join(root, 'schema/lesson.schema.js
 // 課文密文封包不是課次資料，用自己的 schema 驗（確保迭代次數夠、manifest 不含課文）。
 const readingsSchema = JSON.parse(readFileSync(join(root, 'schema/readings-envelope.schema.json'), 'utf-8'));
 const READINGS_FILE = 'readings.enc.json';
+// 搭橋斷點也不是課次資料；專用 schema 只准位置與雜湊，不准夾帶課文。
+const BREAKS_FILE = 'bridge-breaks.json';
+const validateBreaks = ajv.compile(JSON.parse(readFileSync(join(root, 'schema/bridge-breaks.schema.json'), 'utf-8')));
 
 const validateCourseIndex = ajv.compile(courseIndexSchema);
 const validateLesson = ajv.compile(lessonSchema);
@@ -35,7 +38,7 @@ function findLessonFiles(dir) {
       results.push(...findLessonFiles(full));
     } else if (entry === READINGS_FILE) {
       readingFiles.push(join(dir, entry));
-    } else if (entry.endsWith('.json') && entry !== 'course-index.json') {
+    } else if (entry.endsWith('.json') && entry !== 'course-index.json' && entry !== BREAKS_FILE) {
       results.push(full);
     }
   }
@@ -52,6 +55,15 @@ if (!validateCourseIndex(courseIndex)) {
   }
 } else {
   console.log(`[OK] ${courseIndexPath}`);
+}
+
+const breaksPath = join(root, 'public/data', BREAKS_FILE);
+if (!validateBreaks(JSON.parse(readFileSync(breaksPath, 'utf-8')))) {
+  failed = true;
+  console.error(`[FAIL] ${breaksPath}`);
+  for (const err of validateBreaks.errors) console.error(`  ${err.instancePath} ${err.message}`);
+} else {
+  console.log(`[OK] ${breaksPath}`);
 }
 
 // 輕聲符號一律前置（˙ㄌㄜ），不可後置（ㄌㄜ˙）——後者是注音輸入法的敲鍵

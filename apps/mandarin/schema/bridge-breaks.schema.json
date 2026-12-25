@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "聲音搭橋隊長句斷點（bridge-breaks.json）",
+  "description": "只存小段序號、雜湊與斷點位置，不得存課文。由 scripts/bridge-breaks.mjs --apply 產生。",
+  "type": "object",
+  "required": ["v", "lessons"],
+  "additionalProperties": false,
+  "properties": {
+    "v": { "const": 1 },
+    "lessons": {
+      "type": "object",
+      "propertyNames": { "pattern": "^\\d{3}[A-Z]G\\d[A-Z]\\d{2}$" },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["i", "sha", "at", "approved_by", "approved_at"],
+          "additionalProperties": false,
+          "properties": {
+            "i": { "type": "integer", "minimum": 0 },
+            "sha": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+            "at": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } },
+            "approved_by": { "const": "CF" },
+            "approved_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+          }
+        }
+      }
+    }
+  }
+}
