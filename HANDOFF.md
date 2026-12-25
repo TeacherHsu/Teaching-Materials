@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：⏸ 四小站第 11 批（115BG2H07～12）草稿，等 CF 審（分支 `feat/reading-four-stations-2h07-12`，未推送）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：二下第 7～12 課四小站題目與 24 張插圖，做法和第 10 批相同。`status` 都是 `draft`，只在 `?preview=1` 看得到。CF 核准後才用 `apply_guided_reading.mjs <課次> --approve` 上線。
+- **測試規則**：`test-guided-reading-data.mjs` 改成小段只有兩句時，標準程度可以只有兩句可選（115BG2H09 最後一段）；三句以上仍要三句。
+- **驗收**：獨立驗收高 1 項（「種樹」注音）已改；中、低項的處理寫在 sped-os 審查表。375 與 1024 寬六課走完，無橫向捲動、破圖、主控台錯誤。
+- **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 10 批（115BG2H01～06）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：二下第 1～6 課四小站題目與 24 張插圖，CF 2026-12-25 核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`。
