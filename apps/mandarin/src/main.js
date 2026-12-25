@@ -11,6 +11,7 @@ import { FirstPersonPage } from './pages/FirstPersonPage.js';
 import { MistakePage } from './pages/MistakePage.js';
 import { QuizPage } from './pages/QuizPage.js';
 import { RecitePage } from './pages/RecitePage.js';
+import { BridgePage } from './pages/BridgePage.js';
 import { FixturesPage } from './pages/FixturesPage.js';
 import { h, clear } from './utils/dom.js';
 import { isPreview } from './utils/preview.js';
@@ -234,6 +235,15 @@ route(/^\/lesson\/(?<lessonId>[^/]+)\/recite$/, async ({ lessonId }) => {
     return;
   }
   mount(RecitePage(lesson));
+});
+
+route(/^\/lesson\/(?<lessonId>[^/]+)\/bridge$/, async ({ lessonId }) => {
+  const lesson = await loadLesson(lessonId);
+  if (!lesson) {
+    mount(h('div', { class: 'container' }, h('div', { class: 'missing-content' }, '找不到這一課的資料。')));
+    return;
+  }
+  mount(BridgePage(lesson));
 });
 
 route(/^\/lesson\/(?<lessonId>[^/]+)\/explore$/, async ({ lessonId }) => {

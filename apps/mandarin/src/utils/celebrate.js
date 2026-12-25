@@ -92,7 +92,7 @@ function isSpeaking() {
 }
 
 /** 短促「叮」上揚音（答對），≤250ms；正在朗讀時略過，不打斷 TTS。 */
-function playCorrectSound() {
+export function playCorrectSound() {
   if (isMuted() || isSpeaking()) return;
   const ctx = getAudioContext();
   if (!ctx) return;
