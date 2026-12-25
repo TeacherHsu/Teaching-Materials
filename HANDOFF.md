@@ -2,6 +2,10 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🚧 施工中：聲音搭橋隊試玩版（`feat/voice-bridge-trial`）
+<!-- AUTO-RESUME: none -->
+- 會動 `apps/mandarin/src/pages/RecitePage.js`、`src/utils/listen.js`、`src/main.js`，並新增 bridge 相關檔案。請勿同時修改。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 情境探索支援跨課、補兩條讀音規則（→ main）
 <!-- AUTO-RESUME: none -->
 - 設定檔加 `readings` 就能一個遊戲讀兩課：兩課頁面都出現同一個入口、段號接續、進度共用。沒有這個欄位的舊課行為不變。寫法見 `apps/mandarin/docs/situation-explore-new-lesson.md` 最後一節，測試 `scripts/test-situation-cross-lesson.mjs`。
