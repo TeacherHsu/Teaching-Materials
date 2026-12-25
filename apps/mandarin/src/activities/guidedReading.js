@@ -1,9 +1,10 @@
 // 「讀懂課文」四小站：讀之前 → 一小段一小段讀 → 連起來 → 說出來。
 // 設計稿：sped-os docs/specs/2026-12-25-reading-four-stations-design.md
+// 一年級短課文版（form: 'short'）：docs/specs/2026-12-25-reading-four-stations-short-design.md，選重點改成選圖，表格改成排圖。
 // 原則：先讀、再想，最後才看到整理好的重點。重點卡由學生選出來才放進地圖。
 import { h, clear } from '../utils/dom.js';
 import { getReading, isUnlocked } from '../utils/classroomKey.js';
-import { getScaffoldLevel, getScaffoldLevelKey, reciteZhuyinOn } from '../utils/deviceSettings.js';
+import { getOverride, getScaffoldLevel, getScaffoldLevelKey, reciteZhuyinOn } from '../utils/deviceSettings.js';
 import { speak, cancelSpeaking } from '../utils/speech.js';
 import { playCorrectSound } from '../utils/celebrate.js';
 import { recordOutcome, restoreOutcomes } from '../utils/scoreSession.js';
@@ -13,6 +14,7 @@ import {
   sentencesByPara, clueCandidates, levelOptions, createAttempt, toOutcome, praiseFor, stationSummary,
   newProgress, loadGuidedProgress, saveGuidedProgress, clearGuidedProgress,
 } from '../utils/guidedReading.js';
+import { richZhuyin } from '../utils/richZhuyin.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { ImageFrame } from '../components/ImageFrame.js';
 import { FeedbackNote } from '../components/FeedbackNote.js';
@@ -20,8 +22,10 @@ import { StationTrail } from '../components/StationTrail.js';
 import { StoryMap, STORY_ICONS } from '../components/StoryMap.js';
 import { ClueText } from '../components/ClueText.js';
 import { GuidedChoice } from '../components/GuidedChoice.js';
+import { PictureOrder } from '../components/PictureOrder.js';
 
 const STATIONS = ['讀之前', '一小段一小段讀', '連起來', '說出來'];
+const SHORT_STATIONS = ['猜一猜', '讀一讀', '排一排', '說一說'];
 const small = (d) => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const MARKS = {
   eye: small('<path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7z"/><circle cx="12" cy="12" r="3"/>'),
@@ -36,14 +40,11 @@ const MARKS = {
 // 第 3 站的表格欄位。每一課可以在資料裡換成適合文體的欄位（例：兩個人對比、節日和希望）
 const STORY_COLUMNS = [{ key: 'see', label: '看到', icon: 'eye' }, { key: 'feel', label: '覺得', icon: 'heart' }, { key: 'act', label: '動手', icon: 'hand' }];
 
-const button = (text, onclick, kind = 'primary') => h('button', { class: `btn btn--${kind}`, type: 'button', onclick }, text);
 // 空格念成「什麼」，不然語音會略過或念出符號
 const aloud = (text) => text.replace(/＿+/gu, '什麼');
 const speaker = (text) => SpeakButton({ text: aloud(text), variant: 'speak-button--option' });
 /** 記下這個元素要念的字，支持層換畫面時會自動念。 */
 const says = (el, text) => { el.sayText = aloud(text); return el; };
-const ask = (text) => says(h('div', { class: 'guided-ask' }, [h('p', { class: 'guided-ask__text' }, text), speaker(text)]), text);
-const note = (opts) => says(FeedbackNote(opts), opts.text);
 const withSpeaker = (el, text) => h('div', { class: 'guided-choice__row' }, [el, speaker(text)]);
 
 export function buildGuidedReadingActivity(lesson, guided, onBack) {
@@ -55,20 +56,27 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
   const byPara = reading ? sentencesByPara(reading) : null;
   const showZhuyin = reciteZhuyinOn(lesson.volume?.grade);
   const segments = guided.segments;
+  const short = guided.form === 'short';
+  // 一年級還在學認字：標準程度也把題目念出來，除非老師自己關掉
+  const autoRead = level.autoRead || (short && levelKey === 'standard' && getOverride('autoRead') !== false);
+  const rich = richZhuyin(showZhuyin ? guided.zhuyin : null);
+  const button = (text, onclick, kind = 'primary') => h('button', { class: `btn btn--${kind}`, type: 'button', onclick }, rich(text));
+  const ask = (text) => says(h('div', { class: 'guided-ask' }, [h('p', { class: 'guided-ask__text' }, rich(text)), speaker(text)]), text);
+  const note = (opts) => says(FeedbackNote({ ...opts, rich }), opts.text);
 
   const saved = loadGuidedProgress(lessonId);
   let progress = saved || newProgress();
   let panel = null; // 目前的課文面板
 
   const map = StoryMap([
-    { id: 'opening', label: guided.opening.label, icon: guided.opening.icon, image: guided.opening.image },
+    ...(short ? [] : [{ id: 'opening', label: guided.opening.label, icon: guided.opening.icon, image: guided.opening.image }]),
     ...segments.map((s) => ({ id: s.id, label: s.label, icon: s.icon, image: s.image })),
-  ]);
-  const trail = StationTrail(STATIONS);
+  ], rich);
+  const trail = StationTrail(short ? SHORT_STATIONS : STATIONS, rich);
   const textSide = h('div', { class: 'guided__text' });
   const taskSide = h('div', { class: 'guided__task', tabindex: '-1' });
   const body = h('div', { class: 'guided__body' }, [textSide, taskSide]);
-  const root = h('div', { class: 'guided' }, [
+  const root = h('div', { class: short ? 'guided guided--short' : 'guided' }, [
     isPreview() && guided.status === 'draft' ? h('span', { class: 'review-pending-badge' }, '待審') : null,
     trail.el, map.el, body,
   ]);
@@ -92,7 +100,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
   const task = (...nodes) => {
     show(...nodes);
     const text = nodes.map((n) => n?.sayText).filter(Boolean).join('');
-    if (level.autoRead && text) say(text);
+    if (autoRead && text) say(text);
   };
   const pauseButton = () => button('先休息，下次接著做', () => { panel?.stop(); cancelSpeaking(); navigate(`/lesson/${lessonId}`); }, 'ghost');
   const results = (prefix) => progress.outcomes.filter((o) => o.id.startsWith(prefix)).map((o) => o.result);
@@ -136,12 +144,13 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   function wordCard({ word, plain }) {
     const data = (lesson.words || []).find((w) => w.word === word) || { word, meaning: '' };
-    const meaning = [data.meaning, plain].filter(Boolean).join('。').replace(/。。/gu, '。');
+    // 短課文版可以換成一年級看得懂的說法
+    const meaning = [guided.plain?.[word] || data.meaning, plain].filter(Boolean).join('。').replace(/。。/gu, '。');
     return says(h('div', { class: 'guided-word' }, [
       data.image ? ImageFrame({ src: data.image, alt: word }) : null,
       h('div', {}, [
-        h('p', { class: 'guided-word__title' }, word),
-        h('p', { class: 'guided-word__meaning' }, meaning),
+        h('p', { class: 'guided-word__title' }, rich(word)),
+        h('p', { class: 'guided-word__meaning' }, rich(meaning)),
         speaker(`${word}。${meaning}`),
       ]),
     ]), `${word}。${meaning}`);
@@ -151,12 +160,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
   function before() {
     trail.go(0);
     compactMap(true);
-    map.current('opening');
+    map.current(short ? null : 'opening');
     hideText();
     const words = guided.words || [];
     const showWord = (i) => {
-      if (i >= words.length) { openingRead(); return; }
-      task(ask('先認識一個語詞。'), wordCard(words[i]), button(i + 1 < words.length ? '下一個語詞' : '開始讀', () => showWord(i + 1)));
+      if (i >= words.length) { if (short) predict(); else openingRead(); return; }
+      task(ask('先認識一個語詞。'), wordCard(words[i]), button(i + 1 < words.length ? '下一個語詞' : short ? '猜一猜' : '開始讀', () => showWord(i + 1)));
     };
     showWord(0);
   }
@@ -187,10 +196,22 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const pick = (i) => {
       progress = { ...progress, station: 1, segment: 0, predict: i };
       save();
-      task(note({ tone: 'found', title: '記下來了', text: '你有自己的想法了。帶著它往下讀，看看課文怎麼說。' }), button('開始讀', readSegment));
+      task(note({ tone: 'found', title: '記下來了', text: '你有自己的想法了。帶著它往下讀，看看課文怎麼說。' }), button('開始讀', short ? readWhole : readSegment));
     };
     task(ask(stem), says(h('div', { class: 'guided-choice__options' }, options.map((o, i) => (
-      withSpeaker(h('button', { class: 'guided-choice__option', type: 'button', onclick: () => pick(i) }, o), o)))), `${options.join('。')}。`));
+      withSpeaker(h('button', { class: 'guided-choice__option', type: 'button', onclick: () => pick(i) }, rich(o)), o)))), `${options.join('。')}。`));
+  }
+
+  /** 短課文先聽完整課，知道全貌再一段一段找。 */
+  function readWhole() {
+    setText([...new Set(segments.flatMap((s) => s.paras))], segments.flatMap((s) => s.groups));
+    if (panel && autoRead) panel.readAll();
+    const present = panel && autoRead ? show : task;
+    present(
+      ask(panel ? '先把整課聽一遍。' : '先把整課讀一遍。'),
+      panel ? button('念給我聽', () => panel.readAll(), 'secondary') : null,
+      button(panel ? '我聽完了' : '我讀完了', readSegment),
+    );
   }
 
   // ── 第 2 站：一小段一小段讀 ─────────────────────────
@@ -203,6 +224,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     showMap();
     // 三段以上的小段，一次多出現一段，減少一眼看到的字
     let shown = panel && seg.paras.length > 2 ? 1 : seg.paras.length;
+    const wordSlot = h('div', { class: 'guided__fix' });
     const step = () => {
       const latest = seg.paras[shown - 1];
       const listen = () => (seg.paras.length > 2 ? panel.readPara(latest) : panel.readAll());
@@ -214,8 +236,16 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
         panel ? button('念給我聽', listen, 'secondary') : null,
         button(shown < seg.paras.length ? '再往下讀' : '我讀完了', () => {
           panel?.stop();
-          if (shown < seg.paras.length) { shown += 1; step(); } else checkSelf(seg);
+          if (shown < seg.paras.length) { shown += 1; step(); } else if (short) findClue(seg); else checkSelf(seg);
         }),
+        short ? button('看語詞', () => {
+          const cards = seg.words.map((word) => wordCard({ word }));
+          panel?.stop();
+          clear(wordSlot);
+          cards.forEach((c) => wordSlot.appendChild(c));
+          if (autoRead) say(cards.map((c) => c.sayText).join('。'));
+        }, 'ghost') : null,
+        short ? wordSlot : null,
       );
     };
     step();
@@ -288,11 +318,11 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const slot = h('div', { class: 'guided-choice__feedback' });
     const reply = (tone, text, ...more) => {
       clear(slot);
-      slot.appendChild(FeedbackNote({ tone, text }));
+      slot.appendChild(FeedbackNote({ tone, text, rich }));
       more.forEach((n) => slot.appendChild(n));
       taskSide.scrollTop = 0;
       stopReading();
-      if (level.autoRead) say(text);
+      if (autoRead) say(text);
     };
     // 自己按示範算用過幫助；支持層第一次自動播的示範是教學，不算
     const demoButton = seg.demo && !level.autoStrategy ? button('看怎麼找', () => { attempt.help(); demo(seg); }, 'ghost') : null;
@@ -311,7 +341,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     }
 
     const tools = h('div', { class: 'guided__tools' }, [
-      h('p', { class: 'guided__how' }, levelKey === 'challenge' ? '在課文裡點出線索。' : '點一個有虛線框的句子。'),
+      h('p', { class: 'guided__how' }, rich(levelKey === 'challenge' ? '在課文裡點出線索。' : '點一個有虛線框的句子。')),
       hintButton,
       demoButton,
     ]);
@@ -326,7 +356,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
         tools.hidden = true;
         if (result !== 'revealed') playCorrectSound();
         resolve(`${seg.id}:clue`, result, clue.skill);
-        reply(result === 'revealed' ? 'shown' : 'found', accepted || praiseFor(result, clue.praise, attempt.helped()), button('選出重點', () => pickGist(seg)));
+        reply(result === 'revealed' ? 'shown' : 'found', accepted || praiseFor(result, clue.praise, attempt.helped()), button(short ? '選一張圖' : '選出重點', () => pickGist(seg)));
         return;
       }
       const why = clue.wrong?.[index] || '這句說的是別的事。';
@@ -338,7 +368,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
         panel.mark([clue.answer]);
         reply('shown', `${why}線索在畫起來的這一句，點一下它，我們繼續。`);
       } else {
-        reply('retry', `${why}${nextHint()}`);
+        reply('retry', short ? why : `${why}${nextHint()}`);
       }
     };
     panel.startPick(clueCandidates(clue, seg.groups.length, levelKey), onPick);
@@ -352,11 +382,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const { gist } = seg;
     const options = levelOptions(gist.options, count);
     task(GuidedChoice({
-      stem: '哪一句是這一段的重點？',
+      stem: short ? '哪一張圖，說的是這一段？' : '哪一句是這一段的重點？',
+      pictures: gist.pictures, rich, brief: short,
       options, answer: gist.options[0], why: gist.why, praise: gist.praise,
-      attempt: attemptFor(`${seg.id}:gist`), stopReading, autoRead: level.autoRead,
+      attempt: attemptFor(`${seg.id}:gist`), stopReading, autoRead,
       hints: [
-        { text: guided.gist_hint || '這一段在說誰？他做了什麼？' },
+        { text: gist.hint || guided.gist_hint || '這一段在說誰？他做了什麼？' },
         options.length > 2 ? { text: '先劃掉一個。', eliminate: true } : { text: '再讀一次這一段。', after: () => panel?.readAll() },
         panel ? { text: '看看課文裡畫起來的句子。', on: () => panel.mark(gist.evidence) } : null,
       ].filter(Boolean),
@@ -381,7 +412,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const text = last
       ? `整張地圖都是你拼出來的。${panel ? `線索和重點，你${stationSummary(segments.flatMap((s) => results(`${s.id}:`)))}` : ''}`
       : `「${seg.label}」放進地圖了，還有 ${segments.length - progress.segment} 小段。`;
-    task(note({ tone: 'found', title: last ? '地圖完成了' : '放好了', text }), review, button(last ? '把它們連起來' : '讀下一小段', last ? connect : readSegment), pauseButton());
+    task(note({ tone: 'found', title: last ? '地圖完成了' : '放好了', text }), review, button(last ? (short ? '排一排' : '把它們連起來') : '讀下一小段', last ? connect : readSegment), pauseButton());
   }
 
   // ── 第 3 站：連起來 ────────────────────────────────
@@ -391,6 +422,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     hideText();
     compactMap(true);
     showMap();
+    if (short) { orderPictures(); return; }
     const { rows, cause, order, compare } = guided.connect;
     const columns = guided.connect.columns || STORY_COLUMNS;
     const highlight = guided.connect.highlight || { col: 'feel' };
@@ -475,6 +507,42 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     showRow(0);
   }
 
+  /** 短課文：把圖照先後排好，再回答一題「為什麼」。排的時候收起地圖，不先看到順序。 */
+  function orderPictures() {
+    const { order } = guided.connect;
+    map.el.hidden = true;
+    show(PictureOrder({
+      stem: order.stem, hint: order.hint, praise: order.praise, prefilled: levelKey === 'support' ? 1 : 0,
+      cards: segments.map((s) => ({ label: s.label, image: s.image, text: s.gist.options[0] })),
+      attempt: attemptFor('connect:order'), autoRead, rich,
+      onResolved: (result) => resolve('connect:order', result, 'reading:詮釋整合'),
+      onNext: () => { map.el.hidden = false; askWhy(); },
+    }));
+  }
+  function askWhy() {
+    const { cause } = guided.connect;
+    const options = levelOptions(cause.options, count);
+    showMap();
+    show(GuidedChoice({
+      stem: cause.stem, options, answer: cause.options[0], why: cause.why, praise: cause.praise, rich,
+      attempt: attemptFor('connect:cause'), stopReading, autoRead, readOptions: true, brief: true,
+      hints: [{ text: cause.hints[0] }, options.length > 2 ? { text: cause.hints[1], eliminate: true } : null].filter(Boolean),
+      onResolved: (result) => {
+        resolve('connect:cause', result, 'reading:詮釋整合');
+        const paras = [...new Set(cause.spots.map((s) => s.para))];
+        const groups = segments.flatMap((s) => s.groups).filter((g) => paras.includes(g.para));
+        setText(paras, groups);
+        panel?.mark(groups.flatMap((g, i) => (cause.spots.some((s) => s.para === g.para && g.sentences.every((n) => s.sentences.includes(n))) ? [i] : [])));
+        textSide.appendChild(ask(cause.after));
+      },
+      onNext: () => {
+        progress = { ...progress, station: 3 };
+        save();
+        tell();
+      },
+    }));
+  }
+
   // ── 第 4 站：說出來（不計分、不儲存學生說的話）──────────
   function tell() {
     trail.go(3);
@@ -484,9 +552,10 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const { frames, connectors, checks, opinion } = guided.retell;
     const hideMap = levelKey === 'challenge';
     map.el.hidden = hideMap;
-    const help = levelKey === 'support' ? frames : levelKey === 'standard' ? connectors : [];
+    // 一年級多給一級幫助：標準也有句子開頭，挑戰有連接詞
+    const help = levelKey === 'support' || (short && levelKey === 'standard') ? frames : levelKey === 'standard' || short ? connectors : [];
     const ticks = checks.map((text) => {
-      const el = h('button', { class: 'guided-check', type: 'button', 'aria-pressed': 'false' }, text);
+      const el = h('button', { class: 'guided-check', type: 'button', 'aria-pressed': 'false' }, rich(text));
       el.addEventListener('click', () => {
         const on = el.classList.toggle('guided-check--on');
         el.setAttribute('aria-pressed', String(on));
@@ -497,20 +566,21 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     openMap.hidden = !hideMap;
     task(
       ask(`${hideMap ? '先不看地圖' : '看著地圖'}，用自己的話說${guided.retell.what || '這個故事'}。`),
-      help.length ? h('ul', { class: 'guided-frames' }, help.map((t) => h('li', {}, [t, speaker(t)]))) : null,
+      help.length ? h('ul', { class: 'guided-frames' }, help.map((t) => h('li', {}, [rich(t), speaker(t)]))) : null,
       openMap,
       ask('說完了，點一點你說到的地方。'),
       h('div', { class: 'guided__pair' }, ticks.map((el, i) => withSpeaker(el, checks[i]))),
       button('說說我的想法', () => {
         map.el.hidden = false;
         const frame = h('div', {});
-        task(ask(opinion.stem), h('div', { class: 'guided__pair' }, opinion.options.map((o) => withSpeaker(button(o, () => {
+        const pair = h('div', { class: 'guided__pair' }, opinion.options.map((o) => withSpeaker(button(o, () => {
           clear(frame);
           const prompt = ask(`你選「${o}」。說說看：${opinion.frame}`);
           frame.appendChild(prompt);
-          if (level.autoRead) say(prompt.sayText);
+          if (autoRead) say(prompt.sayText);
           frame.appendChild(button('我說完了', finale));
-        }, 'secondary'), o))), frame);
+        }, 'secondary'), o)));
+        task(ask(opinion.stem), short ? says(pair, `${opinion.options.join('。')}。`) : pair, frame);
       }),
     );
   }
@@ -525,12 +595,14 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   // ── 接著做 ───────────────────────────────────────
   function restore() {
-    map.fill('opening', guided.opening.card);
+    if (!short) map.fill('opening', guided.opening.card);
     const doneCount = progress.station >= 2 ? segments.length : progress.segment;
     segments.slice(0, doneCount).forEach((s) => map.fill(s.id, s.gist.options[0]));
     // 做到一半的那一題沒有放進地圖，這一小段會重做；先把已記的結果加回星星計算
     restoreOutcomes(progress.outcomes.map((o) => toOutcome(o.result)));
-    [before, readSegment, connect, tell][progress.station]();
+    // 猜完就離開的，回來還是先聽整課
+    const heard = !short || progress.station !== 1 || progress.segment > 0 || progress.outcomes.length || Object.keys(progress.pending || {}).length;
+    [before, heard ? readSegment : readWhole, connect, tell][progress.station]();
   }
   if (saved && saved.station > 0) {
     trail.resume(progress.station, '上次做到一半');
