@@ -70,6 +70,9 @@ for (const file of files) {
   if (short) {
     assert.ok(g.segments.length >= 3, `${id}：至少 3 張圖才能排先後`);
     assert.ok(g.connect.order.stem && g.connect.order.hint && g.connect.order.praise, `${id}：排圖題不完整`);
+  }
+  if (/G[12]/.test(id)) {
+    assert.ok(g.zhuyin, `${id}：一、二年級要有字旁注音`);
     for (const [piece, z] of Object.entries(g.zhuyin)) assert.equal(z.split(' ').length, [...piece].filter((c) => /\p{Script=Han}/u.test(c)).length, `${id}「${piece}」的注音和字數不同`);
     assert.ok(Object.keys(g.plain || {}).every((w) => words.has(w)), `${id}：白話解釋的詞不是本課語詞`);
   }

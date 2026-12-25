@@ -223,11 +223,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     compactMap(true);
     showMap();
     // 三段以上的小段，一次多出現一段，減少一眼看到的字
-    let shown = panel && seg.paras.length > 2 ? 1 : seg.paras.length;
+    const gradual = panel && seg.paras.length > 2 && !seg.together; // together：書信結尾這種一行一段的，一次全部出現
+    let shown = gradual ? 1 : seg.paras.length;
     const wordSlot = h('div', { class: 'guided__fix' });
     const step = () => {
       const latest = seg.paras[shown - 1];
-      const listen = () => (seg.paras.length > 2 ? panel.readPara(latest) : panel.readAll());
+      const listen = () => (gradual ? panel.readPara(latest) : panel.readAll());
       panel?.showThrough(shown);
       if (panel && level.autoRead) listen();
       const present = panel && level.autoRead ? show : task;
@@ -300,7 +301,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     say(frame.text);
     const last = i + 1 >= seg.demo.length;
     show(
-      h('p', { class: 'guided__think' }, '看我怎麼想'), ask(frame.text),
+      h('p', { class: 'guided__think' }, rich('看我怎麼想')), ask(frame.text),
       button(last ? '換我找' : '下一步', () => (last ? clueTask(seg) : demo(seg, i + 1))),
       last ? null : button('跳過', () => clueTask(seg), 'ghost'),
     );
@@ -435,12 +436,12 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const draw = (upTo) => {
       clear(table);
       rows.slice(0, upTo + 1).forEach((row, i) => table.appendChild(h('div', { class: `guided-chain__row${i === upTo ? ' guided-chain__row--now' : ''}` }, [
-        h('strong', { class: 'guided-chain__object' }, [h('span', { class: 'guided-chain__icon', html: STORY_ICONS[row.icon] || STORY_ICONS.sparkle }), row.object]),
+        h('strong', { class: 'guided-chain__object' }, [h('span', { class: 'guided-chain__icon', html: STORY_ICONS[row.icon] || STORY_ICONS.sparkle }), h('span', {}, rich(row.object))]),
         ...columns.map(({ key, label, icon }) => {
           const blank = row.ask === key && !known.has(i);
           const lit = glow && (highlight.col === key || highlight.row === i);
           return h('span', { class: `guided-chain__cell${lit ? ' guided-chain__cell--lit' : ''}${blank ? ' guided-chain__cell--blank' : ''}${row.ask === key && !blank ? ' guided-chain__cell--done' : ''}` }, [
-            h('small', {}, [h('span', { class: 'guided-chain__mark', html: MARKS[icon] || MARKS.star }), label]), h('span', {}, blank ? '？' : row[key]),
+            h('small', {}, [h('span', { class: 'guided-chain__mark', html: MARKS[icon] || MARKS.star }), h('span', {}, rich(label))]), h('span', {}, blank ? '？' : rich(row[key])),
           ]);
         }),
       ])));
@@ -454,7 +455,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       draw(i);
       if (!row.ask) { task(ask(row.intro), button('下一排', () => showRow(i + 1))); return; }
       task(GuidedChoice({
-        stem: row.stem, options: levelOptions(row.options, count), answer: row.options[0],
+        stem: row.stem, options: levelOptions(row.options, count), answer: row.options[0], rich,
         hints: [{ text: row.hint }], praise: row.praise, attempt: attemptFor(`connect:${row.object}`), stopReading, autoRead: level.autoRead,
         onResolved: (result) => { known.add(i); draw(i); resolve(`connect:${row.object}`, result, 'reading:詮釋整合'); },
         onNext: () => showRow(i + 1),
@@ -464,7 +465,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       draw(rows.length - 1);
       const options = levelOptions(cause.options, count);
       task(GuidedChoice({
-        stem: cause.stem, options, answer: cause.options[0], why: cause.why, praise: cause.praise,
+        stem: cause.stem, options, answer: cause.options[0], why: cause.why, praise: cause.praise, rich,
         attempt: attemptFor('connect:cause'), stopReading, autoRead: level.autoRead,
         hints: [{ text: cause.hints[0], on: lightUp }, options.length > 2 ? { text: cause.hints[1], eliminate: true } : null].filter(Boolean),
         onResolved: (result) => {
@@ -474,6 +475,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
             textSide.appendChild(ask(`翻開課本，看第 ${cause.spots.map((s) => s.para).join('、')} 段。${cause.after}`));
             return;
           }
+          if (showZhuyin && guided.zhuyin) { showSpots(cause); return; } // 二年級：線索句要有注音
           // 四個地方的線索一起亮，學生看得到同樣的意思重複出現
           const clues = h('div', { class: 'guided-clues' });
           cause.spots.forEach((spot) => clues.appendChild(h('p', { class: 'guided-clues__line' }, [
@@ -507,6 +509,18 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     showRow(0);
   }
 
+  /** 答完「為什麼」，把有線索的段落放出來並畫起線索句（課文帶注音）。 */
+  function showSpots(cause) {
+    const paras = [...new Set(cause.spots.map((s) => s.para))];
+    const groups = paras.flatMap((para) => {
+      const known = segments.flatMap((s) => s.groups).filter((g) => g.para === para);
+      return known.length ? known : cause.spots.filter((s) => s.para === para); // 開頭段沒有分句組，只放線索句
+    });
+    setText(paras, groups);
+    panel?.mark(groups.flatMap((g, i) => (cause.spots.some((s) => s.para === g.para && g.sentences.every((n) => s.sentences.includes(n))) ? [i] : [])));
+    textSide.appendChild(ask(cause.after));
+  }
+
   /** 短課文：把圖照先後排好，再回答一題「為什麼」。排的時候收起地圖，不先看到順序。 */
   function orderPictures() {
     const { order } = guided.connect;
@@ -529,11 +543,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       hints: [{ text: cause.hints[0] }, options.length > 2 ? { text: cause.hints[1], eliminate: true } : null].filter(Boolean),
       onResolved: (result) => {
         resolve('connect:cause', result, 'reading:詮釋整合');
-        const paras = [...new Set(cause.spots.map((s) => s.para))];
-        const groups = segments.flatMap((s) => s.groups).filter((g) => paras.includes(g.para));
-        setText(paras, groups);
-        panel?.mark(groups.flatMap((g, i) => (cause.spots.some((s) => s.para === g.para && g.sentences.every((n) => s.sentences.includes(n))) ? [i] : [])));
-        textSide.appendChild(ask(cause.after));
+        showSpots(cause);
       },
       onNext: () => {
         progress = { ...progress, station: 3 };

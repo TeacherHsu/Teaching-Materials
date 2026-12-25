@@ -19,9 +19,9 @@ for (const id of process.argv.slice(2)) {
   for (const s of g.segments) for (const [k, text] of Object.entries({ ...s.clue.wrong, ...s.clue.accept })) out.push(`- ${place(s.groups[k])}：${text}`);
   out.push('', '**選錯重點時的說明**', '');
   for (const s of g.segments) for (const [k, text] of Object.entries(s.gist.why)) out.push(`- ${k} → ${text}`);
+  if (g.plain) out.push('', '**看語詞的說法**', '', ...Object.entries(g.plain).map(([w, t]) => `- ${w}：${t}`));
   if (g.form === 'short') {
-    out.push('', '**看語詞的說法**', '', ...Object.entries(g.plain || {}).map(([w, t]) => `- ${w}：${t}`), '',
-      `**第 3 站排圖**：${g.connect.order.stem}（${g.segments.map((s) => s.gist.options[0]).join(' → ')}）`);
+    out.push('', `**第 3 站排圖**：${g.connect.order.stem}（${g.segments.map((s) => s.gist.options[0]).join(' → ')}）`);
   }
   const cols = g.connect.columns || [{ key: 'see', label: '看到' }, { key: 'feel', label: '覺得' }, { key: 'act', label: '動手' }];
   if (g.form !== 'short') out.push('', '**第 3 站表格**（粗體是學生要答的）', '', `| | ${cols.map((c) => c.label).join(' | ')} |`, `|---|${cols.map(() => '---|').join('')}`);

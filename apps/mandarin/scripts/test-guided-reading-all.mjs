@@ -33,6 +33,7 @@ const visible = (n) => { for (let x = n; x; x = x.parentNode) if (x.hidden) retu
 function walk(lesson, levelKey, wrongFirst, locked = false) {
   const g = lesson.guided_reading;
   const short = g.form === 'short';
+  const zhuyin = Boolean(g.zhuyin);
   const where = `${lesson.lesson_id} ${levelKey}${wrongFirst ? '（先錯一次）' : ''}`;
   clearGuidedProgress(lesson.lesson_id);
   setScaffoldLevel(levelKey);
@@ -43,7 +44,7 @@ function walk(lesson, levelKey, wrongFirst, locked = false) {
   const pictureOf = (n) => n.find((x) => x.tagName === 'img')?.getAttribute('alt');
   const name = (n) => plain(n) || pictureOf(n) || '';
   const checkZhuyin = () => {
-    if (!short) return;
+    if (!zhuyin) return;
     const bare = (n) => (n.tagName === 'ruby' || (n.tagName && !visible(n)) ? '' : n.children?.length ? n.children.map((c) => (c.tagName ? bare(c) : c.data)).join('') : n.textContent || '');
     const root = el.find((n) => n.hasClass('guided'));
     root.findAll((n) => n.hasClass('meta')).forEach((n) => { n.hidden = true; }); // 給老師看的說明不標注音
@@ -69,7 +70,12 @@ function walk(lesson, levelKey, wrongFirst, locked = false) {
   else press('我讀完了', '猜一猜', g.opening.predict.options[0], '開始讀');
   g.segments.forEach((s, i) => {
     while (has('再往下讀')) press('再往下讀');
-    if (short) press('看語詞', '我讀完了', ...(locked ? ['我找到了'] : [])); else press('我讀完了', '我懂了');
+    if (short) press('看語詞', '我讀完了', ...(locked ? ['我找到了'] : []));
+    else {
+      press('我讀完了');
+      if (zhuyin && wrongFirst) press('還不太懂', '看難詞', '我準備好了'); else press('我懂了');
+      if (locked) press('我找到了');
+    }
     while (has('下一步')) press('下一步');
     if (has('換我找')) press('換我找');
     if (!locked) {
@@ -101,6 +107,6 @@ function walk(lesson, levelKey, wrongFirst, locked = false) {
   endScoreSession();
 }
 for (const lesson of lessons) for (const key of ['support', 'standard', 'challenge']) for (const wrong of [false, true]) walk(lesson, key, wrong);
-// 沒有輸入教室密碼：短課文版改看課本，注音也要完整
-for (const l of lessons.filter((x) => x.guided_reading.form === 'short')) walk({ ...l, lesson_id: `${l.lesson_id}-locked` }, 'standard', true, true);
+// 沒有輸入教室密碼：一、二年級改看課本，注音也要完整
+for (const l of lessons.filter((x) => x.guided_reading.zhuyin)) walk({ ...l, lesson_id: `${l.lesson_id}-locked` }, 'standard', true, true);
 console.log(`✅ ${lessons.length} 課四小站都能走完（三個程度、答對與先錯一次）`);

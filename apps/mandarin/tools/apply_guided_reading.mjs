@@ -2,7 +2,7 @@
 /**
  * 把四小站設計（tools/guided-reading/<課次>.json）寫進課次 JSON 的 guided_reading。
  * 句組只存段號、句序與雜湊，不存課文。預設一律 draft；CF 核准後才加 --approve。
- *   node tools/apply_guided_reading.mjs 115BG4K01 [--approve] [--polyphones]  （短課文版：--polyphones 列出要人工看過的多音字）
+ *   node tools/apply_guided_reading.mjs 115BG4K01 [--approve] [--polyphones]  （一、二年級：--polyphones 列出要人工看過的多音字）
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -41,7 +41,8 @@ for (const seg of design.segments) {
 }
 design.connect.cause.spots = design.connect.cause.spots.map(spot);
 
-if (design.form === 'short') {
+// 一、二年級的題目、選項和回饋都有字旁注音
+if (/^115[AB]G[12]/.test(lessonId)) {
   const { table, polyphones } = guidedZhuyin(design, lesson);
   design.zhuyin = table;
   delete design.zhuyin_readings;
