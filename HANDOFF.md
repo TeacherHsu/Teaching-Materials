@@ -2,6 +2,14 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 1 批（115BG4K02～04）CF 已核准上線
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 2～4 課的四小站題目與 15 張插圖，CF 已核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`，否則會變回草稿。CF 指示每一課都比照辦理，順序是 115B 五冊先做，再做 115A。
+- **程式**：第 3 站的欄位、說明、要亮起來的地方改由資料決定（`connect.columns`、`rows[].intro`、`highlight`、`compare`），`order` 可省略，`gist_hint` 可換提示。115BG4K01 的內容不變。
+- **做下一批**：寫 `tools/guided-reading/<課次>.json` → `node tools/apply_guided_reading.mjs <課次>` → `node tools/guided_reading_review.mjs <課次>…` 產生審查表。`test-guided-reading-all.mjs` 會自動把新課從頭走到尾。CF 核准後才加 `--approve`。
+- 各文體做法在 sped-os 的 `docs/specs/2026-12-25-reading-four-stations-design.md` 第 13.1 節。
+- **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 讀懂課文四小站：115BG4K01 已上線（PR 15）
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：`115BG4K01` 的「讀懂課文」改成四小站（讀之前、一小段一小段讀、連起來、說出來），含正向回饋與視覺回饋。其他 111 課不變。
