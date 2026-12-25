@@ -32,11 +32,15 @@ function spot([para, from, to]) {
   };
 }
 
+// 句組要照順序剛好蓋滿課文：漏一句，學生就會少讀一句。
+// 只有兩段的短課文，可以把一段拆成兩小段讀，所以整課合起來比對。
+const used = new Set(design.segments.flatMap((s) => s.paras));
+const opening = new Set((design.opening.paras || []).filter((p) => !used.has(p))); // 三年級以上，開頭段在第 1 站讀
+const want = [...paras].filter(([p]) => !opening.has(p)).flatMap(([p, list]) => list.map((_, i) => `${p}:${i}`));
+const got = design.segments.flatMap((s) => s.groups.flatMap(([p, a, b]) => Array.from({ length: b - a + 1 }, (_, i) => `${p}:${a + i}`)));
+if (want.join() !== got.join()) throw new Error('各小段的句組合起來，沒有剛好蓋滿課文');
 for (const seg of design.segments) {
-  // 句組要剛好蓋滿這一小段：漏一句，學生就會少讀一句
-  const want = seg.paras.flatMap((p) => paras.get(p).map((_, i) => `${p}:${i}`));
-  const got = seg.groups.flatMap(([p, a, b]) => Array.from({ length: b - a + 1 }, (_, i) => `${p}:${a + i}`));
-  if (want.join() !== got.join()) throw new Error(`${seg.id} 段的句組沒有剛好蓋滿課文`);
+  if ([...new Set(seg.groups.map(([p]) => p))].join() !== seg.paras.join()) throw new Error(`${seg.id} 段的句組和段號不合`);
   seg.groups = seg.groups.map(spot);
 }
 design.connect.cause.spots = design.connect.cause.spots.map(spot);
