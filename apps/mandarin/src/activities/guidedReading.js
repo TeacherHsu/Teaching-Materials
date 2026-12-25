@@ -29,6 +29,7 @@ const MARKS = {
   hand: small('<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11V4.5a1.5 1.5 0 0 1 3 0V11V5.5a1.5 1.5 0 0 1 3 0V12V8.5a1.5 1.5 0 0 1 3 0V15c0 4-3 6-6 6-4 0-5-2-8-7 1-1.5 2-1.5 3 0"/>'),
   person: small('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 3-7 8-7s8 2 8 7"/>'),
   bubble: small('<path d="M4 5h16v11H11l-5 4v-4H4z"/>'),
+  book: small('<path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/>'),
   star: small('<path d="M12 3l2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 16.9 6.4 20l1.3-6.2L3 9.5l6.3-.7z"/>'),
   clock: small('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>'),
 };
@@ -495,7 +496,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const openMap = button('打開地圖', () => { map.el.hidden = false; openMap.hidden = true; }, 'ghost');
     openMap.hidden = !hideMap;
     task(
-      ask(hideMap ? '先不看地圖，用自己的話說這個故事。' : '看著地圖，用自己的話說這個故事。'),
+      ask(`${hideMap ? '先不看地圖' : '看著地圖'}，用自己的話說${guided.retell.what || '這個故事'}。`),
       help.length ? h('ul', { class: 'guided-frames' }, help.map((t) => h('li', {}, [t, speaker(t)]))) : null,
       openMap,
       ask('說完了，點一點你說到的地方。'),
