@@ -10,6 +10,7 @@ import { SCAFFOLD_LEVELS, getScaffoldLevelKey, setScaffoldLevel, getDeviceLabel,
 import { makeTeacherChallenge, verifyTeacherChallenge } from '../utils/teacherGate.js';
 import { listRecords, recordsAsTsv, clearRecords, unsyncedAttempts, syncRecords, levelAdvice, listSkills } from '../utils/records.js';
 import { allMistakes, clearMistakes } from '../utils/mistakes.js';
+import { clearWriting } from '../utils/writingStudio.js';
 import { listSentences, markSentence, pendingSentences, clearSentences, MARKS } from '../utils/madeSentences.js';
 import { reciteLessons, reciteSummary, clearRecite } from '../utils/reciteRecords.js';
 import { isUnlocked, lock as lockReadings } from '../utils/classroomKey.js';
@@ -361,6 +362,7 @@ function buildPanel(root) {
     clearRecords();
     clearMistakes();
     clearSentences();
+    clearWriting();
     clearRecite();
     lockReadings();
     buildPanel(root);
