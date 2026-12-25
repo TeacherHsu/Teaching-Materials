@@ -1,4 +1,5 @@
-// 「寫出改變」：看作者怎麼寫 → 選一個地方 → 一句一句寫 → 連起來給人讀。
+// 寫作教材：看作者怎麼寫 → 選地方或故事 → 一句一句寫 → 連起來給人讀。
+// 句框、題目和提醒跟著寫法換，放在 utils/writingPatterns.js；這裡只管流程。
 // 規劃與依據：sped-os docs/specs/2026-12-25-reading-to-writing-design.md
 // 原則：
 //   · 寫好一句，畫面就變一塊——學生看得到自己的句子有用。
@@ -11,27 +12,30 @@ import { playCorrectSound, prefersReducedMotion } from '../utils/celebrate.js';
 import { isPreview } from '../utils/preview.js';
 import { levelOptions } from '../utils/guidedReading.js';
 import {
-  fill, startMode, nextMode, buildSentence, cleanSlot, endSentence, hanCount, missingParts, usedLessonWords, stripLead,
-  repeatedOpening, changeOpening, compose, newDraft, loadDraft, saveDraft, saveWork, listWorks,
+  fill, startMode, nextMode, endSentence, hanCount, usedLessonWords, stripLead, compose, newDraft, loadDraft, saveDraft, saveWork, listWorks,
 } from '../utils/writingStudio.js';
+import { patternOf, withoutWhen } from '../utils/writingPatterns.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { ImageFrame, resolveImageSrc } from '../components/ImageFrame.js';
 import { FeedbackNote } from '../components/FeedbackNote.js';
 import { StationTrail } from '../components/StationTrail.js';
 import { GuidedChoice } from '../components/GuidedChoice.js';
 import { ChangeScene } from '../components/ChangeScene.js';
+import { StageScene } from '../components/StageScene.js';
 import { MicButton, stopListening } from '../components/MicButton.js';
 
-const STATIONS = ['看作者怎麼寫', '選一個地方', '一句一句寫', '連起來給人讀'];
+const Scene = (opts) => (opts.place.stages ? StageScene(opts) : ChangeScene(opts));
+const firstPicture = (place) => (place.stages ? { src: place.stages[0], alt: place.alts[0] } : { src: place.before, alt: place.alt_before });
+const lastPicture = (place) => (place.stages ? place.stages[place.stages.length - 1] : place.after);
 const small = (d) => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICONS = {
   eye: small('<path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7z"/><circle cx="12" cy="12" r="3"/>'),
   heart: small('<path d="M12 20C5 15 3 12 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1C21 12 19 15 12 20z"/>'),
+  think: small('<path d="M7.5 15.5a4.5 4.5 0 0 1-.6-8.9 5.5 5.5 0 0 1 10.5 1A4 4 0 0 1 17 15.5z"/><circle cx="8" cy="18.6" r="1.2"/><circle cx="5" cy="21.2" r=".7"/>'),
+  swap: small('<path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>'),
   hand: small('<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11V4.5a1.5 1.5 0 0 1 3 0V11V5.5a1.5 1.5 0 0 1 3 0V12V8.5a1.5 1.5 0 0 1 3 0V15c0 4-3 6-6 6-4 0-5-2-8-7 1-1.5 2-1.5 3 0"/>'),
 };
 const PICK_HOW = '點圖上的地方，或點下面的名字。';
-const FREE_HOW = '先說說看，再寫下來。忘了寫什麼，就點下面三個圖。';
-const BLANK = { see: '什麼', feel: '怎麼樣', act: '做什麼' };
 const PRIVACY = '寫到別人時，用「同學」「老師」就好，不寫名字。';
 
 const button = (text, onclick, kind = 'primary') => h('button', { class: `btn btn--${kind}`, type: 'button', onclick }, text);
@@ -57,14 +61,15 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
   const levelKey = getScaffoldLevelKey();
   const level = getScaffoldLevel();
   const count = Math.max(2, level.optionCount);
-  const partOf = Object.fromEntries(studio.parts.map((p) => [p.key, p]));
+  const way = patternOf(studio);
+  const partOf = Object.fromEntries([...studio.parts, ...way.extraParts].map((p) => [p.key, p]));
 
   let draft = newDraft();
   let place = null;
   let gift = null;
   let scene = null;
 
-  const trail = StationTrail(STATIONS);
+  const trail = StationTrail(way.stations);
   const side = h('div', { class: 'writing__side' });
   const panel = h('div', { class: 'guided__task writing__task', tabindex: '-1' });
   const body = h('div', { class: 'writing__body' }, [side, panel]);
@@ -116,7 +121,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     gift = place?.gifts.find((g) => g.id === draft.gift) || null;
     clear(side);
     if (!place) return;
-    scene = ChangeScene({ place, gift, done: draft.spots.map((s) => s.id), finished: Boolean(draft.heart), onPick: writeSpot });
+    scene = Scene({ place, gift, done: draft.spots.map((s) => s.id), finished: Boolean(draft[way.finishAt]), onPick: writeSpot });
     side.appendChild(scene.el);
     if (draft.goal) side.appendChild(goalNote());
     side.appendChild(h('ol', { class: 'writing__lines', 'aria-label': '我寫好的句子' }));
@@ -132,7 +137,10 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     if (!scene || !list) return;
     clear(list);
     if (draft.heart) return; // 寫完以後，右邊就看得到全文
-    draft.spots.forEach((s) => list.appendChild(h('li', {}, [h('span', {}, s.text), speaker(s.text)])));
+    draft.spots.forEach((s) => {
+      const text = way.line(s.text, place.spots.find((x) => x.id === s.id));
+      list.appendChild(h('li', {}, [h('span', {}, text), speaker(text)]));
+    });
   }
 
   // ── 可以點的字卡；自己寫；用說的；給我點子 ───────────
@@ -237,7 +245,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     }
     function joined() {
       const { result } = model.join;
-      show(ask('你接好了！等一下，你也要這樣寫自己的句子。'), h('div', { class: 'writing-line' }, [h('p', {}, result), speaker(result)]), button('去選一個地方', showPlace));
+      show(ask('你接好了！等一下，你也要這樣寫自己的句子。'), h('div', { class: 'writing-line' }, [h('p', {}, result), speaker(result)]), button(way.toPlace, showPlace));
     }
     lead();
   }
@@ -256,20 +264,20 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     station(1);
     wide(true);
     const doneBefore = new Set(listWorks(lessonId).map((w) => w.place));
-    show(ask('這兩個地方很久沒有人整理了。你想改變哪一個？'),
+    show(ask(way.placeStem),
       h('div', { class: 'writing-picks' }, studio.places.map((p) => pickCard({
-        image: p.before, alt: p.alt_before, text: p.name, extra: doneBefore.has(p.id) ? '寫過了，也可以再寫' : '', cls: 'writing-pick--place',
-        onclick: () => { draft = { ...newDraft(), place: p.id }; mountScene(); showGift(); },
+        image: firstPicture(p).src, alt: firstPicture(p).alt, text: p.name, extra: doneBefore.has(p.id) ? '寫過了，也可以再寫' : '', cls: 'writing-pick--place',
+        onclick: () => { draft = { ...newDraft(), place: p.id }; mountScene(); wide(false); (way.giftFirst ? showGift : showGoal)(); },
       }))));
   }
   function showGift() {
-    station(1);
+    station(way.giftFirst ? 1 : 3);
     keep('gift');
     wide(false);
-    show(ask(`選一樣小東西，放進${place.name}。`),
+    show(ask(way.giftStem(place)),
       h('div', { class: 'writing-picks' }, place.gifts.map((g) => pickCard({
         image: g.image, alt: '', text: g.name,
-        onclick: () => { gift = g; draft.gift = g.id; scene.setGift(g); showGoal(); },
+        onclick: () => { gift = g; draft.gift = g.id; scene.setGift(g); (way.giftFirst ? showGoal : showEvent)(); },
       }))));
   }
   function showGoal() {
@@ -299,6 +307,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     wide(false);
     const rest = left();
     if (!rest.length) { showOrder(); return; }
+    if (way.inOrder) { writeSpot(rest[0].id); return; } // 故事有先後，不用選
     scene.pickable(rest.map((s) => s.id));
     show(ask(draft.spots.length ? '接下來，你想改變哪裡？' : `有了${gift.name}，旁邊看起來就不搭了。你想先改變哪裡？`, PICK_HOW),
       line(PICK_HOW),
@@ -312,31 +321,32 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     station(2, count3());
     if (draft.mode === 2) { writeFree(spot); return; }
     // 寫到一半也存：填好的格子、開過幾次點子，回來都還在
-    if (draft.partial?.id !== id) draft.partial = { id, answers: { see: null, feel: null, act: null, link: studio.links[0] }, own: [], ideasOpened: 0 };
+    if (draft.partial?.id !== id) draft.partial = { id, answers: { ...Object.fromEntries(studio.parts.map((p) => [p.key, null])), link: studio.links[0] }, own: [], ideasOpened: 0 };
     keep('spots');
     const half = draft.partial;
     const { answers } = half;
-    const questions = { see: `看看${spot.name}，你看到什麼？`, feel: '看到這樣，你覺得怎麼樣？', act: '所以你動手做什麼？' };
 
     /** 句框一直在上面：填好的格子可以點回去改。 */
     const frame = (current) => h('div', { class: 'writing-frame writing-spoken' }, [
-      h('p', { 'aria-label': '我的句子' }, ['我看到', gap('see', current), '，覺得', gap('feel', current), `，${answers.link}`, gap('act', current), '。']),
-      speaker(`我看到${answers.see || BLANK.see}，覺得${answers.feel || BLANK.feel}，${answers.link}${answers.act || BLANK.act}。`),
+      h('p', { 'aria-label': '我的句子' }, way.frame(place, spot, answers).map((t) => (t.part ? gap(t.part, current) : t))),
+      speaker(way.frame(place, spot, answers).map((t) => (t.part ? answers[t.part] || way.blank[t.part] : t)).join('')),
     ]);
     const gap = (part, current) => {
       const text = answers[part];
       const cls = `writing-gap writing-seg--${part}${part === current ? ' writing-gap--now' : ''}`;
       return text
         ? h('button', { class: cls, type: 'button', 'aria-label': `${partOf[part].label}：${text}，點一下可以改`, onclick: () => fillPart(part) }, [h('span', { html: ICONS[partOf[part].icon] }), text])
-        : h('span', { class: cls }, [h('span', { html: ICONS[partOf[part].icon] }), BLANK[part]]);
+        : h('span', { class: cls }, [h('span', { html: ICONS[partOf[part].icon] }), way.blank[part]]);
     };
     function fillPart(part) {
-      show(ask(questions[part]), frame(part), slotEditor({
+      show(ask(way.question(place, spot, part)), frame(part), slotEditor({
         ideas: spot[part], open: draft.mode === 0, value: half.own.includes(part) || draft.mode > 0 ? answers[part] || '' : '',
-        label: partOf[part].label, memo: `${id}-${part}`, clean: (t) => cleanSlot(part, t),
+        label: partOf[part].label, memo: `${id}-${part}`, clean: (t) => way.clean(place, part, t, spot),
         onDone(text, isOwn, opened) {
-          answers[part] = text;
-          half.own = [...half.own.filter((k) => k !== part), ...(isOwn ? [part] : [])];
+          const wrote = way.spread(place, part, text, spot);
+          const filled = studio.parts.map((p) => p.key).filter((k) => k in wrote);
+          Object.assign(answers, wrote);
+          half.own = [...half.own.filter((k) => !filled.includes(k)), ...(isOwn ? filled : [])];
           if (opened) half.ideasOpened += 1;
           keep('spots');
           nextPart();
@@ -348,13 +358,15 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
       if (next) fillPart(next.key); else whole();
     }
     function whole() {
-      const text = buildSentence(answers);
-      show(ask('三件事接成一句了。念一次，聽聽看順不順。', '想改哪一格，就點那一格。'), frame(null),
-        h('div', { class: 'writing-links' }, [
-          spoken(`中間的詞也可以換：${studio.links.join('、')}`, 'guided__how'),
-          ...studio.links.map((l) => h('button', { class: `guided-check${l === answers.link ? ' guided-check--on' : ''}`, type: 'button', 'aria-pressed': String(l === answers.link), onclick: () => { answers.link = l; keep('spots'); whole(); } }, l)),
+      const links = way.linksFor(studio.links, answers);
+      if (!links.includes(answers.link)) [answers.link] = links;
+      const text = way.build(place, answers, spot);
+      show(ask(way.wholeStem, '想改哪一格，就點那一格。'), frame(null),
+        links.length < 2 ? h('div', {}) : h('div', { class: 'writing-links' }, [
+          spoken(way.linkHow(place), 'guided__how'),
+          ...links.map((l) => h('button', { class: `guided-check${l === answers.link ? ' guided-check--on' : ''}`, type: 'button', 'aria-pressed': String(l === answers.link), onclick: () => { answers.link = l; keep('spots'); whole(); } }, l)),
         ]),
-        row(SpeakButton({ text, label: '念給我聽', showLabel: true }), button('放進畫面', () => placeSentence(spot, text, half.own.length > 0, half.ideasOpened))),
+        row(SpeakButton({ text: way.line(text, spot), label: '念給我聽', showLabel: true }), button('放進畫面', () => placeSentence(spot, text, half.own.length > 0, half.ideasOpened))),
         line('想改哪一格，就點那一格。'));
     }
     nextPart();
@@ -365,15 +377,13 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     keep('spots');
     const half = draft.partial;
     const memo = `${spot.id}-free`;
-    const text = h('textarea', { class: 'writing-input writing-input--big', rows: '3', 'aria-label': `寫一句${spot.name}的改變`, placeholder: '寫在這裡', spellcheck: 'false', maxlength: '120' });
+    const text = h('textarea', { class: 'writing-input writing-input--big', rows: '3', 'aria-label': way.freeLabel(place, spot), placeholder: '寫在這裡', spellcheck: 'false', maxlength: '120' });
     text.value = typing(memo);
     text.addEventListener('input', () => remember(memo, text.value));
     const message = noticeLine();
     let reminded = false;
     const add = (part, idea) => {
-      const lead = { see: '我看到', feel: '覺得', act: studio.links[0] }[part];
-      const before = text.value.trim();
-      text.value = `${before}${before && !/[，。]$/u.test(before) ? '，' : ''}${lead}${idea}`;
+      text.value = way.addIdea(place, text.value.trim(), part, idea);
       remember(memo, text.value);
       text.focus();
     };
@@ -391,16 +401,17 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     });
     const submit = () => {
       if (hanCount(text.value) < 6) { message.say('再多寫一點，讓別人看得懂。'); text.focus(); return; }
-      const missing = missingParts(text.value).map((k) => `「${partOf[k].label}」`);
-      if (missing.length && !reminded) {
+      const missing = way.missing(place, text.value).map((k) => `「${k}」`);
+      const tip = way.tip(place, text.value) || (missing.length ? `好像還沒寫到${missing.join('和')}。想加就加，不加也可以按「寫好了」。` : '');
+      if (tip && !reminded) {
         reminded = true;
-        message.say(`好像還沒寫到${missing.join('和')}。想加就加，不加也可以按「寫好了」。`);
+        message.say(tip);
         return;
       }
-      placeSentence(spot, endSentence(text.value), true, half.ideasOpened);
+      placeSentence(spot, endSentence(withoutWhen(way.when(spot), text.value, [place.a, place.b])), true, half.ideasOpened);
     };
-    show(ask(`這次自己寫一句：${spot.name}怎麼改變？`, FREE_HOW),
-      line(FREE_HOW),
+    show(ask(way.freeStem(place, spot), way.freeHow),
+      line(way.freeHow),
       h('div', { class: 'writing-parts' }, drawers.map((d) => d.open)),
       ...drawers.map((d) => d.cards),
       text, message.el,
@@ -410,6 +421,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
 
   function placeSentence(spot, text, isOwn, ideasOpened) {
     draft.spots.push({ id: spot.id, text, own: isOwn });
+    if (way.inOrder) draft.order.push(way.when(spot));
     draft.partial = null;
     draft.typing = null;
     draft.mode = nextMode(draft.mode, ideasOpened, levelKey);
@@ -420,10 +432,10 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     paintLines();
     const words = usedLessonWords(text, studio.lesson_words);
     const praise = words.length ? `你用了這一課學過的「${words[0]}」。`
-      : isOwn ? '這句有你自己想的話。' : '你寫出了看到、覺得和動手。';
+      : isOwn ? '這句有你自己想的話。' : way.praise;
     side.scrollIntoView?.({ block: 'nearest', behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
-    show(note('found', `${praise}你看，${spot.name}變了！`, '寫好了'),
-      button(left().length ? '再改變一個地方' : '把句子連起來', left().length ? showPick : showOrder));
+    show(note('found', `${praise}${way.placed(spot, !left().length)}`, '寫好了'),
+      button(left().length ? way.nextSpot : '把句子連起來', left().length ? showPick : showOrder));
   }
 
   // ── 第 4 站：連起來、改一改、給人讀 ──────────────────
@@ -453,28 +465,32 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
       ...before.map((t) => spoken(t, 'writing-before')),
       h('div', { class: 'writing-frame writing-spoken' }, [h('p', {}, [lead, h('span', { class: 'writing-gap writing-gap--now' }, '＿＿＿'), '。']), speaker(`${lead}＿＿。`)]),
       slotEditor({
-        ideas, open: levelKey !== 'challenge', label: stem, memo: step, clean: (t) => stripLead(lead, t),
-        onDone(text) { draft[step] = endSentence(lead + text); next(); },
+        ideas, open: levelKey !== 'challenge', label: stem, memo: step, clean: (t) => way.fitLead(place, lead, t),
+        onDone(text) { draft[step] = endSentence(way.withLead(place, lead, text)); next(); },
       }));
   }
   function showOpening() {
-    writeLead({ step: 'opening', stem: `寫開頭：改變以前，${place.name}是什麼樣子？`, ...place.opening, next: showEvent });
+    writeLead({ step: 'opening', stem: way.openingStem(place), ...place.opening, next: way.giftFirst ? showEvent : showGift });
   }
   function showEvent() {
+    station(3);
     keep('event');
     const event = fill(place.event, gift);
-    show(ask('開頭有了！再加一句，說說發生了什麼事。'),
-      h('div', { class: 'writing-line' }, [h('p', {}, [draft.opening, h('strong', {}, event)]), speaker(draft.opening + event)]),
+    const before = way.giftFirst ? draft.opening : '';
+    show(ask(way.eventStem(place)),
+      h('div', { class: 'writing-line' }, [h('p', {}, [before, h('strong', {}, event)]), speaker(before + event)]),
       button('寫結尾', showEnding));
   }
   function showEnding() {
-    writeLead({ step: 'ending', stem: `寫結尾：現在的${place.name}變成什麼樣子？`, ...place.ending, next: showHeart });
+    writeLead({ step: 'ending', stem: way.endingStem(place), ...place.ending, next: () => reached('ending', showHeart) });
   }
   function showHeart() {
-    writeLead({
-      step: 'heart', stem: '最後一句寫你的心情。', ...studio.heart, before: [draft.ending],
-      next: () => { scene.finish(); playCorrectSound(); showReview(); },
-    });
+    writeLead({ step: 'heart', stem: way.heartStem, ...studio.heart, before: [draft.ending], next: () => reached('heart', showReview) });
+  }
+  /** 畫面走到最後的那一步，再換下一題。 */
+  function reached(step, next) {
+    if (way.finishAt === step) { scene.finish(); playCorrectSound(); }
+    next();
   }
 
   const paragraphs = () => compose(place, gift, draft);
@@ -491,15 +507,15 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
       row(SpeakButton({ text: fullText, label: '聽整篇', showLabel: true }), button('改句子', showEdit, 'secondary'), button('不用改了', showVary)));
   }
 
-  /** 三句都用「我看到」開頭時，建議其中一句換個說法；換不換由學生決定。 */
+  /** 句子都長得一樣時，建議其中一句換個說法；換不換由學生決定。 */
   function showVary() {
-    const hits = repeatedOpening(draft.spots.map((s) => s.text));
-    if (!hits.length) { showCheck(); return; }
-    const { text } = draft.spots[hits[1]];
-    const change = (starter) => { draft.spots[hits[1]].text = changeOpening(text, starter); keep('review'); showCheck(); };
-    show(ask(`有 ${hits.length} 句都用「我看到」開頭。這一句要不要換個開頭？`),
-      h('div', { class: 'writing-ideas' }, [text, ...studio.starters.map((s) => changeOpening(text, s))].map((option, i) => h('div', { class: 'guided-choice__row' }, [
-        h('button', { class: 'guided-choice__option', type: 'button', onclick: () => (i ? change(studio.starters[i - 1]) : showCheck()) }, [h('span', {}, option), i ? null : h('span', { class: 'writing-tag' }, '不換')]), speaker(option)]))));
+    const tip = way.vary(place, draft.spots.map((s) => s.text));
+    if (!tip) { showCheck(); return; }
+    const target = draft.spots[tip.index];
+    const change = (option) => { target.text = option; keep('review'); showCheck(); };
+    show(ask(tip.stem),
+      h('div', { class: 'writing-ideas' }, [target.text, ...tip.options].map((option, i) => h('div', { class: 'guided-choice__row' }, [
+        h('button', { class: 'guided-choice__option', type: 'button', onclick: () => (i ? change(option) : showCheck()) }, [h('span', {}, option), i ? null : h('span', { class: 'writing-tag' }, '不換')]), speaker(option)]))));
   }
 
   function showCheck() {
@@ -529,7 +545,8 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     show(ask('點進去就可以改。改好了按「存起來」。'), ...fields.map((f) => f.row), spoken(PRIVACY, 'writing-own__note'),
       row(button('存起來', () => {
         fields.forEach(({ key, el }) => {
-          const text = endSentence(el.value);
+          const spot = place.spots.find((x) => x.id === draft.spots[key]?.id);
+          const text = endSentence(spot ? withoutWhen(way.when(spot), el.value, [place.a, place.b]) : el.value);
           if (!hanCount(text)) return; // 整句刪光就保留原句，短文才不會少一塊
           if (typeof key === 'number') draft.spots[key].text = text; else draft[key] = text;
         });
@@ -571,8 +588,8 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     const [head, middle, tail] = work.paragraphs;
     const pages = [
       { cover: true, done: work.spots.map((s) => s.id), finished: true, lines: [work.title, `${pen.label}　寫`, to] },
-      { done: [], lines: head },
-      ...middle.map((t, i) => ({ done: work.spots.slice(0, i + 1).map((s) => s.id), lines: [t] })),
+      { done: [], stage: 0, lines: head },
+      ...middle.map((t, i) => ({ done: work.spots.slice(0, i + 1).map((s) => s.id), stage: i + 1, lines: [t] })),
       { done: work.spots.map((s) => s.id), finished: true, lines: tail },
     ];
     let at = 0;
@@ -586,7 +603,8 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
       quiet();
       const page = pages[at];
       clear(book);
-      book.appendChild(ChangeScene({ place: p, gift: page.done.length || page.cover || at > 0 ? g : null, done: page.done, finished: page.finished }).el);
+      const withGift = way.giftFirst || page.finished; // 對比的故事最後才送東西
+      book.appendChild(Scene({ place: p, gift: withGift ? g : null, done: page.done, finished: page.finished, stage: page.stage }).el);
       book.appendChild(h('div', { class: `writing-book__text${page.cover ? ' writing-book__text--cover' : ''}` }, [
         page.cover ? h('img', { class: 'writing-book__pen', src: resolveImageSrc(`/assets/bridge/pet-${work.pen}.webp`), alt: '', draggable: 'false' }) : null,
         ...page.lines.map((t, i) => h(page.cover && !i ? 'h2' : 'p', {}, t)),
@@ -613,7 +631,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
         h('h1', {}, work.title),
         h('p', { class: 'writing-print__by' }, `${pen.label}　寫　　${to}`),
         h('div', { class: 'change-scene' }, [
-          h('img', { class: 'change-scene__base', src: resolveImageSrc(p.after), alt: '' }),
+          h('img', { class: 'change-scene__base', src: resolveImageSrc(lastPicture(p)), alt: '' }),
           h('img', { class: 'change-scene__gift', src: resolveImageSrc(g.image), alt: '', style: `left:${p.stand.x}%;top:${p.stand.y}%;width:${p.stand.w}%` }),
         ]),
         ...work.paragraphs.map((para) => h('p', { class: 'writing-print__para' }, para.join(''))),
