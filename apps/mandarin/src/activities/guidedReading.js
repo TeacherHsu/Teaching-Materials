@@ -355,7 +355,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       options, answer: gist.options[0], why: gist.why, praise: gist.praise,
       attempt: attemptFor(`${seg.id}:gist`), stopReading, autoRead: level.autoRead,
       hints: [
-        { text: '這一段在說誰？他做了什麼？' },
+        { text: guided.gist_hint || '這一段在說誰？他做了什麼？' },
         options.length > 2 ? { text: '先劃掉一個。', eliminate: true } : { text: '再讀一次這一段。', after: () => panel?.readAll() },
         panel ? { text: '看看課文裡畫起來的句子。', on: () => panel.mark(gist.evidence) } : null,
       ].filter(Boolean),
