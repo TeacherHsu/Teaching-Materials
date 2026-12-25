@@ -2,6 +2,15 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材「寫出改變」：115BG4K01 CF 已核准上線（`feat/writing-studio-trial` → main）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 1 課新增 `#/lesson/115BG4K01/write`。學生用課文的「看到、覺得、動手」寫三句，寫好一句畫面就變一塊，最後連成短文、做成小書，可印兩張 A4。其他課不變。
+- **核准範圍**：CF 2026-12-25 只核准四下第 1 課，`status` 是 `approved`。要做其他課，先寫成草稿給 CF 看。
+- **改內容**：正本是 `apps/mandarin/tools/writing-studio/115BG4K01.json`，改完跑 `node tools/apply_writing_studio.mjs 115BG4K01 --approve`；沒加 `--approve` 會變回草稿，從正式站消失。
+- **個資**：學生寫的字只存在自己的 localStorage key，不進學習紀錄、不同步。
+- 規劃、研究依據與限制在 sped-os 的 `docs/specs/2026-12-25-reading-to-writing-design.md`。
+- **沒測**：教室 iPad、真實語音、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 3 批（115BG4K08～10）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：四下第 8～10 課的題目與 14 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正。

@@ -18,6 +18,7 @@ import { loadHanziParts } from '../utils/hanziParts.js';
 import { quizEntry } from './QuizPage.js';
 import { getFirstPersonLesson } from '../data/firstPersonLesson.js';
 import { situationEntryDescription } from '../utils/situationReading.js';
+import { activeWritingStudio, listWorks } from '../utils/writingStudio.js';
 
 const STATUS_CLASS = {
   done: 'module-card__status--done',
@@ -222,6 +223,25 @@ export function LessonDashboard(lesson) {
       coreGrid,
     ]));
   }
+  // 寫作放在核心學習之後：先讀懂、練過句子，再用同一課的寫法寫自己的短文。
+  const studio = activeWritingStudio(lesson);
+  if (studio) {
+    const works = listWorks(lesson.lesson_id).length;
+    const card = withEntrySpeak(h('a', {
+      class: 'entry-card entry-card--wide entry-card--recite', href: `#/lesson/${lesson.lesson_id}/write`,
+    }, [
+      h('span', { class: 'entry-card__icon', 'aria-hidden': 'true', html: moduleIconMarkup('sentence_practice') }),
+      h('span', { class: 'entry-card__body' }, [
+        h('span', { class: 'entry-card__title' }, studio.title),
+        h('span', { class: 'entry-card__desc' }, studio.intro),
+        works ? h('span', { class: 'entry-card__note' }, `寫好 ${works} 篇了`) : null,
+      ]),
+      h('span', { class: 'entry-card__arrow', 'aria-hidden': 'true', html: STATUS_ICONS.arrow }),
+    ]));
+    card.classList.add('writing-entry');
+    root.appendChild(card);
+  }
+
   // 錯題複習放在「加練挑戰」裡、舊字新詞之前（CF 2026-10-01 指定）：
   // 兩者都是「回頭複習前面學過的東西」，放在一起學生比較好理解；
   // 錯題是自己錯過的，比舊字新詞更該先做，所以排在它前面。
