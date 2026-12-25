@@ -16,12 +16,18 @@ import {
 import { SpeakButton } from '../components/SpeakButton.js';
 import { ImageFrame } from '../components/ImageFrame.js';
 import { FeedbackNote } from '../components/FeedbackNote.js';
-import { StoryMap } from '../components/StoryMap.js';
+import { StationTrail } from '../components/StationTrail.js';
+import { StoryMap, STORY_ICONS } from '../components/StoryMap.js';
 import { ClueText } from '../components/ClueText.js';
 import { GuidedChoice } from '../components/GuidedChoice.js';
 
 const STATIONS = ['讀之前', '一小段一小段讀', '連起來', '說出來'];
-const COLUMNS = [['see', '看到'], ['feel', '覺得'], ['act', '動手']];
+const small = (d) => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const COLUMNS = [
+  ['see', '看到', small('<path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7z"/><circle cx="12" cy="12" r="3"/>')],
+  ['feel', '覺得', small('<path d="M12 20C5 15 3 12 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1C21 12 19 15 12 20z"/>')],
+  ['act', '動手', small('<path d="M7 12V6.5a1.5 1.5 0 0 1 3 0V11V4.5a1.5 1.5 0 0 1 3 0V11V5.5a1.5 1.5 0 0 1 3 0V12V8.5a1.5 1.5 0 0 1 3 0V15c0 4-3 6-6 6-4 0-5-2-8-7 1-1.5 2-1.5 3 0"/>')],
+];
 
 const button = (text, onclick, kind = 'primary') => h('button', { class: `btn btn--${kind}`, type: 'button', onclick }, text);
 // 空格念成「什麼」，不然語音會略過或念出符號
@@ -48,21 +54,21 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
   let panel = null; // 目前的課文面板
 
   const map = StoryMap([
-    { id: 'opening', label: guided.opening.label, icon: guided.opening.icon },
-    ...segments.map((s) => ({ id: s.id, label: s.label, icon: s.icon })),
+    { id: 'opening', label: guided.opening.label, icon: guided.opening.icon, image: guided.opening.image },
+    ...segments.map((s) => ({ id: s.id, label: s.label, icon: s.icon, image: s.image })),
   ]);
-  const head = h('p', { class: 'guided__station', role: 'status', 'aria-live': 'polite' });
+  const trail = StationTrail(STATIONS);
   const textSide = h('div', { class: 'guided__text' });
   const taskSide = h('div', { class: 'guided__task', tabindex: '-1' });
   const body = h('div', { class: 'guided__body' }, [textSide, taskSide]);
   const root = h('div', { class: 'guided' }, [
     isPreview() && guided.status === 'draft' ? h('span', { class: 'review-pending-badge' }, '待審') : null,
-    head, map.el, body,
+    trail.el, map.el, body,
   ]);
 
   // 換小段、放卡片時把地圖捲進畫面：卡片變亮是這裡最重要的回饋，不能發生在看不到的地方
   const showMap = () => root.scrollIntoView?.({ block: 'start' });
-  // 窄畫面作答時地圖縮成一排圖示，把位置讓給課文；放卡片時再展開
+  // 作答時地圖縮成一條，把位置讓給課文；放卡片時再展開成大圖
   const compactMap = (on) => root.classList.toggle('guided--work', on);
   const save = () => saveGuidedProgress(lessonId, progress);
   /** 換掉任務區，不自動念（正在念課文或自己安排朗讀時用）。 */
@@ -136,7 +142,8 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   // ── 第 1 站：讀之前 ────────────────────────────────
   function before() {
-    head.textContent = `第 1 站：${STATIONS[0]}`;
+    trail.go(0);
+    compactMap(true);
     map.current('opening');
     hideText();
     const words = guided.words || [];
@@ -158,6 +165,8 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       panel ? button('念給我聽', () => panel.readAll(), 'secondary') : null,
       button('我讀完了', () => {
         panel?.stop();
+        compactMap(false);
+        showMap();
         map.fill('opening', card, true);
         task(ask(note), button('猜一猜', predict));
       }),
@@ -180,7 +189,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
   // ── 第 2 站：一小段一小段讀 ─────────────────────────
   function readSegment() {
     const seg = segments[progress.segment];
-    head.textContent = `第 2 站：${STATIONS[1]}（${progress.segment + 1}／${segments.length}）`;
+    trail.go(1, `（${progress.segment + 1}／${segments.length}）`);
     map.current(seg.id);
     setText(seg.paras, seg.groups);
     compactMap(true);
@@ -370,7 +379,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   // ── 第 3 站：連起來 ────────────────────────────────
   function connect() {
-    head.textContent = `第 3 站：${STATIONS[2]}`;
+    trail.go(2);
     map.current(null);
     hideText();
     compactMap(true);
@@ -384,11 +393,11 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const draw = (upTo) => {
       clear(table);
       rows.slice(0, upTo + 1).forEach((row, i) => table.appendChild(h('div', { class: `guided-chain__row${i === upTo ? ' guided-chain__row--now' : ''}` }, [
-        h('strong', { class: 'guided-chain__object' }, row.object),
-        ...COLUMNS.map(([key, name]) => {
+        h('strong', { class: 'guided-chain__object' }, [h('span', { class: 'guided-chain__icon', html: STORY_ICONS[row.icon] || STORY_ICONS.sparkle }), row.object]),
+        ...COLUMNS.map(([key, name, icon]) => {
           const blank = row.ask === key && !known.has(i);
           return h('span', { class: `guided-chain__cell${blank ? ' guided-chain__cell--blank' : ''}${row.ask === key && !blank ? ' guided-chain__cell--done' : ''}` }, [
-            h('small', {}, name), h('span', {}, blank ? '？' : row[key]),
+            h('small', {}, [h('span', { class: 'guided-chain__mark', html: icon }), name]), h('span', {}, blank ? '？' : row[key]),
           ]);
         }),
       ])));
@@ -460,7 +469,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   // ── 第 4 站：說出來（不計分、不儲存學生說的話）──────────
   function tell() {
-    head.textContent = `第 4 站：${STATIONS[3]}`;
+    trail.go(3);
     map.current(null);
     hideText();
     compactMap(false);
@@ -500,6 +509,8 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   function finale() {
     const all = progress.outcomes.map((o) => o.result);
+    trail.finish();
+    showMap();
     const text = `你讀完整課，還用自己的話說了出來。${all.length ? stationSummary(all) : ''}`;
     task(note({ tone: 'found', title: '讀完了', text }), button('完成', () => { cancelSpeaking(); clearGuidedProgress(lessonId); onBack(); }));
   }
@@ -514,7 +525,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     [before, readSegment, connect, tell][progress.station]();
   }
   if (saved && saved.station > 0) {
-    head.textContent = '上次做到一半';
+    trail.resume(progress.station, '上次做到一半');
     textSide.hidden = true;
     map.el.hidden = true;
     const go = (fn) => () => { map.el.hidden = false; fn(); };
