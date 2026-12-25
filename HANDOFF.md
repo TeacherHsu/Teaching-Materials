@@ -2,6 +2,12 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：🟡 四小站第 9 批（115BG1H07～09）草稿，待 CF 審
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：一下第 7～9 課的短課文版四小站題目與 21 張插圖，`status` 都是 `draft`，只在 `?preview=1` 出現。
+- **共用程式**：`richZhuyin.js` 讓標點跟著前一個字，不會掉到行首；`guided_zhuyin.mjs` 補固定讀音；資料測試允許只有兩句的小段在標準程度二選一。
+- **下一步**：CF 核准後，用 `apply_guided_reading.mjs <課次> --approve` 改成已核准，再推送。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站短課文版第 1 課（115BG1H06）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：一年級短課文版（資料寫 `form: "short"`）：先聽整課、選重點用圖、第 3 站排圖，題目與回饋有字旁注音。第一課是一下第 6 課，做法與內容 CF 2026-12-25 核准，`status` 是 `approved`。三、四年級的流程不變。
