@@ -1,5 +1,5 @@
-/* 「寫出改變」：左邊是會跟著句子改變的場景，右邊一次只做一件事。
-   三種顏色固定：藍＝看到、玫瑰＝覺得、橄欖＝動手；每一格另有圖示或文字，不只靠顏色。 */
+/* 寫作教材：左邊是會跟著句子改變的場景，右邊一次只做一件事。
+   顏色固定：藍＝看到／一直想、玫瑰＝覺得、橄欖＝動手／馬上做、黃＝接起來的詞；每一格另有圖示或文字，不只靠顏色。 */
 .writing-entry { margin-top: var(--space-4); }
 .writing-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); margin-bottom: var(--space-2); }
 .writing-head h1 { margin: 0; }
@@ -24,10 +24,11 @@
 .change-scene__pin:disabled { opacity: 0; cursor: default; }
 .change-scene__pin--now:disabled { opacity: 1; border-style: solid; background: var(--color-highlight-surface); color: var(--text-primary); }
 
-/* 看到／覺得／動手 */
-.writing-seg--see { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+/* 每一格的顏色 */
+.writing-seg--link { --part: var(--color-warning); --part-dark: var(--text-primary); --part-tint: var(--color-highlight-surface); }
+.writing-seg--see, .writing-seg--think { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
 .writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
-.writing-seg--act { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+.writing-seg--act, .writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 .writing-parts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .writing-parts__item { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 4px 18px; box-sizing: border-box; font: inherit; font-size: 22px; font-weight: 700; color: var(--part-dark); background: var(--part-tint); border: 2px solid var(--part); border-radius: var(--radius-pill); }
 button.writing-parts__item { cursor: pointer; }
@@ -61,9 +62,9 @@ button.writing-seg { display: inline-flex; align-items: center; gap: 6px; text-a
 /* 寫 */
 .writing-frame { margin: 0; width: 100%; box-sizing: border-box; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 2.2; }
 .writing-gap { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); display: inline; margin: 0 4px; padding: 6px 10px; font: inherit; color: var(--part-dark); background: var(--part-tint); border: 0; border-bottom: 3px solid var(--part); border-radius: var(--radius-sm); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.writing-gap.writing-seg--see { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-gap.writing-seg--see, .writing-gap.writing-seg--think { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
 .writing-gap.writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
-.writing-gap.writing-seg--act { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+.writing-gap.writing-seg--act, .writing-gap.writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 span.writing-gap { white-space: nowrap; }
 span.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
 button.writing-gap { cursor: pointer; text-align: left; line-height: 1.5; }

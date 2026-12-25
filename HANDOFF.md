@@ -8,6 +8,18 @@
 - **注意**：115BG3H04、06 只有三小段；04 是詩，各段重點刻意只取河水的顏色。
 - **沒測**：真實課文的畫面、語音、教室 iPad、學生試用。
 
+## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材第 2 課「寫出不同」：115BG4K02 CF 已核准上線（`feat/writing-studio-lesson02` → main）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 2 課新增 `#/lesson/115BG4K02/write`。兩個朋友願望一樣、做法不一樣，學生用「甲……，乙卻……」寫三句；先看這一段的圖再寫，寫好翻到下一張。兩個故事：種番茄、放風箏。
+- **核准範圍**：CF 2026-12-25 核准第 2 課，`status` 是 `approved`。要做其他課，先寫成草稿給 CF 看。
+- **程式**：寫法（句框、題目、提醒）抽到 `src/utils/writingPatterns.js`，`kind` 沒寫就是第 1 課那一種；五張圖的場景是 `src/components/StageScene.js`。第 1 課內容檔沒有改，題目與句子和線上版逐一比對相同；只有一處不同：寫到第 4 站離開再回來，上方站名會正確顯示「第 4 站」（線上版停在「上次寫到一半」）。
+- **學生亂打字**：格子裡重打時間、角色、「他」、連接詞都會去掉；一格寫完整句會自動分成兩格；「小松鼠的……」改用「可是」。規則和例句在 `scripts/test-writing-studio.mjs`。
+- **改內容**：正本是 `apps/mandarin/tools/writing-studio/115BG4K02.json`，改完跑 `node tools/apply_writing_studio.mjs 115BG4K02 --approve`；沒加 `--approve` 會變回草稿。
+- 原圖與產圖指令在私有區 `~/mandarin-work/115BG4K/writing-studio-art/lesson02/`。
+- **驗收**：獨立驗收三輪，必修都已修（重複字、點子順序、誤刪學生用詞）；簡編本 38,147 詞撞過去字規則。檢查腳本在私有區 `~/mandarin-work/115BG4K/writing-studio-art/checks/`（`lex.mjs`、`snap.mjs`、`walk2.mjs`、`trial.mjs`）。
+- **另案**：第 1 課（已上線）自由寫時先點「動手」再點「看到」，句子會倒過來；CF 2026-12-25 決定先不修。
+- **沒測**：教室 iPad、真實語音、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 5 批（115BG3H01～03）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：翰林三下第 1～3 課的題目與 14 張插圖，CF 已核准，`status` 都是 `approved`。已獨立驗收並修正。

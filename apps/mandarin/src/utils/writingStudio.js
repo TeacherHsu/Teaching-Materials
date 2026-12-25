@@ -26,7 +26,7 @@ export function nextMode(mode, ideasOpened, levelKey) {
 }
 
 // ── 組句 ──────────────────────────────────────
-const trimEnds = (text) => String(text || '').replace(/^[，。！？、；,.!?;\s]+|[，。！？、；,.!?;\s]+$/gu, '');
+export const trimEnds = (text) => String(text || '').replace(/^[，。！？、；,.!?;\s]+|[，。！？、；,.!?;\s]+$/gu, '');
 /** 句尾補標點：漏句號不算錯，幫他補上。 */
 export const endSentence = (text) => {
   const t = String(text || '').trim().replace(/[，、；,;\s]+$/u, '').replace(/[.!?]+$/u, (m) => ({ '.': '。', '!': '！', '?': '？' }[m[0]]));
@@ -74,13 +74,14 @@ export function repeatedOpening(sentences, opening = '我看到') {
 }
 export const changeOpening = (sentence, starter, opening = '我看到') => (sentence.startsWith(opening) ? `${starter}${sentence.slice(opening.length)}` : sentence);
 
-/** 目前寫好的部分排成三段：原來的樣子、改變、現在。 */
+/** 目前寫好的部分排成三段。事件（多了一樣小東西）接在開頭後面；對比的故事是後來才送東西，接在結尾前面。 */
 export function compose(place, gift, draft) {
   const middle = draft.spots.map((s, i) => (draft.order[i] ? withOrder(draft.order[i], s.text) : s.text));
+  const event = gift && fill(place.event, gift);
   return [
-    [draft.opening, gift && fill(place.event, gift)],
+    [draft.opening, place.stages ? '' : event],
     middle,
-    [draft.ending, draft.heart],
+    [place.stages ? event : '', draft.ending, draft.heart],
   ].map((para) => para.filter(Boolean)).filter((para) => para.length);
 }
 

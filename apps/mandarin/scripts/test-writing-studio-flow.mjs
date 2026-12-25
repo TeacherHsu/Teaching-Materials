@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { installFakeDom, installFakeSpeechSynthesis } from './fake-dom.mjs';
+import { openStudio } from './writing-flow-helper.mjs';
 
 installFakeDom();
 installFakeSpeechSynthesis([{ lang: 'zh-TW', name: '美佳' }]);
@@ -13,26 +14,7 @@ const u = await import('../src/utils/writingStudio.js');
 const lesson = JSON.parse(readFileSync(new URL('../public/data/115BG4K/lesson01.json', import.meta.url), 'utf8'));
 const studio = lesson.writing_studio;
 
-const open = () => {
-  const root = buildWritingStudio(lesson, studio, { onExit() {} });
-  const visible = (n) => { for (let e = n; e; e = e.parentNode) if (e.hidden) return false; return true; };
-  const buttons = () => root.findAll((n) => n.tagName === 'button' && !n.disabled && visible(n));
-  const click = (label) => {
-    const hit = buttons().find((b) => b.textContent.trim() === label);
-    assert.ok(hit, `找不到「${label}」：${buttons().map((b) => b.textContent.trim()).filter(Boolean).join('｜')}`);
-    hit.dispatch('click');
-  };
-  return {
-    root, click,
-    has: (label) => buttons().some((b) => b.textContent.trim() === label),
-    option: (i = 0) => buttons().filter((b) => b.hasClass('guided-choice__option'))[i].dispatch('click'),
-    pick: (i) => buttons().filter((b) => b.hasClass('writing-pick__btn'))[i].dispatch('click'),
-    check: (i) => buttons().filter((b) => b.hasClass('guided-check'))[i].dispatch('click'),
-    write: (text) => { const el = root.findAll((n) => n.hasClass?.('writing-input') && visible(n))[0]; el.value = text; el.dispatch('input'); },
-    value: () => root.findAll((n) => n.hasClass?.('writing-input') && visible(n))[0].value,
-    type: (text) => { root.findAll((n) => n.hasClass?.('writing-input') && visible(n))[0].value = text; click('寫好了'); },
-  };
-};
+const open = () => openStudio(buildWritingStudio, lesson);
 const toGoal = (p, place = 0) => {
   p.click('找找看'); p.click(studio.model.sentence[1].text); p.click('繼續'); p.click(studio.model.sentence[2].text); p.click('繼續');
   p.click('於是'); p.click('繼續'); p.click('去選一個地方');
