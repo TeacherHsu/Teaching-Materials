@@ -166,6 +166,8 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
 
   function predict() {
     const { stem, options } = guided.opening.predict;
+    compactMap(true);
+    showMap();
     const pick = (i) => {
       progress = { ...progress, station: 1, segment: 0, predict: i };
       save();
@@ -390,6 +392,8 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
           ]);
         }),
       ])));
+      // 直式畫面的任務區會蓋住下半部，把正在做的這一排捲到看得到的地方
+      table.children[upTo]?.scrollIntoView?.({ block: 'nearest' });
     };
     const intro = {
       0: '先看花瓶這一排：他看到什麼、覺得怎麼樣，就動手做。',
