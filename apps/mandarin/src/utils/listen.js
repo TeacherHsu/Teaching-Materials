@@ -29,10 +29,12 @@ export function combineAlternatives(segments) {
 }
 
 /**
- * @param {{ onInterim?: (text:string)=>void, onDone: (r:{heard:string[], error?:string})=>void }} opts
+ * @param {{ onInterim?: (text:string)=>void, onDone: (r:{heard:string[], error?:string, code?:'blocked'|'silent'|'failed'})=>void,
+ *   startMs?: number, silenceMs?: number }} opts
+ *   startMs：按下按鈕後等第一個聲音多久；silenceMs：念的中途安靜多久才結束。
  * @returns {{ stop: () => void, cancel: () => void }}
  */
-export function listen({ onInterim, onDone }) {
+export function listen({ onInterim, onDone, startMs = SILENCE_MS, silenceMs = SILENCE_MS }) {
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
   const rec = new Recognition();
   rec.lang = 'zh-TW';
@@ -45,18 +47,18 @@ export function listen({ onInterim, onDone }) {
   let silenceTimer = null;
   const maxTimer = setTimeout(() => stop(), MAX_MS);
 
-  const finish = (error) => {
+  const finish = (error, code = 'silent') => {
     if (done) return;
     done = true;
     clearTimeout(silenceTimer); clearTimeout(maxTimer);
     const heard = combineAlternatives(finals);
     if (!heard.length && interim) heard.push(interim);
     if (heard.length) onDone({ heard });
-    else onDone({ heard: [], error: error || '沒有聽到聲音，再按一次念念看。' });
+    else onDone({ heard: [], error: error || '沒有聽到聲音，再按一次念念看。', code });
   };
-  const bumpSilence = () => {
+  const bumpSilence = (ms = silenceMs) => {
     clearTimeout(silenceTimer);
-    silenceTimer = setTimeout(() => stop(), SILENCE_MS);
+    silenceTimer = setTimeout(() => stop(), ms);
   };
 
   rec.onresult = (event) => {
@@ -71,13 +73,14 @@ export function listen({ onInterim, onDone }) {
   };
   rec.onerror = (event) => {
     if (event.error === 'no-speech' || event.error === 'aborted') return; // 交給 onend
-    finish(event.error === 'not-allowed' ? '這台裝置不能用麥克風，請檢查權限。' : '聽不清楚，再按一次念念看。');
+    const blocked = event.error === 'not-allowed' || event.error === 'service-not-allowed';
+    finish(blocked ? '這台裝置不能用麥克風，請檢查權限。' : '聽不清楚，再按一次念念看。', blocked ? 'blocked' : 'failed');
   };
   rec.onend = () => finish();
   function stop() {
     try { rec.stop(); } catch { finish(); }
   }
-  try { rec.start(); bumpSilence(); } catch { finish('這台裝置不能用麥克風，請檢查權限。'); }
+  try { rec.start(); bumpSilence(startMs); } catch { finish('這台裝置不能用麥克風，請檢查權限。', 'blocked'); }
   return {
     stop,
     cancel() { done = true; clearTimeout(silenceTimer); clearTimeout(maxTimer); try { rec.abort(); } catch { /* 已停 */ } },
