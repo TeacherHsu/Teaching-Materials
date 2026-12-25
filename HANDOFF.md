@@ -6,6 +6,7 @@
 <!-- AUTO-RESUME: none -->
 - **朗讀挑戰**：念完後程式出錯，成績卡和「下一句」都不出現；已修正，測試 `scripts/test-recite-result.mjs`。
 - **聲音搭橋隊**：念小段鋪橋、連整句過橋、重念最不熟的兩座。只開放 `115AG3H02`，課程首頁沒有入口，網址 `#/lesson/115AG3H02/bridge`。規格與計畫在 sped-os 的 `docs/specs/2026-12-25-voice-bridge-game-design.md`、`docs/plans/2026-12-25-voice-bridge-trial.md`。
+- 入口頁同日改版：標題放進河岸場景，各站顯示開頭文字，選中的站有 ✓。1024×690 一頁看得到「開始念」。
 - 開放其他課：改 `src/pages/BridgePage.js` 的 `BRIDGE_LESSONS`；教室試玩通過前不要加。
 - 超過 12 字的長句斷點用 `scripts/bridge-breaks.mjs`；清單含課文，只放 `~/mandarin-work/`。本課 2 段待 CF 標停頓，未標就整段念。
 - 驗證：`verify.mjs --only=web` 通過 140、失敗 0、未驗證 0；用自編句看過 1024×690 與 375 px，無橫向捲動。**沒測**：真實麥克風、教室 iPad、解鎖後的真實課文畫面。河岸與橋板圖 CF 2026-12-25 定稿。

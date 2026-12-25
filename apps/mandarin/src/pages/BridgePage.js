@@ -150,15 +150,29 @@ export function BridgePage(lesson) {
     onHidden = () => {};
     clear(body);
     const intro = '小動物想過河。用你的聲音，幫牠搭一座橋！';
-    body.appendChild(h('div', { class: 'card card--centered' }, [
-      h('h1', { class: 'gate__title' }, '聲音搭橋隊'),
-      h('div', { class: 'quiz-option-row' }, [h('p', {}, intro), SpeakButton({ text: intro })]),
-      h('div', { class: 'quiz-option-row', role: 'group', 'aria-label': '選擇要念的範圍' }, stations.map((_, i) => {
-        const b = button(`第 ${i + 1} 站`, () => showStart(stations, i), `btn${i === selected ? ' bridge__station--on' : ''}`);
-        b.setAttribute('aria-pressed', String(i === selected));
-        return b;
-      })),
-      button('開始念', () => playStation(stations, selected), 'btn btn--primary'),
+    const scene = h('div', { class: 'bridge-stage bridge-start__scene' });
+    const picks = stations.map((bridges, i) => {
+      const b = button('', () => select(i), 'bridge-start__station');
+      b.appendChild(h('span', { class: 'bridge-start__no' }, `第 ${i + 1} 站`));
+      // 用開頭那一小段讓學生知道要念哪裡
+      const from = [...bridges[0].planks[0].text.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')];
+      b.appendChild(h('span', { class: 'bridge-start__from' }, from.length > 9 ? `${from.slice(0, 8).join('')}…` : from.join('')));
+      return b;
+    });
+    function select(i) {
+      selected = i;
+      picks.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+      const [file, emoji] = ANIMALS[i % ANIMALS.length];
+      clear(scene);
+      scene.appendChild(h('h1', { class: 'bridge-start__title' }, '聲音搭橋隊'));
+      scene.appendChild(art(`pet-${file}`, emoji, 'bridge-stage__animal'));
+    }
+    select(selected);
+    body.appendChild(h('div', { class: 'card card--centered bridge-start' }, [
+      scene,
+      h('div', { class: 'quiz-option-row' }, [h('p', { class: 'bridge-start__intro' }, intro), SpeakButton({ text: intro })]),
+      h('div', { class: 'bridge-start__stations', role: 'group', 'aria-label': '選擇要念的範圍' }, picks),
+      button('開始念', () => playStation(stations, selected), 'btn btn--primary bridge-start__go'),
     ]));
   }
 

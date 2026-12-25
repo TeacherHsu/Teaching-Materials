@@ -54,9 +54,54 @@
 .bridge__praise { min-height: 1.6em; margin: 0; color: var(--color-success); font-weight: 700; }
 .bridge__guide { min-height: 1.6em; margin: 0; }
 .bridge__better { font-size: var(--font-size-section); line-height: 1.7; }
-.bridge__station--on { outline: 4px solid var(--color-primary); }
 .bridge__teacher { margin-top: var(--space-4); font-size: var(--font-size-meta); overflow-x: auto; }
 .bridge__teacher td, .bridge__teacher th { padding: 4px 10px; }
+
+/* 入口頁 */
+.bridge-start__scene { width: min(100%, 66vh, 600px); }
+.bridge-start__title {
+  position: absolute;
+  inset: 9% 0 auto;
+  margin: 0;
+  color: #5a3d22;
+  font-size: clamp(1.4rem, 4.6vw, 2.75rem);
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-align: center;
+}
+.bridge .bridge-start .quiz-option-row { margin: var(--space-3) 0; }
+.bridge .bridge-start { margin-top: 0; }
+.bridge .bridge-start__intro { flex: 0 1 auto; margin: 0; }
+.bridge-start__stations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--space-3);
+}
+.bridge-start__station {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 76px;
+  padding: var(--space-2);
+  border: 3px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface);
+  color: var(--text-primary);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.bridge-start__station[aria-pressed="true"] { border-color: var(--color-primary); background: #eaf2fb; }
+.bridge-start__station:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 3px; }
+.bridge-start__no { font-weight: 700; }
+.bridge-start__station[aria-pressed="true"] .bridge-start__no::before { content: "✓ "; color: var(--color-primary); }
+.bridge-start__from { color: var(--text-secondary); font-size: var(--font-size-meta); line-height: 1.5; }
+.bridge .bridge-start__go { min-width: min(100%, 280px); margin-top: var(--space-3); font-size: var(--font-size-section); }
+
+@media (max-width: 600px) {
+  .bridge-start__stations { grid-template-columns: 1fr; gap: var(--space-1); }
+  .bridge-start__station { flex-flow: row wrap; align-items: center; justify-content: center; column-gap: var(--space-2); min-height: 56px; padding: var(--space-1); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .bridge-stage__plank--on, .bridge-stage__animal--over { transition: none; }
