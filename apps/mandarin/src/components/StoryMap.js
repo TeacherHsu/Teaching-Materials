@@ -37,7 +37,7 @@ export const STORY_ICONS = {
  * @returns {{el:HTMLElement, fill:(id:string, text:string, animate?:boolean)=>void, current:(id:string|null)=>void, timeOrder:(on:boolean)=>void}}
  */
 export function StoryMap(cards) {
-  const list = h('ol', { class: 'story-map__list' });
+  const list = h('ol', { class: `story-map__list story-map__list--${cards.length}` });
   const el = h('nav', { class: 'story-map', 'aria-label': '我的課文地圖' }, [list]);
   const cells = new Map();
   const pictured = new Set(); // 已經放上場景圖的格子
