@@ -1,5 +1,5 @@
 /* 寫作教材：左邊是會跟著句子改變的場景，右邊一次只做一件事。
-   顏色固定：藍＝看到／一直想、玫瑰＝覺得、橄欖＝動手／馬上做、黃＝接起來的詞；每一格另有圖示或文字，不只靠顏色。 */
+   顏色固定：藍＝看到／一直想／像什麼、玫瑰＝覺得／厲害的地方、橄欖＝動手／馬上做、黃＝接起來的詞；每一格另有圖示或文字，不只靠顏色。 */
 .writing-entry { margin-top: var(--space-4); }
 .writing-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); margin-bottom: var(--space-2); }
 .writing-head h1 { margin: 0; }
@@ -26,8 +26,8 @@
 
 /* 每一格的顏色 */
 .writing-seg--link { --part: var(--color-warning); --part-dark: var(--text-primary); --part-tint: var(--color-highlight-surface); }
-.writing-seg--see, .writing-seg--think { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
-.writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-seg--see, .writing-seg--think, .writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-seg--feel, .writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
 .writing-seg--act, .writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 .writing-parts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .writing-parts__item { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 4px 18px; box-sizing: border-box; font: inherit; font-size: 22px; font-weight: 700; color: var(--part-dark); background: var(--part-tint); border: 2px solid var(--part); border-radius: var(--radius-pill); }
@@ -62,8 +62,8 @@ button.writing-seg { display: inline-flex; align-items: center; gap: 6px; text-a
 /* 寫 */
 .writing-frame { margin: 0; width: 100%; box-sizing: border-box; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 2.2; }
 .writing-gap { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); display: inline; margin: 0 4px; padding: 6px 10px; font: inherit; color: var(--part-dark); background: var(--part-tint); border: 0; border-bottom: 3px solid var(--part); border-radius: var(--radius-sm); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.writing-gap.writing-seg--see, .writing-gap.writing-seg--think { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
-.writing-gap.writing-seg--feel { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-gap.writing-seg--see, .writing-gap.writing-seg--think, .writing-gap.writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-gap.writing-seg--feel, .writing-gap.writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
 .writing-gap.writing-seg--act, .writing-gap.writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 span.writing-gap { white-space: nowrap; }
 span.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
@@ -83,6 +83,12 @@ button.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
 .writing-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); }
 .writing-passage { width: 100%; box-sizing: border-box; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 1.9; }
 .writing-passage p { margin: 0 0 var(--space-1); text-indent: 2em; }
+/* 小詩：一小句一行，一節一段 */
+.writing-verse { display: block; }
+/* 連打很長的英文或符號，也要換行，不切掉 */
+.writing-passage, .writing-book__text, .writing-print { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+.writing-frame--verse > p { line-height: 2.6; }
+.writing-passage--verse p { margin-bottom: var(--space-2); text-indent: 0; }
 
 .writing-spoken { display: flex; align-items: center; gap: var(--space-1); margin: 0; }
 .writing-spoken > span:first-child { flex: 1; }
@@ -131,6 +137,9 @@ button.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
   .writing-print__by { margin: 2mm 0 4mm; text-align: center; font-size: 13pt; }
   .writing-print .change-scene { width: 88mm; margin: 0 auto 5mm; box-shadow: none; border-radius: 6mm; }
   .writing-print__para { margin: 0 0 2mm; font-size: 16pt; line-height: 1.75; text-indent: 2em; }
+  /* 小詩行數多：分兩欄，作品和回應單才放得進一張 */
+  .writing-print--verse .writing-print__text { columns: 2; column-gap: 8mm; }
+  .writing-print--verse .writing-print__para { margin-bottom: 4mm; font-size: 15pt; line-height: 1.5; text-indent: 0; break-inside: avoid; }
   .writing-print__reply { margin-top: 5mm; padding: 4mm 5mm; border: 1.5pt solid #777; border-radius: 4mm; font-size: 13pt; break-inside: avoid; }
   .writing-print__reply p { margin: 0 0 1mm; }
   .writing-print__rule { height: 9mm; border-bottom: 1pt solid #777; }
