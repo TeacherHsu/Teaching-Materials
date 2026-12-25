@@ -229,6 +229,7 @@ export function LessonDashboard(lesson) {
   // 朗讀挑戰也放加練挑戰區（CF 指定），和錯題複習、小考同一區。
   // 有沒有課文是非同步才知道的，所以先放空殼再填。
   const reciteSlot = h('div', { class: 'module-grid__cell' });
+  const bridgeSlot = h('div', { class: 'module-grid__cell' });
   hasReading(lesson.lesson_id)
     .then((available) => {
       if (!available) return;
@@ -246,6 +247,16 @@ export function LessonDashboard(lesson) {
           ].filter(Boolean)),
         ]),
       ));
+      bridgeSlot.appendChild(withEntrySpeak(
+        h('a', { class: 'entry-card entry-card--recite', href: `#/lesson/${lesson.lesson_id}/bridge` }, [
+          h('span', { class: 'entry-card__icon', 'aria-hidden': 'true', html: isUnlocked() ? uiIconMarkup('mic') : STATUS_ICONS.lock }),
+          h('span', { class: 'entry-card__body' }, [
+            h('span', { class: 'entry-card__title' }, '聲音搭橋隊'),
+            h('span', { class: 'entry-card__desc' },
+              isUnlocked() ? '念課文搭一座橋，幫小動物過河。' : '需要教室密碼才能打開課文。'),
+          ]),
+        ]),
+      ));
     })
     .catch(() => { /* 讀不到密文檔就不顯示入口 */ });
 
@@ -256,7 +267,7 @@ export function LessonDashboard(lesson) {
     dueCount(lesson.lesson_id) + redoSentences(lesson.lesson_id).length,
   );
   // 加練挑戰的順序（CF 2026-10-02 指定）：
-  //   字感訓練 → 其餘大項 → 錯題複習 → 朗讀挑戰
+  //   字感訓練 → 其餘大項 → 錯題複習 → 朗讀挑戰 → 聲音搭橋隊
   // 字感訓練排第一是暖身性質的辨識練習，先做再進其他站。
   // 舊字新詞移出加練區，改排在單課小考之後。
   const visualCard = challengeGrid.children.find
@@ -269,6 +280,7 @@ export function LessonDashboard(lesson) {
   if (reviewCard && reviewCard.parentNode === challengeGrid) challengeGrid.removeChild(reviewCard);
   if (mistakes) challengeGrid.appendChild(mistakes);
   challengeGrid.appendChild(reciteSlot);
+  challengeGrid.appendChild(bridgeSlot);
 
   if (challengeGrid.childElementCount) {
     const details = h('details', { class: 'lesson-challenge-group' });

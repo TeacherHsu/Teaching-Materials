@@ -96,7 +96,9 @@
 .bridge-start__no { font-weight: 700; }
 .bridge-start__station[aria-pressed="true"] .bridge-start__no::before { content: "✓ "; color: var(--color-primary); }
 .bridge-start__from { color: var(--text-secondary); font-size: var(--font-size-meta); line-height: 1.5; }
-.bridge .bridge-start__go { min-width: min(100%, 280px); margin-top: var(--space-3); font-size: var(--font-size-section); }
+/* 站數多時底欄固定在畫面下緣，不用捲到底才能開始 */
+.bridge-start__bar { position: sticky; bottom: 0; z-index: 1; padding: var(--space-3) 0; background: var(--color-surface); }
+.bridge .bridge-start__go { min-width: min(100%, 280px); font-size: var(--font-size-section); }
 
 @media (max-width: 600px) {
   .bridge-start__stations { grid-template-columns: 1fr; gap: var(--space-1); }

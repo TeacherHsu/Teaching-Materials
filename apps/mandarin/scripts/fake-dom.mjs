@@ -113,6 +113,10 @@ class FakeElement {
     child.parentNode = null;
   }
 
+  get childElementCount() {
+    return this.children.filter((c) => c instanceof FakeElement).length;
+  }
+
   get firstChild() {
     return this.children[0] || null;
   }

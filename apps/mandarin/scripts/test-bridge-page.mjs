@@ -17,7 +17,7 @@ const setItem = window.localStorage.setItem;
 window.localStorage.setItem = (k, v) => { stored.push(`${k}=${v}`); setItem(k, v); };
 globalThis.localStorage = window.localStorage;
 const settings = await import('../src/utils/deviceSettings.js');
-const { BridgePage, BRIDGE_LESSONS } = await import('../src/pages/BridgePage.js');
+const { BridgePage } = await import('../src/pages/BridgePage.js');
 
 const tick = async () => { for (let i = 0; i < 5; i += 1) await new Promise((r) => { setTimeout(r, 2); }); };
 const open = async (id = ID) => {
@@ -68,7 +68,6 @@ assert.match(page.textContent, /這一段念得很清楚/);
 
 // 挑戰：先整座，沒過拆板；第三次一句一句跟
 settings.setScaffoldLevel('challenge');
-BRIDGE_LESSONS.add(LONG);
 page = await open(LONG);
 await click(page, '開始念');
 assert.match(page.textContent, /把這幾句連起來念/);
@@ -86,6 +85,6 @@ assert.match(page.textContent, /你聽完，也跟著念出來了/);
 
 const spill = stored.filter((s) => /小貓|小狗|皮球|窗台/.test(s));
 assert.deepEqual(spill, [], '裝置不得留下課文或辨識文字');
-assert.match((await open('115AG3H99')).textContent, /還沒開放/);
+assert.match((await open('115AG3H99')).textContent, /還沒有課文可以搭橋/);
 console.log('✅ 搭橋頁面');
 process.exit(0);

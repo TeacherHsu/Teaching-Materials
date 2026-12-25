@@ -42,6 +42,18 @@ assert.ok(extraLabel && /加練挑戰（選做）0 ／ 10 項/.test(extraLabel.t
 const ringSvgHtml = dashboard.find((n) => n.hasClass('progress-ring')).innerHTML;
 assert.match(ringSvgHtml, /0%/, '進度環百分比應該用「可開始大項」當分母（0／11＝0%），不是把鎖住／待審項目也算進分母');
 
+// ---- 有課文的課次：加練挑戰裡同時有朗讀挑戰與聲音搭橋隊；沒有課文就都不顯示 ----
+const linksOf = async (lessons) => {
+  await new Promise((r) => { setTimeout(r, 20); });   // 等前面那次讀取失敗、清掉快取
+  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ lessons }) });
+  const { hasReading } = await import('../src/utils/classroomKey.js');
+  const page = LessonDashboard(lesson);
+  await hasReading(lesson.lesson_id);
+  await new Promise((r) => { setTimeout(r, 20); });
+  return page.findAll((n) => n.tagName === 'a').map((n) => n.getAttribute('href') || '').filter((x) => /\/(recite|bridge)$/.test(x));
+};
+assert.deepEqual(await linksOf([lesson.lesson_id]), [`#/lesson/${lesson.lesson_id}/recite`, `#/lesson/${lesson.lesson_id}/bridge`]);
+
 // ---- LessonDashboard 麵包屑：首頁／翰林三上／第 1 課 ----
 const dashboardBreadcrumb = dashboard.find((n) => n.hasClass('breadcrumb'));
 assert.ok(dashboardBreadcrumb.textContent.includes(volumeLabel(lesson.volume)), '課次首頁麵包屑應包含課本層（例如「翰林三上」）');

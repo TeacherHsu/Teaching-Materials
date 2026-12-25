@@ -19,8 +19,6 @@ import { cancelSpeaking, shouldWarnNoTaiwanVoice, speak, speechSupported } from 
 import { playCorrectSound, prefersReducedMotion } from '../utils/celebrate.js';
 import { volumeHref, volumeLabel } from '../utils/volumeLabel.js';
 
-/** 試玩只開這一課；通過教室試玩後才增加。 */
-export const BRIDGE_LESSONS = new Set(['115AG3H02']);
 const STATION_MAX = { support: 4, standard: 6, challenge: 3 };
 const LISTEN_TIMING = { startMs: 8000, silenceMs: 5000 };
 const PLANK_MS = 400;
@@ -133,7 +131,6 @@ export function BridgePage(lesson) {
 
   async function open() {
     clear(body);
-    if (!BRIDGE_LESSONS.has(lessonId)) { notice('這一課的搭橋還沒開放。'); return; }
     if (!isUnlocked()) { body.appendChild(ClassroomGate(open)); return; }
     const reading = getReading(lessonId);
     if (!reading) { notice('這一課還沒有課文可以搭橋。'); return; }
@@ -172,7 +169,9 @@ export function BridgePage(lesson) {
       scene,
       h('div', { class: 'quiz-option-row' }, [h('p', { class: 'bridge-start__intro' }, intro), SpeakButton({ text: intro })]),
       h('div', { class: 'bridge-start__stations', role: 'group', 'aria-label': '選擇要念的範圍' }, picks),
-      button('開始念', () => playStation(stations, selected), 'btn btn--primary bridge-start__go'),
+      h('div', { class: 'bridge-start__bar' }, [
+        button('開始念', () => playStation(stations, selected), 'btn btn--primary bridge-start__go'),
+      ]),
     ]));
   }
 
