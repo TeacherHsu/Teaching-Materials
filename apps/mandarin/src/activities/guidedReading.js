@@ -246,8 +246,11 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       taskSide.scrollTop = 0;
       if (level.autoRead) speak(text);
     };
+    // 只能在作答前重看示範：示範結束會重新開始這一題，答錯後再按會把次數歸零
+    const demoButton = seg.demo && !level.autoStrategy ? button('看怎麼找', () => demo(seg), 'ghost') : null;
     const hintButton = button('看提示', () => {
       attempt.help();
+      if (demoButton) demoButton.hidden = true;
       usedHint = true;
       say('hint', nextHint());
     }, 'ghost');
@@ -262,7 +265,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
     const tools = h('div', { class: 'guided__tools' }, [
       h('p', { class: 'guided__how' }, levelKey === 'challenge' ? '在課文裡點出線索。' : '點一個有虛線框的句子。'),
       hintButton,
-      seg.demo && !level.autoStrategy ? button('看怎麼找', () => demo(seg), 'ghost') : null,
+      demoButton,
     ]);
 
     const onPick = (index) => {
@@ -280,8 +283,9 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       }
       const why = clue.wrong?.[index] || '這句說的是別的事。';
       panel.miss(index);
+      if (demoButton) demoButton.hidden = true;
       if (attempt.miss() === 'reveal') {
-        hintButton.hidden = true;
+        tools.hidden = true;
         panel.startPick([clue.answer], onPick);
         panel.mark([clue.answer]);
         say('shown', `${why}線索在畫起來的這一句，點一下它，我們繼續。`);

@@ -97,6 +97,7 @@ setScaffoldLevel('standard');
   d.groups()[2].dispatch('click');
   assert.ok(d.text().includes(g.segments[0].clue.wrong[2]));
   assert.ok(!d.has('選出重點'));
+  assert.ok(!d.has('看怎麼找'), '答錯後重看示範會讓作答次數歸零，誤記成獨立答對');
   d.groups()[4].dispatch('click');
   assert.ok(d.groups()[3].hasClass('clue-text__group--clue'), '第二次錯要畫出線索');
   assert.ok(!d.has('選出重點'), '要自己點一次');
