@@ -257,7 +257,8 @@ export default {
             "gesture": "observe",
             "observation": "",
             "hotspot": true,
-            "viewMotion": "approach"
+            "viewMotion": "approach",
+            "tapCue": true
           },
           {
             "action": "admire",
@@ -273,7 +274,8 @@ export default {
             "gesture": "observe",
             "observation": "",
             "hotspot": true,
-            "viewMotion": "approach"
+            "viewMotion": "approach",
+            "tapCue": true
           }
         ],
         "prompts": [
@@ -1646,9 +1648,9 @@ export default {
           {
             "action": "window",
             "label": "看窗外",
-            "x": 55,
-            "y": 35,
-            "width": 6,
+            "x": 63,
+            "y": 23,
+            "width": 12,
             "ratio": 1,
             "angle": 0,
             "grounded": true,
@@ -1657,7 +1659,8 @@ export default {
             "gesture": "observe",
             "observation": "",
             "hotspot": true,
-            "viewMotion": "approach"
+            "viewMotion": "approach",
+            "tapCue": true
           },
           {
             "action": "weed",
@@ -1708,7 +1711,7 @@ export default {
           50,
           50,
           50,
-          50,
+          63,
           50,
           50
         ],
@@ -2190,10 +2193,10 @@ export default {
           {
             "action": "mirror",
             "label": "轉頭看鏡子",
-            "x": 50,
-            "y": 43,
-            "width": 6,
-            "ratio": 1,
+            "x": 34,
+            "y": 22.5,
+            "width": 10,
+            "ratio": 0.92,
             "angle": 0,
             "grounded": true,
             "fromStep": 0,
@@ -2201,7 +2204,8 @@ export default {
             "gesture": "observe",
             "observation": "",
             "hotspot": true,
-            "viewMotion": "approach"
+            "viewMotion": "approach",
+            "tapCue": true
           },
           {
             "action": "comb",
@@ -2316,7 +2320,7 @@ export default {
           "換上乾淨外衣"
         ],
         "focus": [
-          50,
+          34,
           45,
           45,
           45,

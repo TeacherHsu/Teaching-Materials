@@ -408,7 +408,14 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 .fp-page:has(.fp-status-meter) .fp-operation-status{top:112px}
 .fp-status-meter>.fp-meter-clue{top:calc(100% + 4px)}
 /* 窄螢幕動手時，提示條讓出任務提示的位置。 */
-@media(max-width:700px){.fp-page[data-beat="act"]:has(.fp-status-meter) .fp-prediction-reminder{top:164px}.fp-page[data-beat="act"] .fp-status-meter>.fp-meter-clue{display:none}}
+@media(max-width:700px){.fp-page[data-beat="act"]:has(.fp-status-meter) .fp-prediction-reminder{display:none}.fp-page[data-beat="act"] .fp-status-meter>.fp-meter-clue{display:none}}
+
+/* 沒有物件圖、只點場景某處的步驟（tapCue）：黃框加手指，讓學生知道點哪裡。 */
+.fp-page .fp-tap-cue{border:5px solid #ffd54a;background:#fff3b026;box-shadow:0 0 0 3px #3b2a1899,0 0 26px #ffe27acc;animation:fp-tap-cue 1.4s ease-in-out infinite}
+.fp-page .fp-tap-cue::after{content:'👆';position:absolute;left:50%;top:58%;transform:translateX(-50%);font-size:44px;line-height:1;filter:drop-shadow(0 2px 3px #0008);pointer-events:none}
+@keyframes fp-tap-cue{50%{box-shadow:0 0 0 3px #3b2a1899,0 0 0 12px #ffe27a66,0 0 34px #ffe27a}}
+.fp-calm .fp-tap-cue{animation:none}
+@media(prefers-reduced-motion:reduce){.fp-page .fp-tap-cue{animation:none}}
 
 /* 劇本舞臺指示僅顯示，朗讀文字由解鎖後的來源另行組成。 */
 .fp-stage-direction { font-size: .82em; font-style: italic; line-height: 1.5; }

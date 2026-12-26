@@ -261,7 +261,7 @@ export function mountConfiguredOperation(plane, options, api) {
     }
     if(o.cardLabel){const caption=document.createElement('span');caption.className='fp-object-caption';caption.textContent=o.cardLabel;el.append(caption);}
     if(o.sourceCaption){const caption=document.createElement('span');caption.className='fp-source-caption';caption.textContent=sourceCaptionText(o.sourceCaption,options.sourceText);el.append(caption);sourceCaptions.set(o.action,caption);}
-    if(o.hotspot)el.classList.add('fp-glow');if(o.grounded)el.classList.add('fp-grounded');
+    if(o.hotspot)el.classList.add('fp-glow');if(o.tapCue)el.classList.add('fp-tap-cue');if(o.grounded)el.classList.add('fp-grounded');
     layer.append(el);elements.set(o.action,el);el.onclick=()=>{if(!suppress)select(o);};
     if(o.cardLabel){const audio=document.createElement('div');audio.className='fp-object-audio';pos(audio,o.x+4,o.y);audio.append(SpeakButton({text:o.cardLabel}));layer.append(audio);objectAudio.set(o.action,audio);}
     if(o.target || ['tap','observe','chooseCard','orderCards'].includes(gesture(o)))continue;
