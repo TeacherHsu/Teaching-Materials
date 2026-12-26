@@ -21,8 +21,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # 建置和發布放在同一個 job，省掉第二台 runner 的排隊與啟動。建置失敗就不會走到發布。
+  deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -70,13 +74,9 @@ jobs:
         with:
           path: _site
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # 預設每 5 秒才問一次發布完成沒，改成每秒。
+          reporting_interval: 1000
