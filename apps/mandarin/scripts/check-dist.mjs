@@ -8,6 +8,8 @@
 //    （'/assets/...'），由 ImageFrame 的 resolveImageSrc 接回 BASE_URL，所以這裡
 //    不禁止根絕對路徑，只驗「去掉開頭 / 之後檔案確實存在」——擋的是打錯路徑、
 //    漏 build 資產這類會讓學生看到空白圖框的問題。
+// 5. 打包後的 JS 不得夾帶 Three.js（第一人稱探索已改用插畫，3D 場景只留在原始碼）。
+//    要等 build 完才查得到，所以放在這裡，不放在 test-first-person-illustrated.mjs。
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -142,6 +144,14 @@ const files = allFiles.filter((f) => ['.html', '.js', '.css'].includes(extname(f
 
 const ABSOLUTE_RESOURCE_RE = /(?:src|href)=["']\/(?!\/)/g;
 const EXTERNAL_RESOURCE_TAG_RE = /<(?:script|link|img)[^>]+(?:src|href)=["']https?:\/\//g;
+const THREE_RE = /WebGLRenderer|RG3DKit|vendor\/three/;
+
+// 一個 JS 都沒掃到代表 build 或路徑有問題，不能當成「沒有 Three.js」。
+const jsCount = files.filter((f) => extname(f) === '.js').length;
+if (jsCount === 0) {
+  failed = true;
+  console.error('[FAIL] dist 內找不到任何 JS 檔，無法確認有沒有夾帶 Three.js');
+}
 
 for (const file of files) {
   const text = readFileSync(file, 'utf-8');
@@ -157,11 +167,18 @@ for (const file of files) {
       console.error(`[FAIL] ${file} 含外部資源標籤：${extHits.join(', ')}`);
     }
   }
+  if (extname(file) === '.js') {
+    const threeHit = text.match(THREE_RE);
+    if (threeHit) {
+      failed = true;
+      console.error(`[FAIL] ${file.slice(distDir.length + 1)} 夾帶 Three.js（找到 ${threeHit[0]}）`);
+    }
+  }
 }
 
 if (failed) {
   console.error('\ncheck-dist 未通過。');
   process.exit(1);
 } else {
-  console.log(`check-dist 通過：檢查了 ${files.length} 個檔案，沒有絕對路徑或外部資源標籤，dist 內無 _preview／draft 資料；data/ 引用的 ${assetRefCount} 筆資產全部對得到檔案。`);
+  console.log(`check-dist 通過：檢查了 ${files.length} 個檔案，沒有絕對路徑或外部資源標籤，dist 內無 _preview／draft 資料；${jsCount} 個 JS 檔都沒有 Three.js；data/ 引用的 ${assetRefCount} 筆資產全部對得到檔案。`);
 }

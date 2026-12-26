@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ Three.js 產物檢查改到建置後執行（`fix/check-dist-three`，待 CF 合併）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：「打包後的 JS 不得夾帶 Three.js」原本寫在 `test-first-person-illustrated.mjs`，PR 檢查時 `dist` 還沒建好就先跑，只印 `SKIP` 卻算通過。現在移到 `apps/mandarin/scripts/check-dist.mjs`，固定在 build 之後檢查；掃不到任何 JS 檔也算失敗。
+- **影響**：部署也會跑 `check-dist`，之後 Three.js 混進國語網站會擋下部署。`Chinese/Review-Games` 等 3D 遊戲不受影響。
+- **驗證**：故意從 `main.js` 載入 `firstPersonScene.js` 再建置，舊檢查放行，新檢查抓到 3 個檔案並失敗；`verify.mjs` 通過 162、失敗 0、未驗證 0。
+- **已知問題**：另有 13 支 `test-situation-*.mjs` 沒有教室密碼時只印 `SKIP:`，`verify.mjs` 不認得這個字，在 PR 檢查仍算通過。這次沒有改。
+
 ## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 情境探索四下 1〈一束鮮花〉CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：分支 `feat/situation-4B01-flower`，四幕 19 步、43 張插圖。Claude 產圖，Codex 寫設定與測試，Claude 驗收並修正。細節在 `apps/mandarin/docs/first-person-IMPL-LOG.md`。
