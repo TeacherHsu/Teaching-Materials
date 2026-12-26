@@ -95,6 +95,10 @@ globalThis.innerWidth=1366;globalThis.innerHeight=900;
 const saved={document:globalThis.document,Image:globalThis.Image,performance:globalThis.performance};let now=1000;globalThis.performance={now:()=>now};globalThis.document={createElement:t=>new Element(t),createElementNS:(_,t)=>new Element(t),createTextNode:t=>({textContent:t})};globalThis.Image=class extends Element{constructor(){super('img');}};
 function setup(s,reduced=true,raw){const state=operationState(s,raw),outer=new Element(),host=new Element(),plane=new Element();outer.append(host);host.append(plane);let changes=0,reenter;const ctl=mountOperation(plane,{scene:s,state,reduced:()=>reduced,changed(){changes++;reenter?.();}});const find=id=>plane.children[0].children.find(n=>n.dataset.action===id);return {state,ctl,find,plane,outer,setReenter:fn=>reenter=fn,get changes(){return changes;}};}
 
+// 只點場景的步驟要有明顯提示，且點擊處真的落在窗戶與鏡子上（CF 2026-12-26 試玩回報不知道點哪裡）。
+for(const s of lesson.scenes)for(const o of s.operation.objects)if(!o.sprite && !o.target)assert.equal(o.tapCue,true,`${o.action} needs a visible cue`);
+{const at=(s,a)=>lesson.scenes[s].operation.objects.find(o=>o.action===a),w=at(2,'window'),m=at(3,'mirror');
+ assert.ok(w.x>=50 && w.x<=78 && w.y>=5 && w.y<=37,'window cue on the window');assert.ok(Math.abs(m.x-34)<=2 && Math.abs(m.y-22.5)<=3,'mirror cue on the mirror');}
 try{
  // Real DOM handlers: every action works through pointer or the click/keyboard alternative.
  for(const scene of lesson.scenes)for(const mode of ['click','pointer']){
