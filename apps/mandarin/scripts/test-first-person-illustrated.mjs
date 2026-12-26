@@ -25,13 +25,4 @@ async function walk(url) {
 }
 await walk(new URL('../src/pages/FirstPersonPage.js', import.meta.url));
 console.log('PASS: four acts, image limits, hotspot bounds and page graph without Three.js');
-// After a production build, inspect emitted executable chunks as well.
-const { readdir } = await import('node:fs/promises');
-const dist = new URL('../dist/assets/', import.meta.url);
-try {
-  for (const name of await readdir(dist)) if (name.endsWith('.js')) {
-    const code = await readFile(new URL(name, dist), 'utf8');
-    assert.ok(!/WebGLRenderer|RG3DKit|vendor\/three/.test(code), `Three.js in ${name}`);
-  }
-  console.log('PASS: production chunks contain no Three.js renderer or loader');
-} catch (error) { if (error.code === 'ENOENT') console.log('SKIP: production chunks absent; run npm run build and repeat'); else throw error; }
+// 打包後的 JS 有沒有夾帶 Three.js，由 check-dist.mjs 在 build 之後檢查。
