@@ -9,6 +9,12 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
+    # 只改交接紀錄或 AI 守則時，教材內容沒有變，不必重新發布。
+    paths-ignore:
+      - "HANDOFF*.md"
+      - "AGENTS.md"
+      - "CLAUDE.md"
+      - ".claude/**"
   workflow_dispatch:
 
 permissions:
