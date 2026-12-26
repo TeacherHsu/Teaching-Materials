@@ -13,6 +13,13 @@
 - **試玩修正**：看窗外、看鏡子、聞花、賞花加上黃框與手指提示（`tapCue`），鏡子點擊處已對準。
 - **下一步**：接 115BG4K12。
 
+## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 完工驗證認得 `SKIP:`，略過的測試改列「未驗證」（`fix/verify-skip-marker`，待 CF 合併）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：13 支 `test-situation-*.mjs` 沒有教室密碼時只印 `SKIP:`，`.github/scripts/verify.mjs` 不認得，所以算成通過。現在行首是 `SKIP:` 就列為「未驗證」。測試內容沒有改。
+- **影響**：PR 檢查的「未驗證」會變多，不會因此變成失敗。家中 Mac 有密碼，這 13 支仍會完整檢查。
+- **注意**：新測試要略過時，印行首 `SKIP:` 或 `⏭`，不要用其他寫法，否則又會算成通過。
+- **搭配**：PR #43（`fix/check-dist-three`）合併前，`test-first-person-illustrated.mjs` 也可能列為「未驗證」；合併後就不會。
+
 ## 2026-12-26｜雲端｜Claude Code｜狀態：✅ 移除教材總覽首頁（CF 決定）
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：CF 決定不要 `/Teaching-Materials/` 這個首頁，自己刪除根目錄 `index.html`（`faf73d3`）。這筆只補紀錄，沒有動其他檔案。
