@@ -2,10 +2,13 @@
 //   steps：一個人連續做幾件事——我看到……，覺得……，於是……。（四下 1，沒寫 kind 就是這一種）
 //   contrast：兩個角色願望一樣、做法不一樣——甲……，乙卻……。（四下 2）
 //   poem：一節三小句——我……，像……，……。三節用一樣的寫法，就是一首小詩。（四下 3）
+//   intro：介紹一樣東西——名字＋樣子，怎麼做，希望吃的人……。先總說，再介紹三種，最後總結。（四下 4）
 import { buildSentence, cleanSlot, stripLead, trimEnds, hanCount, missingParts, repeatedOpening, changeOpening, withOrder } from './writingStudio.js';
 
 const front = (text) => String(text || '').replace(/^[，。！？、；,.!?;\s]+/u, '');
 const comma = (text) => (text && !/[，。]$/u.test(text) ? `${text}，` : text);
+/** 一小句寫一行也可以：換行的地方補上逗號。 */
+const oneLine = (text) => String(text || '').trim().replace(/([，。！？、；,.!?;]?)[^\S\n]*\n\s*/gu, (m, mark) => mark || '，');
 /** 一直去掉開頭，去到乾淨為止：孩子可能「小熊，一開始小熊……」連寫好幾次。 */
 const peel = (text, once) => {
   let rest = text;
@@ -309,8 +312,7 @@ const poem = () => {
     freeStem: (place, spot) => `這一節自己寫：${place.name}${spot.name}。`,
     freeLabel: (place, spot) => `寫一節${place.name}${spot.name}`,
     freeHow: '先說說看，再寫下來。忘了寫什麼，就點下面三個圖。',
-    /** 一小句寫一行也可以：換行的地方補上逗號。 */
-    tidy: (text) => String(text || '').trim().replace(/([，。！？、；,.!?;]?)[^\S\n]*\n\s*/gu, (m, mark) => mark || '，'),
+    tidy: oneLine,
     missing(place, text) {
       const { head, like, rest } = split(text);
       if (!like) return /彷彿|好比|一樣|像/u.test(text.replace(/[想畫雕銅影偶]像/gu, '')) ? [] : [label.like];
@@ -350,5 +352,168 @@ const poem = () => {
   };
 };
 
-const KINDS = { steps, contrast, poem };
+const intro = () => {
+  const label = { look: '樣子', make: '怎麼做', wish: '心意' };
+  const nameOf = (spot) => `(?:${spot.name}|${spot.name.slice(-2)})`; // 「星星米糕」「米糕」說的是同一樣
+  /** 句框前面已經有名字：「星星米糕黃黃的」「它黃黃的」「這個米糕黃黃的」都只留「黃黃的」。 */
+  const subject = (spot) => `(?:(?:[這那][個種塊碗顆條份些])?${nameOf(spot)}(?![店攤])|[這那][個種塊碗顆條份](?:米食|點心|東西|(?=[像是有很用要，,]))|[它牠]們?|這(?=是|裡面))`;
+  /** 「希望大家健康」「希望你喜歡」自己說了是誰，就不再加「吃的人」。 */
+  const WHO = /^(?:大家|每一?[個位]|所有|[你您]|我|[他她牠]|吃[了過到完]|吃的人們|客人|小朋友|小孩|大人|同學|朋友|老師|家人|全家|全世界|人們|人人|爸|媽|爺|奶|阿|哥|姐|姊|弟|妹)/u;
+  /** 「代表身體健康」自己就接得起來，前面不再加「希望」。 */
+  const MEAN = /^(?:代表|表示|象徵)/u;
+  const lead = (answers) => (MEAN.test(answers.wish || '') ? '' : `${answers.link}${WHO.test(answers.wish || '') ? '' : '吃的人'}`);
+  /** 心意從哪裡開始；沒寫到就是 -1。用說的常常沒有標點，「希望大家」「祝你」也算。 */
+  const wishAt = (text) => {
+    const m = text.match(/(^|[，,。、；！!\s])[我也]*(?:希望|祝|盼望|代表|表示|象徵)/u);
+    const near = text.search(/[我也]{0,2}(?:希望|祝福?)(?=吃的人|大家|每一?[個位]|[你您])/u);
+    const at = [m ? m.index + m[1].length : -1, near].filter((n) => n >= 0);
+    return at.length ? Math.min(...at) : -1;
+  };
+  /** 做法從哪裡開始：前面要有標點，後面接「用、裡面、加、包……」。 */
+  const makeAt = (text) => {
+    const m = text.match(/[，,。；！!\s]\s*(?=[它是也]?(?:用|裡面|把|加|包|先|由|做法|要(?:用|先|放|把|蒸|煮|煎|捲|捏)))/u);
+    return m ? m.index + m[0].length : -1;
+  };
+  /** 前面幾格的字又抄一次，只留這一格要寫的。要一字不差才去掉。 */
+  const dropCopied = (part, text, spot, answers) => {
+    const quote = (s) => s.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&');
+    const before = { look: [], make: ['look'], wish: ['look', 'make'] }[part].map((k) => answers?.[k]).filter(Boolean);
+    return before.reduce((rest, said) => rest.replace(new RegExp(`^${nameOf(spot)}?${quote(said)}(?:[，,。；\\s]+|$)`, 'u'), ''), text);
+  };
+  const clean = (place, part, raw, spot, answers) => {
+    const text = dropCopied(part, trimEnds(raw), spot, answers).replace(/,\s*/gu, '，');
+    if (part !== 'wish') return peel(trimEnds(text), (t) => trimEnds(t.replace(new RegExp(`^${subject(spot)}`, 'u'), '')));
+    return peel(trimEnds(text), (t) => trimEnds(t.replace(/^我?也?(?:希望|盼望|祝福(?=吃|大家|每|[你您])|祝(?!福))/u, '').replace(/^吃的人(?!們)/u, '')));
+  };
+  return {
+    stations: ['看作者怎麼寫', '選一個攤子', '一種一種寫', '連起來給人讀'],
+    extraParts: [],
+    giftFirst: false,
+    inOrder: true, // 客人一張圖比一張圖多，照順序寫
+    work: { name: '介紹單', unit: '張' },
+    replies: ['我最想吃的點心是：', '我最喜歡的一句是：'],
+    finishAt: 'ending',
+    toPlace: '去選一個攤子',
+    placeStem: '米食市集快開始了。點心前面的卡片還是空白的，客人不知道那是什麼。你想幫哪一個攤子寫？',
+    nextSpot: '寫下一種點心',
+    toJoin: '把三種連起來',
+    blank: { look: '什麼樣子', make: '怎麼做', wish: '怎麼樣' },
+    // 標點跟著那一格走，手機上不會單獨掉一行
+    frame: (place, spot, answers) => [spot.name, { part: 'look', end: '，' }, { part: 'make', end: '，' }, { part: 'wish', start: lead(answers), end: '。' }],
+    build(place, answers, spot) {
+      const one = { ...answers };
+      Object.keys(label).forEach((part) => { one[part] = clean(place, part, answers[part], spot); });
+      return `${spot.name}${one.look}，${one.make}，${lead(one)}${one.wish}。`;
+    },
+    clean,
+    /**
+     * 一格裡就寫了兩、三小段：還空著的格子也幫他填好，不用再寫一次。
+     * 已經有字的格子不蓋掉，整段留在這一格——學生寫過的話不會不見。
+     */
+    spread(place, part, text, spot, answers = {}) {
+      const at = wishAt(text);
+      const head = at < 0 ? text : text.slice(0, at);
+      const pieces = [];
+      if (part === 'wish') {
+        if (at <= 0 || hanCount(head) < 2) return { wish: text };
+        // 「天天開心，希望大家健康」兩小句都是心意；前半真的在講做法，才搬到「怎麼做」
+        if (!/用(?![心功])|裡面|加[了上入]|包[著了]|做[的成]|[蒸煮煎捲拌捏]/u.test(head) && !new RegExp(`^${subject(spot)}`, 'u').test(head)) return { wish: text };
+        const front = clean(place, 'make', head, spot, answers);
+        const before = answers.make || '';
+        return { make: !before || front.includes(before) ? front : before.includes(front) ? before : `${before}，${front}`, wish: clean(place, 'wish', text.slice(at), spot) };
+      }
+      const cut = part === 'look' ? makeAt(head) : -1;
+      pieces.push([part, cut < 0 ? head : head.slice(0, cut)]);
+      if (cut >= 0) pieces.push(['make', head.slice(cut)]);
+      if (at >= 0) pieces.push(['wish', text.slice(at)]);
+      if (hanCount(pieces[0][1]) < 2) return { [part]: text };
+      const out = {};
+      let last = part;
+      for (const [key, raw] of pieces) {
+        const value = clean(place, key, raw, spot);
+        if (key === part || (hanCount(value) >= 2 && (!answers[key] || answers[key] === value))) { out[key] = value; last = key; } else out[last] = `${out[last]}，${trimEnds(raw)}`;
+      }
+      return out;
+    },
+    linksFor: (links, answers) => (MEAN.test(answers.wish || '') ? links.slice(0, 1) : links),
+    linkHow: () => '「希望」也可以換成「祝」。',
+    question: (place, spot, part) => ({ look: `看看圖，${spot.name}長什麼樣子？`, make: `${spot.name}是怎麼做的？裡面有什麼？`, wish: '你想把什麼祝福送給吃的人？' }[part]),
+    /** 點子的先後不管怎麼點，都排成：樣子、怎麼做、心意。 */
+    addIdea(place, text, part, idea, spot) {
+      const before = text.replace(/。$/u, '，'); // 後面還要接，先不收尾
+      const at = wishAt(before);
+      if (part === 'wish') {
+        if (/(?:希望|祝|盼望)(?:吃的人)?$/u.test(before)) return `${before}${before.endsWith('吃的人') ? '' : '吃的人'}${idea}`;
+        return `${comma(before)}${at < 0 ? '' : '也'}希望吃的人${idea}`;
+      }
+      const head = at < 0 ? before : before.slice(0, at);
+      const tail = at < 0 ? '' : before.slice(at);
+      // 先點了「怎麼做」：樣子要插在它前面；自己寫的字不搬動
+      const cut = part === 'look' ? Math.min(...spot.make.map((m) => head.indexOf(m)).filter((n) => n >= 0), head.length) : head.length;
+      const [first, rest] = [head.slice(0, cut), trimEnds(head.slice(cut))];
+      const start = !first ? spot.name : new RegExp(`^${nameOf(spot)}[是，,]?$`, 'u').test(first) ? first.replace(/[，,]$/u, '') : comma(first);
+      return [start + (start.endsWith('是') ? idea.replace(/^是/u, '') : idea), rest, tail].filter(Boolean).join('，');
+    },
+    wholeStem: '一種點心介紹好了。念一次，聽聽看順不順。',
+    freeStem: (place, spot) => `這一種自己寫：介紹${spot.name}。`,
+    freeLabel: (place, spot) => `介紹${spot.name}`,
+    freeHow: '先說說看，再寫下來。忘了寫什麼，就點下面三個圖。',
+    tidy: oneLine,
+    missing(place, text, spot) {
+      const at = wishAt(text);
+      const head = at < 0 ? text : text.slice(0, at);
+      return [
+        spot && !new RegExp(nameOf(spot), 'u').test(text) ? spot.name : '',
+        /[像色圓方尖白黃紅綠黑藍紫金大小軟脆胖扁長直亮角片]|樣子|看起來|形狀/u.test(head) ? '' : label.look,
+        /[用加包做蒸煮煎烤炸捏捲拌切壓磨]|裡面/u.test(head) ? '' : label.make,
+        at >= 0 || /希望|祝|代表|心意/u.test(text) ? '' : label.wish,
+      ].filter(Boolean);
+    },
+    tip: () => '',
+    praise: '你寫出了樣子、怎麼做和心意。',
+    placed: (spot, last) => (last ? '三種點心都有介紹了！' : '你看，客人來了！'),
+    when: () => '',
+    line: (text) => text,
+    /** 開頭、結尾已經有的字又打一次，去掉；寫的是完整的一句，就留著他的句子。 */
+    fitLead(place, lead0, raw) {
+      const t = front(raw).replace(/[，。、；,.;\s]+$/u, '');
+      if (lead0.startsWith('無論')) {
+        const rest = stripLead(lead0, t);
+        return rest === t && /^(?:無論|不管|不論)/u.test(t) ? t : rest.replace(/^都(?!市)/u, '');
+      }
+      if (lead0.startsWith('我最想')) return t.replace(/^(?:我?最?想要?)?請(?!問)|^我?最?想要?(?=[送給帶做買自])/u, '').replace(/^我(?=自己)/u, '');
+      return stripLead(lead0, t);
+    },
+    withLead(place, lead0, text) {
+      if (lead0.startsWith('無論')) {
+        if (/^(?:無論|不管|不論)/u.test(text)) return text;
+        // 「大家都喜歡」「你會喜歡」自己有主角：「都」要放在主角後面
+        const who = text.match(/^(?:大家|[你您我](?:們)?|客人|吃的人|每一?個人|[他她牠]們?|小[^，]{1,2}(?=[都也會很]))/u);
+        if (!who) return lead0 + text;
+        const rest = text.slice(who[0].length);
+        if (/^[的跟和]/u.test(rest) || (!rest.includes('都') && !/^[會很能可要想喜]/u.test(rest))) return text;
+        return `${lead0.replace(/都$/u, '')}${who[0]}${rest.includes('都') ? '' : '都'}${rest}`;
+      }
+      if (lead0.startsWith('我最想')) {
+        // 自己寫了完整的一句才不加開頭；「我的家人」「我媽媽」「我最愛的人」是人，要接在「我最想請」後面
+        const own = /^因為|^我(?:也|很|最|真的?|一定|就)*(?:(?:想(?!念)|要|會|希望)|(?:愛|喜歡)(?!的|[^，]*的人))|^[^因]*我(?:也|很|最)*(?:想|要|會)請/u.test(text);
+        if (own) return text;
+        return (/^(?:[送給帶做買]|自己[^，]*吃)/u.test(text) ? '我最想' : lead0) + text;
+      }
+      return text.includes(place.name) || /^歡迎/u.test(text) ? text : lead0 + text;
+    },
+    openingStem: (place) => `寫開頭：先告訴客人，${place.name}賣什麼。`,
+    eventStem: () => '',
+    endingStem: () => '寫結尾：客人不知道要選哪一種。你想跟客人說什麼？',
+    heartStem: '最後一句：你最想請誰吃？為什麼？',
+    /** 兩種以上都用「希望」時，建議其中一種換成「祝」。 */
+    vary(place, texts) {
+      const hits = texts.map((t, i) => (t.split(/，希望(?=吃的人|大家|[你您]|每)/u).length === 2 ? i : -1)).filter((i) => i >= 0);
+      if (hits.length < 2) return null;
+      return { index: hits[1], stem: `有 ${hits.length} 種都用「希望」。這一種要不要換成「祝」？`, options: [texts[hits[1]].replace(/，希望(?=吃的人|大家|[你您]|每)/u, '，祝')] };
+    },
+  };
+};
+
+const KINDS = { steps, contrast, poem, intro };
 export const patternOf = (studio) => (KINDS[studio.kind] || steps)(studio);

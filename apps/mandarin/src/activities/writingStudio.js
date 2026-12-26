@@ -409,7 +409,7 @@ export function buildWritingStudio(lesson, studio, { onExit }) {
     const submit = () => {
       text.value = tidy(text.value);
       if (hanCount(text.value) < 6) { message.say('再多寫一點，讓別人看得懂。'); text.focus(); return; }
-      const missing = way.missing(place, text.value).map((k) => `「${k}」`);
+      const missing = way.missing(place, text.value, spot).map((k) => `「${k}」`);
       const tip = way.tip(place, text.value) || (missing.length ? `好像還沒寫到${missing.join('和')}。想加就加，不加也可以按「寫好了」。` : '');
       if (tip && !reminded) {
         reminded = true;
