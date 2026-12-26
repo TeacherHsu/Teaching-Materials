@@ -2,6 +2,8 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-26｜Windows｜Codex｜施工中：115BG3H lesson01～12 story 插圖及共用索引
+
 ## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 情境探索四下 1〈一束鮮花〉CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：分支 `feat/situation-4B01-flower`，四幕 19 步、43 張插圖。Claude 產圖，Codex 寫設定與測試，Claude 驗收並修正。細節在 `apps/mandarin/docs/first-person-IMPL-LOG.md`。
