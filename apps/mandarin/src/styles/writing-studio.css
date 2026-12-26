@@ -26,9 +26,9 @@
 
 /* 每一格的顏色 */
 .writing-seg--link { --part: var(--color-warning); --part-dark: var(--text-primary); --part-tint: var(--color-highlight-surface); }
-.writing-seg--see, .writing-seg--think, .writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
-.writing-seg--feel, .writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
-.writing-seg--act, .writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+.writing-seg--see, .writing-seg--look, .writing-seg--think, .writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-seg--feel, .writing-seg--wish, .writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-seg--act, .writing-seg--make, .writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 .writing-parts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .writing-parts__item { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 4px 18px; box-sizing: border-box; font: inherit; font-size: 22px; font-weight: 700; color: var(--part-dark); background: var(--part-tint); border: 2px solid var(--part); border-radius: var(--radius-pill); }
 button.writing-parts__item { cursor: pointer; }
@@ -62,9 +62,9 @@ button.writing-seg { display: inline-flex; align-items: center; gap: 6px; text-a
 /* 寫 */
 .writing-frame { margin: 0; width: 100%; box-sizing: border-box; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--color-warning-surface); font-size: var(--font-size-body); line-height: 2.2; }
 .writing-gap { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); display: inline; margin: 0 4px; padding: 6px 10px; font: inherit; color: var(--part-dark); background: var(--part-tint); border: 0; border-bottom: 3px solid var(--part); border-radius: var(--radius-sm); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.writing-gap.writing-seg--see, .writing-gap.writing-seg--think, .writing-gap.writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
-.writing-gap.writing-seg--feel, .writing-gap.writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
-.writing-gap.writing-seg--act, .writing-gap.writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
+.writing-gap.writing-seg--see, .writing-gap.writing-seg--look, .writing-gap.writing-seg--think, .writing-gap.writing-seg--like { --part: var(--module-blue); --part-dark: var(--module-blue-dark); --part-tint: var(--module-blue-tint); }
+.writing-gap.writing-seg--feel, .writing-gap.writing-seg--wish, .writing-gap.writing-seg--good { --part: var(--module-rose); --part-dark: var(--module-rose-dark); --part-tint: var(--module-rose-tint); }
+.writing-gap.writing-seg--act, .writing-gap.writing-seg--make, .writing-gap.writing-seg--do { --part: var(--module-olive); --part-dark: var(--module-olive-dark); --part-tint: var(--module-olive-tint); }
 span.writing-gap { white-space: nowrap; }
 span.writing-gap svg { vertical-align: -4px; margin-right: 4px; }
 button.writing-gap { cursor: pointer; text-align: left; line-height: 1.5; }

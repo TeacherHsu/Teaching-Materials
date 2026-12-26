@@ -10,6 +10,17 @@
 - **驗證**：掃過公開頁面，沒有連回首頁的連結；GitHub Pages 建置與部署成功。
 - **沒測**：雲端環境連不到正式站，沒有實際看到 404 畫面。
 
+## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 寫作教材第 4 課「寫出心意」：115BG4K04 CF 已核准上線（`feat/writing-studio-lesson04` → main）
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：四下第 4 課新增 `#/lesson/115BG4K04/write`。學生幫小兔子或小熊的攤子寫介紹單，每一種點心是「樣子，怎麼做，希望吃的人……」，寫好一種，圖上多一位客人；再加開頭、結尾和「我最想請……」。
+- **程式**：`src/utils/writingPatterns.js` 新增第四種寫法 `kind: "intro"`。第 1～3 課的行為不變。
+- **核准範圍**：CF 2026-12-26 指示完成後上線，`status` 是 `approved`。要做其他課，先寫成草稿給 CF 看。
+- **改內容**：正本是 `apps/mandarin/tools/writing-studio/115BG4K04.json`，改完跑 `node tools/apply_writing_studio.mjs 115BG4K04 --approve`；沒加 `--approve` 會變回草稿。
+- 原圖與產圖指令在私有區 `~/mandarin-work/115BG4K/writing-studio-art/lesson04/`，檢查腳本是 `checks/walk4.mjs`、`checks/lex4.mjs`。
+- **驗收**：獨立驗收高 1、中 4、低 4 項；高、中與 3 項低都已修，句子規則補了回歸測試（最重要的一項：「我的家人」不會再吃掉「我最想請」）。剩下 1 項低不改：第三種點心寫好時圖先不換，寫完結尾才出現全部客人。修正後沒有再請第二輪獨立驗收。375、768、1280 寬三種支持程度走完，無橫向捲動、主控台錯誤；`verify.mjs` 三組都通過。
+- **沒做**：書寫學習單（第 1～3 課有，第 4 課沒有）。
+- **沒測**：教室 iPad、真實語音、學生試用。
+
 ## 2026-12-25｜家中 Mac｜Claude Code｜狀態：✅ 四小站第 13 批（115BG1H01～05）CF 已核准上線
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：一下第 1～5 課短課文版四小站題目與 40 張插圖。CF 2026-12-25 核准，`status` 都是 `approved`；重跑 `apply_guided_reading.mjs` 時要加 `--approve`。一到四年級下學期 48 課至此全部完成。
