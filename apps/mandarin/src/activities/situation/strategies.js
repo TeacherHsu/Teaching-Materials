@@ -13,7 +13,7 @@ export function chooseStrategy(strategy, index, selected = []) {
 }
 export const predictionReminder = (strategy, index) => `你猜：${strategy.options[index]}`;
 export function storySummary(config, states) {
-  return config.scenes.filter((s,i)=>states[i]?.done && s.questions[0]?.operationType==='summaryCard').map(s=>s.questions[0].options[s.questions[0].answer].replace(/[。！]$/,'')).join('，')+'。';
+  return config.scenes.filter((s,i)=>states[i]?.done).map(s=>config.summaryLast?s.questions.find(q=>q.operationType==='summaryCard'):s.questions[0]).filter(q=>q?.operationType==='summaryCard').map(q=>q.options[q.answer].replace(/[。！]$/,'')).join('，')+'。';
 }
 
 export function mountStrategy({strategy, panel, plane, stage, states, onWords, onDone, focus, assetBase=''}) {
@@ -53,7 +53,8 @@ export function mountStrategy({strategy, panel, plane, stage, states, onWords, o
   const wrong=e=>{if(!e.target.closest('button'))message(strategy.hint);};
   if(strategy.type==='predict'){
     const row=h('div',{class:'fp-card-row'});panel.append(row);
-    strategy.options.forEach((label,i)=>row.append(h('div',{class:'fp-answer-row'},[h('button',{type:'button',class:'fp-button',onclick:()=>choose(i)},label),SpeakButton({text:label})])));
+    const order=strategy.shuffleOptions?seededOrder(strategy.options.length,strategy.id || strategy.prompt):strategy.options.map((_,i)=>i);
+    order.forEach(i=>{const label=strategy.options[i];row.append(h('div',{class:'fp-answer-row'},[h('button',{type:'button',class:'fp-button',onclick:()=>choose(i)},label),SpeakButton({text:label})]));});
   }else{
     const panelRows=[];
     strategy.options.forEach((option,i)=>{

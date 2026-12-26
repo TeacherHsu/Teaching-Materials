@@ -78,14 +78,14 @@ export function mountConfiguredOperation(plane, options, api) {
   const hand=document.createElement('span');hand.className='fp-tongs-hand';hand.textContent='☝';hand.hidden=true;hand.setAttribute('aria-hidden','true');layer.append(hand);
   for(const o of config.objects.filter(o=>o.path)){
     const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');svg.classList.add('fp-trace-route');
-    const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',o.path.map((p,i)=>`${i?'L':'M'}${p[0]} ${p[1]}`).join(' '));svg.append(path);layer.append(svg);
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',o.path.map((p,i)=>`${i?'L':'M'}${p[0]} ${p[1]}`).join(' '));svg.append(path);if(config.traceCurrentOnly)svg.dataset.traceAction=o.action;layer.append(svg);
   }
   let arrowPath;
   if(['dragToTarget','toolGrab'].includes(config.type) || config.objects.some(o=>o.gesture==='dragToTarget')){
     const arrow=document.createElementNS('http://www.w3.org/2000/svg','svg');arrow.classList.add('fp-wood-arrow');arrow.setAttribute('viewBox','0 0 100 100');arrow.setAttribute('preserveAspectRatio','none');arrow.setAttribute('aria-hidden','true');
     arrowPath=document.createElementNS('http://www.w3.org/2000/svg','path');arrow.append(arrowPath);layer.append(arrow);
   }
-  function guide(p){if(config.guide===false)return;if(state.step>=config.steps.length){arrowPath?.setAttribute('d','');return;}const active=selected || config.objects.find(o=>o.action===config.steps[state.step]);const r=config.regions?.[active?.region || 'target'];if(!arrowPath || !r)return;if(!['dragToTarget','toolGrab'].includes(gesture(active || {}))){arrowPath.setAttribute('d','');return;}const x=(r.left+r.right)/2,y=(r.top+r.bottom)/2;arrowPath.setAttribute('d',`M${p.x} ${p.y} L${x} ${y} m-2 -1 L${x} ${y} l-1 -2`);}
+  function guide(p){if(config.guide===false)return;if(state.step>=config.steps.length){arrowPath?.setAttribute('d','');return;}const active=selected || config.objects.find(o=>o.action===config.steps[state.step]);const r=config.regions?.[active?.region || 'target'];if(!arrowPath)return;if(!r){arrowPath.setAttribute('d','');return;}if(!['dragToTarget','toolGrab'].includes(gesture(active || {}))){arrowPath.setAttribute('d','');return;}const x=(r.left+r.right)/2,y=(r.top+r.bottom)/2;arrowPath.setAttribute('d',`M${p.x} ${p.y} L${x} ${y} m-2 -1 L${x} ${y} l-1 -2`);}
   guide(config.objects[0]);
   const cards = ['chooseCard','orderCards'].includes(config.type) ? orderCards(config.initialOrder || config.objects.map((_,i)=>i)) : null;
   const pos=(el,x,y)=>{el.style.left=`${x}%`;el.style.top=`${y}%`;};
@@ -100,6 +100,7 @@ export function mountConfiguredOperation(plane, options, api) {
     status.classList.toggle('fp-operation-complete',api.complete());layer.classList.toggle('fp-operation-complete',api.complete());
     tell(config.prompts?.[state.step] || scene.goal);const group=config.groups?.find(g=>state.step>=g.from && state.step<g.to) || config.groups?.at(-1);counter.textContent=group?`${Math.min(group.to-group.from,Math.max(0,state.step-group.from))}／${group.to-group.from}`:`${state.step}／${config.steps.length}`;
     if(lastStep!==state.step){lastStep=state.step;focus?.(config.focus?.[state.step] ?? config.objects.find(o=>o.action===config.steps[state.step])?.x ?? config.objects[0].x);}
+    if(config.traceCurrentOnly)for(const route of layer.children)if(route.dataset?.traceAction){route.hidden=route.dataset.traceAction!==config.steps[state.step];route.style.display=route.hidden?'none':'';}
     for(const marker of layer.children){if(marker.dataset?.dragGuide)marker.hidden=!['dragToTarget','toolGrab'].includes(gesture(config.objects.find(o=>o.action===config.steps[state.step]) || {})) || api.complete();if(marker.dataset?.region){const cur=config.objects.find(o=>o.action===config.steps[state.step]);/* 只點一下的步驟不顯示放置虛線框，輪到拖曳時才出現。 */marker.hidden=!cur || (cur.hotspot && !['dragToTarget','toolGrab','scoopGesture','tracePath'].includes(gesture(cur))) || marker.dataset.region!==(cur.region || 'target') || api.complete();}}
     guide(config.objects.find(o=>o.action===config.steps[state.step]) || config.objects[0]);
     options.heat?.(config.heat?.[state.step] ?? 1);
@@ -115,7 +116,7 @@ export function mountConfiguredOperation(plane, options, api) {
       if(spec?.intervalGroup)lastActivation.set(spec.intervalGroup,activationTimes.get(action) ?? performance.now());
       // Optional dialogue uses the unlocked source in memory, without an action subtitle.
       if(spec?.sourceSpeech){const text=sourceCaptionText(spec.sourceSpeech,options.sourceText);if(text)speak(text);}
-      changed();
+      selected=null;changed();
       render();
       if(spec?.successCount){
         const number=document.createElement('span');number.className='fp-action-number';number.textContent=spec.successText || String(spec.successCount);number.setAttribute('aria-hidden','true');pos(number,...(spec.destination || [spec.x,spec.y]));layer.append(number);
@@ -200,7 +201,7 @@ export function mountConfiguredOperation(plane, options, api) {
     if(gesture(o)==='dragToTarget'){
       if(targetFor(o,p)){
         if(o.returnOnDrop){selected=null;tell(o.returnOnDrop);}
-        else {commit(o.action);selected=null;}
+        else {selected=null;commit(o.action);}
       }else tell(retryText() || '移到發亮的目標區，再放開。');
     }else if(config.type==='toolGrab'){
       if(gripped && targetFor(gripped,p)){commit(gripped.action);gripped=null;toolReady=false;selected=null;}else tell(retryText() || '先拿工具、選物件，再放到目標區。');
@@ -235,7 +236,7 @@ export function mountConfiguredOperation(plane, options, api) {
     if(gesture(o)==='observe'){observe(o);return;}
     if(gesture(o)==='tracePath'){
       // Keyboard alternative advances one path waypoint per activation.
-      traceProgress++;tell(`沿虛線剪裁（${traceProgress}／${o.path.length}）`);
+      traceProgress++;tell(`${config.tracePrompt || '沿虛線剪裁'}（${traceProgress}／${o.path.length}）`);
       if(traceProgress>=o.path.length){traceProgress=0;commit(o.action);}return;
     }
     if(config.type==='scoopGesture'){commit(config.steps[state.step]);return;}

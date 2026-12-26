@@ -9,6 +9,8 @@ export const isStoryUnit = (lesson, para, n) => !(lesson.excludedUnits || []).so
 export const storyUnitKeys = lesson => lesson.paragraphCounts.flatMap((count,i)=>Array.from({length:count},(_,n)=>n).filter(n=>isStoryUnit(lesson,i+1,n)).map(n=>`${i+1}:${n}`));
 export function validateSituationLesson(lesson) {
   check(lesson.schemaVersion === 1, 'schemaVersion');
+  if(lesson.summaryLast!==undefined)check(typeof lesson.summaryLast==='boolean','summary placement');
+  if(lesson.meter?.preserveReadState!==undefined)check(typeof lesson.meter.preserveReadState==='boolean','preserve read meter');
   if(lesson.summaryCardCount!==undefined)check([2,3].includes(lesson.summaryCardCount),'summary card count');
   check(text(lesson.lessonId) && Number.isInteger(lesson.version), 'identity/version');
   check(/^assets\/[\w/-]+\/$/.test(lesson.assetBase) && !lesson.assetBase.includes('..'), 'local assetBase');
@@ -122,6 +124,9 @@ export function validateSituationLesson(lesson) {
     if(s.operation.groups){let end=0;for(const g of s.operation.groups){check(g.from===end && Number.isInteger(g.to) && g.to>g.from && g.to<=s.operation.steps.length,'operation group');end=g.to;}check(end===s.operation.steps.length,'group coverage');}
     if(s.operation.guide===false)check(s.operation.type==='dragToTarget','unguided drag');
     if(s.art.portraitFrame){const f=s.art.portraitFrame;check(percent(f.left) && percent(f.right) && f.right>f.left && [f.top,f.bottom].every(n=>Number.isFinite(n) && n>=0),'portrait evidence frame');}
+    if(s.art.actStepImages)check(s.art.actStepImages.length===s.operation.steps.length+1 && s.art.actStepImages.every(n=>Number.isInteger(n) && s.art.images[n]),'act step images');
+    for(const o of s.art.stepOverlays || [])check(/^[\w-]+$/.test(o.sprite) && [o.x,o.y,o.width,o.height].every(percent) && o.width>0 && o.height>0 && o.x+o.width<=100 && o.y+o.height<=100 && Number.isInteger(o.fromStep) && Number.isInteger(o.toStep) && o.fromStep>=0 && o.toStep>=o.fromStep && o.toStep<=s.operation.steps.length && o.imageIndices?.length && o.imageIndices.every(i=>Number.isInteger(i) && s.art.images[i]),'step overlay');
+    if(s.operation.traceCurrentOnly!==undefined)check(typeof s.operation.traceCurrentOnly==='boolean','trace visibility');
     if(s.art.stepImages)check(s.art.stepImages.length===s.operation.steps.length+1 && s.art.stepImages.every(n=>Number.isInteger(n) && n>=0 && n<s.art.images.length),'step images');
     if(s.art.resultImage!==undefined)check(Number.isInteger(s.art.resultImage) && s.art.resultImage>=0 && s.art.resultImage<s.art.images.length,'result image');
     if(s.art.resultStartImage!==undefined)check(Number.isInteger(s.art.resultStartImage) && s.art.images[s.art.resultStartImage] && Number.isFinite(s.art.resultDelay) && s.art.resultDelay>0,'result start image');
@@ -172,7 +177,8 @@ export function validateSituationLesson(lesson) {
   return true;
 }
 
-export function meterFor(lesson, scene, step, remembered=false, readRef=null) {
+export function meterFor(lesson, scene, step, remembered=false, readRef=null, readHistory=[]) {
+  if(!readRef && lesson.meter.preserveReadState && readHistory.length){const [para,n]=readHistory.at(-1).split(':').map(Number);readRef={para,n};}
   const event=readRef && lesson.meter.events?.filter(r=>r.para<readRef.para || r.para===readRef.para && r.n<=readRef.n).at(-1);
   const entry=event || (remembered && lesson.meter.read ? lesson.meter.read : scene.meter[Math.min(step,scene.meter.length-1)]);
   return {level:entry.level,sourceLabel:lesson.meter.states[entry.state],label:lesson.meter.labels?.[entry.state] || lesson.meter.states[entry.state],face:lesson.meter.faces?.[entry.state] || '🙂'};

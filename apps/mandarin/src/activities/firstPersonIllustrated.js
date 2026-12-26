@@ -16,8 +16,9 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
   function stateArt(){
     plane.classList.toggle('fp-result-hide-completed',Boolean(art.hideCompletedOnResult && (['read','question'].includes(currentBeat) || currentBeat==='result' && resultReady)));
     if(!art.stepImages && imageOverride===undefined)return;
-    const index=imageOverride ?? (currentBeat==='result' && !resultReady && art.resultStartImage!==undefined ? art.resultStartImage : ((['read','question'].includes(currentBeat) || currentBeat==='result' && resultReady) && art.resultImage!==undefined ? art.resultImage : art.stepImages?.[Math.min(operation.step,art.stepImages.length-1)] ?? 0));
+    const index=(currentBeat==='act' ? art.actStepImages?.[operation.step] : undefined) ?? imageOverride ?? (currentBeat==='result' && !resultReady && art.resultStartImage!==undefined ? art.resultStartImage : ((['read','question'].includes(currentBeat) || currentBeat==='result' && resultReady) && art.resultImage!==undefined ? art.resultImage : art.stepImages?.[Math.min(operation.step,art.stepImages.length-1)] ?? 0));
     shownImageIndex=index;
+    for(const {img,spec} of stepOverlays)img.hidden=operation.step<spec.fromStep || operation.step>spec.toStep || !spec.imageIndices.includes(index);
     images.forEach((img,i)=>{img.style.opacity=i===index?'1':'0';img.style.transition=calm?'none':'opacity .35s ease';});
   }
   let disposed = false, paused = true, frame = 0, previous = 0, pan = art.views[phase.view] ?? .5, target = pan;
@@ -28,6 +29,12 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
     img.onload = () => { if (!disposed) { host.classList.remove('fp-image-failed'); onMode?.('第一人稱・插畫探索'); render(); } };
     img.onerror = () => { if (!disposed && i === 0) { host.classList.add('fp-image-failed'); onMode?.('圖片暫時無法載入，仍可用下方線索讀文與闖關。'); } };
     img.src = base + file; plane.append(img); return img;
+  });
+  // Optional local state patches share the source plane's cover geometry.
+  const stepOverlays=(art.stepOverlays || []).map(spec=>{
+    const img=new Image();img.alt='';img.draggable=false;img.setAttribute('aria-hidden','true');
+    Object.assign(img.style,{position:'absolute',left:`${spec.x}%`,top:`${spec.y}%`,width:`${spec.width}%`,height:`${spec.height}%`,pointerEvents:'none'});
+    img.src=base+'sprites/'+spec.sprite+'.webp';img.hidden=true;plane.append(img);return {img,spec};
   });
   // Sparse expression overlays share their base frame's geometry and opacity.
   // All pixels outside the face/shoulder masks keep the original base image.
@@ -106,7 +113,7 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
       resume(); },
     dispose() {
       disposed = true;viewAnimation?.cancel();clearTimeout(resultArtTimer); wind?.dispose(); interaction.dispose(); cancelAnimationFrame(frame); resize.disconnect(); media.removeEventListener('change', resume); document.removeEventListener('visibilitychange', resume);
-      [...images, ...preloads,...expressionOverlays.map(o=>o.img)].forEach(img => { img.onload = img.onerror = null; img.removeAttribute('src'); }); layer.remove(); host.classList.remove('is-illustrated', 'fp-image-failed','fp-portrait-evidence');host.style.removeProperty('--fp-evidence-backdrop');
+      [...images, ...preloads,...expressionOverlays.map(o=>o.img),...stepOverlays.map(o=>o.img)].forEach(img => { img.onload = img.onerror = null; img.removeAttribute('src'); }); layer.remove(); host.classList.remove('is-illustrated', 'fp-image-failed','fp-portrait-evidence');host.style.removeProperty('--fp-evidence-backdrop');
     },
   };
 }

@@ -2,6 +2,16 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 情境探索四下 1〈一束鮮花〉CF 已核准上線
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：分支 `feat/situation-4B01-flower`，四幕 19 步、43 張插圖。Claude 產圖，Codex 寫設定與測試，Claude 驗收並修正。細節在 `apps/mandarin/docs/first-person-IMPL-LOG.md`。
+- **共用程式**：操作引導線原本會停在上一步的目標，已修，舊課也受惠；窄螢幕動手時，「你猜」與線索提示不再蓋住任務提示。
+- **密文不用重做**：線上 `readings.enc.json` 已含這一課，教室裝置不必重新輸入密碼。
+- **驗收**：三尺寸用滑鼠拖放走完四幕，無錯誤、無橫捲；完工驗證 web 全過。
+- **沒測**：真實語音、教室 iPad、學生試用。
+- **讀音**：CF 指定「覺得」的覺同「決」，已在共用的 `src/utils/speech.js` 修正，全站適用。
+- **下一步**：接 115BG4K12。
+
 ## 2026-12-26｜雲端｜Claude Code｜狀態：✅ 移除教材總覽首頁（CF 決定）
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：CF 決定不要 `/Teaching-Materials/` 這個首頁，自己刪除根目錄 `index.html`（`faf73d3`）。這筆只補紀錄，沒有動其他檔案。

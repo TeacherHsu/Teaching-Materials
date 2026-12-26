@@ -179,7 +179,7 @@ export function FirstPersonPage(lesson) {
     const node = root.querySelector('.fp-mood'); if (!node) return;
     node.hidden=!meterRevealed(scene,state.read);
     if(node.hidden){clear(node);moodLabel='';return;}
-    const m = meterEvent ? {level:meterEvent.level,sourceLabel:config.meter.states[meterEvent.state],label:config.meter.labels?.[meterEvent.state] || config.meter.states[meterEvent.state],face:config.meter.faces?.[meterEvent.state] || '🙂'} : meterFor(config, scene, state.operation.step, remembered, readRef);
+    const m = meterEvent ? {level:meterEvent.level,sourceLabel:config.meter.states[meterEvent.state],label:config.meter.labels?.[meterEvent.state] || config.meter.states[meterEvent.state],face:config.meter.faces?.[meterEvent.state] || '🙂'} : meterFor(config, scene, state.operation.step, remembered, readRef, state.read);
     moodLabel=m.sourceLabel || m.label;
     clear(node); node.dataset.level = String(m.level);node.classList.toggle('fp-status-meter',Boolean(config.meter.title));
     if(config.meter.title || config.meter.caption)node.append(h('span',{class:'fp-mood-caption'},config.meter.title || config.meter.caption));
@@ -311,7 +311,7 @@ export function FirstPersonPage(lesson) {
     if(config.meter.events)updateMood(false,ref);
     if(ref.para===config.meter.read?.para && ref.n===config.meter.read?.n)updateMood(true);
     const controls=[];
-    if(beat==='intro')controls.push(button('略過',()=>{subtitleQueue.forEach(recordRead);subtitleQueue=[];nextSubtitle();}));
+    if(beat==='intro')controls.push(button('略過',()=>{subtitleQueue.forEach(recordRead);if(config.meter.events && subtitleQueue.length)updateMood(false,subtitleQueue.at(-1));subtitleQueue=[];nextSubtitle();}));
     else {
       const autoLabel=()=>playback.automatic?'自動播放：開':'自動播放：關';
       controls.push(button(autoLabel(),()=>{playback.toggle();clearTimeout(subtitleTimer);controls[0].textContent=autoLabel();controls[0].setAttribute('aria-pressed',String(playback.automatic));if(playback.automatic)narrate();else cancelSpeaking();},{'aria-pressed':String(playback.automatic)}));

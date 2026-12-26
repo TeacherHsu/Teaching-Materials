@@ -1,5 +1,78 @@
 # 第一人稱探索實作紀錄（2026-10-22）
 
+## 2026-12-26｜一束鮮花｜115BG4K01｜CF 2026-12-26 試玩核准上線
+
+### 範圍與適切引導
+- 本單覆蓋 git 與交接流程：本輪未執行任何 git 指令，未安裝依賴、未開 Chrome、未修改 HANDOFF.md。分支、commit、push、合併及瀏覽器驗收均由 Claude 接手。
+- 新增 `src/data/situationLessons/115BG4K01.js` 與 `scripts/test-situation-flower.mjs`，本段記錄在 `docs/first-person-IMPL-LOG.md`。沿用 Vite 自動收集，不修改路由、登記表、密文與任何朗讀檔。
+- 原文只從本機指定朗讀來源與正常密碼門後的資料核對；設定僅保存段句索引及 SHA-256 前8碼。未執行 `tools/encrypt_readings.py` 主程式，測試僅以 Python 匯入其 `tokenise`，不寫回任何課文或密文。已用 textutil 讀指定本機官方題本第一課，未將題本或轉檔文字存入 repo。
+- 依設計單完成 19 步（3／7／5／4）；不自編人物姓名、職業、送花原因或後續維持情節。不問學生家庭與衛生習慣，操作提示不使用負面標籤；不加入清潔劑、鐮刀、碎玻璃、蟲、臭味線與搞笑音效。換外衣只拖放乾淨外衣至鏡中人，不畫脫衣。
+- 所有任務提示≤12字，動手無原文字幕；保留點物件→點目標及鍵盤替代、臺灣國語朗讀、滿版 cover、減少動態與取消機制。鏡前工具放在畫面下方層板，避免壓住人物；梳頭與洗臉的局部圖為不可操作背景圖層。
+
+### 四幕句索引與時序
+- `paragraphCounts:[4,5,7,4,6,7,5,7,10]`，共55單位，無排除單位；全文依序恰好覆蓋一次，逐句雜湊與本機來源及現有密文相同。
+- 第1幕「朋友送的花」：intro `1:0–3`（flower-closeup／圖0）→ intro `2:0–4`（room-mess／圖1）→ 接花（room-mess-empty／圖2）→ 聞清香（圖0）→ read `3:0–6`（圖0）→ emotionClue → 欣賞花 → 結果 → read `4:0–3`（圖0）→ 摘要。開場9單位是唯一核准例外；測試寫死 `1:0–2:4`，其他相鄰讀文不放寬8單位限制。intro 明設 hideOperations，接花時才出現花束 sprite，避免與朋友原有花束重影。
+- 第2幕「花瓶和桌子」：找花瓶 → causeEffect → 洗花瓶／裝水／插花 → read `5:0–5`（table-before／圖0，疊上插花花瓶）→ 擦灰塵／收物品／放花瓶 → 結果 → read `6:0–6`（table-after／圖1）→ 原因選擇 → 摘要。髒瓶、乾淨瓶與插花瓶依步序換圖；灰塵完成即移除，桌上物品整疊收進籃子只算一步。
+- 第3幕「屋裡和院子」：predict（room-before／圖0）→ 收雜物／掃地 → read `7:0–4`（room-after／圖1）→ 喝水／看窗外（圖1）→ read `8:0–4`（yard-before／圖2）→ 戴手套清整叢雜草進籃子 → 結果 → read `8:5–6`（yard-after／圖3）→ 原因選擇 → 摘要。雜物整堆、雜草整叢各算一步，並非多次重複計數。
+- 第4幕「鏡中的自己」：intro `9:0–1`（room-after／圖0）→ approach 轉頭看鏡子（起始圖0、完成切圖1）→ read `9:2–4`（mirror-before／圖1）→ 梳頭／洗臉／換外衣 → 結果 → read `9:5–9`（mirror-after／圖2）→ 語詞選擇 → 鎖定式排序 → 摘要。摘要固定在最後，完成後才串成全課大意。
+- `speakers` 完整55格，僅 `9:6–8` 標「他」，其餘空字串；不啟用 scriptTap。
+
+### 量表、策略與官方題號對應
+- 量表標題「他的心情」、主語「他」；四個狀態逐字取自原文。事件固定 `3:6→眼前一亮`、`4:1→美極了`、`8:4→很不滿意`、`9:1→無比舒暢`。第一個事件前 level 0，幕2及幕3前半維持美極了；幕4進場基準仍是很不滿意，讀到指定句才變無比舒暢。
+- 第一幕情緒線索兩正解、一干擾；第二幕因果一正解、一有意義干擾，錯選使用派工指定提示；第三幕預測不判對錯，在 `7:4` 回看。所有策略與題目均帶 refs。預測選項與既有題卡／策略面板依題目 seed 打亂，不把正解固定排左邊。
+- 官方第1題→開場人物描述的閱讀依據；第3題→幕1情緒線索；第2、5題→幕2原因選擇；第5題→幕3原因選擇與幕4事件排序；第4題→幕4語詞題；第6題→前後變化的觀察與摘要整合；第7題不進遊戲；第8題→結尾 review，不計分。此處僅列題號對應，不保存題本原句。
+- 四幕摘要照設計單各三選一，12張縮圖各自對應不同選項；最後一幕排序四格有不同無障礙名稱、填入即停用。摘要正解串接與設計單核定大意都可朗讀。
+
+### 共用程式變更（全部由設定啟用）
+- `src/data/situationLessons/schema.js`、`src/pages/FirstPersonPage.js`：選用 `meter.preserveReadState`，將既有已讀索引交給 meterFor；沒有顯式讀句時，取已讀最後一句對應的事件。原因：動手時原本會回讀 scene.meter，單靠步數無法區分同一步「讀之前／讀之後」，會在欣賞花與清雜草時倒退，或若提前填新狀態又會提前亮燈。未設定的舊課忽略新增的 history 參數，舊值完全相同。
+- `src/activities/firstPersonIllustrated.js`：選用 `art.actStepImages`，只在 act 依實際成功步數切圖，用於轉頭完成後才露臉、換衣完成後才切成果。其他拍仍由 timeline.imageIndex 固定，沒有這欄的舊課仍依原本 override 邏輯。
+- 同檔選用 `art.stepOverlays`：每個局部圖明列 sprite、左上百分比、寬高、步數範圍與適用底圖。圖片直接掛在底圖 plane，與 cover 縮放及位移一致；pointer-events:none、aria-hidden，不生成按鈕或拖放事件，離頁清除圖片來源。梳頭／洗臉圖精確換算原圖 `(815,120,485,530)`，後者取代前者。也用於花瓶狀態、灰塵及雜草，避免重影。
+- `src/activities/situation/operations.js`：選用 `operation.traceCurrentOnly`，只顯示目前步驟的沿線提示，完成即隱藏，未輪到的掃地路線不提前出現；`tracePrompt` 避免清潔操作仍報「剪裁」。舊課沒設欄位時沿用原行為。
+- `src/activities/situation/strategies.js`：選用 `strategy.shuffleOptions` 為預測卡套 seededOrder；`summaryLast:true` 讓大意從每幕 summaryCard 取正解，避免摘要不在 questions[0] 時漏幕。未設定時維持原首題摘要規則。沒有改字幕標亮程式或新增操作型別。
+
+### 素材清單、自看與重生紀錄
+- **全部沿用 Claude 預先提供的圖，未產圖、未改圖、未重生（0次）**。逐張以圖集查看全部43張，並另開 room-before／room-after／mirror-before／mirror-after 原尺寸圖確認連貫。工作用總覽只在 `/tmp/flower-contact-*.jpg`，不入 repo。
+- 場景11張2400×1024：flower-closeup、room-mess、room-mess-empty、table-before、table-after、room-before、room-after、yard-before、yard-after、mirror-before、mirror-after。
+- 透明物件18張320×320：bouquet、vase-dirty、vase-clean、vase-flowers、brush、jug、cloth、dust、table-pile、room-pile、basket、broom、water-glass、glove-hand、weeds、comb、towel、jacket。背景局部圖2張485×530：mirror-combed、mirror-washed。全部物件與局部圖有 alpha；目視邊緣無白框。
+- 摘要12張720×300：summary-friend-flowers／summary-scent／summary-old-vase；summary-vase-table／summary-pour-water／summary-dusty-table；summary-house-yard／summary-drink／summary-window；summary-new-self／summary-mirror／summary-jacket。正解圖與細節圖各有自己的內容，沒有重用同圖配不同文字。
+- 自看：flower-closeup 只有白花與包紙；room-mess／empty 同構圖，朋友由持花變空手且只在這組出現；table-before 中央桌面淨空供 sprite，table-after 有白花；room-before／after 與 mirror-before／after 均可辨識同款藍白花瓶及7朵白花。mirror-before 的房間已整潔，只剩主角髒衣、亂髮與臉部污痕；mirror-after 為同一成人梳洗後。院子前後視角相同；鏡前之前各圖不露主角臉，屋內圓鏡僅空白反光，不畫出主角。
+- 場景合計2,520,340 bytes，sprites（含局部及摘要）960,236 bytes，**43張總計3,480,576 bytes，約3.32MiB**。最大場景245,072 bytes（yard-after）；最大sprite48,838 bytes（summary-window）。符合總量4MB、場景300KB、sprite120KB上限。
+
+### 驗證原始結果
+- `npm run validate`：exit 0；資料驗證與 check-text-leak 通過。
+- 全部 `scripts/test-*.mjs` 以最多4支同時執行，每支原始輸出保留本機 `/tmp/flower-test-results/<檔名>.log`，彙整在 `/tmp/flower-suite-results.json`。
+- `npm run build`：exit 0；Vite 正式建置與 postbuild 過濾通過。既有大chunk與動靜態import警告不視為失敗，未調整專案設定。
+- `npm run check-dist`：exit 0；dist 資料與資產檢查通過。
+
+```text
+flower: 已核對正式密文與本機來源
+PASS flower: 55 units/hash/source, 19 steps (3/7/5/4), timeline, meter, real pointer/click/repeat/cancel/strategy handlers, 140 four-size visibility checks; 43 WebP, 3480576 bytes
+TOTAL 145; PASS 145; FAIL 0
+```
+
+- 本課測試使用實際 handler：逐步 pointer／點選替代、錯放、連點、重入、重複完成、暫停／離頁取消；沿線操作與鍵盤替代、路線完成後移除；情緒／因果錯選重試、完成只回呼一次；預測卡seed順序。四尺寸1366×900、820×1180、375×812、678×771完整熱區邊界、策略上方74%範圍、操作互不重疊、工具避臉／避身體與滿版cover均通過。
+- 額外掛載實際插畫控制器，檢查 act 切圖、兩張局部圖精確百分比／顯示步數／指定底圖／不可操作／離頁清理；舊鞋匠課無新欄位時仍服從原圖索引。meterFor 的舊課結果也逐步比對相同。不是瀏覽器畫面驗收。
+- 密文清單本輪已含本課，因此實際執行正式解密驗證，未略過；測試也保留未收錄時以 Python tokenise 讀本機明碼的分支，會明印「密文尚未收錄，只驗本機明碼」。不輸出密碼或原文；本機／密文一致性以雜湊比對，避免失敗時將原句印進assert差異。
+
+### 未做與 Claude 實玩清單
+- **未做字幕語詞標亮**：檢查現有字幕呈現沒有課次可選標亮欄位；依本單不為此修改共用字幕程式，交 Claude 決定後續。
+- **未做瀏覽器驗收、git提交／推送與 HANDOFF**：依本單交 Claude。沒有更動加密流程、密文或朗讀檔，不需重新輸入密碼來產出本次檔案；實玩仍走正常密碼門。
+- 四尺寸逐拍實玩：先字幕、後動手、結果、讀文、題目；手機無橫捲、字幕與任務不擋操作、喇叭可用且為臺灣國語。測試的幾何檢查不能取代實際介面高度與觸控測試。
+- 第1幕確認兩個intro換圖，接花時只有一束花，朋友空手底圖不重影；接花目標以光圈呈現，請確認「手中」位置是否清楚。接花後聞花才切特寫，兩個靠近動畫、正誤線索與量表時點均正確。
+- 第2幕檢查刷洗換乾淨瓶、裝水、插花、抹布沿線（寬鬆容錯）、整疊物品入籃與放瓶，完成後不殘留引導；中途read仍保留已插花瓶，成果圖不提前。
+- 第3幕確認預測無正誤，整堆雜物一次入籃、掃地、喝水、靠近窗外、手套移草與整叢消失的視覺連貫；院子前後讀文索引正確，清草不把量表退回前一狀態。
+- 第4幕確認臉首次出現於照鏡後，工具在下方層板不壓身體、仍容易觸控；梳頭／洗臉局部圖無接縫且跟隨底圖，換外衣不演出脫衣。語詞題→排序四格鎖定與重排→最後摘要，摘要完成前不出大意。
+- 每幕另確認滑鼠／觸控／Tab+Enter、錯放／取消／連點／重複點、三種動畫設定、暫停／離頁／重玩／重載與已讀回顧；最後review不計分且不引導學生透露家庭或衛生習慣。
+
+### Claude 驗收後修正（與上文不同處以本段為準）
+- 三尺寸（1366×900、820×1180、375×812）以真實滑鼠座標拖放走完四幕，無錯誤、無橫捲、無按鈕被擋。
+- 共用程式：完成一步後先清除選取再重畫引導線；沒有放置區的步驟會清掉舊線。原本線會停在上一步的目標，舊課也受惠。回歸檢查寫在 `test-situation-flower.mjs`。
+- 共用程式：開場按「略過」時，量表會跟到最後一句。窄螢幕動手時，「你猜」與情緒線索提示讓出任務提示的位置。
+- 第1幕量表改成讀到 `3:6` 才出現；花放在朋友兩手之間，接花目標在畫面下方；鏡頭對準朋友。
+- 情緒線索的干擾項由「包花的紙」改為「綠色的葉子」（手機畫面內看不到紙）；花瓶兩個線索點改標在髒污與瓶口。
+- 讀音：CF 試玩指出「覺得」的覺要同「決」。成因是朗讀字串把「得」換成「的」，「覺的」不成詞；已在共用的 `src/utils/speech.js` 修正，全站適用，不必重新加密。
+- 第2幕籃子移到花瓶下方；第3幕水杯放到桌上；結尾標題改短，避免和全課大意重複。
+
 ## 2026-10-23｜阿塱壹古道｜115AG3H09｜續做，待 Claude 四尺寸實玩／提交
 
 ### 修改範圍與適切引導

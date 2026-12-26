@@ -407,6 +407,8 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 .fp-meter-audio{grid-column:2;grid-row:2;align-self:center}
 .fp-page:has(.fp-status-meter) .fp-operation-status{top:112px}
 .fp-status-meter>.fp-meter-clue{top:calc(100% + 4px)}
+/* 窄螢幕動手時，提示條讓出任務提示的位置。 */
+@media(max-width:700px){.fp-page[data-beat="act"]:has(.fp-status-meter) .fp-prediction-reminder{top:164px}.fp-page[data-beat="act"] .fp-status-meter>.fp-meter-clue{display:none}}
 
 /* 劇本舞臺指示僅顯示，朗讀文字由解鎖後的來源另行組成。 */
 .fp-stage-direction { font-size: .82em; font-style: italic; line-height: 1.5; }
