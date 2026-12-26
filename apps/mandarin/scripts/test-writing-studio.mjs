@@ -184,6 +184,62 @@ assert.equal(u.changeOpening('我看到書很亂。', '我發現'), '我發現�
   for (const lead of [hello, small, vote]) for (const typed of [lead, '我', '']) assert.equal(led(lead, typed), '', `${lead}＋${typed}`);
 }
 
+// ── 介紹寫法（名字＋樣子，怎麼做，希望……）：名字和「希望」又打一次不會重複；自己說了祝福誰就照他的 ──
+{
+  const way = patternOf({ kind: 'intro' });
+  const place = { name: '小兔子的攤子' };
+  const spot = { name: '星星米糕', make: ['裡面加了南瓜'] };
+  const make = (one) => way.build(place, { look: '黃黃的', make: '裡面有南瓜', wish: '天天開心', link: '希望', ...one }, spot);
+  const [A, B, C] = ['星星米糕黃黃的', '裡面有南瓜', '希望吃的人天天開心'];
+  assert.equal(make({}), `${A}，${B}，${C}。`);
+  assert.equal(make({ link: '祝' }), `${A}，${B}，祝吃的人天天開心。`);
+  for (const typed of ['星星米糕黃黃的', '米糕黃黃的。', '它黃黃的', '這個米糕黃黃的', '星星米糕，黃黃的', '星星米糕它黃黃的']) assert.equal(make({ look: typed }), `${A}，${B}，${C}。`, typed);
+  for (const typed of ['它裡面有南瓜', '這裡面有南瓜', '星星米糕裡面有南瓜，']) assert.equal(make({ make: typed }), `${A}，${B}，${C}。`, typed);
+  for (const typed of ['希望吃的人天天開心', '祝吃的人天天開心', '我希望吃的人天天開心', '希望天天開心！']) assert.equal(make({ wish: typed }), `${A}，${B}，${C}。`, typed);
+  for (const [typed, want] of [['大家天天開心', '希望大家天天開心'], ['希望你喜歡', '希望你喜歡'], ['每個人都長高', '希望每個人都長高'], ['每天都開心', '希望吃的人每天都開心'], ['代表身體健康', '代表身體健康'], ['吃了會長高', '希望吃了會長高'], ['祝福滿滿', '希望吃的人祝福滿滿'], ['希望我的朋友開心', '希望我的朋友開心']]) assert.equal(make({ wish: typed }), `${A}，${B}，${want}。`, typed);
+  for (const [typed, want] of [['這是黃色的', '是黃色的'], ['它的樣子像星星', '的樣子像星星'], ['這樣的形狀很特別', '這樣的形狀很特別'], ['米糕店裡最亮的', '米糕店裡最亮的'], ['這裡很亮', '這裡很亮']]) assert.equal(way.clean(place, 'look', typed, spot), want, typed);
+  for (const typed of ['星星米糕', '它', '。']) assert.ok(u.hanCount(way.clean(place, 'look', typed, spot)) < 2, `「${typed}」等於沒寫`);
+  for (const typed of ['希望', '希望吃的人', '祝']) assert.ok(u.hanCount(way.clean(place, 'wish', typed, spot)) < 2, `「${typed}」等於沒寫`);
+  // 一格裡寫了兩、三段會幫他分好；已經寫好的格子不會被蓋掉
+  const refill = (part, typed, answers = {}) => way.spread(place, part, way.clean(place, part, typed, spot, answers), spot, answers);
+  assert.deepEqual(refill('look', '星星米糕黃黃的，用南瓜做的，希望大家開心'), { look: '黃黃的', make: '用南瓜做的', wish: '大家開心' });
+  assert.deepEqual(refill('look', '黃黃的，像星星，裡面有南瓜'), { look: '黃黃的，像星星', make: '裡面有南瓜' });
+  assert.deepEqual(refill('look', '黃黃的希望大家開心'), { look: '黃黃的', wish: '大家開心' }, '用說的沒有標點，也分得開');
+  assert.deepEqual(refill('look', '黃黃的，希望大家開心', { wish: '快快長高' }), { look: '黃黃的，希望大家開心' }, '寧可多留，也不蓋掉');
+  assert.deepEqual(refill('make', '黃黃的，用南瓜做的，祝你快樂', { look: '黃黃的' }), { make: '用南瓜做的', wish: '你快樂' });
+  assert.deepEqual(refill('wish', '裡面有南瓜，希望大家開心', { look: '黃黃的', make: '用蒸的' }), { make: '用蒸的，裡面有南瓜', wish: '大家開心' });
+  assert.deepEqual(refill('wish', '星星米糕黃黃的，用蒸的，希望大家開心', { look: '黃黃的', make: '用蒸的' }), { wish: '大家開心' });
+  for (const typed of ['很有希望的樣子', '像包子一樣', '像加了糖的雲']) assert.deepEqual(refill('look', typed), { look: typed }, typed);
+  // 點子怎麼點，都排成：樣子、怎麼做、心意
+  const add = (before, ...taps) => taps.reduce((text, [part, idea]) => way.addIdea(place, text, part, idea, spot), before);
+  const [a, b, c] = [['look', '黃黃的'], ['make', '裡面加了南瓜'], ['wish', '長高']];
+  for (const order of [[a, b, c], [a, c, b], [b, a, c], [b, c, a], [c, a, b], [c, b, a]]) assert.equal(add('', ...order), '星星米糕黃黃的，裡面加了南瓜，希望吃的人長高');
+  assert.equal(add('星星米糕', a), '星星米糕黃黃的');
+  assert.equal(add('星星米糕很好吃。', b, c), '星星米糕很好吃，裡面加了南瓜，希望吃的人長高');
+  assert.equal(add('星星米糕黃黃的，希望', c), '星星米糕黃黃的，希望吃的人長高');
+  assert.equal(add('希望大家開心', a), '星星米糕黃黃的，希望大家開心');
+  assert.equal(add('星星米糕黃黃的', c, ['wish', '開心']), '星星米糕黃黃的，希望吃的人長高，也希望吃的人開心');
+  for (const [typed, want] of [['我喜歡吃', ['星星米糕', '樣子', '怎麼做', '心意']], ['米糕黃黃的', ['怎麼做', '心意']], ['星星米糕黃黃的，用南瓜做的', ['心意']], ['星星米糕黃黃的，用南瓜做的，祝大家快樂', []]]) assert.deepEqual(way.missing(place, typed, spot), want, typed);
+  assert.equal(way.tidy('星星米糕黃黃的\n裡面有南瓜'), '星星米糕黃黃的，裡面有南瓜');
+  const texts = [make({}), make({ wish: '大家開心' }), make({ link: '祝' })];
+  assert.deepEqual([way.vary(place, texts).index, way.vary(place, texts).options], [1, [`${A}，${B}，祝大家開心。`]]);
+  assert.equal(way.vary(place, texts.slice(1)), null, '只有一種用「希望」不提醒');
+  const led = (lead, typed) => { const fit = way.fitLead(place, lead, typed); return u.hanCount(fit) < 2 ? '' : u.endSentence(way.withLead(place, lead, fit)); };
+  const [open, any, invite] = ['小兔子的攤子賣三種米點心，', '無論你選哪一種，都', '我最想請'];
+  for (const [typed, want] of [['都是新口味', `${open}都是新口味。`], ['三種米點心都很好吃', `${open}都很好吃。`], ['小兔子的攤子賣三種米點心，都是新口味', `${open}都是新口味。`], ['歡迎來到小兔子的攤子！', '歡迎來到小兔子的攤子！'], ['小兔子的攤子有三種點心', '小兔子的攤子有三種點心。'], [open, '']]) assert.equal(led(open, typed), want, typed);
+  for (const typed of ['很好吃', '都很好吃', '無論你選哪一種，都很好吃', '無論你選哪一種都很好吃']) assert.equal(led(any, typed), `${any}很好吃。`, typed);
+  for (const [typed, want] of [['不管選什麼都好吃', '不管選什麼都好吃。'], ['大家都會喜歡', '無論你選哪一種，大家都會喜歡。'], ['你會喜歡', '無論你選哪一種，你都會喜歡。'], ['小兔子都很開心', '無論你選哪一種，小兔子都很開心。'], ['你的肚子會飽飽的', '你的肚子會飽飽的。']]) assert.equal(led(any, typed), want, typed);
+  for (const typed of ['老師吃', '我最想請老師吃', '我想請老師吃', '請老師吃']) assert.equal(led(invite, typed), '我最想請老師吃。', typed);
+  for (const [typed, want] of [['送給老師', '我最想送給老師。'], ['我想送給老師', '我最想送給老師。'], ['我自己吃', '我最想自己吃。'], ['我的朋友吃', '我最想請我的朋友吃。']]) assert.equal(led(invite, typed), want, typed);
+  // 「我的家人」是人，不是完整的一句：開頭的「我最想請」不能不見
+  for (const typed of ['我的家人', '我媽媽', '我最愛的人', '我想念的奶奶', '我的老師，因為老師很照顧我', '媽媽，因為我想請她休息']) assert.equal(led(invite, typed), `我最想請${typed}。`, typed);
+  assert.equal(led(invite, '我自己，因為我很餓'), '我最想請自己，因為我很餓。');
+  for (const typed of ['我會請全班一起吃', '如果可以，我想請校長']) assert.equal(led(invite, typed), `${typed}。`, typed);
+  // 心意寫了兩小句，前半句不搬到「怎麼做」
+  for (const typed of ['天天開心，希望大家健康', '身體健康，也祝你快樂']) assert.deepEqual(way.spread(place, 'wish', typed, spot, { make: '用南瓜做的', link: '希望' }), { wish: typed });
+  assert.ok(!way.addIdea(place, '星星米糕是', 'make', '是用米漿做的', { ...spot, make: ['是用米漿做的'] }).includes('是是'));
+}
+
 // ── 存檔：依學生代碼與課次分開；作品只進自己的 key，不進會同步的學習紀錄 ──
 setStudentCode('A01');
 u.saveDraft('X01', { ...u.newDraft(), step: 'spots' });
@@ -220,26 +276,27 @@ for (const { lesson_id: id, writing_studio: s, words } of lessons) {
   const way = patternOf(s);
   const contrast = s.kind === 'contrast';
   const poem = s.kind === 'poem';
+  const intro = s.kind === 'intro';
   const parts = s.parts.map((p) => p.key);
-  assert.deepEqual(parts, { contrast: ['think', 'do'], poem: ['do', 'like', 'good'] }[s.kind] || ['see', 'feel', 'act']);
+  assert.deepEqual(parts, { contrast: ['think', 'do'], poem: ['do', 'like', 'good'], intro: ['look', 'make', 'wish'] }[s.kind] || ['see', 'feel', 'act']);
   s.model.asks.forEach((q) => assert.ok(s.model.sentence.some((seg) => seg.part === q.part), `${id} 示範句裡找不到「${q.part}」`));
   const { options, result, first, second, why } = s.model.join;
   assert.equal(result, `${first}，${options[0]}${second.replace(/^他/u, '')}。`, '接好的句子要等於題目加正解');
   options.slice(1).forEach((o) => assert.ok(why[o], `${id} 「${o}」沒有說明`));
-  if (!contrast && !poem) {
+  if (!contrast && !poem && !intro) {
     assert.equal(s.order.length, 3);
     s.order.forEach((o) => assert.equal(o.options[0], o.answer, '正解放第一個，出題時才打散'));
   }
   assert.ok(s.places.length >= 2, '要讓學生真的有得選');
   for (const place of s.places) {
     assert.equal(place.spots.length, 3);
-    if (contrast || poem) {
+    if (contrast || poem || intro) {
       assert.equal(place.stages.length, 5, '開頭、三句、結局各一張');
       assert.equal(place.alts.length, 5);
       place.stages.forEach(image);
     }
-    if (poem) {
-      assert.ok(place.spots.every((x) => x.name) && !place.gifts && !place.event, '小詩沒有小東西，也沒有事件');
+    if (poem || intro) {
+      assert.ok(place.spots.every((x) => x.name) && !place.gifts && !place.event, '小詩和介紹單沒有小東西，也沒有事件');
     } else if (contrast) {
       assert.equal(new Set(place.spots.map((x) => x.when)).size, 3, '三句的時間要不同');
       assert.ok(place.opening.lead.includes(place.a) && place.opening.lead.includes(place.b), '開頭要寫出兩個朋友的願望');
@@ -262,8 +319,8 @@ for (const { lesson_id: id, writing_studio: s, words } of lessons) {
         const combos = parts.reduce((all, part) => all.flatMap((one) => spot[part].map((card) => ({ ...one, [part]: u.fill(card, gift) }))), [{}]);
         for (const one of combos) for (const link of s.links) {
           const text = way.line(way.build(place, { ...one, link }, spot), spot);
-          assert.ok(!/[{}]|，，|。。|undefined|我看到我|覺得覺得|於是於是|卻卻|可是可是|像像|我我/u.test(text), text);
-          assert.deepEqual(way.missing(place, text), contrast || poem ? [] : way.missing(place, text), text);
+          assert.ok(!/[{}]|，，|。。|undefined|我看到我|覺得覺得|於是於是|卻卻|可是可是|像像|我我|希望希望|吃的人吃的人/u.test(text), text);
+          assert.deepEqual(way.missing(place, text, spot), contrast || poem || intro ? [] : way.missing(place, text), text);
         }
       }
       const text = u.fill([place.event || '', ...place.titles].join(''), gift);
@@ -272,6 +329,6 @@ for (const { lesson_id: id, writing_studio: s, words } of lessons) {
   }
   // 稱讚「課文學過的詞」一定要真的是這一課教過的詞
   assert.ok(!s.lesson_words.includes('不搭'), '「不搭」是我們的白話解釋，不是課文語詞');
-  if (contrast || poem) s.lesson_words.forEach((w) => assert.ok(taught.includes(w), `${id} 「${w}」不是這一課的語詞`));
+  if (contrast || poem || intro) s.lesson_words.forEach((w) => assert.ok(taught.includes(w), `${id} 「${w}」不是這一課的語詞`));
 }
 console.log(`✅ 寫出改變：${lessons.length} 課的資料、組句、鷹架與存檔都正確`);
