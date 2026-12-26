@@ -24,9 +24,8 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
-          cache: "npm"
-          cache-dependency-path: apps/mandarin/package-lock.json
+          # 24 是 runner 內建版本，不用下載。不開 npm 快取：只有 15 個套件，查快取比直接裝還慢。
+          node-version: "24"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
