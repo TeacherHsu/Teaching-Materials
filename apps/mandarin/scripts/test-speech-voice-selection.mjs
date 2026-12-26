@@ -71,6 +71,12 @@ assert.equal(
   '課次專屬 overrides 應優先於全域替代表',
 );
 assert.equal(applySpeechOverrides('普通句子'), '普通句子', '沒有替代規則時應原樣輸出');
+// 「覺得」的覺同「決」（2026-12-26 CF 指定）；課文朗讀字串的「得」已換成「的」。
+assert.equal(applySpeechOverrides('他覺的很美，也覺得很香'), '他決的很美，也決的很香', '「覺得」應念 ㄐㄩㄝˊ');
+assert.equal(applySpeechOverrides('覺得'), '決的', '句首的「覺得」也要替代');
+for (const kept of ['睡覺的時候', '睡覺得早一點', '午覺的時間', '睡不著覺的人', '感覺得到', '視覺的效果', '直覺的準確']) {
+  assert.equal(applySpeechOverrides(kept), kept, `「${kept}」不應被「覺得」規則改到`);
+}
 
 console.log('PASS (2/3): 讀音替代表（TTS 替代字）套用邏輯正確，課次專屬優先於全域表。');
 

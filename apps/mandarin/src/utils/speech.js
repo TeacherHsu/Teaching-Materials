@@ -199,7 +199,14 @@ export function applySpeechOverrides(text, localOverrides = []) {
   for (const [key, value] of Object.entries(globalOverrides)) {
     if (result.includes(key)) result = result.split(key).join(value);
   }
-  return result;
+  return fixJueDe(result);
+}
+
+// 「覺得」的覺念 ㄐㄩㄝˊ，同「決」（2026-12-26 CF 指定）。課文朗讀字串把輕聲「得」
+// 換成「的」，「覺的」不成詞，語音會念成 ㄐㄧㄠˋ。睡覺、午覺、睡不著覺，以及感覺、
+// 視覺這類本來就念對的詞不動。不用 lookbehind：舊版 iPad 的 Safari 不支援。
+function fixJueDe(text) {
+  return text.replace(/(^|[^睡午著感視聽觸嗅味知直發察])覺[得的]/g, '$1決的');
 }
 
 // ---- 朗讀 ----
