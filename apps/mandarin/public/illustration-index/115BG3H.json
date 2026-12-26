@@ -107,7 +107,38 @@
           "sha256": "488432adddfceb1fc72b0d76be6a676b3a970b07418ef3f5363540d9772b1c8b"
         }
       },
-      "story": {}
+      "story": {
+        "洗蘋果": {
+          "image": "assets/115BG3H/lesson01/story/scene-11.webp",
+          "sha256": "6899cf226fc7db75484212c2098fdf593208a12f3c5c7f5ad92454bb5b818253",
+          "description": "洗蘋果"
+        },
+        "摺衣服": {
+          "image": "assets/115BG3H/lesson01/story/scene-12.webp",
+          "sha256": "d7a18cf93bd061ed2e6b6d01ddd42db4cd87c884d6ca1f5e60f03c2151ff5d9a",
+          "description": "摺衣服"
+        },
+        "書架排書": {
+          "image": "assets/115BG3H/lesson01/story/scene-13.webp",
+          "sha256": "ea1e1b44638d791b4ac904670ed4847995b7dc11ba39070c0e7e209a7dbae0b9",
+          "description": "書架排書"
+        },
+        "樹下悄悄話": {
+          "image": "assets/115BG3H/lesson01/story/scene-14.webp",
+          "sha256": "327334a073513870ab9c46b811ea7f4160fc6ddc0568e874128cd05a5230d8c3",
+          "description": "樹下悄悄話"
+        },
+        "電影院低語": {
+          "image": "assets/115BG3H/lesson01/story/scene-15.webp",
+          "sha256": "991cd2877d1f9040855c7ab4dab367cc12d9e4f71d2d896638ec99bbf2e39249",
+          "description": "電影院低語"
+        },
+        "討論禮物": {
+          "image": "assets/115BG3H/lesson01/story/scene-16.webp",
+          "sha256": "c37ffa69e43bf5b133dc9fa999aadaf187a7374f9756831ed7b1a463257ad6f2",
+          "description": "討論禮物"
+        }
+      }
     },
     {
       "lesson": "lesson02",
@@ -210,6 +241,31 @@
           "image": "assets/115BG3H/lesson02/story/scene-03.webp",
           "sha256": "5b8c1a06b2cf7cd3bafe8bc8ac470af70a2f6a549121ecd4a116412b104f8975",
           "description": "師長觀察孩子的毛筆練習"
+        },
+        "貓跑動": {
+          "image": "assets/115BG3H/lesson02/story/scene-11.webp",
+          "sha256": "63e2712884df41ee54e9cd267ec776b21cdc4aa86a46db0e47fdd02a6e075893",
+          "description": "貓跑動"
+        },
+        "男孩拋球": {
+          "image": "assets/115BG3H/lesson02/story/scene-12.webp",
+          "sha256": "8dd9e035728ce8a6d7c91e57e027e10692ec47c06f07285ce6af5d0d7ee080b1",
+          "description": "男孩拋球"
+        },
+        "蝴蝶飛舞": {
+          "image": "assets/115BG3H/lesson02/story/scene-13.webp",
+          "sha256": "9e7d3714dcdaefd37e9c24f48b9b2968b1495824a50c8b8d2ff7ed391f8e0ad7",
+          "description": "蝴蝶飛舞"
+        },
+        "相同玩具車": {
+          "image": "assets/115BG3H/lesson02/story/scene-15.webp",
+          "sha256": "80c8dba0a7857f2f09cddf1dc5e6679616d2fb31eb0e3048bdf434626788e0a6",
+          "description": "相同玩具車"
+        },
+        "相同紅書包": {
+          "image": "assets/115BG3H/lesson02/story/scene-16.webp",
+          "sha256": "507ede2d8cb0af42be8c1c5e392d68292a9d55c177fe48e0e2235faab805fe90",
+          "description": "相同紅書包"
         }
       }
     },
@@ -318,6 +374,36 @@
           "image": "assets/115BG3H/lesson03/story/scene-03.webp",
           "sha256": "c16fbf3403173525960642916db3621a429062a6e2b67887733891527e37f328",
           "description": "女孩騎乘三輪腳踏車"
+        },
+        "捧腹大笑": {
+          "image": "assets/115BG3H/lesson03/story/scene-11.webp",
+          "sha256": "05236b5e4680dbaf939b177b72f061264250f70deee704a8b191976e0281d921",
+          "description": "捧腹大笑"
+        },
+        "冷得發抖": {
+          "image": "assets/115BG3H/lesson03/story/scene-12.webp",
+          "sha256": "e2bdf467ed26ad67705bddaa8a612b0ba890828b28db7a0144e3309c61ce665e",
+          "description": "冷得發抖"
+        },
+        "巨大蛋糕": {
+          "image": "assets/115BG3H/lesson03/story/scene-13.webp",
+          "sha256": "d471f2d019c8f6a9ebe0dc1a19c0cf3787f267eba91758ea1aa49499509dd3a4",
+          "description": "巨大蛋糕"
+        },
+        "獨自玩火車": {
+          "image": "assets/115BG3H/lesson03/story/scene-14.webp",
+          "sha256": "150ab6f9a7db0a30e5dbe1ba408608308131fb9f3909067f798dba9ef427d5cf",
+          "description": "獨自玩火車"
+        },
+        "獨自堆積木": {
+          "image": "assets/115BG3H/lesson03/story/scene-15.webp",
+          "sha256": "9cb8129d81a95c85842955a3bee2be11017881dffd69bca644f267c2ee2f964e",
+          "description": "獨自堆積木"
+        },
+        "看漫畫": {
+          "image": "assets/115BG3H/lesson03/story/scene-16.webp",
+          "sha256": "bdd239f878e818256f1a0c5d0cff2efddeb1c481a11a3a2455f87cc58c82485e",
+          "description": "看漫畫"
         }
       }
     },
@@ -430,6 +516,21 @@
           "image": "assets/115BG3H/lesson04/story/scene-03.webp",
           "sha256": "b55e99873752a34679063afb4fa707c3cbf947eb7dacdfeb01b2afc46b8ff98a",
           "description": "夜間銀色河景"
+        },
+        "白兔": {
+          "image": "assets/115BG3H/lesson04/story/scene-13.webp",
+          "sha256": "979f006298203cc6db2789b232287e1738878bb03a908e5bfa43bda177ac2637",
+          "description": "白兔"
+        },
+        "霧中小船": {
+          "image": "assets/115BG3H/lesson04/story/scene-15.webp",
+          "sha256": "d01533e26d8cc64c56e1a357b880efb768e9ee5436b811560431a2308d0244d4",
+          "description": "霧中小船"
+        },
+        "霧中行走": {
+          "image": "assets/115BG3H/lesson04/story/scene-16.webp",
+          "sha256": "dae0279c862835ca1a37e4e37e261b2dacd0a368187c7af18810edfb5f60cb28",
+          "description": "霧中行走"
         }
       }
     },
@@ -526,6 +627,26 @@
           "image": "assets/115BG3H/lesson05/story/scene-03.webp",
           "sha256": "34a0174a0074985e3c7882c8aa1bafaa40cdd481238686999b2f38fafb825387",
           "description": "家人一起品茶"
+        },
+        "繪本書店": {
+          "image": "assets/115BG3H/lesson05/story/scene-11.webp",
+          "sha256": "5c0e9e981034bfa84824563b5ea31731e98b8953971978bb96003fb4e7d6ba16",
+          "description": "繪本書店"
+        },
+        "麵包店": {
+          "image": "assets/115BG3H/lesson05/story/scene-12.webp",
+          "sha256": "0ceda5aa6601560b31450629ce6a5f5b919442c121a84faa489e9be249d89bbb",
+          "description": "麵包店"
+        },
+        "玫瑰園": {
+          "image": "assets/115BG3H/lesson05/story/scene-13.webp",
+          "sha256": "1c218b673eb328c0a7a6458419264aad495698d24ea54e3b5161a83bbb78a392",
+          "description": "玫瑰園"
+        },
+        "彩虹": {
+          "image": "assets/115BG3H/lesson05/story/scene-15.webp",
+          "sha256": "0df05e9a0f34a8da39151c9008a22cbe0f8ee589cd1a760d2ace8b68a8a129b4",
+          "description": "彩虹"
         }
       }
     },
@@ -630,6 +751,31 @@
           "image": "assets/115BG3H/lesson06/story/scene-03.webp",
           "sha256": "2f518ee9a7365a0585465518931c512d5d288274733fc31669014bb16dc346b0",
           "description": "遊客觀察泥火山"
+        },
+        "湖中帆船": {
+          "image": "assets/115BG3H/lesson06/story/scene-11.webp",
+          "sha256": "16948f0aae3f23bce06c1690c0806adaea8d00f0a0c4a9112e1ee6fda441f31a",
+          "description": "湖中帆船"
+        },
+        "懷中小貓": {
+          "image": "assets/115BG3H/lesson06/story/scene-12.webp",
+          "sha256": "1fa87a4a0aba07aed719285a10850b4a04fc10902e789c664013e11119bebed6",
+          "description": "懷中小貓"
+        },
+        "跟隨老師": {
+          "image": "assets/115BG3H/lesson06/story/scene-13.webp",
+          "sha256": "c95981dc9f9916ea226b5efa0e3b4a5f15bbca960fac6d143575379a3155f480",
+          "description": "跟隨老師"
+        },
+        "小狗跳躍": {
+          "image": "assets/115BG3H/lesson06/story/scene-14.webp",
+          "sha256": "a8d596b5a86f054e8f59cf0709f0c9ee3e9a3726c2f8f1402029107f8e2313e1",
+          "description": "小狗跳躍"
+        },
+        "魚躍出水": {
+          "image": "assets/115BG3H/lesson06/story/scene-15.webp",
+          "sha256": "5eaf80242c7e39de4719bce15f05d6db40215ac7df7243029612182a883e7788",
+          "description": "魚躍出水"
         }
       }
     },
@@ -703,7 +849,33 @@
           "sha256": "c6bd55c6e45aeac26fb855bae45ab2e38ce74f3dde9ea142fc8769ed3572283a"
         }
       },
-      "story": {}
+      "story": {
+        "打呵欠": {
+          "image": "assets/115BG3H/lesson07/story/scene-11.webp",
+          "sha256": "40453a7c33be581f881071f96ddd62b90b5b96fe1fb6ebb595cbc553aeae3f71",
+          "description": "打呵欠"
+        },
+        "掩嘴笑": {
+          "image": "assets/115BG3H/lesson07/story/scene-12.webp",
+          "sha256": "5ba2fb4ee675c7bc8cf933c597af85691c9261c885827de6bc09372a5ae89583",
+          "description": "掩嘴笑"
+        },
+        "吃餅乾": {
+          "image": "assets/115BG3H/lesson07/story/scene-13.webp",
+          "sha256": "025978b6f86f0f3cdc90e660ecf3d170d3a08d27a01fe1578d498cfa07c094b7",
+          "description": "吃餅乾"
+        },
+        "打破花盆": {
+          "image": "assets/115BG3H/lesson07/story/scene-14.webp",
+          "sha256": "9e8a9fa8336cdaef495cfe1ae2b31e702c62c1cb992476b20b3d42e300b59e4e",
+          "description": "打破花盆"
+        },
+        "打翻顏料": {
+          "image": "assets/115BG3H/lesson07/story/scene-16.webp",
+          "sha256": "9ce56788c466c30b5ab6e798cc664e2715b26605b6ff28d82cbc4c4447e3f7ac",
+          "description": "打翻顏料"
+        }
+      }
     },
     {
       "lesson": "lesson08",
@@ -775,7 +947,38 @@
           "sha256": "0062ff83d02088afd5a36244c9f010d94e8b58dd1c580267d9d0f973c03c1b6d"
         }
       },
-      "story": {}
+      "story": {
+        "澆花": {
+          "image": "assets/115BG3H/lesson08/story/scene-11.webp",
+          "sha256": "6d89ea2c202ee50c1a3b3f31ff9b38d10a0b76a12925a1b25a99b005f7e6ffa6",
+          "description": "澆花"
+        },
+        "觀察昆蟲": {
+          "image": "assets/115BG3H/lesson08/story/scene-12.webp",
+          "sha256": "4f39c92cfd1e3c1bad40f86d52d8e6ba71974899dd95368cad482ba4e7e1d572",
+          "description": "觀察昆蟲"
+        },
+        "畫貓": {
+          "image": "assets/115BG3H/lesson08/story/scene-13.webp",
+          "sha256": "e5c324e8af9b426da5dde1aa0316fe919fd78b47a1b26ca196b0ad2507bef471",
+          "description": "畫貓"
+        },
+        "賽跑準備": {
+          "image": "assets/115BG3H/lesson08/story/scene-14.webp",
+          "sha256": "8e83d70c32f9aa3bed88e88fd263b07409e224e8be64b43b53660383682b7519",
+          "description": "賽跑準備"
+        },
+        "沙漏計時": {
+          "image": "assets/115BG3H/lesson08/story/scene-15.webp",
+          "sha256": "f33c6cbf12457e7627ecebdeac6e7e1d371018656bdc94da6075c72300aa2f3e",
+          "description": "沙漏計時"
+        },
+        "等待火箭升空": {
+          "image": "assets/115BG3H/lesson08/story/scene-16.webp",
+          "sha256": "bc1845b104d826506ea7d686b7f3896e61d457afd806f3417dc91fb2cc1765e9",
+          "description": "等待火箭升空"
+        }
+      }
     },
     {
       "lesson": "lesson09",
@@ -855,7 +1058,38 @@
           "sha256": "f622d69a9b97b7a0d6510deccf8ed696c4c18d81aa750325151bc025c61ec563"
         }
       },
-      "story": {}
+      "story": {
+        "老鼠舉重": {
+          "image": "assets/115BG3H/lesson09/story/scene-11.webp",
+          "sha256": "f712fd875614b4cbfaad1c6c1428b6eb16f1b4c748fc13f3e47732c0d6486b9b",
+          "description": "老鼠舉重"
+        },
+        "小貓嚇跑大狗": {
+          "image": "assets/115BG3H/lesson09/story/scene-12.webp",
+          "sha256": "c59891e6581aac5d477e08e5ac7f90f99bee262af248c04081179402d9c22dd9",
+          "description": "小貓嚇跑大狗"
+        },
+        "舉不起羽毛": {
+          "image": "assets/115BG3H/lesson09/story/scene-13.webp",
+          "sha256": "6901eb15a51da103a0f0882937fdde0b8a19a8e1fedebd16c21da2c7b95fcc68",
+          "description": "舉不起羽毛"
+        },
+        "騎車上學": {
+          "image": "assets/115BG3H/lesson09/story/scene-14.webp",
+          "sha256": "546dec66be981f62308de1ffba5d1ec12113e355a67ec915d78dc714cb5b6044",
+          "description": "騎車上學"
+        },
+        "遛狗": {
+          "image": "assets/115BG3H/lesson09/story/scene-15.webp",
+          "sha256": "38a37cd38278580e3feb31daf0f754e39c1ee1499676fb997e14788dda3cccc2",
+          "description": "遛狗"
+        },
+        "雨水澆花": {
+          "image": "assets/115BG3H/lesson09/story/scene-16.webp",
+          "sha256": "7ed344fa3439b9fb4ad8611e0c9dc887de218f3ff27db912775abd49b6ffc102",
+          "description": "雨水澆花"
+        }
+      }
     },
     {
       "lesson": "lesson10",
@@ -923,7 +1157,38 @@
           "sha256": "70e165339b404c118958c2f3af36d37dba28f75cd5d88bee883a8b21d2cc0b39"
         }
       },
-      "story": {}
+      "story": {
+        "狗看骨頭": {
+          "image": "assets/115BG3H/lesson10/story/scene-11.webp",
+          "sha256": "9dead65752d9ebcc702e158cce8503410451d4c14a5b677ee123b747ba8af89c",
+          "description": "狗看骨頭"
+        },
+        "聞花香": {
+          "image": "assets/115BG3H/lesson10/story/scene-12.webp",
+          "sha256": "5fb0ee3edf0972b08ae1580091dffe1fd99e1d4900e6e546e210b4cc54e58460",
+          "description": "聞花香"
+        },
+        "吃三明治": {
+          "image": "assets/115BG3H/lesson10/story/scene-13.webp",
+          "sha256": "f01b74836bf021d8d188bd690f8f7a8038df37d729fe027c2c1a45b9fe6d0783",
+          "description": "吃三明治"
+        },
+        "看魔術": {
+          "image": "assets/115BG3H/lesson10/story/scene-14.webp",
+          "sha256": "d8fbb1a4590127edf054b8c5417138702a3138f8a9e35b967b96564836a9aee2",
+          "description": "看魔術"
+        },
+        "看恐龍骨架": {
+          "image": "assets/115BG3H/lesson10/story/scene-15.webp",
+          "sha256": "7a4cc361d5920b1b52ac76759abfc909bc0dd355f2887cb96a701f88eca5023b",
+          "description": "看恐龍骨架"
+        },
+        "看雜耍": {
+          "image": "assets/115BG3H/lesson10/story/scene-16.webp",
+          "sha256": "e312013b9eb20f2555116d7fc96da7c6fe7dc2fd7e9012d7b0159f62f2c57f30",
+          "description": "看雜耍"
+        }
+      }
     },
     {
       "lesson": "lesson11",
@@ -995,7 +1260,38 @@
           "sha256": "edd031a61c3aaecacece278adb9351b7deaa7480925ba11547ea807cde24857b"
         }
       },
-      "story": {}
+      "story": {
+        "雨天出門": {
+          "image": "assets/115BG3H/lesson11/story/scene-11.webp",
+          "sha256": "a21a8bba348bbde2c72d1a74596eaae9555ab34eaa76b38a41084c1ae405115f",
+          "description": "雨天出門"
+        },
+        "晴天撐傘": {
+          "image": "assets/115BG3H/lesson11/story/scene-12.webp",
+          "sha256": "b3b64a67eb70f98859f4b81027c01a7348c6c95dc63381c62ef658cbe894bb28",
+          "description": "晴天撐傘"
+        },
+        "小狗躲雷": {
+          "image": "assets/115BG3H/lesson11/story/scene-13.webp",
+          "sha256": "466a4854bf5b0fcab5343d73d623ffb4cd1c7f5db77c7802922a56cc5d1d6585",
+          "description": "小狗躲雷"
+        },
+        "泡泡消失": {
+          "image": "assets/115BG3H/lesson11/story/scene-14.webp",
+          "sha256": "3b25d00c011a2f535e85c75ceea5541528da52de7867e652e4052f20a1aa3d43",
+          "description": "泡泡消失"
+        },
+        "空帽子": {
+          "image": "assets/115BG3H/lesson11/story/scene-15.webp",
+          "sha256": "133a19b5044dfe283c208fe9fbd2a6fef6ff4f509cb1bcc72985d023e44d1cc6",
+          "description": "空帽子"
+        },
+        "冰融化": {
+          "image": "assets/115BG3H/lesson11/story/scene-16.webp",
+          "sha256": "a0e0560e0d3acd96d0c67b3fb3f8d7f1b09a8e2479acba28c44367e41faaf20d",
+          "description": "冰融化"
+        }
+      }
     },
     {
       "lesson": "lesson12",
@@ -1075,7 +1371,33 @@
           "sha256": "e1e3784e2015cdcc01c78aea4d5e2f86bc827597549d5033d29de439f690daa5"
         }
       },
-      "story": {}
+      "story": {
+        "開檯燈": {
+          "image": "assets/115BG3H/lesson12/story/scene-11.webp",
+          "sha256": "c9cd1be66ff96de82fdd9c76b7a6e040bc5dc736977160f6b1f172b8253a9146",
+          "description": "開檯燈"
+        },
+        "吹泡泡": {
+          "image": "assets/115BG3H/lesson12/story/scene-12.webp",
+          "sha256": "5e8f126303d5e9dfaccbe578e5d0a4b310caf9e8266ad453c48a7af10b0ae715",
+          "description": "吹泡泡"
+        },
+        "拍手小狗跳": {
+          "image": "assets/115BG3H/lesson12/story/scene-13.webp",
+          "sha256": "7933cd023485bbf16a4a58a468c35419cc13782f5aab9b084ef4d8f229c1d531",
+          "description": "拍手小狗跳"
+        },
+        "故事書城堡": {
+          "image": "assets/115BG3H/lesson12/story/scene-14.webp",
+          "sha256": "8943f96794a2115506462b8080c0f5e91a8d5c2426085f56a70a3efece913d04",
+          "description": "故事書城堡"
+        },
+        "騎鯨魚飛行": {
+          "image": "assets/115BG3H/lesson12/story/scene-15.webp",
+          "sha256": "3422d7eea5211535261e5303ce7fe1f570a934b86548b985a2670c8185a45f0f",
+          "description": "騎鯨魚飛行"
+        }
+      }
     }
   ]
 }

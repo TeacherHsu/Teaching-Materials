@@ -2,7 +2,10 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
-## 2026-12-26｜Windows｜Codex｜施工中：115BG3H lesson01～12 story 插圖及共用索引
+## 2026-12-26｜Windows｜Codex｜✅ 三下 1～12 課圖像引導造句共用圖
+<!-- AUTO-RESUME: none -->
+- 三下 72 個情境沿用 9 張圖庫圖，另納入 6 張核准樣張插圖與 57 張本批 Codex OAuth 插圖。查 [三下共用索引](apps/mandarin/public/illustration-index/115BG3H.json) 的 story 欄與 scene-11～16。保留既有課文圖號，可依情境名稱及雜湊取圖。全是無字 AI 插圖，無需更動匯入資料。
+- 圖庫驗證 546 張通過，validate、build、check-dist、check-assets 通過。無教室密碼略過課文檢查。146 支網站測試 137 支通過，4 支缺教室密碼，3 支 Windows 路徑重複磁碟代號，2 支 Vite 無法解析 /index.js。這次僅增加三下圖片和索引。
 
 ## 2026-12-26｜家中 Mac｜Claude Code｜狀態：✅ 情境探索四下 1〈一束鮮花〉CF 已核准上線
 <!-- AUTO-RESUME: none -->
