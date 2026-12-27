@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜三下10〈飛行員和小王子〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG3H10` 情境探索，劇本課，四幕 15 步、34 張圖，點小王子聽台詞。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **共用程式**：新增選用設定 `operation.traceDark`（淺色畫紙上的描線改深色），其他課不受影響。
+- **驗證**：`verify.mjs` 三組與 `test-situation-pilot.mjs` 通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做三下 2 的情境探索。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜三下11〈畫龍點睛〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG3H11` 情境探索，四幕 15 步、30 張圖。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
