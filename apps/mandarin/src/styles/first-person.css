@@ -87,6 +87,10 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 @media(prefers-reduced-motion:reduce) { .fp-page:not(.fp-motion-on) * { animation:none!important; transition:none!important; scroll-behavior:auto!important;
 } }
 
+/* 閃光的燈號：一秒閃一次、明暗漸變，遠低於每秒三次的安全界線；減少動態時固定亮著。 */
+.fp-overlay-blink { animation:fp-overlay-blink 1s ease-in-out infinite; }
+@keyframes fp-overlay-blink { 0%,45% { opacity:1; } 60%,85% { opacity:.25; } 100% { opacity:1; } }
+
 /* 目標只保留細環；文字與操作留在畫面邊緣。 */
 .fp-marker--target { border:2px solid #fff1c1; box-shadow:0 0 0 8px #fff1c125,0 0 22px #fff1c140; }
 .fp-marker--offscreen { background:#fff7e8; color:#54371e; font-size:28px; }
