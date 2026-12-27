@@ -92,6 +92,7 @@ export function validateSituationLesson(lesson) {
       if(spot.imageIndices)check(spot.imageIndices.every(i=>Number.isInteger(i) && s.art.images[i]),'speaker image visibility');
     }
     if(s.operation.traceDark!==undefined)check(typeof s.operation.traceDark==='boolean','trace dark');
+    if(s.operation.dropDark!==undefined)check(typeof s.operation.dropDark==='boolean','drop dark');
     if(s.operation.hideOnResult!==undefined)check(typeof s.operation.hideOnResult==='boolean','result operation visibility');
     for(const [view,scale] of Object.entries(s.art.viewScales || {}))check(s.art.views[view]!==undefined && Number.isFinite(scale) && scale>=1 && scale<=1.5,'view cover scale');
     for(const value of Object.values(s.art.views))check(Number.isFinite(value) && value>=0 && value<=1,'view focus');
