@@ -46,6 +46,7 @@ export function validateSituationLesson(lesson) {
   }
   check(lesson.meter?.states?.length > 0 && lesson.meter.states.every(text), 'meter terms');
   for(const key of ['title','subject'])if(lesson.meter[key]!==undefined)check(text(lesson.meter[key]),`meter ${key}`);
+  if(lesson.meter.subjects!==undefined)check(text(lesson.meter.title) && lesson.meter.subjects.length===lesson.meter.states.length && lesson.meter.subjects.every(text),'meter subjects');
   if(lesson.meter.labels)check(lesson.meter.stateEvidence && lesson.meter.labels.length===lesson.meter.states.length && lesson.meter.labels.every(text),'meter display labels');
   for(const key of ['enter','return','character','context','safety'])check(text(lesson.ui?.[key]), `ui ${key}`);
   check(lesson.speakers || text(lesson.ui.speaker),'speaker configuration');

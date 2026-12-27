@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下11〈蜘蛛救蛋〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG2H11` 情境探索，四幕 16 步、28 張圖，學生當小蜘蛛救寶貝蛋。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **共用程式**：量表新增選用設定 `meter.subjects`（每個心情屬於哪個人物，標題跟著換），其他課沒有設定，不受影響。
+- **驗證**：`test-situation-spider.mjs` 通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。`verify.mjs` web 160、games 8、import 1 全部通過。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做四下 10 的情境探索。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下2〈小水滴愛上探險〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG2H02` 情境探索，四幕 15 步、25 張圖，學生帶著小水滴波波探險。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
