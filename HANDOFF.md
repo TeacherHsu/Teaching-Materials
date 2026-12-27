@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜三下11〈畫龍點睛〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG3H11` 情境探索，四幕 15 步、30 張圖。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **共用程式**：策略題後直接接操作時，鏡頭會移回該步位置（`FirstPersonPage.js`）；`meterRevealAt` 可指向量表的第一個事件句（`schema.js`）。
+- **驗證**：`verify.mjs` web 156、games 8、import 1，全部通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做三下 10 的情境探索。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下5〈笑容回來了〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG2H05` 情境探索，四幕 14 步、28 張圖，沒有改共用程式。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。

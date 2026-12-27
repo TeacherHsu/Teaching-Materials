@@ -231,6 +231,8 @@ export function FirstPersonPage(lesson) {
     } else if(value==='act') {
       if(operationComplete(scene,state.operation) || scene.timeline?.[timelineIndex]?.untilStep<=state.operation.step) finishBeat(value);
       else if(scene.beats.act.demo && state.operation.step===0) world?.startDemo();
+      // 策略題會把鏡頭移到線索上；接著操作時要移回這一步的位置，手機直式才看得到物件。
+      if(scene.timeline?.[timelineIndex-1]?.kind==='strategy' && !scene.art.focus){const x=scene.operation.focus?.[state.operation.step];if(beat==='act' && x!==undefined)world?.focusPoint(x);}
     } else if(value==='result') {
       for(const strategy of scene.strategies || [])if(strategy.type==='predict' && strategy.revealOnResult && predictions[strategy.id]!==undefined){
         root.querySelector('.fp-prediction-reminder')?.remove();
