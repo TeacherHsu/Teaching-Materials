@@ -167,25 +167,25 @@ function renderMuteButton() {
   return btn;
 }
 
-function mount(pageEl) {
+function mount(pageEl, footerOptions) {
   clear(app);
   app.appendChild(renderHeader());
   app.appendChild(VoiceWarningBanner());
   // header／footer 不能包在 main 裡（axe：landmark-*-is-top-level）
   app.appendChild(renderPresentExit());
   app.appendChild(h('main', { id: 'main-content' }, [pageEl]));
-  app.appendChild(SiteFooter());
+  app.appendChild(SiteFooter(footerOptions));
 }
 
 route(/^\/$/, async () => {
   const courseIndex = await loadCourseIndex();
-  mount(HomePage(courseIndex));
+  mount(HomePage(courseIndex), { designCredit: true });
 });
 
 route(/^\/grade\/(?<grade>[^/]+)$/, async ({ grade }) => {
   setLastGrade(grade);   // 教師設定頁回去時要回到這一冊
   const courseIndex = await loadCourseIndex();
-  mount(GradePage(courseIndex, grade));
+  mount(GradePage(courseIndex, grade), { designCredit: true });
 });
 
 // 單一冊別頁（首頁一冊一個按鈕，例如 #/grade/1/115BG1H）
@@ -193,7 +193,7 @@ route(/^\/grade\/(?<grade>[^/]+)\/(?<volume>[^/]+)$/, async ({ grade, volume }) 
   setLastGrade(grade);
   setLastVolume(volume);
   const courseIndex = await loadCourseIndex();
-  mount(GradePage(courseIndex, grade, volume));
+  mount(GradePage(courseIndex, grade, volume), { designCredit: true });
 });
 
 route(/^\/lesson\/(?<lessonId>[^/]+)$/, async ({ lessonId }) => {
@@ -203,7 +203,7 @@ route(/^\/lesson\/(?<lessonId>[^/]+)$/, async ({ lessonId }) => {
     mount(h('div', { class: 'container' }, h('div', { class: 'missing-content' }, '找不到這一課的資料。')));
     return;
   }
-  mount(LessonDashboard(lesson));
+  mount(LessonDashboard(lesson), { designCredit: true });
 });
 
 // 不分冊的錯題複習已停用（同一台平板跨年級共用），舊連結導回首頁。

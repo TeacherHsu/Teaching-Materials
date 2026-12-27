@@ -12,14 +12,23 @@ const FOOTER_LINES = [
 
 /**
  * 全站共用頁尾，掛在每個頁面最下方。
+ * designCredit：加註網站設計概念來源，只用在首頁、各冊頁、各課首頁（CF 2026-12-27）。
  * @returns {HTMLElement}
  */
-export function SiteFooter() {
+export function SiteFooter({ designCredit = false } = {}) {
   return h(
     'footer',
     { class: 'site-footer' },
     [
       ...FOOTER_LINES.map((line) => h('p', { class: 'site-footer__line' }, line)),
+      designCredit && h('p', { class: 'site-footer__links' }, [
+        // 說明文字和連結分開，窄螢幕會在冒號後換行，不會拆開姓名
+        h('span', { class: 'site-footer__credit-label' }, '網站設計概念來源：'),
+        h('a', { href: 'https://xiulin-mandarin-2026.web.app/', target: '_blank', rel: 'noopener noreferrer' }, [
+          '胡志翔老師',
+          h('span', { class: 'visually-hidden' }, '（另開新視窗）'),
+        ]),
+      ]),
       // 給其他老師的操作指引、完整的版權與資料來源（CF 2026-10-04）
       h('p', { class: 'site-footer__links' }, [
         h('a', { href: '#/guide' }, '教師操作指引'),

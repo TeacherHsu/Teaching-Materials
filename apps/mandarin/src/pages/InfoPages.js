@@ -130,7 +130,7 @@ export function CreditsPage(courseIndex) {
       h('ul', {}, [
         ['花蓮胡志翔老師', 'https://xiulin-mandarin-2026.web.app/'],
         ['雄老師', 'https://gsyan888.github.io/html5_fun/'],
-        ['米克師', 'https://spedmix.pages.dev/'],
+        ['米克師', 'https://spedmix.com/'],
         ['特工365', 'https://www.facebook.com/share/1CFCnVnori/'],
         ['特教老師的好點子', 'https://www.facebook.com/share/1CSoxLQ7Yg/'],
         ['特殊教育多媒體教材交流社團', 'https://facebook.com/groups/1494494560599892/'],
