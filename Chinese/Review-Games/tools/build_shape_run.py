@@ -73,6 +73,9 @@ EXCLUDE_WRONG = {
 # 四下（2026-12-10）：地名（四川、三峽）、機構名（太空總署）不出題
 EXCLUDE_WORD = {'江秀真', '海倫‧凱勒', '東京晴空塔®', '四川', '三峽', '太空總署'}
 
+# 母版選單最下方的設計概念來源（CF 2026-12-27）；母版少了它就不產生任何年級
+CREDIT_LINK = 'href="https://spedmix.com/"'
+
 DATA_RE = re.compile(r'const DATA = (\[.*?\]);\n', re.S)
 
 
@@ -134,6 +137,8 @@ def main():
         sys.exit(f'找不到簡編本詞庫 {LEXICON}：無法剔除「換字仍成詞」的選項，請在有 mandarin-work 的電腦執行。')
     lexicon = set(json.loads(LEXICON.read_text(encoding='utf-8'))['words'])
     master = (GAMES / f'Shape-Run-{MASTER}' / 'index.html').read_text(encoding='utf-8')
+    if CREDIT_LINK not in master:
+        sys.exit(f'母版 Shape-Run-{MASTER} 缺少米克師的設計來源標註，請補回後再產生。')
     bad = False
     for code in GRADES:
         data = build(code, lexicon)

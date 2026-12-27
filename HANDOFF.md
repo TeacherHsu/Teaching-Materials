@@ -5,6 +5,7 @@
 ## 2026-12-27｜Mac｜Claude｜🟡 待 CF 核准上線｜加註設計概念來源
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：形似字跑酷 19 頁的選單最下方加註「米克師（spedmix.com）」；課文樂園首頁、各冊頁、各課首頁的頁尾加註「胡志翔老師」並連到原網站。「版權與資料來源」頁的米克師連結改成新網址 `spedmix.com`（舊網址會自動轉過去）。
+- **以後自動加註**：規則寫進 `apps/mandarin/AGENTS.md`；新增 `test-design-credits.mjs`，漏標就不通過；跑酷母版少了標註時，`build_shape_run.py` 會停止產生。
 - **共用程式**：`SiteFooter` 新增 `designCredit`，只有上面三種頁面會開。跑酷只改母版 G6A，再用 `build_shape_run.py` 同步。
 - **驗證**：`verify.mjs` web、games、import 全部通過；用 375 與 1180 寬度看過跑酷頁，用 375 寬度看過課文樂園頁尾。
 - **下一步**：CF 核准後合併到 main。
