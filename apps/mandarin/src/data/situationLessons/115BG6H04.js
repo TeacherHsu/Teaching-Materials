@@ -1166,7 +1166,7 @@ export default {
           },
           {
             "action": "road-target",
-            "label": "把物件移到這裡",
+            "label": "第一個線索格",
             "x": 45,
             "y": 38,
             "width": 4,
@@ -1202,7 +1202,7 @@ export default {
           },
           {
             "action": "fruit-target",
-            "label": "把物件移到這裡",
+            "label": "第二個線索格",
             "x": 55,
             "y": 38,
             "width": 4,

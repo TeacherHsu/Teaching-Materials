@@ -41,7 +41,7 @@
 
 ## 老鞋匠擴充（2026-10-22）
 
-- 第七種共用型別 `tracePath`：物件提供 `path:[[x,y],…]` 與 `tolerance`（來源圖百分比）。按住工具沿線走，稀疏 pointer move 以小段重採樣；可沿直線快速掃過，不能抄捷徑穿過折線。錯線／取消不完成，鍵盤每次 Enter 推進一個節點。完成後可用分離的皮革 sprite 呈現切下結果。
+- 第七種共用型別 `tracePath`：物件提供 `path:[[x,y],…]` 與 `tolerance`（來源圖百分比）。按住工具沿線走，稀疏 pointer move 以小段重採樣；可沿直線快速掃過，不能抄捷徑穿過折線。錯線／取消不完成；單點物件或鍵盤 Enter 每次推進一個節點，次數和拖曳進度分開記。完成後可用分離的皮革 sprite 呈現切下結果。
 - 同幕多種手勢：`object.gesture` 可為 `tap/observe/dragToTarget/tracePath`；不填沿用幕的 type。`fromStep/toStep` 控制物件可見與可用的步驟，`passive` 是不可操作的圖層，`hotspot` 是無文字光暈，`region` 選擇 `operation.regions` 裡的目標。拖放仍有選物件→點目標的鍵盤替代。
 - `operation.prompts` 每步一行任務；`focus` 每步水平對焦百分比，包含重新開啟設定／提示後的恢復。多次收集可共用一個對焦，避免任意收集順序讓剩餘物件出框。`silentObserve:true` 只切換狀態圖，不在動手拍加文字氣泡。
 - `art.stepImages` 的長度為 steps+1，值為 `art.images` 的索引。每步切換狀態圖，不把完成物件留成重複的 sprite。`resultImage` 在結果拍切換；`resultDelay` 毫秒讓完成狀態先停留（例如先看桌上禮物），再切結果；`resultView` 可指定同時轉到另一個 `art.views`。`resultZoom:false` 保留結果拍正常 cover 尺度，避免尚未看清的禮物先被讀文鏡頭裁掉。離頁清除結果計時器；減少動態時不淡入。
@@ -63,7 +63,7 @@
 四種策略為 `predict`、`emotionClue`、`causeEffect`、`summaryCard`，只由課次設定啟用。本輪僅〈存根〉使用，兩舊課繼續使用既有四拍，不增加策略或題目。
 
 - `scene.strategies`：`id/type/prompt/options/refs/hint`。`refs` 必須包含解密資料段號 `para`、零起算句號 `sentences`、SHA-256 前8碼 `sha`；選擇式預測外，每個場景選項亦帶自己的 `refs`。
-- `predict`：2–3個字串選項，必含「我不確定」，禁止 `answer`；`revealAt:{para,n}` 必須位於依據內。在揭曉句顯示 `你猜的是：○○，課文怎麼說？`，不計正誤或獎勵。
+- `predict`：2–3個字串選項，必含「我不確定」，禁止 `answer`；`revealAt:{para,n}` 必須位於依據內。在揭曉句顯示 `剛才你猜：○○`（窄提示卡，文字要短），到摘要題收起，不計正誤或獎勵。
 - `emotionClue`：`answer` 為1–2個正確選項索引；選項帶 `label/x/y/refs`，`states` 指向量表既有原文詞。其他人物可用 `words` 與 `meterTarget`，正常解鎖時逐字核對其指定原句，不新增布大爺的量表狀態。點錯使用「再看看他的臉／動作」，可繼續找。
 - `causeEffect`：同樣使用場景選項及 `answer`，`result:[x,y]` 是結果位置，`explanation` 是改寫的因果回饋。點中後發亮並在相同插畫座標畫柔和曲線，不自動跳走，按繼續後前進；答錯可再試。
 - `summaryCard`：放在 `questions`，`type` 與 `operationType` 均設為此值，恰好三個 `options`、`summaryImages`、`why`、一個正解索引及原句 `refs`；取代原題。圖片明確指定本幕場景或本地 `sprites/*.webp`。錯因指出細節與重點差別。最後用已完成各幕的正確選卡串成一句，保留朗讀。它沿用題卡進度、錯因與重玩，不另加題。

@@ -880,7 +880,7 @@ export default {
           },
           {
             "action": "scoop-target",
-            "label": "把物件移到這裡",
+            "label": "小水瓶",
             "x": 50,
             "y": 80,
             "width": 4,
@@ -1036,7 +1036,7 @@ export default {
           },
           {
             "action": "show-target",
-            "label": "把物件移到這裡",
+            "label": "母親面前",
             "x": 50,
             "y": 55,
             "width": 4,
@@ -1625,7 +1625,7 @@ export default {
           },
           {
             "action": "give-target",
-            "label": "把物件移到這裡",
+            "label": "母親面前",
             "x": 50,
             "y": 55,
             "width": 4,
@@ -2332,7 +2332,7 @@ export default {
           },
           {
             "action": "compare-target",
-            "label": "把物件移到這裡",
+            "label": "「太」字旁邊",
             "x": 45.1,
             "y": 42,
             "width": 4,

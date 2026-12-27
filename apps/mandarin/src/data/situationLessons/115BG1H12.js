@@ -746,7 +746,7 @@ export default {
           },
           {
             "action": "book-target",
-            "label": "把物件移到這裡",
+            "label": "千千的手",
             "x": 45,
             "y": 57,
             "width": 4,
@@ -782,7 +782,7 @@ export default {
           },
           {
             "action": "wolf-target",
-            "label": "把物件移到這裡",
+            "label": "亮亮的手",
             "x": 55,
             "y": 40,
             "width": 4,

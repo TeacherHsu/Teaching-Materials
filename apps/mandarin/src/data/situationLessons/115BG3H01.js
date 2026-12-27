@@ -274,7 +274,7 @@ export default {
           },
           {
             "action": "measure-target",
-            "label": "把物件移到這裡",
+            "label": "男孩身旁",
             "x": 53,
             "y": 78,
             "width": 4,
@@ -961,7 +961,7 @@ export default {
           },
           {
             "action": "hold-target",
-            "label": "把物件移到這裡",
+            "label": "紙上",
             "x": 50,
             "y": 42,
             "width": 4,
@@ -2336,7 +2336,7 @@ export default {
           "stem": "照事情發生的經過排一排",
           "options": [
             "牆上出現大字",
-            "跟父親學字",
+            "父親答應教他寫字",
             "筆拔不起來",
             "父親稱讚他"
           ],

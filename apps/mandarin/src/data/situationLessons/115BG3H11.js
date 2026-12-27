@@ -1762,7 +1762,7 @@ export default {
           },
           {
             "action": "dot1-target",
-            "label": "把物件移到這裡",
+            "label": "金龍的眼睛",
             "x": 30.7,
             "y": 41.4,
             "width": 4,
@@ -1798,7 +1798,7 @@ export default {
           },
           {
             "action": "dot2-target",
-            "label": "把物件移到這裡",
+            "label": "綠龍的眼睛",
             "x": 69.9,
             "y": 41.4,
             "width": 4,
@@ -2081,7 +2081,7 @@ export default {
           "id": "dragon-order",
           "type": "order",
           "operationType": "orderCards",
-          "stem": "照故事的經過排一排",
+          "stem": "把畫龍的經過排一排",
           "options": [
             "畫好四條龍",
             "大家為了眼珠吵起來",

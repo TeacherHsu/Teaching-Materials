@@ -959,7 +959,7 @@ export default {
           },
           {
             "action": "fly-target",
-            "label": "把物件移到這裡",
+            "label": "西方的天空",
             "x": 50,
             "y": 45,
             "width": 4,
@@ -1638,7 +1638,7 @@ export default {
           },
           {
             "action": "pass-target",
-            "label": "把物件移到這裡",
+            "label": "大柱子中間",
             "x": 59,
             "y": 48,
             "width": 4,
@@ -1656,7 +1656,7 @@ export default {
           },
           {
             "action": "take-target",
-            "label": "把物件移到這裡",
+            "label": "身體前面",
             "x": 50,
             "y": 66,
             "width": 4,

@@ -207,7 +207,9 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 @keyframes fp-object-float { 50% {margin-top:-3px; filter:drop-shadow(0 0 14px #ffe682) drop-shadow(0 0 4px #fff8d0) drop-shadow(0 4px 6px #2a1d1080);} }
 @media(max-width:600px) { .fp-page .fp-topbar { gap:4px; } .fp-mood { width:148px; } .fp-controls { gap:4px; } .fp-cinema { flex-wrap:wrap; } .fp-cinema p {font-size:22px;} .fp-card-row .fp-button {font-size:22px;} }
 
-.fp-page .fp-topbar>span { width:54px; }
+.fp-page .fp-topbar>span { width:66px; white-space:nowrap; }
+.fp-page .fp-topbar>span>b { font-weight:inherit; }
+@media(max-width:600px) { .fp-page .fp-topbar>span>b { display:none; } }
 .fp-page .fp-operation-status { width:320px; }
 .fp-page .fp-operation-status>span { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; }
 .fp-page .fp-cinema { max-height:96px; }
@@ -487,3 +489,7 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 .fp-page .fp-tap-cue-below::after{top:calc(100% + 8px)}
 /* 有直書疊字的幕：預測提醒移到字的右側，不蓋住字、量表與任務提示。 */
 .fp-page:has(.fp-source-label:not([hidden])) .fp-prediction-reminder{top:190px;right:8px;left:auto;width:min(33vw,216px);height:auto;max-height:120px}
+
+/* 文字選項可以直接點，和圖上標記連動。 */
+.fp-strategy-panel .fp-strategy-option{min-height:44px;margin:4px 0;padding:6px 14px;font-size:22px}
+.fp-strategy-panel .fp-strategy-option.fp-strategy-hit{box-shadow:0 0 0 3px #d7b867;background:#ffe9a4;color:#463523}

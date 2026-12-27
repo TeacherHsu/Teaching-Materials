@@ -296,7 +296,7 @@ export default {
           },
           {
             "action": "stand-target",
-            "label": "把物件移到這裡",
+            "label": "下面的燈箱",
             "x": 50,
             "y": 61.6,
             "width": 4,
@@ -1946,7 +1946,7 @@ export default {
             0
           ],
           "hint": "時間到了，大家在哪裡？",
-          "explanation": "時間到了，大家都安全的到對面，他很開心。",
+          "explanation": "時間到了，大家都平安走到對面，他很開心。",
           "refs": [
             {
               "para": 3,

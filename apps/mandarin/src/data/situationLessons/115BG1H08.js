@@ -265,7 +265,7 @@ export default {
           },
           {
             "action": "give-target",
-            "label": "把物件移到這裡",
+            "label": "大光的手",
             "x": 42,
             "y": 70,
             "width": 4,
@@ -1291,7 +1291,7 @@ export default {
           },
           {
             "action": "give-target",
-            "label": "把物件移到這裡",
+            "label": "大光的手",
             "x": 50,
             "y": 57,
             "width": 4,
@@ -1842,7 +1842,7 @@ export default {
           },
           {
             "action": "put-target",
-            "label": "把物件移到這裡",
+            "label": "兩個人中間",
             "x": 54.5,
             "y": 57,
             "width": 4,
