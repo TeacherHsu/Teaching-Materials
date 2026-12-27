@@ -6,7 +6,9 @@ export function moodFor(act, step, remembered = false) {
 }
 export const subtitlePlan = scene => scene.clues.flatMap(c => c.refs || []);
 // Hide a source-backed progress label until its evidence has actually been read.
-export const meterRevealed = (scene, read = []) => !scene.meterRevealAt || read.includes(`${scene.meterRevealAt.para}:${scene.meterRevealAt.n}`);
+const seen = (at, read) => read.includes(`${at.para}:${at.n}`);
+// meterHideAt：故事後段沒有再寫心情時，讀到那一句就收起量表，避免停在過時的心情。
+export const meterRevealed = (scene, read = []) => (!scene.meterRevealAt || seen(scene.meterRevealAt, read)) && !(scene.meterHideAt && seen(scene.meterHideAt, read));
 
 export const beatLines = refs => refs.flatMap(ref => ref.sentences.map(n => ({para:ref.para,n})));
 export const subtitleDuration = text => Math.max(2500, [...text].length * 180);
