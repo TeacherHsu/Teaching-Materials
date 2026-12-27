@@ -310,6 +310,9 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 .fp-trace-route path { fill:none;stroke:#fff4ce;stroke-width:.3;stroke-dasharray:.7 .55;filter:drop-shadow(0 1px 2px #432); }
 /* 淺色畫紙上的描線改用深色（operation.traceDark），白線會看不見。 */
 .fp-trace-dark path { stroke:#b4531f;stroke-width:.42;filter:drop-shadow(0 0 1px #fff8); }
+/* 淺色背景（雲、沙地）上的拖放：放置框和引導線改深色，並加白邊，樹幹這類深色背景上也看得見。 */
+.fp-drop-dark .fp-generic-target,.fp-drop-dark .fp-drop-target { border-color:#b4531f;box-shadow:0 0 0 3px #fffc,inset 0 0 0 3px #fffc; }
+.fp-drop-dark .fp-wood-arrow path { stroke:#b4531f;stroke-width:.42;opacity:1;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff); }
 .fp-operation-complete .fp-trace-route { display:none; }
 .fp-generic-operation .fp-object[hidden] { display:none; }
 

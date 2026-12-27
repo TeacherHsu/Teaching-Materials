@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下2〈小水滴愛上探險〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG2H02` 情境探索，四幕 15 步、25 張圖，學生帶著小水滴波波探險。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **共用程式**：新增選用設定 `operation.dropDark`（淺色背景上的放置框和引導線改深色加白邊），其他課沒有設定，不受影響。
+- **驗證**：`verify.mjs` 三組與 `test-situation-waterdrop.mjs` 通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做二下 11 的情境探索。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜三下2〈還差一點〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG3H02` 情境探索，四幕 18 步、42 張圖，學生當王獻之練字。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
