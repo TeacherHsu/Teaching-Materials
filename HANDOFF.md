@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜四下10〈小青蛙想看海〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG4K10` 情境探索，四幕 19 步、40 張圖，學生當小青蛙。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **共用程式**：沒有修改。
+- **驗證**：`verify.mjs` web 161、games 8、import 1 全部通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做一下 7 和 8 的情境探索。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下11〈蜘蛛救蛋〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG2H11` 情境探索，四幕 16 步、28 張圖，學生當小蜘蛛救寶貝蛋。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
