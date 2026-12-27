@@ -97,6 +97,7 @@ export function validateSituationLesson(lesson) {
     for(const points of Object.values(s.art.focus || {}))for(const [x,y] of Object.entries(points))check(percent(Number(x)) && percent(y), 'orientation focus');
     check(s.operation.objects?.length>0, 'objects');
     for(const o of s.operation.objects){
+      if(o.tapCue!==undefined)check(typeof o.tapCue==='boolean' || o.tapCue==='below','tap cue');
       if(o.motionImage!==undefined)check(o.viewMotion==='adultCook' && s.art.images.includes(o.motionImage),'adult cooking frame');
       if(o.event!==undefined)check(text(o.event) && s.operation.steps.includes(o.event) && !s.operation.collect && ['observe','tap'].includes(o.gesture || s.operation.type),'choice event');
       if(o.viewMotion==='adultCook')check(s.operation.steps.includes(o.action) && !s.operation.collect && ['drop','scoop','stir','pour','thicken'].includes(o.cookMotion) && text(o.motionImage) && s.art.images.includes(o.motionImage),'adult cooking frame configuration');
@@ -125,6 +126,15 @@ export function validateSituationLesson(lesson) {
     if(s.operation.guide===false)check(s.operation.type==='dragToTarget','unguided drag');
     if(s.art.portraitFrame){const f=s.art.portraitFrame;check(percent(f.left) && percent(f.right) && f.right>f.left && [f.top,f.bottom].every(n=>Number.isFinite(n) && n>=0),'portrait evidence frame');}
     if(s.art.actStepImages)check(s.art.actStepImages.length===s.operation.steps.length+1 && s.art.actStepImages.every(n=>Number.isInteger(n) && s.art.images[n]),'act step images');
+    if(s.art.memoryImages!==undefined)check(Array.isArray(s.art.memoryImages) && new Set(s.art.memoryImages).size===s.art.memoryImages.length && s.art.memoryImages.every(i=>Number.isInteger(i) && i>=0 && s.art.images[i]),'memory images');
+    if(s.art.sourceLabels!==undefined){
+      check(Array.isArray(s.art.sourceLabels),'source labels');
+      for(const o of s.art.sourceLabels){
+        check(o && o.ref && Number.isInteger(o.ref.n),'source label reference');
+        refs([{para:o.ref.para,sentences:[o.ref.n],sha:[o.ref.sha]}]);
+        check(o.quoted===true && [o.x,o.y,o.width,o.height].every(percent) && o.width>0 && o.height>0 && o.x+o.width<=100 && o.y+o.height<=100 && Number.isInteger(o.fromStep) && Number.isInteger(o.toStep) && o.fromStep>=0 && o.toStep>=o.fromStep && o.toStep<=s.operation.steps.length && Array.isArray(o.imageIndices) && o.imageIndices.length>0 && o.imageIndices.every(i=>Number.isInteger(i) && i>=0 && s.art.images[i]),'source label geometry/visibility');
+      }
+    }
     for(const o of s.art.stepOverlays || [])check(/^[\w-]+$/.test(o.sprite) && [o.x,o.y,o.width,o.height].every(percent) && o.width>0 && o.height>0 && o.x+o.width<=100 && o.y+o.height<=100 && Number.isInteger(o.fromStep) && Number.isInteger(o.toStep) && o.fromStep>=0 && o.toStep>=o.fromStep && o.toStep<=s.operation.steps.length && o.imageIndices?.length && o.imageIndices.every(i=>Number.isInteger(i) && s.art.images[i]),'step overlay');
     if(s.operation.traceCurrentOnly!==undefined)check(typeof s.operation.traceCurrentOnly==='boolean','trace visibility');
     if(s.art.stepImages)check(s.art.stepImages.length===s.operation.steps.length+1 && s.art.stepImages.every(n=>Number.isInteger(n) && n>=0 && n<s.art.images.length),'step images');

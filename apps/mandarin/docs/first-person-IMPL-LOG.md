@@ -1,5 +1,60 @@
 # 第一人稱探索實作紀錄（2026-10-22）
 
+## 2026-12-27｜如來佛的手掌心｜115BG4K12｜Claude 已驗收、待 CF 試玩
+
+### 範圍與適切引導
+- 依本單覆蓋 git 流程，全程只改檔，沒有執行任何 git 指令。分支、commit、push、合併與瀏覽器驗收交 Claude；未啟動 Chrome。
+- 新增 `src/data/situationLessons/115BG4K12.js` 與 `scripts/test-situation-palm.mjs`。沿用 Vite 自動收集，未修改路由、登記表、`public/data/readings.enc.json`、任何朗讀檔與插畫；未執行加密程式。本課來源只讀指定本機 `115KG4B12.json`，在記憶體轉成 token 後用現有 `splitSentences` 切句；不讀取教室密碼、不儲存原文或疊字內容。
+- 依設計單與本單採 16 步（3／5／5／3），不自編情節，不延伸課文以後的事。如來佛維持莊重溫和，不渲染打鬥、不畫受傷，不將人物行為連結學生的日常表現。
+- 素材全部沿用既有 34 張 WebP，共 3,546,954 bytes；場景 2400×1024、摘要 720×300、sprite 420×420，容量檢查通過。額外提供的未用 sprite 保留原狀。
+
+### 全文與四幕時序
+- `paragraphCounts:[9,8,2,7,4,15,5,4,8,2]`，共64單位，無排除；全文依序恰好一次，逐句核對本機來源 SHA-256 前8碼。設定與測試沒有15字以上原句，也沒有插畫上那段疊字的字面值。
+- 第1幕「大鬧天宮」：intro `1:0–3` sky → look → read `1:4–8` sky → read `2:0` sea-calm → wave → read `2:1` sea-wave → gate（gate-closed）→ read `2:2–5`、`2:6–3:1` gate-open → result／question buddha-far。
+- 第2幕「打賭出發」：intro `4:0–6` buddha-meet → predict → read `5:0–3` buddha-meet → swing／ride／jump（buddha-far）→ read `6:0–2` palm-clouds → chant／fly → read `6:3–5` west-flight → read `6:6–7` pillars → result／question。chant 點一下，不用節拍。
+- 第3幕「留下記號」：predict → pass → read `6:8–10` → causeEffect → take／blow → read `6:11–13` → write → read `6:14` → back → read `7:0–4` buddha-meet → result／question buddha-smile；返回之前均為 pillars。
+- 第4幕「伸到面前的手」：intro `8:0–2` buddha-smile → intro `8:3` palm-near → near／find → read `9:0–1` → emotionClue → flee → read `9:2–3` palm-near → read `9:4–10:1` mountain-fall → result／question sky。
+- 首尾完全相同的 sky 沒有回憶框，其餘各圖均有；每個 intro／read 都固定 imageIndex。連續朗讀最多8單位。動手靜音字幕、完成物件消失、已完成項目 no-op，操作圖以 stepImages／actStepImages 切換。
+- 所有操作中心、路徑、目標放置區、提示和 focus 依本單。拖放另有目標按鈕，按鈕置於指定區域中心、寬4%，放置判定仍用完整指定區域，以免 take 的按鈕與工具熱區相疊。筋斗雲的13%寬物件採 ratio 0.85，避免下緣超出畫面；揮棒待操作位置置中，路徑仍保留指定43→50→57。
+
+### 量表、策略與題目
+- 「我的心情」，主語「我」，狀態／表情依本單。`2:5` 洋洋得意 level1、`5:3` 自豪 level2、`9:0` 不敢相信 level3；preserveReadState 保留讀句狀態。第1幕讀到 `2:5` 前隱藏整個量表。
+- 幕2 predict 使用 `4:3` 與 `10:1` 的 refs，在 `10:1` 揭曉；幕3 predict 使用 `6:6` 與 `9:1`，在 `9:1` 揭曉，避免同句提醒互相覆蓋。兩題不判對錯且選項依 seed 打亂。
+- 幕3 causeEffect 正解依據 `6:8`、干擾依據 `6:9`，整題 refs `6:5–10`，提示與說明依本單，不畫因果連線。幕4 emotionClue 依 `9:1` 與 `8:3`，正解標記置於字的下方。
+- 幕1情緒選擇對應官方第3題；幕4大柱身分選擇與四格鎖定排序，排序對應官方第5、8題。每題有逐項錯因、三級提示、refs，沿用 seed 洗牌。每幕最後的三選一摘要文字及圖片對應設計單。
+- 結尾「逃不出的手掌心」依 `9:0–1`；review 使用本單官方第10題的討論提示，不計分。speakers 完整64格；`2:7` 只標「遠處的聲音」，其餘指定對白標如來佛／孫悟空；不啟用 scriptTap。
+
+### 共用程式（僅設定啟用）
+- `schema.js` 檢查 `art.memoryImages` 的陣列、唯一性及圖索引；檢查 `art.sourceLabels` 的段句／hash、quoted:true、百分比矩形、步數範圍及圖索引；另檢查 tapCue 的 boolean／'below'。
+- `firstPersonIllustrated.js`：回憶框與來源文字均在 stateArt 依當前圖和實際步數更新。回憶框跟隨可見視窗，四邊約短邊7%的奶油色柔和暈邊，z-index2，操作層z-index3；標籤置於左側200px處，避開頂端控制、量表和一般任務提示。未設定的課不建立這些節點。
+- sourceLabels 只透過原有 sourceText callback 於記憶體取句，再抽出完整的一組引號內文；無來源或無成對引號就隱藏，不回退顯示整句。直書置中、依插畫高度及字數縮放，寬高／左上角與 stepOverlays 共用來源圖百分比；pointer-events:none、aria-hidden，離頁清空文字。
+- 網站 src 沒有找到現成的系統楷體候選串；本輪採 BiauKai／DFKai-SB／KaiTi／serif，未載入注音字型或新增字型資產。Claude 需確認驗收裝置實際顯示的字形。
+- `operations.js` 與 CSS 只加選用 `tapCue:'below'`，把指示手指放到框下緣外；既有 true 樣式保持原狀。未修改其他共用互動、密碼門、儲存或朗讀流程。
+
+### 驗證原始結果與待處理
+- 按指定順序執行 `npm run validate` → 全部147支 `scripts/test-*.mjs`（逐支跑完，未因遇錯而停止）→ `npm run build` → `npm run check-dist`。
+- validate exit0；147支測試146通過、1失敗；build exit0；check-dist exit0。原始逐支輸出與 exit code 留在 `/private/tmp/palm-validation-20261227/`，彙整為 `results.json`，未將大量驗證產物放進 repo。
+- 本課資料、雜湊、逐拍插畫、量表、回憶框／原句疊字 renderer（四尺寸）、實際 pointer／click／鍵盤替代、錯放／重複／暫停／取消／策略事件與素材容量通過，原始輸出：
+  ```text
+  PASS palm core: 64 units/hash/source, 16 steps (3/5/5/3), exact timeline, meter, sourceLabels/recall renderer across four sizes, real pointer/click/repeat/cancel/strategy handlers; 34 WebP, 3546954 bytes
+  AssertionError [ERR_ASSERTION]: full interactive bounds must stay visible at every specified size
+  actual: [ 'palm-3 take x 375x812' ]
+  expected: []
+  ```
+- **尺寸檢查未通過，未放寬測試**：指定 take x57、width10、focus52 在375×812時，完整按鈕右緣為377.8125px，超出2.8125px；中心與目標區仍在畫面內。保持本單精確數值，未自行改focus。已提出可否改成52.2的最小修正，待CF確認或由Claude接續判斷。
+- **既有提示避讓限制（數值推算，未以瀏覽器確認）**：第4幕按既有 placePrompt／promptPosition 計入所有操作物件與保護區時，1366×900有提示位置，但820×1180、375×812、678×771傳回null，可能隱藏任務提示。原因是細長 find 熱區與下方操作物件之間沒有64px高的空隙。本單只允許指定共用欄位，未擅改提示避讓程式。
+- **Claude實玩**：四尺寸逐幕走完；核對回憶框柔和程度與標籤、量表、提示、按鈕互不重疊；尤其第4幕直式提示是否隱藏。確認 jump完成立即切掌心、write完成才有字、near完成才有字、find手指提示在框外且不蓋字、山落下後回到無框sky。確認毛筆字形與直書大小、拖放及點選替代、臺灣國語語音、減少動態、重玩／重載。
+- 未做：瀏覽器、真實語音、教室iPad及學生試用；未執行git、加密、改圖、commit／push／合併。狀態保持「待 Claude 驗收」，不宣稱已通過完整驗收或已上線。
+
+#### Claude 驗收調整（2026-12-27）
+
+- 揮棒兩步的金箍棒移到路線起點：原本在路線中央，按起點會變成推動畫面，無法完成。寬度改 8，手機直式仍完整可見。
+- 掏金箍棒 x 改 55.5、目標區上移，解決 375×812 超出畫面與物件重疊。
+- 毛筆路線、柱上與手指上的直書往下移，避開量表和任務提示；第 4 幕取消臉部保護區，任務提示才會在手機出現。
+- 「回想那天」標籤移到左上角按鈕下方，不壓到臉。有直書時，預測提醒移到字的右側。
+- 四幕各設 resultImage，全課完成後停在開場的同一片天空。
+- 1366×900、820×1180、375×812 以真滑鼠座標走完四幕，無版面問題與程式錯誤。教室 iPad 觸控與語音尚未測。
+
 ## 2026-12-26｜一束鮮花｜115BG4K01｜CF 2026-12-26 試玩核准上線
 
 ### 範圍與適切引導
