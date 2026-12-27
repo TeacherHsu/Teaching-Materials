@@ -78,7 +78,7 @@ export function mountConfiguredOperation(plane, options, api) {
   const hand=document.createElement('span');hand.className='fp-tongs-hand';hand.textContent='☝';hand.hidden=true;hand.setAttribute('aria-hidden','true');layer.append(hand);
   for(const o of config.objects.filter(o=>o.path)){
     const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');svg.classList.add('fp-trace-route');if(config.traceDark)svg.classList.add('fp-trace-dark');
-    const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',o.path.map((p,i)=>`${i?'L':'M'}${p[0]} ${p[1]}`).join(' '));svg.append(path);if(config.traceCurrentOnly)svg.dataset.traceAction=o.action;layer.append(svg);
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',(o.drawPath || o.path).map((p,i)=>`${i?'L':'M'}${p[0]} ${p[1]}`).join(' '));svg.append(path);if(config.traceCurrentOnly)svg.dataset.traceAction=o.action;layer.append(svg);
   }
   let arrowPath;
   if(['dragToTarget','toolGrab'].includes(config.type) || config.objects.some(o=>o.gesture==='dragToTarget')){
