@@ -42,6 +42,7 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
   const stepOverlays=(art.stepOverlays || []).map(spec=>{
     const img=new Image();img.alt='';img.draggable=false;img.setAttribute('aria-hidden','true');
     Object.assign(img.style,{position:'absolute',left:`${spec.x}%`,top:`${spec.y}%`,width:`${spec.width}%`,height:`${spec.height}%`,pointerEvents:'none'});
+    if(spec.blink)img.className='fp-overlay-blink';
     img.src=base+'sprites/'+spec.sprite+'.webp';img.hidden=true;plane.append(img);return {img,spec};
   });
   // Both layers are opt-in; source strings live only in this scene's DOM.
