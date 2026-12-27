@@ -147,6 +147,7 @@ export function validateSituationLesson(lesson) {
     if(s.operation.type==='scoopGesture' && !s.operation.profile)check(s.operation.regions?.water,'water region');
     if(s.operation.type==='toolGrab' && !s.operation.profile)check(s.operation.objects.some(o=>o.tool),'tool object');
     if(s.operation.type==='orderCards')check(Array.isArray(s.operation.answer) && s.operation.answer.length===s.operation.objects.length && new Set(s.operation.answer).size===s.operation.objects.length && s.operation.answer.every(i=>Number.isInteger(i) && i>=0 && i<s.operation.objects.length),'operation order answer');
+    if(s.meterHideAt)check(s.clues.some(c=>c.refs.some(r=>r.para===s.meterHideAt.para && r.sentences.includes(s.meterHideAt.n))),'meter hide evidence');
     if(s.meterRevealAt)check(s.clues.some(c=>c.refs.some(r=>r.para===s.meterRevealAt.para && r.sentences.includes(s.meterRevealAt.n))) || [lesson.meter.events?.[0]].some(e=>e?.para===s.meterRevealAt.para && e.n===s.meterRevealAt.n),'meter reveal evidence');
     for(const [key,view] of Object.entries(s.readViews || {}))check(s.beats.read.some(r=>r.sentences.some(n=>`${r.para}:${n}`===key)) && s.art.views[view]!==undefined,'reading view');
     if(s.timeline){
