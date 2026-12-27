@@ -69,7 +69,9 @@ export function FirstPersonPage(lesson) {
     if (!AC) return null;
     return audio ||= new AC();
   }); }
-  function updateMotion() { root.classList.toggle('fp-calm', calm()); root.classList.toggle('fp-motion-on', prefs.animation === 'on'); world?.setOptions?.({ imageIndex: scene?.timeline?.[timelineIndex]?.imageIndex, hideOperations: Boolean(scene?.operation.hideOnResult && ['result','read','question'].includes(beat) || scene?.timeline && (beat==='strategy' && !scene.operation.showOnStrategy || scene.timeline[timelineIndex]?.hideOperations)), beat, mood: moodLabel, calm: calm(), reading: ['result','read'].includes(beat), locked: beat !== 'act' || (scene?.operation.profile==='cooking-toolGrab' && state?.operation.step===0), paused: Boolean(Date.now()<chimeUntil || modal?.open || subtitle || root.querySelector('.fp-question-cards')) }); sound(); }
+  function updateMotion() { root.classList.toggle('fp-calm', calm()); root.classList.toggle('fp-motion-on', prefs.animation === 'on'); world?.setOptions?.({ imageIndex: scene?.timeline?.[timelineIndex]?.imageIndex, hideOperations: Boolean(scene?.operation.hideOnResult && ['result','read','question'].includes(beat) || scene?.timeline && (beat==='strategy' && !scene.operation.showOnStrategy || scene.timeline[timelineIndex]?.hideOperations)), beat, mood: moodLabel, calm: calm(), reading: ['result','read'].includes(beat), locked: beat !== 'act' || (scene?.operation.profile==='cooking-toolGrab' && state?.operation.step===0), paused: Boolean(Date.now()<chimeUntil || modal?.open || subtitle || root.querySelector('.fp-question-cards')) }); sound();
+    // 朗讀的主角不在下一步的物件旁時，可另外指定這一段朗讀的鏡頭。要放在 setOptions 之後，否則會被移回操作位置。
+    const reading=scene?.timeline?.[timelineIndex];if(reading?.focus!==undefined && beat===reading.kind)world?.focusPoint?.(reading.focus); }
   function clearScriptPlayback(){narrationToken++;scriptPlayback?.dispose();scriptPlayback=null;disposeSpeaker?.();disposeSpeaker=null;}
   function destroyWorld() { clearScriptPlayback(); disposeStrategy?.();disposeStrategy=null; generation++; world?.dispose(); world = null; }
   function close() {
@@ -233,6 +235,8 @@ export function FirstPersonPage(lesson) {
       else if(scene.beats.act.demo && state.operation.step===0) world?.startDemo();
       // 策略題會把鏡頭移到線索上；接著操作時要移回這一步的位置，手機直式才看得到物件。
       if(scene.timeline?.[timelineIndex-1]?.kind==='strategy' && !scene.art.focus){const x=scene.operation.focus?.[state.operation.step];if(beat==='act' && x!==undefined)world?.focusPoint(x);}
+      // 指定過朗讀鏡頭的段落之後也一樣要移回。
+      if(scene.timeline?.[timelineIndex-1]?.focus!==undefined && beat==='act')world?.focusPoint(scene.operation.focus?.[state.operation.step] ?? 50);
     } else if(value==='result') {
       for(const strategy of scene.strategies || [])if(strategy.type==='predict' && strategy.revealOnResult && predictions[strategy.id]!==undefined){
         root.querySelector('.fp-prediction-reminder')?.remove();

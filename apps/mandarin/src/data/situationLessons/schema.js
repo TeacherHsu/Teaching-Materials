@@ -152,6 +152,7 @@ export function validateSituationLesson(lesson) {
       for(const entry of s.timeline){
         if(entry.imageIndex!==undefined)check(Number.isInteger(entry.imageIndex) && entry.imageIndex>=0 && entry.imageIndex<s.art.images.length,'timeline image');
         check(['intro','read','act','result','strategy','openBag','question'].includes(entry.kind),'timeline kind');
+        if(entry.focus!==undefined)check(['intro','read'].includes(entry.kind) && percent(entry.focus),'timeline reading focus');
         if(['intro','read'].includes(entry.kind)){refs(entry.refs);for(const r of entry.refs)for(const n of r.sentences)coverage.push(`${r.para}:${n}`);if(entry.kind==='intro')check(entry.refs.reduce((n,r)=>n+r.sentences.length,0)<=8 || text(entry.lengthException),'opening length');}
         if(entry.kind==='act' && entry.untilStep!==undefined)check(Number.isInteger(entry.untilStep) && entry.untilStep>0 && entry.untilStep<s.operation.steps.length,'timeline operation checkpoint');
         if(entry.kind==='openBag'){refs(entry.refs);check(text(entry.prompt) && text(entry.label) && text(entry.openedMessage),'bag presentation');check(entry.object && [entry.object.x,entry.object.y,entry.object.width].every(percent) && /^[\w-]+$/.test(entry.object.sprite),'bag checkpoint');}
