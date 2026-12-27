@@ -2,6 +2,13 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac 沙盒｜Codex｜✅ CF 核准上線｜四下12〈如來佛的手掌心〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG4K12` 四幕16步設定與 `test-situation-palm.mjs`。64單位依序恰好覆蓋一次，全部圖片沿用現有素材。共用只新增設定啟用的回憶框、解鎖原句直書疊字與 `tapCue:'below'`，並補schema檢查。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **驗證**：verify web 154／0／0、games 8／0／0、import 1／0／0。Claude 以三種尺寸用真滑鼠走完四幕，無版面問題。
+- **驗收調整**：揮棒起點、直書位置、提示避讓與結尾圖，見實作紀錄。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線。接著做二下 5 的情境探索。
+
 ## 2026-12-26｜Windows｜Codex｜✅ 三下 1～12 課圖像引導造句共用圖
 <!-- AUTO-RESUME: none -->
 - 三下 72 個情境沿用 9 張圖庫圖，另納入 6 張核准樣張插圖與 57 張本批 Codex OAuth 插圖。查 [三下共用索引](apps/mandarin/public/illustration-index/115BG3H.json) 的 story 欄與 scene-11～16。保留既有課文圖號，可依情境名稱及雜湊取圖。全是無字 AI 插圖，無需更動匯入資料。

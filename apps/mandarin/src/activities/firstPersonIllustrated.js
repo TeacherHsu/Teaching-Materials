@@ -15,9 +15,17 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
   let moodLabel = '', reading = false, currentBeat='intro', resultReady=false, resultArtTimer;
   function stateArt(){
     plane.classList.toggle('fp-result-hide-completed',Boolean(art.hideCompletedOnResult && (['read','question'].includes(currentBeat) || currentBeat==='result' && resultReady)));
-    if(!art.stepImages && imageOverride===undefined)return;
+    if(!art.stepImages && imageOverride===undefined && !art.memoryImages && !art.sourceLabels)return;
     const index=(currentBeat==='act' ? art.actStepImages?.[operation.step] : undefined) ?? imageOverride ?? (currentBeat==='result' && !resultReady && art.resultStartImage!==undefined ? art.resultStartImage : ((['read','question'].includes(currentBeat) || currentBeat==='result' && resultReady) && art.resultImage!==undefined ? art.resultImage : art.stepImages?.[Math.min(operation.step,art.stepImages.length-1)] ?? 0));
     shownImageIndex=index;
+    if(memoryFrame)memoryFrame.hidden=!art.memoryImages.includes(index);
+    for(const {node,spec} of sourceLabels){
+      const eligible=operation.step>=spec.fromStep && operation.step<=spec.toStep && spec.imageIndices.includes(index);
+      const source=eligible ? sourceText?.(spec.ref) : '';
+      const quoted=typeof source==='string' ? source.match(/「([^「」]+)」/)?.[1] || '' : '';
+      node.textContent=quoted;node.hidden=!quoted;
+    }
+
     for(const {img,spec} of stepOverlays)img.hidden=operation.step<spec.fromStep || operation.step>spec.toStep || !spec.imageIndices.includes(index);
     images.forEach((img,i)=>{img.style.opacity=i===index?'1':'0';img.style.transition=calm?'none':'opacity .35s ease';});
   }
@@ -36,6 +44,17 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
     Object.assign(img.style,{position:'absolute',left:`${spec.x}%`,top:`${spec.y}%`,width:`${spec.width}%`,height:`${spec.height}%`,pointerEvents:'none'});
     img.src=base+'sprites/'+spec.sprite+'.webp';img.hidden=true;plane.append(img);return {img,spec};
   });
+  // Both layers are opt-in; source strings live only in this scene's DOM.
+  const sourceLabels=(art.sourceLabels || []).map(spec=>{
+    const node=document.createElement('div');node.className='fp-source-label';node.setAttribute('aria-hidden','true');
+    Object.assign(node.style,{position:'absolute',left:`${spec.x}%`,top:`${spec.y}%`,width:`${spec.width}%`,height:`${spec.height}%`,pointerEvents:'none'});
+    node.hidden=true;plane.append(node);return {node,spec};
+  });
+  let memoryFrame=null;
+  if(art.memoryImages){
+    memoryFrame=document.createElement('div');memoryFrame.className='fp-memory-frame';memoryFrame.setAttribute('aria-hidden','true');memoryFrame.hidden=true;
+    const label=document.createElement('span');label.className='fp-memory-label';label.textContent='回想那天';memoryFrame.append(label);plane.append(memoryFrame);
+  }
   // Sparse expression overlays share their base frame's geometry and opacity.
   // All pixels outside the face/shoulder masks keep the original base image.
   const expressionOverlays=images.flatMap((baseImage,i)=>{
@@ -64,6 +83,9 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
     const geometry=sceneIllustrationLayout(width,host.clientHeight,pan,art,reading,currentView);
     ({imageHeight,imageWidth,top}=geometry);
     const left=geometry.left;
+    if(memoryFrame){Object.assign(memoryFrame.style,{left:`${-left}px`,top:`${-top}px`,width:`${width}px`,height:`${host.clientHeight}px`});memoryFrame.style.setProperty('--fp-memory-edge',`${Math.min(width,host.clientHeight)*.07}px`);}
+    for(const {node,spec} of sourceLabels)if(!node.hidden)node.style.fontSize=`${Math.min(imageHeight*spec.height/100/[...node.textContent].length,imageWidth*spec.width/100)}px`;
+
     for(const {img,baseImage,state} of expressionOverlays){const replaced=!state && expressionOverlays.some(o=>o.baseImage===baseImage && o.state===moodLabel);img.style.opacity=replaced || state && state!==moodLabel ? '0' : baseImage.style.opacity;img.style.transition=baseImage.style.transition;}
     layer.style.top = `${top}px`; layer.style.height = `${imageHeight}px`;
     plane.style.width = `${imageWidth}px`; plane.style.transform = `translateX(${left}px)`;
@@ -112,6 +134,7 @@ export async function mountFirstPersonScene(host, { phase, onProject, onMode, ca
       plane.inert=paused || Boolean(options.locked);
       resume(); },
     dispose() {
+      for(const {node} of sourceLabels){node.textContent='';node.remove();}memoryFrame?.remove();
       disposed = true;viewAnimation?.cancel();clearTimeout(resultArtTimer); wind?.dispose(); interaction.dispose(); cancelAnimationFrame(frame); resize.disconnect(); media.removeEventListener('change', resume); document.removeEventListener('visibilitychange', resume);
       [...images, ...preloads,...expressionOverlays.map(o=>o.img),...stepOverlays.map(o=>o.img)].forEach(img => { img.onload = img.onerror = null; img.removeAttribute('src'); }); layer.remove(); host.classList.remove('is-illustrated', 'fp-image-failed','fp-portrait-evidence');host.style.removeProperty('--fp-evidence-backdrop');
     },

@@ -469,3 +469,12 @@ body.fp-immersive #main-content { width:100%; max-width:none; margin:0; padding:
 .fp-action-coastalWave{width:15%;height:7%;border-top:5px solid #fff;border-bottom:3px solid #d4f5ff;border-radius:50%;filter:drop-shadow(0 0 5px #fff)}
 .fp-action-number{font-size:clamp(24px,3vw,40px);font-weight:800;color:#fff;text-shadow:0 1px 4px #214651;background:#214651cc;border-radius:50%;min-width:1.5em;text-align:center}
 .fp-action-number[hidden],.fp-action-cameraFlash[hidden],.fp-action-coastalWave[hidden]{display:none}
+
+/* Optional recall frame stays in the viewport while the source plane pans. */
+.fp-memory-frame{position:absolute;z-index:2;pointer-events:none;background:linear-gradient(to right,#fff5dcde,transparent var(--fp-memory-edge),transparent calc(100% - var(--fp-memory-edge)),#fff5dcde),linear-gradient(to bottom,#fff5dcde,transparent var(--fp-memory-edge),transparent calc(100% - var(--fp-memory-edge)),#fff5dcde);box-shadow:inset 0 0 var(--fp-memory-edge) #fff6df80}
+.fp-memory-label{position:absolute;left:12px;top:66px;padding:3px 8px;border-radius:12px;background:#fff5dce6;color:#57452e;font-size:18px;line-height:24px;white-space:nowrap}
+.fp-source-label{z-index:1;writing-mode:vertical-rl;text-orientation:upright;display:flex;align-items:center;justify-content:center;white-space:nowrap;line-height:1;color:#261e17;font-family:"BiauKai","DFKai-SB","KaiTi",serif;font-weight:700;pointer-events:none;text-shadow:0 0 1px #261e1740}
+.fp-source-label[hidden],.fp-memory-frame[hidden]{display:none}
+.fp-page .fp-tap-cue-below::after{top:calc(100% + 8px)}
+/* 有直書疊字的幕：預測提醒移到字的右側，不蓋住字、量表與任務提示。 */
+.fp-page:has(.fp-source-label:not([hidden])) .fp-prediction-reminder{top:190px;right:8px;left:auto;width:min(33vw,216px);height:auto;max-height:120px}
