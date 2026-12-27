@@ -183,10 +183,12 @@ export function FirstPersonPage(lesson) {
     if(node.hidden){clear(node);moodLabel='';return;}
     const m = meterEvent ? {level:meterEvent.level,sourceLabel:config.meter.states[meterEvent.state],label:config.meter.labels?.[meterEvent.state] || config.meter.states[meterEvent.state],face:config.meter.faces?.[meterEvent.state] || '🙂'} : meterFor(config, scene, state.operation.step, remembered, readRef, state.read);
     moodLabel=m.sourceLabel || m.label;
+    // 不同人物輪流出現心情時，標題要說清楚是誰的心情。
+    const subject=config.meter.subjects?.[config.meter.states.indexOf(moodLabel)] || config.meter.subject || config.ui.character,meterTitle=config.meter.subjects ? `${subject}的心情` : config.meter.title;
     clear(node); node.dataset.level = String(m.level);node.classList.toggle('fp-status-meter',Boolean(config.meter.title));
-    if(config.meter.title || config.meter.caption)node.append(h('span',{class:'fp-mood-caption'},config.meter.title || config.meter.caption));
-    node.append(h('span', {}, m.label), h('span', { class: 'fp-mood-face', 'aria-hidden': 'true' }, m.face), h('i', { style: `--mood:${m.level / 3 * 100}%`, 'aria-hidden': 'true' }), h('span', { class: 'fp-sr' }, `${config.meter.subject || config.ui.character}：${m.label}`));
-    if(config.meter.title)node.append(h('div',{class:'fp-meter-audio'},[SpeakButton({text:`${config.meter.title}，${config.meter.subject || config.ui.character}：${m.label}`})]));
+    if(config.meter.title || config.meter.caption)node.append(h('span',{class:'fp-mood-caption'},meterTitle || config.meter.caption));
+    node.append(h('span', {}, m.label), h('span', { class: 'fp-mood-face', 'aria-hidden': 'true' }, m.face), h('i', { style: `--mood:${m.level / 3 * 100}%`, 'aria-hidden': 'true' }), h('span', { class: 'fp-sr' }, `${subject}：${m.label}`));
+    if(config.meter.title)node.append(h('div',{class:'fp-meter-audio'},[SpeakButton({text:`${meterTitle}，${subject}：${m.label}`})]));
   }
   function finishBeat(value){
     if(scene.timeline){timelineIndex++;runTimeline();}else setBeat(nextBeat(value));
