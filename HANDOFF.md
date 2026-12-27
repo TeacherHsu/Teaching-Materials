@@ -2,6 +2,12 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜二下5〈笑容回來了〉
+<!-- AUTO-RESUME: none -->
+- **做了什麼**：新增 `115BG2H05` 情境探索，四幕 14 步、28 張圖，沒有改共用程式。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
+- **驗證**：`verify.mjs` 三組與 `test-situation-smile.mjs` 通過；1366×900、820×1180、375×812 用真滑鼠走完四幕。教室 iPad 觸控與語音未測。
+- **下一步**：CF 已核准合併上線；PR 46（四下 12 測試修正）一併合併。接著做三下 11 的情境探索。
+
 ## 2026-12-27｜Mac 沙盒｜Codex｜✅ CF 核准上線｜四下12〈如來佛的手掌心〉
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：新增 `115BG4K12` 四幕16步設定與 `test-situation-palm.mjs`。64單位依序恰好覆蓋一次，全部圖片沿用現有素材。共用只新增設定啟用的回憶框、解鎖原句直書疊字與 `tapCue:'below'`，並補schema檢查。細節見 [實作紀錄](apps/mandarin/docs/first-person-IMPL-LOG.md)。
