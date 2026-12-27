@@ -203,7 +203,7 @@ export default {
           },
           {
             "action": "put-target",
-            "label": "把物件移到這裡",
+            "label": "綠色的紙類箱",
             "x": 44,
             "y": 56,
             "width": 4,
@@ -1131,7 +1131,9 @@ export default {
           },
           {
             "action": "paper-target",
-            "label": "把物件移到這裡",
+            "label": "紙類箱",
+            "cardLabel": "紙類",
+            "audioOffset": [0, 13],
             "x": 44,
             "y": 56,
             "width": 4,
@@ -1149,7 +1151,9 @@ export default {
           },
           {
             "action": "can-target",
-            "label": "把物件移到這裡",
+            "label": "金屬箱",
+            "cardLabel": "金屬",
+            "audioOffset": [0, 13],
             "x": 50,
             "y": 56,
             "width": 4,
@@ -1167,7 +1171,9 @@ export default {
           },
           {
             "action": "bottle-target",
-            "label": "把物件移到這裡",
+            "label": "塑膠箱",
+            "cardLabel": "塑膠",
+            "audioOffset": [0, 13],
             "x": 56,
             "y": 56,
             "width": 4,
@@ -1203,7 +1209,7 @@ export default {
           },
           {
             "action": "carry-target",
-            "label": "把物件移到這裡",
+            "label": "同學身邊",
             "x": 60,
             "y": 48,
             "width": 4,

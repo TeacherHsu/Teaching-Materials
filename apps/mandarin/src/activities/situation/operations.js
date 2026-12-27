@@ -66,7 +66,7 @@ export function mountConfiguredOperation(plane, options, api) {
   let waveAudio;
   const objectAudio=new Map();
   const sourceCaptions=new Map();
-  let traceProgress=0, lastStep=state.step;
+  let traceProgress=0, tapProgress=0, lastStep=state.step;
   const base=`${import.meta.env?.BASE_URL || '/'}${scene.assetBase}sprites/`;
   const layer=document.createElement('div');layer.className=`fp-operation fp-generic-operation${config.keepCompleted?' fp-keep-completed':''}${config.dropDark?' fp-drop-dark':''}`;plane.append(layer);
   const status=document.createElement('div');status.className='fp-operation-status';status.setAttribute('role','status');
@@ -99,7 +99,7 @@ export function mountConfiguredOperation(plane, options, api) {
     for(const o of config.objects){const el=elements.get(o.action);const used=Boolean(o.consumedBy && state.collected?.includes(o.consumedBy) || o.usedFade && state.collected?.includes(o.action));el.classList.toggle('fp-used',used);if(o.completedSprite){const img=el.querySelector('img');if(img)img.src=base+(completed(o)?o.completedSprite:o.sprite)+'.webp';}el.hidden=!available(o) || Boolean(o.hideWhenCompleted && completed(o));el.style.pointerEvents=o.passive?'none':'';el.disabled=Boolean(paused || motionBusy || used || o.passive || api.complete() || !available(o) || completed(o));el.setAttribute('aria-pressed',String(selected===o || gripped===o));if(!drag)snap(o);}
     status.classList.toggle('fp-operation-complete',api.complete());layer.classList.toggle('fp-operation-complete',api.complete());
     tell(config.prompts?.[state.step] || scene.goal);const group=config.groups?.find(g=>state.step>=g.from && state.step<g.to) || config.groups?.at(-1);counter.textContent=group?`${Math.min(group.to-group.from,Math.max(0,state.step-group.from))}／${group.to-group.from}`:`${state.step}／${config.steps.length}`;
-    if(lastStep!==state.step){lastStep=state.step;focus?.(config.focus?.[state.step] ?? config.objects.find(o=>o.action===config.steps[state.step])?.x ?? config.objects[0].x);}
+    if(lastStep!==state.step){lastStep=state.step;tapProgress=0;focus?.(config.focus?.[state.step] ?? config.objects.find(o=>o.action===config.steps[state.step])?.x ?? config.objects[0].x);}
     if(config.traceCurrentOnly)for(const route of layer.children)if(route.dataset?.traceAction){route.hidden=route.dataset.traceAction!==config.steps[state.step];route.style.display=route.hidden?'none':'';}
     for(const marker of layer.children){if(marker.dataset?.dragGuide)marker.hidden=!['dragToTarget','toolGrab'].includes(gesture(config.objects.find(o=>o.action===config.steps[state.step]) || {})) || api.complete();if(marker.dataset?.region){const cur=config.objects.find(o=>o.action===config.steps[state.step]);/* 只點一下的步驟不顯示放置虛線框，輪到拖曳時才出現。 */marker.hidden=!cur || (cur.hotspot && !['dragToTarget','toolGrab','scoopGesture','tracePath'].includes(gesture(cur))) || marker.dataset.region!==(cur.region || 'target') || api.complete();}}
     guide(config.objects.find(o=>o.action===config.steps[state.step]) || config.objects[0]);
@@ -235,9 +235,9 @@ export function mountConfiguredOperation(plane, options, api) {
     if(gesture(o)==='tap'){commit(o.action);return;}
     if(gesture(o)==='observe'){observe(o);return;}
     if(gesture(o)==='tracePath'){
-      // Keyboard alternative advances one path waypoint per activation.
-      traceProgress++;tell(`${config.tracePrompt || '沿虛線剪裁'}（${traceProgress}／${o.path.length}）`);
-      if(traceProgress>=o.path.length){traceProgress=0;commit(o.action);}return;
+      // 點選／鍵盤替代：每點一下前進一個節點。次數和拖曳進度分開記，否則每次按下都會被歸零。
+      tapProgress++;tell(`${config.tracePrompt || '沿虛線剪裁'}（${tapProgress}／${o.path.length}）`);
+      if(tapProgress>=o.path.length){tapProgress=0;commit(o.action);}return;
     }
     if(config.type==='scoopGesture'){commit(config.steps[state.step]);return;}
     if(config.type==='toolGrab'){
@@ -263,7 +263,7 @@ export function mountConfiguredOperation(plane, options, api) {
     if(o.sourceCaption){const caption=document.createElement('span');caption.className='fp-source-caption';caption.textContent=sourceCaptionText(o.sourceCaption,options.sourceText);el.append(caption);sourceCaptions.set(o.action,caption);}
     if(o.hotspot)el.classList.add('fp-glow');if(o.tapCue)el.classList.add('fp-tap-cue');if(o.tapCue==='below')el.classList.add('fp-tap-cue-below');if(o.grounded)el.classList.add('fp-grounded');
     layer.append(el);elements.set(o.action,el);el.onclick=()=>{if(!suppress)select(o);};
-    if(o.cardLabel){const audio=document.createElement('div');audio.className='fp-object-audio';pos(audio,o.x+4,o.y);audio.append(SpeakButton({text:o.cardLabel}));layer.append(audio);objectAudio.set(o.action,audio);}
+    if(o.cardLabel){const audio=document.createElement('div');audio.className='fp-object-audio';pos(audio,o.x+(o.audioOffset?.[0] ?? 4),o.y+(o.audioOffset?.[1] ?? 0));audio.append(SpeakButton({text:o.cardLabel}));layer.append(audio);objectAudio.set(o.action,audio);}
     if(o.target || ['tap','observe','chooseCard','orderCards'].includes(gesture(o)))continue;
     el.onpointerdown=e=>{
       if(e.button!==0 || paused || disposed || committing || drag || el.disabled)return;e.stopPropagation();animation?.cancel();
@@ -290,7 +290,7 @@ export function mountConfiguredOperation(plane, options, api) {
       if(gesture.moved){suppress=true;setTimeout(()=>suppress=false,0);
         if(o.minDragMs && performance.now()-gesture.startedAt<o.minDragMs){selected=null;tell(o.gentlePrompt || '輕輕的');}
         else if(o.gesture==='rotateClock'){clockDragged=true;select(o);saveDemo();}
-        else if(config.type==='tracePath' || o.gesture==='tracePath'){if(traceProgress===o.path.length)commit(o.action);else tell(retryText() || '按住剪刀，從虛線起點慢慢剪到終點。');traceProgress=0;}
+        else if(config.type==='tracePath' || o.gesture==='tracePath'){if(traceProgress===o.path.length)commit(o.action);else tell(`${retryText() || '按住剪刀，從虛線起點慢慢剪到終點。'}也可以點幾下完成。`);traceProgress=0;}
         else if(config.type==='scoopGesture'){if(gesture.lifted)commit(config.steps[state.step]);else tell(retryText() || '拖入區域，再往上拉出。');}
         else drop(o,point(e));
       }

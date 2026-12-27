@@ -11,10 +11,13 @@ export function chooseStrategy(strategy, index, selected = []) {
   const next=[...new Set([...selected,index])];
   return {selected:next,complete:strategy.answer.every(i=>next.includes(i)),feedback:strategy.explanation || ''};
 }
-export const predictionReminder = (strategy, index) => `你猜：${strategy.options[index]}`;
-export function storySummary(config, states) {
-  return config.scenes.filter((s,i)=>states[i]?.done).map(s=>config.summaryLast?s.questions.find(q=>q.operationType==='summaryCard'):s.questions[0]).filter(q=>q?.operationType==='summaryCard').map(q=>q.options[q.answer].replace(/[。！]$/,'')).join('，')+'。';
+// 標明是「剛才」的猜測，學生才不會當成故事的結果。提示卡很窄，文字要短。
+export const predictionReminder = (strategy, index) => `剛才你猜：${strategy.options[index]}`;
+// 每幕一句：完成頁逐句列出，比一整串長句好讀。
+export function storySummaryLines(config, states) {
+  return config.scenes.filter((s,i)=>states[i]?.done).map(s=>config.summaryLast?s.questions.find(q=>q.operationType==='summaryCard'):s.questions[0]).filter(q=>q?.operationType==='summaryCard').map(q=>q.options[q.answer].replace(/[。！]$/,''));
 }
+export const storySummary = (config, states) => storySummaryLines(config, states).join('，')+'。';
 
 export function mountStrategy({strategy, panel, plane, stage, states, onWords, onDone, focus, assetBase=''}) {
   let selected=[],result=null,disposed=false,finished=false;
@@ -23,13 +26,14 @@ export function mountStrategy({strategy, panel, plane, stage, states, onWords, o
   panel.append(say(strategy.prompt));
   const status=h('div',{role:'status','aria-live':'polite'});panel.append(status);
   function message(text){status.replaceChildren(say(text));}
+  const optionButtons=[];
   function choose(index,button){
     if(disposed || finished || selected.includes(index))return;
     result=chooseStrategy(strategy,index,selected);if(!result)return;
     selected=result.selected;
     if(strategy.type==='predict'){finish();return;}
     if(!strategy.answer.includes(index)){message(result.feedback);return;}
-    button.classList.add('fp-strategy-hit');button.setAttribute('aria-pressed','true');
+    for(const b of [button,optionButtons[index]])if(b){b.classList.add('fp-strategy-hit');b.setAttribute('aria-pressed','true');}
     const option=strategy.options[index];
     const ring=nodes.find(n=>n.dataset?.faceIndex===String(index));if(ring){ring.classList.add('is-bright');timers.push(setTimeout(()=>ring.classList.remove('is-bright'),650));}
     if(strategy.type==='emotionClue'){
@@ -68,7 +72,9 @@ export function mountStrategy({strategy, panel, plane, stage, states, onWords, o
       if(option.presentation==='picture'){button.style.width=`${option.width}%`;button.replaceChildren(h('img',{src:`${assetBase}sprites/${option.sprite}.webp`,alt:''}));}
       plane.append(button);nodes.push(button);
       if(option.face){const ring=h('span',{class:'fp-face-ring','data-face-index':String(i),'aria-hidden':'true',style:`left:${option.x}%;top:${option.y}%;width:${option.face.width}%;height:${option.face.height}%`});plane.append(ring);nodes.push(ring);}
-      panelRows[i]=h('div',{class:'fp-spoken'},[h('span',{},option.label),SpeakButton({text:option.label})]);
+      // 文字選項和圖上標記是同一個答案，點哪一個都可以；朗讀鈕分開，不會誤作答。
+      optionButtons[i]=h('button',{type:'button',class:'fp-button fp-strategy-option','aria-pressed':'false',onclick:()=>{focus(strategy.focus ?? option.x);choose(i,button);}},option.label);
+      panelRows[i]=h('div',{class:'fp-spoken'},[optionButtons[i],SpeakButton({text:option.label})]);
     });
     // 圖上標記位置不動；面板中的選項文字依題目打亂，避免正解總排第一。
     for(const i of seededOrder(panelRows.length,strategy.id || strategy.prompt))panel.append(panelRows[i]);

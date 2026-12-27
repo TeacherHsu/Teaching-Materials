@@ -692,7 +692,7 @@ export default {
           },
           {
             "action": "red-target",
-            "label": "把物件移到這裡",
+            "label": "爐子裡",
             "x": 36,
             "y": 45,
             "width": 4,
@@ -728,7 +728,7 @@ export default {
           },
           {
             "action": "yellow-target",
-            "label": "把物件移到這裡",
+            "label": "爐子裡",
             "x": 36,
             "y": 45,
             "width": 4,
@@ -764,7 +764,7 @@ export default {
           },
           {
             "action": "blue-target",
-            "label": "把物件移到這裡",
+            "label": "爐子裡",
             "x": 36,
             "y": 45,
             "width": 4,
@@ -800,7 +800,7 @@ export default {
           },
           {
             "action": "white-target",
-            "label": "把物件移到這裡",
+            "label": "爐子裡",
             "x": 36,
             "y": 45,
             "width": 4,
@@ -836,7 +836,7 @@ export default {
           },
           {
             "action": "black-target",
-            "label": "把物件移到這裡",
+            "label": "爐子裡",
             "x": 36,
             "y": 45,
             "width": 4,
@@ -872,7 +872,7 @@ export default {
           },
           {
             "action": "carry-target",
-            "label": "把物件移到這裡",
+            "label": "天上的破洞",
             "x": 73,
             "y": 22,
             "width": 4,
@@ -2046,7 +2046,7 @@ export default {
           "operationType": "summaryCard",
           "stem": "這一幕最重要的事是什麼？",
           "options": [
-            "小鴿子平安的出生了",
+            "小鴿子平安出生了",
             "小蜘蛛離開了"
           ],
           "answer": 0,
@@ -2059,7 +2059,7 @@ export default {
             "找說出人物和事件的卡。",
             "只說一樣東西的卡是細節。"
           ],
-          "explanation": "小鴿子平安的出生了",
+          "explanation": "小鴿子平安出生了",
           "refs": [
             {
               "para": 4,

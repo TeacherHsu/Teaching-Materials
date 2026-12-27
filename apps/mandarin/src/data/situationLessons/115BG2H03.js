@@ -1489,7 +1489,7 @@ export default {
           },
           {
             "action": "close-target",
-            "label": "把物件移到這裡",
+            "label": "同伴身邊",
             "x": 48,
             "y": 60,
             "width": 4,

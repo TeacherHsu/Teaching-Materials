@@ -757,7 +757,7 @@ export default {
           },
           {
             "action": "jump-target",
-            "label": "把物件移到這裡",
+            "label": "往下跳的地方",
             "x": 46,
             "y": 88,
             "width": 4,
@@ -841,7 +841,7 @@ export default {
           },
           {
             "action": "tree-target",
-            "label": "把物件移到這裡",
+            "label": "大樹上",
             "x": 34,
             "y": 38,
             "width": 4,
@@ -877,7 +877,7 @@ export default {
           },
           {
             "action": "road-target",
-            "label": "把物件移到這裡",
+            "label": "馬路旁",
             "x": 70,
             "y": 72,
             "width": 4,
@@ -2079,7 +2079,7 @@ export default {
           },
           {
             "action": "fall-target",
-            "label": "把物件移到這裡",
+            "label": "往下跳的地方",
             "x": 50,
             "y": 88,
             "width": 4,
@@ -2115,7 +2115,7 @@ export default {
           },
           {
             "action": "land-target",
-            "label": "把物件移到這裡",
+            "label": "沙地上",
             "x": 50,
             "y": 70,
             "width": 4,

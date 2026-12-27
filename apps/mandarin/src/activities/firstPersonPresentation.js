@@ -13,8 +13,8 @@ export const meterRevealed = (scene, read = []) => (!scene.meterRevealAt || seen
 export const beatLines = refs => refs.flatMap(ref => ref.sentences.map(n => ({para:ref.para,n})));
 export const subtitleDuration = text => Math.max(2500, [...text].length * 180);
 export const nextBeat = beat => ({intro:'act', act:'result', result:'read', read:'question'})[beat];
-export function createPlayback() {
-  let automatic = true;
+export function createPlayback(initial = true) {
+  let automatic = initial;
   return { get automatic(){return automatic;}, toggle(){automatic=!automatic;return automatic;}, delay(text){return automatic ? subtitleDuration(text) : null;} };
 }
 
@@ -75,3 +75,6 @@ export function sentenceSources(config, paragraphs, sayTexts) {
   }
   return sources;
 }
+
+// 教師資訊只列有填的欄位，缺欄不能顯示成 undefined。
+export const sourceNote = (source = {}) => [source.text, source.questions, source.strategy].filter(Boolean).join('；') + '。' + (source.checked ? `核對：${source.checked}。` : '');

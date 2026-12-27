@@ -321,7 +321,7 @@ export default {
           },
           {
             "action": "coin-target",
-            "label": "把物件移到這裡",
+            "label": "罐子裡",
             "x": 50,
             "y": 85,
             "width": 4,
@@ -1084,7 +1084,7 @@ export default {
           },
           {
             "action": "stack-target",
-            "label": "把物件移到這裡",
+            "label": "最上面",
             "x": 53.2,
             "y": 27,
             "width": 4,

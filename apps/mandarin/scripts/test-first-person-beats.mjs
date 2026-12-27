@@ -16,7 +16,7 @@ const page=readFileSync(new URL('../src/pages/FirstPersonPage.js',import.meta.ur
 assert.match(page,/subtitleQueue=beatLines\(scene.beats\[value\]\)/);
 assert.match(page,/value==='intro' \|\| value==='read'/,'only reading beats create cinema');
 assert.match(page,/subtitleQueue=\[\];nextSubtitle\(\)/,'skip finishes opening queue');
-assert.match(page,/playback.toggle\(\);clearTimeout\(subtitleTimer\)/,'manual switch cancels autoplay');
+assert.match(page,/toggleAutoplay\(\);clearTimeout\(subtitleTimer\)/,'manual switch cancels autoplay');
 assert.match(page,/subtitle\?\.remove\(\); subtitle=null; beat=value/,'act and result remove subtitle DOM');
 assert.match(page,/ref.para===config.meter.read\?\.para && ref.n===config.meter.read\?\.n/,'remember state is indexed, not substring dependent');
 assert.deepEqual(lesson.scenes[2].beats.intro,[]);

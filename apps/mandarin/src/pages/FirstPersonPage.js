@@ -1,10 +1,10 @@
 import { createScriptTapPlayback, mountSpeakerTap } from '../activities/situation/scriptTap.js';
-import { mountStrategy, mountBag, predictionReminder, storySummary, appendOrderSupport } from '../activities/situation/strategies.js';
+import { mountStrategy, mountBag, predictionReminder, storySummaryLines, appendOrderSupport } from '../activities/situation/strategies.js';
 import { chooseCard, orderCards } from '../activities/situation/operations.js';
 import { meterFor, validateUnlockedLesson } from '../data/situationLessons/schema.js';
 import { animationReduced } from '../activities/firstPersonPreferences.js';
 import { playChime } from '../activities/firstPersonChime.js';
-import { sentenceSources, meterRevealed, moodFor, subtitlePlan, beatLines, subtitleDuration, nextBeat, createPlayback, createCardOrder } from '../activities/firstPersonPresentation.js';
+import { sentenceSources, meterRevealed, moodFor, subtitlePlan, beatLines, subtitleDuration, nextBeat, createPlayback, createCardOrder, sourceNote } from '../activities/firstPersonPresentation.js';
 import { operationComplete } from '../activities/firstPersonInteraction.js';
 import { h, clear } from '../utils/dom.js';
 import { SpeakButton } from '../components/SpeakButton.js';
@@ -21,6 +21,8 @@ import '../styles/first-person.css';
 const button = (text, action, attrs = {}) => h('button', { type: 'button', class: 'fp-button', onclick: action, ...attrs }, text);
 const say = (text, tag = 'p', attrs = {}) => h('div', { class: 'fp-spoken' }, [h(tag, attrs, text), SpeakButton({ text })]);
 const PREF_KEY = 'mandarin:explore:settings';
+// 教師解鎖在同一次開啟網頁期間跨課有效；只放記憶體，重新整理或關閉分頁就失效。
+let teacherSession = false;
 const emptyState = () => ({ read: [], operation: { step: 0 }, found: [], done: false, hints: 0, attempts: 0, questionIndex: 0, hintUses: 0 });
 
 export function FirstPersonPage(lesson) {
@@ -30,23 +32,25 @@ export function FirstPersonPage(lesson) {
   document.body.classList.add('fp-immersive');
   let progress;
   try { progress = readProgress(config, localStorage); } catch { progress = readProgress(config, null); }
-  let prefs = { sound: false, animation: 'system', dialogue: 'tap' };
-  try { const s = JSON.parse(localStorage.getItem(PREF_KEY)); prefs = { sound: s?.sound === true, dialogue: s?.dialogue === 'auto' ? 'auto' : 'tap', animation: ['system','on','off'].includes(s?.animation) ? s.animation : s?.calm ? 'off' : 'system' }; } catch { /* 預設 */ }
+  let prefs = { sound: false, animation: 'system', dialogue: 'tap', autoplay: true };
+  try { const s = JSON.parse(localStorage.getItem(PREF_KEY)); prefs = { sound: s?.sound === true, autoplay: s?.autoplay !== false, dialogue: s?.dialogue === 'auto' ? 'auto' : 'tap', animation: ['system','on','off'].includes(s?.animation) ? s.animation : s?.calm ? 'off' : 'system' }; } catch { /* 預設 */ }
   let world, generation = 0, disposed = false, replay = null, lastClue = null, feedback = '', wrong = false, readingVisible = false;
   let moodLabel = '', quietProgress=0;
   let subtitle = null, subtitleTimer, subtitleAfter, subtitleQueue = [];
-  let scriptPlayback, disposeSpeaker, currentSubtitleRef, restartDialogue=false;
+  let scriptPlayback, disposeSpeaker, currentSubtitleRef, restartDialogue=false, restartLine=false;
   let timelineIndex=0, disposeStrategy, predictions={}, resultWarningShown=false;
   const safetyRemindersShown=new Set();
   const orderSupportShown=new Set();
-  let beat = 'intro', beatTimer, playback = createPlayback(), narrationToken = 0;
+  let beat = 'intro', beatTimer, playback = createPlayback(prefs.autoplay), narrationToken = 0;
   let chimeUntil = 0, chimeTimer;
   let stopChime, saved = true, audio, ambientGain, ambientSource, modal, observationTimer;
-  let scene, state, sources, currentView, idleTimer, teacherAccess = false, actionQuestion = null;
+  let scene, state, sources, currentView, idleTimer, teacherAccess = teacherSession, actionQuestion = null;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const rootBody = h('div', { class: 'fp-shell' }); root.append(rootBody);
   const calm = () => animationReduced(prefs.animation, reduce.matches);
   function save() { try { saved = saveProgress(config, progress, localStorage); } catch { saved = false; } }
+  // 自動播放的選擇要記住，換幕、換課都不再重設。
+  function toggleAutoplay() { prefs.autoplay = playback.toggle(); savePrefs(); }
   function savePrefs() { try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch { /* 這次仍生效 */ } }
   function sound() {
     const enabled = prefs.sound && !document.hidden && !modal?.open;
@@ -91,7 +95,7 @@ export function FirstPersonPage(lesson) {
     const dialog = h('dialog', { class: 'fp-sheet', 'aria-labelledby': 'fp-sheet-title' });
     dialog.append(h('div', { class: 'fp-sheet-header' }, [h('h2', { id: 'fp-sheet-title' }, title), button('✕', () => dialog.close(), { 'aria-label': '回到場景', class: 'fp-close' })]), content);
     root.append(dialog); modal = dialog;
-    dialog.addEventListener('close', () => { readingVisible = false; cancelSpeaking(); updateMotion(); if(beat==='result')scheduleResult(); if(subtitle)subtitle.style.opacity='1'; if(restartDialogue && beat==='read'){restartDialogue=false;subtitleQueue=scriptPlayback?.remaining() || [...(currentSubtitleRef?[currentSubtitleRef]:[]),...subtitleQueue];clearScriptPlayback();nextSubtitle();}else if(scriptPlayback)scriptPlayback.resume();else if(subtitle && (beat==='intro' || playback.automatic))subtitleTimer=setTimeout(nextSubtitle,subtitleDuration(subtitle.querySelector('p')?.textContent || '')); });
+    dialog.addEventListener('close', () => { readingVisible = false; cancelSpeaking(); updateMotion(); if(beat==='result')scheduleResult(); if(subtitle)subtitle.style.opacity='1'; if(restartDialogue && beat==='read'){restartDialogue=false;subtitleQueue=scriptPlayback?.remaining() || [...(currentSubtitleRef?[currentSubtitleRef]:[]),...subtitleQueue];clearScriptPlayback();nextSubtitle();}else if(scriptPlayback)scriptPlayback.resume();else if(subtitle && restartLine && currentSubtitleRef){restartLine=false;subtitleQueue.unshift(currentSubtitleRef);nextSubtitle();}else if(subtitle && playback.automatic)subtitleTimer=setTimeout(nextSubtitle,subtitleDuration(subtitle.querySelector('p')?.textContent || '')); });
     dialog.addEventListener('click', (event) => { if (event.target === dialog && event.clientX < dialog.getBoundingClientRect().left) dialog.close(); });
     dialog.showModal(); updateMotion();
     if (focus) content.querySelector(focus)?.focus();
@@ -150,11 +154,11 @@ export function FirstPersonPage(lesson) {
     subtitle?.remove(); subtitle=null; subtitleQueue=[]; clearTimeout(subtitleTimer);
     scene = config.scenes[progress.current]; state = replay || progress.scenes[progress.current]; currentView = scene.view;
     timelineIndex=0;
-    beat = 'intro'; root.dataset.beat=beat; playback=createPlayback();
+    beat = 'intro'; root.dataset.beat=beat; playback=createPlayback(prefs.autoplay);
     lastClue = null; feedback = ''; wrong = false;
     const stage = h('div', { class: `fp-world fp-world--${scene.id}`, tabindex: '0', role: 'group', 'aria-label': '第一人稱場景。拖曳環顧，左右鍵轉頭；Tab尋找物件，Enter操作。' });
     stage.append(h('div', { class: 'fp-flat', 'aria-hidden': 'true', html: scene.art.fallback==='cooking' ? flatScene(scene.id.replace(/^story-/, '')) : '' }));
-    const top = h('header', { class: 'fp-topbar' }, [h('a', { href: `#/lesson/${lesson.lesson_id}`, class: 'fp-home', 'aria-label': '回到本課' }, '←'), h('span', {}, `第${scene.act}幕`)]);
+    const top = h('header', { class: 'fp-topbar' }, [h('a', { href: `#/lesson/${lesson.lesson_id}`, class: 'fp-home', 'aria-label': '回到本課' }, '←'), h('span', { 'aria-label': `第${progress.current+1}幕，共${config.scenes.length}幕` }, [h('b', {}, '第'), `${progress.current+1}/${config.scenes.length}`, h('b', {}, '幕')])]);
     const mood = h('div', { class: 'fp-mood', 'aria-live': 'polite' });
     const controls = h('div', { class: 'fp-controls' }, [mood, button('⚙', showSettings, { 'aria-label': '設定', class: 'fp-gear fp-button' })]);
     rootBody.append(stage, top, controls);
@@ -242,11 +246,13 @@ export function FirstPersonPage(lesson) {
     } else if(value==='result') {
       for(const strategy of scene.strategies || [])if(strategy.type==='predict' && strategy.revealOnResult && predictions[strategy.id]!==undefined){
         root.querySelector('.fp-prediction-reminder')?.remove();
-        rootBody.append(h('aside',{class:'fp-prediction-reminder'},[say(`你猜：${strategy.options[predictions[strategy.id]]}。${strategy.resultReminder}`)]));
+        rootBody.append(h('aside',{class:'fp-prediction-reminder'},[say(`${predictionReminder(strategy,predictions[strategy.id])}。${strategy.resultReminder}`)]));
       }
       world?.setView(scene.beats.result.view);
       resultWarningShown=safetyRemindersShown.has(scene.id);scheduleResult();
     } else {
+      // 到摘要題時故事已經揭曉，舊猜測不再留在畫面上。
+      root.querySelector('.fp-prediction-reminder')?.remove();
       state.found=scene.clues.map(c=>c.id); if(!replay)save(); showQuestion();
     }
     updateMotion();
@@ -277,7 +283,7 @@ export function FirstPersonPage(lesson) {
     const render=(content,waiting=false)=>{
       subtitle?.remove();
       subtitle=h('div',{class:'fp-cinema',role:'group','aria-label':waiting?'點角色聽台詞':'場景原句'},[
-        content,button(playback.automatic?'自動播放：開':'自動播放：關',()=>{playback.toggle();render(content,waiting);},{'aria-pressed':String(playback.automatic)}),button('下一句',()=>scriptPlayback?.next())
+        content,button(playback.automatic?'自動播放：開':'自動播放：關',()=>{toggleAutoplay();render(content,waiting);},{'aria-pressed':String(playback.automatic)}),button('下一句',()=>scriptPlayback?.next())
       ]);
       rootBody.append(subtitle);updateMotion();
     };
@@ -319,10 +325,10 @@ export function FirstPersonPage(lesson) {
     if(config.meter.events)updateMood(false,ref);
     if(ref.para===config.meter.read?.para && ref.n===config.meter.read?.n)updateMood(true);
     const controls=[];
-    if(beat==='intro')controls.push(button('略過',()=>{subtitleQueue.forEach(recordRead);if(config.meter.events && subtitleQueue.length)updateMood(false,subtitleQueue.at(-1));subtitleQueue=[];nextSubtitle();}));
+    if(beat==='intro')controls.push(button('略過',()=>{subtitleQueue.forEach(recordRead);if(config.meter.events && subtitleQueue.length)updateMood(false,subtitleQueue.at(-1));subtitleQueue=[];nextSubtitle();}),...(playback.automatic?[]:[button('下一句',nextSubtitle)]));
     else {
       const autoLabel=()=>playback.automatic?'自動播放：開':'自動播放：關';
-      controls.push(button(autoLabel(),()=>{playback.toggle();clearTimeout(subtitleTimer);controls[0].textContent=autoLabel();controls[0].setAttribute('aria-pressed',String(playback.automatic));if(playback.automatic)narrate();else cancelSpeaking();},{'aria-pressed':String(playback.automatic)}));
+      controls.push(button(autoLabel(),()=>{toggleAutoplay();clearTimeout(subtitleTimer);controls[0].textContent=autoLabel();controls[0].setAttribute('aria-pressed',String(playback.automatic));if(playback.automatic)narrate();else cancelSpeaking();},{'aria-pressed':String(playback.automatic)}));
       controls.push(button('下一句',nextSubtitle));
     }
     subtitle=h('div',{class:'fp-cinema',role:'group','aria-label':'場景原句'},[
@@ -332,7 +338,7 @@ export function FirstPersonPage(lesson) {
     const token=++narrationToken;
     const advanceLater=(ms)=>{subtitleTimer=setTimeout(()=>{if(token!==narrationToken)return;if(beat==='intro' && subtitle){subtitle.style.opacity='0';beatTimer=setTimeout(nextSubtitle,calm()?0:200);}else nextSubtitle();},ms);};
     function narrate(){
-      if(!(beat==='intro' || playback.automatic))return;
+      if(!playback.automatic)return;
       if(!speechSupported()){advanceLater(subtitleDuration(line));return;}
       const started=Date.now();
       // 保險：部分瀏覽器（分頁在背景、語音卡住）不會觸發念完事件，超時就照字數計時前進。
@@ -345,7 +351,7 @@ export function FirstPersonPage(lesson) {
       // 有些瀏覽器念完不觸發 onend：直接看朗讀狀態，念完就前進。
       const watch=setInterval(()=>{if(token!==narrationToken){clearInterval(watch);return;}if(Date.now()-started>500 && !window.speechSynthesis.speaking && !window.speechSynthesis.pending)done();},200);
     }
-    subtitle.querySelector('.speak-button')?.addEventListener('click',()=>{clearTimeout(subtitleTimer);const t=++narrationToken;if(beat==='intro' || playback.automatic)subtitleTimer=setTimeout(()=>{if(t===narrationToken)nextSubtitle();},subtitleDuration(line)+1500);});
+    subtitle.querySelector('.speak-button')?.addEventListener('click',()=>{clearTimeout(subtitleTimer);const t=++narrationToken;if(playback.automatic)subtitleTimer=setTimeout(()=>{if(t===narrationToken)nextSubtitle();},subtitleDuration(line)+1500);});
     narrate();
   }
   function reviewReading() {
@@ -375,7 +381,7 @@ export function FirstPersonPage(lesson) {
       appendOrderSupport({question:q,done:state.done,shown:orderSupportShown,host:content});
       content.append(say(q.explanation));
       if(progress.current < config.scenes.length-1) content.append(button('下一幕', advance));
-      else { if(q.operationType==='summaryCard')content.append(say(storySummary(config,progress.scenes)));content.append(say(config.ending.title, 'h3')); config.review.forEach(([title,text])=>content.append(say(`${title}${text}`))); content.append(button('完成・關卡一覽', showScenes)); }
+      else { if(q.operationType==='summaryCard')storySummaryLines(config,progress.scenes).forEach((line,i)=>content.append(say(`${i+1}. ${line}。`)));content.append(say(config.ending.title, 'h3')); config.review.forEach(([title,text])=>content.append(say(`${title}${text}`))); content.append(button('完成・關卡一覽', showScenes)); }
     } else {
       content.append(say(q.stem));
       const choices = h('div', { class: 'fp-card-row' });
@@ -426,16 +432,21 @@ export function FirstPersonPage(lesson) {
     if (!teacherAccess) {
       const input = h('input', { type: 'password', autocomplete: 'off', 'aria-label': '教室密碼' });
       const status = h('p', { role: 'status' });
-      content.append(say('教師可用教室密碼開啟任意關卡預覽。'), input, button('教師解鎖', async () => { try { await unlockWithPassword(input.value); input.value = ''; teacherAccess = true; showScenes(); } catch { input.value = ''; status.textContent = '請老師確認教室密碼。'; } }), status);
+      content.append(say('教師可用教室密碼開啟任意關卡預覽。'), input, button('教師解鎖', async () => { try { await unlockWithPassword(input.value); input.value = ''; teacherAccess = teacherSession = true; showScenes(); } catch { input.value = ''; status.textContent = '請老師確認教室密碼。'; } }), status);
     }
+    else content.append(say('教師預覽已開啟，換課也有效。'), button('結束教師預覽', () => {
+      teacherAccess = teacherSession = false; modal.close();
+      const next = progress.scenes.findIndex((s) => !s.done);
+      if (next >= 0 && progress.current > next) { progress.current = next; replay = null; save(); enterScene(); }
+    }));
     sheet('關卡一覽', content);
   }
   function showSettings() {
     const content = h('div', { class: 'fp-sheet-content' });
     content.append(button('重看原句', reviewReading), button('提示', showHints), button('關卡一覽', showScenes), button('重玩', () => { modal.close(); replay=emptyState(); enterScene(); }));
-    for (const [key, label] of [['sound', '環境音效']]) {
+    for (const [key, label] of [['sound', '環境音效'], ['autoplay', '自動播放句子']]) {
       const input = h('input', { type: 'checkbox', checked: prefs[key] });
-      input.addEventListener('change', () => { prefs[key] = input.checked; savePrefs(); updateMotion(); });
+      input.addEventListener('change', () => { prefs[key] = input.checked; if (key === 'autoplay' && playback.automatic !== prefs.autoplay) { playback.toggle(); restartLine = true; } savePrefs(); updateMotion(); });
       content.append(h('label', { class: 'fp-setting' }, [input, label]));
     }
     const animation = h('select', { 'aria-label':'動畫' });
@@ -448,7 +459,7 @@ export function FirstPersonPage(lesson) {
       dialogue.addEventListener('change',()=>{prefs.dialogue=dialogue.value;savePrefs();restartDialogue=beat==='read';});
       content.append(h('label',{class:'fp-setting'},['對白：',dialogue]));
     }
-    content.append(say('動畫關閉時保留靜態線索；選擇開可供課堂播放所有動畫。', 'p', { class: 'fp-small' }), say(config.ui.context, 'p', { class: 'fp-small' }), h('details', {}, [h('summary', {}, '教師資訊與教材依據'), h('p', { class: 'fp-small' }, `${config.source.text}；${config.source.questions}；${config.source.strategy}。核對：${config.source.checked}。`), h('p', { class: 'fp-small' }, config.ui.safety)]), button(config.ui.return, () => modal.close(), { class: 'fp-button fp-primary' }));
+    content.append(say('動畫關閉時保留靜態線索；選擇開可供課堂播放所有動畫。', 'p', { class: 'fp-small' }), say(config.ui.context, 'p', { class: 'fp-small' }), h('details', {}, [h('summary', {}, '教師資訊與教材依據'), h('p', { class: 'fp-small' }, sourceNote(config.source)), h('p', { class: 'fp-small' }, config.ui.safety)]), button(config.ui.return, () => modal.close(), { class: 'fp-button fp-primary' }));
     sheet('畫面與聲音', content);
   }
   start(); return root;

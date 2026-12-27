@@ -1397,7 +1397,7 @@ export default {
           },
           {
             "action": "mix-orange-target",
-            "label": "把物件移到這裡",
+            "label": "黃色顏料",
             "x": 50,
             "y": 57,
             "width": 4,
@@ -1433,7 +1433,7 @@ export default {
           },
           {
             "action": "mix-more-target",
-            "label": "把物件移到這裡",
+            "label": "紅色顏料",
             "x": 50,
             "y": 57,
             "width": 4,

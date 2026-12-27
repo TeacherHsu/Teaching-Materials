@@ -406,7 +406,7 @@ export default {
           },
           {
             "action": "show-target",
-            "label": "把物件移到這裡",
+            "label": "小王子面前",
             "x": 54.3,
             "y": 51,
             "width": 4,
@@ -1347,7 +1347,7 @@ export default {
           },
           {
             "action": "show1-target",
-            "label": "把物件移到這裡",
+            "label": "小王子面前",
             "x": 54.3,
             "y": 51,
             "width": 4,
@@ -1419,7 +1419,7 @@ export default {
           },
           {
             "action": "show2-target",
-            "label": "把物件移到這裡",
+            "label": "小王子面前",
             "x": 54.3,
             "y": 51,
             "width": 4,
@@ -1491,7 +1491,7 @@ export default {
           },
           {
             "action": "show3-target",
-            "label": "把物件移到這裡",
+            "label": "小王子面前",
             "x": 54.3,
             "y": 51,
             "width": 4,
@@ -2301,7 +2301,7 @@ export default {
           },
           {
             "action": "show-target",
-            "label": "把物件移到這裡",
+            "label": "小王子面前",
             "x": 54.3,
             "y": 51,
             "width": 4,

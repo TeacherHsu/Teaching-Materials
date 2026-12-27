@@ -1214,7 +1214,7 @@ export default {
           },
           {
             "action": "hide-target",
-            "label": "把物件移到這裡",
+            "label": "蘆葦裡",
             "x": 49.5,
             "y": 60,
             "width": 4,
