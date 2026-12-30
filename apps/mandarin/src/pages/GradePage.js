@@ -85,11 +85,7 @@ export function GradePage(courseIndex, gradeNo, volumeCode = null) {
 
   // 跨課統整複習（course-index 的 volume.reviews）：放在對應課次區塊的最後，
   // 之後同範圍的統整教材只要在資料裡加一筆，不必改程式。
-  const makeReview = (volumes, start, end) => {
-    const items = volumes.flatMap((v) => (v.reviews || [])
-      .filter((r) => r.from === start && r.to === end)
-      .flatMap((r) => r.items));
-    if (!items.length) return null;
+  const makeReview = (start, end, items) => {
     const heading = `第 ${start}～${end} 課綜合複習`;
     const grid = h('div', { class: 'card-grid' });
     for (const item of items) {
@@ -118,6 +114,20 @@ export function GradePage(courseIndex, gradeNo, volumeCode = null) {
     ]);
   };
 
+  // 標題與範圍一律用資料裡的 from／to，不可比對固定的 12：六下只有 9 課，
+  // 曾因此整區沒顯示（2026-12-30）。同範圍的多筆合併成一區。
+  const appendReviews = (container, volumes, belongsHere = () => true) => {
+    const ranges = new Map();
+    for (const r of volumes.flatMap((v) => v.reviews || []).filter(belongsHere)) {
+      const key = `${r.from}-${r.to}`;
+      if (!ranges.has(key)) ranges.set(key, { from: r.from, to: r.to, items: [] });
+      ranges.get(key).items.push(...r.items);
+    }
+    for (const { from, to, items } of ranges.values()) {
+      if (items.length) container.appendChild(makeReview(from, to, items));
+    }
+  };
+
   // 一個冊別的課次區塊（原本整頁的排法：二～六年級依課號 1-6／7-12 分組，一年級不分組）。
   const renderVolumeBody = (container, items, volumes) => {
     if (Number(grade.grade) >= 2 && Number(grade.grade) <= 6) {
@@ -132,8 +142,8 @@ export function GradePage(courseIndex, gradeNo, volumeCode = null) {
           h('span', { class: 'course-group__count' }, `${group.length} 課`),
         ]));
         details.appendChild(makeGrid(group));
-        const review = makeReview(volumes, start, end);
-        if (review) details.appendChild(review);
+        // 依複習範圍的最後一課歸組
+        appendReviews(details, volumes, (r) => r.to >= start && r.to <= end);
         container.appendChild(details);
       }
       const otherLessons = items.filter(({ lesson }) => lesson.lesson_no < 1 || lesson.lesson_no > 12);
@@ -141,10 +151,7 @@ export function GradePage(courseIndex, gradeNo, volumeCode = null) {
     } else {
       container.appendChild(makeGrid(items));
       // 一年級不分組：綜合複習接在課次後面
-      for (const r of volumes.flatMap((v) => v.reviews || [])) {
-        const review = makeReview(volumes, r.from, r.to);
-        if (review) container.appendChild(review);
-      }
+      appendReviews(container, volumes);
     }
   };
 
