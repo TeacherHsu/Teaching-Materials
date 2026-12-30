@@ -2,6 +2,10 @@
 
 > 只留 2026-12-10 以後的紀錄；更早的在 [HANDOFF-ARCHIVE.md](HANDOFF-ARCHIVE.md)。要查舊事時用關鍵字搜尋，不要整份讀。新紀錄寫在這段說明下方，格式範本在檔案最後。
 
+## 2026-12-30｜雲端｜Claude｜🚧 施工中｜年級頁顯示六下第 7～9 課綜合複習
+<!-- AUTO-RESUME: none -->
+- **範圍**：`apps/mandarin/src/pages/GradePage.js` 與 `apps/mandarin/scripts/`。請勿同時修改。
+
 ## 2026-12-27｜Mac｜Claude｜✅ CF 核准上線｜加註設計概念來源
 <!-- AUTO-RESUME: none -->
 - **做了什麼**：形似字跑酷 19 頁的選單最下方加註「米克師（spedmix.com）」；課文樂園首頁、各冊頁、各課首頁的頁尾加註「胡志翔老師」並連到原網站。「版權與資料來源」頁的米克師連結改成新網址 `spedmix.com`（舊網址會自動轉過去）。
