@@ -19,9 +19,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      # 沿用 pages.yml 在 main 存的 .git 快取，只補抓差異；這裡只讀不存。
+      - uses: actions/cache/restore@v4
+        id: git-cache
+        with:
+          path: .git
+          key: git-${{ github.run_id }}
+          restore-keys: git-
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # 沒有快取時不可加 filter，逐檔補抓比整包下載慢。
+          filter: ${{ steps.git-cache.outputs.cache-matched-key != '' && 'blob:none' || '' }}
       - uses: actions/setup-node@v4
         with:
           node-version: "20"

@@ -24,8 +24,27 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # 圖檔讓 git fetch 每次要抓約 290 MB。把 .git 存進快取，checkout 只補抓快取之後新增的檔案。
+      # 一天存一份；換月時從零重建，避免快取越積越大。
+      - name: Cache key for .git
+        id: today
+        run: date -u '+month=%Y%m%nday=%d' >> "$GITHUB_OUTPUT"
+
+      - name: Cache .git
+        id: git-cache
+        uses: actions/cache@v4
+        with:
+          path: .git
+          key: git-${{ steps.today.outputs.month }}-${{ steps.today.outputs.day }}
+          restore-keys: git-${{ steps.today.outputs.month }}-
+
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # .git 會進快取，不可留下登入資訊。
+          persist-credentials: false
+          # 沒有快取時不可加 filter，逐檔補抓比整包下載慢。
+          filter: ${{ steps.git-cache.outputs.cache-hit != '' && 'blob:none' || '' }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
