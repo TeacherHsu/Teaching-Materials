@@ -501,7 +501,7 @@ export function buildGuidedReadingActivity(lesson, guided, onBack) {
       };
       if (levelKey === 'support') { task(ask('「先說結果」這張卡，其實是最後才發生的。'), button('看它移到哪裡', settle)); return; }
       task(GuidedChoice({
-        stem: order.stem, options: order.options, answer: order.answer, keepOrder: true,
+        stem: order.stem, options: order.options, answer: order.answer,
         hints: [{ text: order.hint }], praise: order.praise, attempt: attemptFor('connect:order'), stopReading, autoRead: level.autoRead,
         onResolved: (result) => resolve('connect:order', result, 'reading:詮釋整合'), onNext: settle,
       }));

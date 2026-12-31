@@ -1,6 +1,7 @@
 // 兩個試做的「學方法」內容（2026-10-04）。
 // 找線索用本站自寫的短文（原創，不是課文），所以不用教室密碼也能做。
 import { h } from '../utils/dom.js';
+import { shuffle } from '../utils/shuffle.js';
 import { StrategyLesson, TapChoices, AskLine } from '../components/StrategyLesson.js';
 import { SpeakButton } from '../components/SpeakButton.js';
 import { glyph } from '../components/HanziCompare.js';
@@ -81,7 +82,7 @@ export function clueStrategyLesson(onDone) {
               stepText.textContent = '第 3 步：讀這一句，選出答案。';
               box.appendChild(TapChoices({
                 label: '答案',
-                items: GUIDED.options.map((t) => ({ text: t })),
+                items: shuffle(GUIDED.options).map((t) => ({ text: t })),
                 isRight: (it) => it.text === GUIDED.answer,
                 why: () => `再讀一次：「${GUIDED.passage[GUIDED.clue]}」`,
                 onRight: () => { stepText.textContent = '你用「找關鍵詞 → 找句子 → 讀那一句」找到答案了！'; done(); },

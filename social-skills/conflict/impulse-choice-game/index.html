@@ -371,9 +371,9 @@ function renderStage() {
         </div>
         <p style="font-size:0.9rem; font-weight:800; color:#0284c7; margin-bottom:12px; background:#e0f2fe; display:inline-block; padding:4px 12px; border-radius:20px;">— 你決定怎麼做？ —</p>
         <div class="choices">
-          ${s.choices.map((c, i) => `
+          ${shuffleArray(s.choices.map((c, i) => ({ c, i }))).map(({ c, i }, n) => `
             <button class="choice ${c.type}" onclick="choose(${i}, this)">
-              <div class="num">${i+1}</div>
+              <div class="num">${n+1}</div>
               <div>
                 <div class="choice-title">${c.title}</div>
                 <div class="choice-desc">${c.desc}</div>

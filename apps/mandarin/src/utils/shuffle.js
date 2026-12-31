@@ -94,3 +94,17 @@ export function shuffleDiffering(items, seed) {
 export function seededOrder(n, seed) {
   return fisherYates(Array.from({ length: n }, (_, i) => i), mulberry32(hashSeed(String(seed))));
 }
+
+/**
+ * 情境探索題目卡片的顯示順序。排序題（answer 是陣列）若剛好洗成正解順序，
+ * 就換種子重洗，不能一開場就排好答案。
+ */
+export function questionCardOrder(question, lessonId) {
+  if (question.initialOrder) return question.initialOrder;
+  const n = question.options.length;
+  const seed = `${lessonId}:${question.id}`;
+  let order = seededOrder(n, seed);
+  if (!Array.isArray(question.answer)) return order;
+  for (let i = 1; i < 50 && order.join() === question.answer.join(); i += 1) order = seededOrder(n, `${seed}#${i}`);
+  return order;
+}

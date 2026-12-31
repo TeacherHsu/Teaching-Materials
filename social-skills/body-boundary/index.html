@@ -149,8 +149,11 @@ function renderIntro(s){
 
 function renderQuestion(s){
   answered = false;
-  const opts = s.options.map((o,i)=>
-    `<button class="opt-btn" id="opt-${i}" onclick="answer(${i})">${o.text}</button>`
+  // 題庫把正解寫在第一個，畫面要洗牌；按鈕仍帶原索引給 answer() 判斷
+  const order = s.options.map((_,i)=>i);
+  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+  const opts = order.map(i=>
+    `<button class="opt-btn" id="opt-${i}" onclick="answer(${i})">${s.options[i].text}</button>`
   ).join("");
   document.getElementById("card-area").innerHTML = `
     <div class="card">

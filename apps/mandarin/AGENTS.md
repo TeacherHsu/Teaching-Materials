@@ -60,6 +60,10 @@ python3 -m pytest tools/dabutie/tests -q   # 有動到 tools/dabutie 時
 - 教室密碼不得出現在任何 repo 檔案中。（2026-10-04）
 - 資料／密文 JSON 一律 `fetch(..., { cache: 'no-cache' })`，不可用 `force-cache`：資料更新後平板會一直用舊檔（2026-10-05 鉛筆筆順鈕消失、新教室密碼解不開都是這個原因）。`npm run check-agent-rules` 會擋下 `src/` 裡的 `force-cache`。
 - **產圖規格（CF 2026-10-06，所有新產的教材圖片一律遵守，不必等 CF 提醒）**：960×960 正方形 WebP、單張 ≤300 KiB、主體與線索完整容納在畫面內並留邊（不得靠 `cover` 裁切）；畫面用正方形圖框 `object-fit: contain`；資料標 `layout: square-native`。白底、低彩度、一圖一重點、無文字。生圖用 Codex（`tools/gen_phrase_images.py` 的流程：生 1024 正方形 → 轉 960 WebP → 超過 300 KiB 自動降品質），產完自己做縮圖總覽抽查再交付。
+- **答案一律亂序（CF 2026-12-31，所有頁面一律遵守，不必等 CF 提醒）**：選擇、選填、圈選題的正解不可固定在同一個位置，排序題一開始不可等於正解。
+  - 題庫的正解大多存在第一個選項，畫面一定要用 `src/utils/shuffle.js` 的 `shuffle()` 或 `seededOrder()` 排過再顯示，不可直接照資料順序。
+  - 預測、表達意見等沒有正解的題目不在此限。
+  - `scripts/test-option-order-coverage.mjs` 會檢查，漏掉就不通過。
 - **設計概念來源必須標註（CF 2026-12-27，新產的頁面一律遵守，不必等 CF 提醒）**：
   - 跑酷類遊戲：選單最下方標「跑酷遊戲設計概念來源：米克師（spedmix.com）」，連到 `https://spedmix.com/`。形似字跑酷由母版 `Chinese/Shape-Run-G6A` 自動帶到各年級；另做新的跑酷遊戲時要自己加上。
   - 課文樂園：首頁、各冊頁、各課首頁的頁尾標「網站設計概念來源：胡志翔老師」，連到 `https://xiulin-mandarin-2026.web.app/`。由 `SiteFooter({ designCredit: true })` 產生，新增課次會自動帶上；另做獨立的課文樂園頁面時要自己加上。

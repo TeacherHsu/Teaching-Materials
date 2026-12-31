@@ -525,6 +525,9 @@ function s4Init() {
     s4Render();
 }
 
+// 題庫把正解寫在第一個，畫面要洗牌；按鈕仍帶原索引給 s4Ans 判斷
+function shuffleOptions(list){const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
 function s4Render() {
     const cat = s4State.categoryOrder[s4State.catIdx];
     const q = s4Bank[cat][s4State.qIdx];
@@ -532,7 +535,7 @@ function s4Render() {
     
     document.getElementById('quiz-content').innerHTML = `
         <div class="quiz-question"><span>${q.q}</span> <button class="tts-btn" onclick="speak('${q.q}')">🔊</button></div>
-        ${q.o.map((opt,i)=>`<div class="option-btn" onclick="s4Ans(${i},this)">${opt}<button class="tts-btn" onclick="event.stopPropagation();speak('${opt}')">🔊</button></div>`).join('')}
+        ${shuffleOptions(q.o.map((opt,i)=>({opt,i}))).map(({opt,i})=>`<div class="option-btn" onclick="s4Ans(${i},this)">${opt}<button class="tts-btn" onclick="event.stopPropagation();speak('${opt}')">🔊</button></div>`).join('')}
         <div id="q-rat" class="quiz-rationale"></div>
     `;
     speak(q.q);
