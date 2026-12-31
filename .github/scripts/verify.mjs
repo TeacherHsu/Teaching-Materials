@@ -23,6 +23,7 @@ const APP = path.join(ROOT, 'apps/mandarin');
 const WINDOWS = process.platform === 'win32';
 const PYTHON = process.env.PYTHON || (WINDOWS ? 'python' : 'python3');
 const IN_CI = Boolean(process.env.CI);
+// 新增組別時，.github/workflows/verify.yml 的 matrix 也要加。
 const GROUPS = ['web', 'games', 'import'];
 
 const args = process.argv.slice(2);

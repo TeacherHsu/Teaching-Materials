@@ -18,6 +18,11 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # 兩組同時跑。verify.mjs 新增組別時要加進來，否則 PR 不會檢查到。
+        only: [web, "games,import"]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,7 +37,10 @@ jobs:
           python-version: "3.12"
       - name: 安裝套件
         run: |
-          npm ci --prefix apps/mandarin
-          python -m pip install --quiet pytest lxml Pillow
+          # 只有 web 組用到 npm 套件；和 pip 同時裝。
+          npm_pid=
+          if [ "${{ matrix.only }}" = web ]; then npm ci --prefix apps/mandarin & npm_pid=$!; fi
+          python -m pip install --quiet --no-compile pytest lxml Pillow
+          if [ -n "$npm_pid" ]; then wait "$npm_pid"; fi
       - name: 完工驗證
-        run: node .github/scripts/verify.mjs
+        run: node .github/scripts/verify.mjs --only=${{ matrix.only }}
