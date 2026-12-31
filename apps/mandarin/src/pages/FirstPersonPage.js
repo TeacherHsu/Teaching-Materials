@@ -11,7 +11,7 @@ import { SpeakButton } from '../components/SpeakButton.js';
 import { getReading, unlockWithPassword, cryptoAvailable } from '../utils/classroomKey.js';
 import { getSituationReading } from '../utils/situationReading.js';
 import { splitSentences } from '../utils/readingUnits.js';
-import { seededOrder } from '../utils/shuffle.js';
+import { questionCardOrder } from '../utils/shuffle.js';
 import { cancelSpeaking, speak, speechSupported } from '../utils/speech.js';
 import { getFirstPersonLesson, clueRefs } from '../data/firstPersonLesson.js';
 import { answerScene, canAnswer, readProgress, saveProgress, reward } from '../activities/firstPersonCore.js';
@@ -381,7 +381,7 @@ export function FirstPersonPage(lesson) {
       const choices = h('div', { class: 'fp-card-row' });
       const orderStatus = h('p', {class:'fp-sr', 'aria-live':'polite'}); content.append(orderStatus);
       // 單選題的選項顯示順序依題目打亂（固定種子），避免正解總在最左邊；排序題沿用自己的 initialOrder。
-      const cardOrder = orderCards(q.initialOrder || seededOrder(q.options.length, `${config.lessonId}:${q.id}`));
+      const cardOrder = orderCards(questionCardOrder(q, config.lessonId));
       let dragged = null, suppressClick = false;
       function renderCards() {
         clear(choices);

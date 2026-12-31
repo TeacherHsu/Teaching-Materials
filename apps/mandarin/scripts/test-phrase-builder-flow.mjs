@@ -5,6 +5,7 @@ import fs from 'node:fs'; import path from 'node:path';
 const { buildPhraseBuilderActivity } = await import('../src/activities/phraseBuilder.js');
 const root = new URL('../public/data', import.meta.url).pathname;
 let ok = 0, bad = [];
+const checkPositions = [0, 0]; // 小確認的正解在畫面上排第幾個
 for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) for (const f of fs.readdirSync(path.join(root, vol)).filter((x) => /^lesson\d+\.json$/.test(x))) {
   const raw = JSON.parse(fs.readFileSync(path.join(root, vol, f)));
   if (!(raw.phrase_builders || []).length) continue;
@@ -30,7 +31,7 @@ for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) for (
         fill(r.answer); click('念念看');
         if (!click('檢查')) throw new Error(`${spec.id} 沒有檢查`);
         if (!click('下一步')) throw new Error(`${spec.id} 答案沒過：${r.answer.join('')}`);
-        if (r.check) { const o = r.check.options.find((x) => x.correct); btns().find((b) => b.textContent === o.text).dispatch('click'); click('下一步'); }
+        if (r.check) { const o = r.check.options.find((x) => x.correct); checkPositions[btns().filter((b) => b.hasClass('quiz-option')).findIndex((b) => b.textContent === o.text)] += 1; btns().find((b) => b.textContent === o.text).dispatch('click'); click('下一步'); }
       }
       fill(spec.accepted[0]); click('檢查');
       if (!click('下一步')) throw new Error(`${spec.id} 自己造沒過`);
@@ -39,6 +40,8 @@ for (const vol of fs.readdirSync(root).filter((d) => /^115[AB]G/.test(d))) for (
     ok += 1;
   } catch (e) { bad.push(e.message); }
 }
+// 資料把正解寫在第一個，畫面沒洗牌就會全部落在第一個
+if (checkPositions.some((n) => n < 50)) bad.push(`小確認的正解位置沒有打散：${checkPositions.join('／')}`);
 bad.forEach((b) => console.error(' ', b));
 if (bad.length) process.exit(1);
 console.log(`✅ 照樣造短語流程：${ok} 課逐題走完`);

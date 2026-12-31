@@ -129,6 +129,9 @@ document.getElementById("problem-title").innerHTML=problem.title
 renderStep()
 })
 
+// 資料照答案順序寫選項，畫面要洗牌
+function shuffleOptions(list){const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
 function renderStep(){
 const wrapper=document.getElementById("steps-wrapper")
 wrapper.innerHTML=""
@@ -138,7 +141,7 @@ div.innerHTML=`
 <h2 class="text-2xl font-bold mb-4">${step.instruction}</h2>
 ${step.expression}
 <div class="flex gap-4 mt-6 flex-wrap">
-${step.options.map(o=>`<button class="option-btn" data-val="${o}">${o}</button>`).join("")}
+${shuffleOptions(step.options).map(o=>`<button class="option-btn" data-val="${o}">${o}</button>`).join("")}
 <button class="option-btn bg-blue-600 text-white" id="checkBtn">檢查</button>
 </div>
 `

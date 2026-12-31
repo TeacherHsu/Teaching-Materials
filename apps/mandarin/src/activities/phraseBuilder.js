@@ -19,6 +19,7 @@ import { missingContentNotice } from './engine.js';
 import { filterByStatus } from '../utils/preview.js';
 import { recordOutcome } from '../utils/scoreSession.js';
 import { speak } from '../utils/speech.js';
+import { shuffle } from '../utils/shuffle.js';
 
 const isFreeSlot = (slot) => !slot.fixed && slot.copy_of === undefined;
 const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
@@ -481,7 +482,8 @@ export function buildPhraseBuilderActivity(lesson, onBack) {
         ]));
         const fb = h('div', { class: 'phrase-feedback', role: 'status', 'aria-live': 'polite' });
         const opts = h('div', { class: 'quiz-options' });
-        c.options.forEach((o) => {
+        // 資料把合理的那句寫在第一個，畫面要洗牌
+        shuffle(c.options).forEach((o) => {
           const b = h('button', { class: 'quiz-option', type: 'button' }, o.text);
           b.addEventListener('click', () => {
             clear(fb);

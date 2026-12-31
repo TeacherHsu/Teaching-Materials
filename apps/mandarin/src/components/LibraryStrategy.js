@@ -1,4 +1,5 @@
 // 依 strategyLibrary 的資料畫出「學方法」（看示範 → 一起做一步）。
+import { seededOrder } from '../utils/shuffle.js';
 import { h } from '../utils/dom.js';
 import { SpeakButton } from './SpeakButton.js';
 import { StrategyLesson, TapChoices, AskLine } from './StrategyLesson.js';
@@ -31,8 +32,8 @@ export function LibraryStrategy(key, onDone, onSkip = onDone) {
         AskLine(g.ask),
         TapChoices({
           label: '選一選',
-          // 選項順序固定打散（不讓正解永遠在第一個），但每次一樣，方便老師示範
-          items: g.choices.map((text, i) => ({ text, i })).sort((a, b) => ((a.i * 7 + 3) % 5) - ((b.i * 7 + 3) % 5)),
+          // 選項順序依題目打散（各題正解位置不同），但同一題每次一樣，方便老師示範
+          items: seededOrder(g.choices.length, `${g.ask}|${g.choices.join('|')}`).map((i) => ({ text: g.choices[i], i })),
           isRight: (it) => it.i === g.answer,
           why: (it) => g.why[it.i] || '再想一想。',
           onRight: () => { msg.textContent = g.done; done(); },
