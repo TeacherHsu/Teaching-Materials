@@ -65,10 +65,19 @@ jobs:
           mkdir -p _site/mandarin
           cp -r apps/mandarin/dist/* _site/mandarin/
 
+      # 和 actions/upload-pages-artifact 做的事相同，差別是不壓縮：
+      # 內容幾乎都是 WebP，壓縮只花時間、不會變小，而那個 action 沒有開放這個設定。
+      - name: Archive Pages artifact
+        run: tar --dereference --hard-dereference --directory _site -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git --exclude=.github .
+
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
-          path: _site
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
 
   deploy:
     needs: build
